@@ -4,7 +4,7 @@
   "podsumowania": 0,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 0,
+  "korporacyjne": 2,
   "makro_pl": 0,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
@@ -12,16 +12,39 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 3
+  "pozostale": 4
  },
  "duplicatesRemoved": 0,
- "total": 3,
+ "total": 6,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
   "wyniki": [],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "13:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK chce do końca roku zawrzeć pierwszą umowę w programie wsparcia samorządów Horyzont 50",
+    "url": "https://bossa.pl/analizy/komunikaty#message-443996",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Do Polski dotarła pierwsza dostawa LNG dla Orlenu z kontraktu z Plaquemines",
+    "url": "https://bossa.pl/analizy/komunikaty#message-443995",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "makro_pl": [],
   "swiat_rynki": [],
   "energetyka_surowce": [],
@@ -30,6 +53,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRP: Rusza Akademia Prezydencka 2027 (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-443994",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:52",
     "kind": "pap",
