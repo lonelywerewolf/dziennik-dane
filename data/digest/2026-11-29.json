@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 4
  },
  "duplicatesRemoved": 0,
- "total": 8,
+ "total": 10,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
@@ -90,6 +90,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Zakończył się atak powietrzny na Ukrainę; brak zagrożenia na terenie Polski (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444004",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Rosyjski atak powietrzny na terenie Ukrainy (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444003",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:53",
     "kind": "espi",
