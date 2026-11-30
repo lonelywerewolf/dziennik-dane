@@ -4,18 +4,18 @@
   "podsumowania": 17,
   "wyniki": 14,
   "rekomendacje": 6,
-  "korporacyjne": 50,
-  "makro_pl": 33,
+  "korporacyjne": 53,
+  "makro_pl": 34,
   "swiat_rynki": 13,
   "energetyka_surowce": 4,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 7,
   "obserwowane": 0,
-  "pozostale": 72
+  "pozostale": 75
  },
- "duplicatesRemoved": 133,
- "total": 367,
+ "duplicatesRemoved": 141,
+ "total": 382,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -374,6 +374,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Develia planuje emisję obligacji o maksymalnej łącznej wartości nominalnej 160 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444289",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "18:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Kino Polska TV S.A.: Treść uchwał podjętych i niepodjętych podczas Nadzwyczajnego Walnego Zgromadzenia Kino Polska TV S.A. w dniu 30 listopada 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271815",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW kontraktów terminowych na akcje spółki BENEFIT SYSTEMS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444281",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:10",
     "kind": "espi",
@@ -907,6 +938,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polska na razie nie zgłasza wniosku o zwiększenie puli pieniędzy z SAFE - MON (aktl.)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444278",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:15",
     "kind": "pap",
@@ -1597,6 +1637,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Projekt o systemie ubezpieczeń społecznych ma m.in. wzmocnić ochronę płatników składek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444286",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ML SYSTEM S.A.: Zawarcie aneksów do umów z Bankiem Gospodarstwa Krajowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271814",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie oznaczenia instrumentów bazowych dla instrumentów pochodnych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/gpw-w-sprawie-oznaczenia-instrumentow-bazowych-dla-instrumentow-pochodnych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:09",
     "kind": "news",
