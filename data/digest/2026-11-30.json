@@ -5,8 +5,8 @@
   "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 1,
-  "swiat_rynki": 0,
+  "makro_pl": 5,
+  "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 9
  },
  "duplicatesRemoved": 13,
- "total": 32,
+ "total": 37,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -93,6 +93,42 @@
   "korporacyjne": [],
   "makro_pl": [
    {
+    "time": "07:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż detaliczna w Japonii w X: +3,6 proc. rdr. Konsensus: +2,7 proc. Poprzednio: +2,4 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444033",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Produkcja przemysłu w Japonii w X: -1,6 proc. mdm. Konsensus: +2,1 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444032",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W Chinach indeks PMI w usługach w XI: 49,7 pkt. Konsensus: 49,5 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444031",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Chinach w przemyśle w XI: 49,4 pkt. Konsensus: 49,4 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444030",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:37",
     "kind": "news",
     "ticker": null,
@@ -102,7 +138,17 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Średnia cena gazu zakupionego w krajach spoza UE i EFTA w III kw. wzrosła do 182,61 zł/MWh - URE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444034",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:40",
