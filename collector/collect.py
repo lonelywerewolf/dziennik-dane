@@ -547,7 +547,15 @@ def tiingo():
     os.makedirs(D("history"), exist_ok=True)
     live = jload(D("us_live.json"), {"q": {}})
     items = [(c["ticker"], c["ticker"]) for c in COMP + EXTRA_COMP if c.get("market") == "USA"] + [(k, TIINGO_ETF[k]) for k in CFG.get("us_benchmarks", {}) if k in TIINGO_ETF]
-    for key, sym in items:
+    # Limit darmowego Tiingo (ok. 50 zapytań/h i ok. 1000/dobę): historię dzienną pobieramy co najwyżej co 3 h
+    # oraz raz po zamknięciu sesji w USA (22:05–23:59), a notowanie bieżące (IEX) – 1 zapytanie na przebieg.
+    tst = jload(D("_state", "tiingo.json"), {})
+    last_h = dt.datetime.fromisoformat(tst["lastHist"]) if tst.get("lastHist") else None
+    hw = NOW.astimezone(WAW)
+    after_close = hw.hour >= 22 and hw.minute >= 5 or hw.hour == 23
+    need_hist = (last_h is None or (NOW - last_h).total_seconds() >= 3 * 3600
+                 or (after_close and last_h.astimezone(WAW) < hw.replace(hour=22, minute=5, second=0)))
+    for key, sym in (items if need_hist else []):
         path = D("history", key + ".csv")
         try:
             old = _hist_read(path)
@@ -570,6 +578,12 @@ def tiingo():
             st["errors"].append(str(e)); break
         except Exception as e:
             st["errors"].append(f"{key}: {e!r}"[:200])
+    if need_hist and st["history"]:
+        tst["lastHist"] = NOW.isoformat(timespec="minutes")
+        os.makedirs(D("_state"), exist_ok=True)
+        jsave(D("_state", "tiingo.json"), tst)
+    if not need_hist:
+        st["historySkipped"] = "historia co 3 h / po zamknięciu USA (limit Tiingo)"
     try:
         syms = ",".join(sym for _, sym in items)
         q = {r["ticker"].upper(): r for r in json.loads(get(f"https://api.tiingo.com/iex/?tickers={syms}", headers=H))}
