@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 14,
   "rekomendacje": 6,
-  "korporacyjne": 53,
+  "korporacyjne": 56,
   "makro_pl": 34,
   "swiat_rynki": 13,
   "energetyka_surowce": 4,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 75
  },
- "duplicatesRemoved": 141,
- "total": 382,
+ "duplicatesRemoved": 154,
+ "total": 398,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -375,14 +375,47 @@
   ],
   "korporacyjne": [
    {
-    "time": "18:29",
+    "time": "18:38",
     "kind": "pap",
     "ticker": null,
-    "title": "Develia planuje emisję obligacji o maksymalnej łącznej wartości nominalnej 160 mln zł",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444289",
+    "title": "GPW: w sprawie zawieszenia wprowadzania do obrotu na Głównym Rynku GPW kolejnych serii kontraktów terminowych na akcje spółki MABION",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444296",
     "src": "bossa",
     "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie zmiany liczby akcji przypadających na kontrakt terminowy dla kontraktów terminowych na akcje spółki DIAGNOSTYKA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/gpw-w-sprawie-zmiany-liczby-akcji-przypadajacych-na-kontrakt-terminowy-dla",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia planuje emisję obligacji o maksymalnej łącznej wartości nominalnej 160 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/develia-planuje-emisje-obligacji-o-maksymalnej-lacznej-wartosci-nominalnej-160",
+    "src": "strefainwestorow",
+    "flags": [
      "emisja"
+    ]
+   },
+   {
+    "time": "18:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Kino Polska TV S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% ogólnej liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Kino Polska TV S.A. w dniu 30 listopada 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271817",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
     ]
    },
    {
@@ -396,11 +429,11 @@
    },
    {
     "time": "18:23",
-    "kind": "pap",
+    "kind": "news",
     "ticker": null,
-    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW kontraktów terminowych na akcje spółki BENEFIT SYSTEMS",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444281",
-    "src": "bossa",
+    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW kontraktów terminowych na akcje spółki NEWAG",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/gpw-w-sprawie-wprowadzenia-do-obrotu-gieldowego-na-glownym-rynku-gpw-1",
+    "src": "strefainwestorow",
     "flags": [
      "umowa"
     ]
