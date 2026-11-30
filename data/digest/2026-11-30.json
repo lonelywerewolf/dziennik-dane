@@ -2,20 +2,20 @@
  "date": "2026-11-30",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 9,
+  "wyniki": 10,
   "rekomendacje": 6,
   "korporacyjne": 15,
   "makro_pl": 16,
   "swiat_rynki": 5,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 36
+  "pozostale": 37
  },
- "duplicatesRemoved": 56,
- "total": 164,
+ "duplicatesRemoved": 63,
+ "total": 174,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -111,6 +111,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "12:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Echo planuje dalsze zmniejszanie zadłużenia, liczy na silne wyniki sprzedażowe w IV kw.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/echo-planuje-dalsze-zmniejszanie-zadluzenia-liczy-na-silne-wyniki-sprzedazowe-w",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "11:33",
     "kind": "news",
@@ -674,6 +685,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "12:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444122",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:56",
     "kind": "espi",
     "ticker": null,
@@ -724,20 +744,29 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "12:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444123",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kolejne preferencje podatkowe na dzieci nie dadzą rezultatów demograficznych - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/kolejne-preferencje-podatkowe-na-dzieci-nie-dadza-rezultatow-demograficznych-mf",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:46",
     "kind": "pap",
     "ticker": null,
     "title": "Nowy projekt DSA po wskazaniu błędów przez prezydenta; open source w administracji to proces wieloletni - Gawkowski",
     "url": "https://bossa.pl/analizy/komunikaty#message-444115",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "12:22",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Kolejne preferencje podatkowe na dzieci nie dadzą rezultatów demograficznych - MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444112",
     "src": "bossa",
     "flags": []
    },
