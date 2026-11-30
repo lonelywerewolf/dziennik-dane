@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 7,
   "wyniki": 6,
-  "rekomendacje": 5,
-  "korporacyjne": 4,
-  "makro_pl": 8,
+  "rekomendacje": 6,
+  "korporacyjne": 5,
+  "makro_pl": 9,
   "swiat_rynki": 3,
   "energetyka_surowce": 2,
-  "nieruchomosci": 0,
+  "nieruchomosci": 1,
   "fundusze_drobne": 0,
-  "twoje_spolki": 1,
+  "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 17
+  "pozostale": 19
  },
  "duplicatesRemoved": 29,
- "total": 82,
+ "total": 89,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -147,6 +147,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "08:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erste obniżyło rekomendację dla Orlenu do \"neutralnie\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444062",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:53",
     "kind": "news",
     "ticker": null,
@@ -194,6 +203,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "08:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MILISYSTEM S.A.: otrzymanie wezwania do zapłaty od B&SGK sp. z o.o. z siedzibą w Warszawie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271714",
+    "src": "bossa",
+    "flags": [
+     "wezwanie"
+    ]
+   },
+   {
     "time": "08:48",
     "kind": "news",
     "ticker": null,
@@ -237,6 +257,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stabilizacja na rynku pracy; bezrobocie od pięciu miesięcy na poziomie 5,8 proc. - BIEC",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444066",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:38",
     "kind": "news",
@@ -359,9 +388,28 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "08:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "9 na 10 badanych firm przewiduje stabilizację lub spadek cen mieszkań - Tabelaofert.pl",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444065",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [],
   "twoje_spolki": [
+   {
+    "time": "09:04",
+    "kind": "pap",
+    "ticker": "DIG",
+    "title": "DM BOŚ podwyższył rekomendację Digital Network do \"kupuj\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444067",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "05:55",
     "kind": "news",
@@ -374,6 +422,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MILISYSTEM S.A.: realizacja ugody (porozumienia) z ALS S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271715",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W październiku koleją przewieziono 43,7 mln pasażerów, o 8,3 proc. więcej rdr - UTK",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444063",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:54",
     "kind": "news",
