@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
  "counts": {
-  "podsumowania": 0,
+  "podsumowania": 4,
   "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 0,
@@ -10,15 +10,52 @@
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 1
+  "pozostale": 3
  },
- "duplicatesRemoved": 1,
- "total": 3,
+ "duplicatesRemoved": 5,
+ "total": 14,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
-  "podsumowania": [],
+  "podsumowania": [
+   {
+    "time": "06:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "TYDZIEŃ W KRAJU: Decyzja RPP, flash CPI za XI, składowe PKB za III kw., podaż SPW na XII",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/tydzien-w-kraju-decyzja-rpp-flash-cpi-za-xi-skladowe-pkb-za-iii-kw-podaz-spw-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku kapitałowego GPW 2026-11-30",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444014",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku NewConnect 2026-11-30",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444013",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium spółek z WIG30 2026-11-30",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444012",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "wyniki": [
    {
     "time": "05:36",
@@ -39,9 +76,37 @@
   "energetyka_surowce": [],
   "nieruchomosci": [],
   "fundusze_drobne": [],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "05:55",
+    "kind": "news",
+    "ticker": "NVDA",
+    "title": "TYDZIEŃ NA RYNKACH: Raport payrolls z USA, Nvidia, inflacja w strefie euro",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/tydzien-na-rynkach-raport-payrolls-z-usa-nvidia-inflacja-w-strefie-euro",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-11-30",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444011",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "05:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Echo Investment miało w III kw. 34,9 mln zł zysku netto j.d., wobec konsensusu 17,3 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/echo-investment-mialo-w-iii-kw-349-mln-zl-zysku-netto-jd-wobec-konsensusu-173",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "00:08",
     "kind": "espi",
