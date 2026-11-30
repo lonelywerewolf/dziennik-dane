@@ -1,0 +1,199 @@
+"""Forum Portalu Analiz (portalanaliz.pl/forum, phpBB) – nowe wpisy w wątkach spółek z portfela i obserwowanych.
+
+Zasady (uzgodnione z Szymonem 30.11.2026):
+- Odczyt na prywatny, niekomercyjny użytek abonenta – jego sesją (sekret PA_COOKIE, nigdy w plikach ani logach).
+  Regulamin PA pozwala na korzystanie niekomercyjne po zalogowaniu; robots.txt: Allow: / (blokuje tylko RSS i boty
+  trenujące AI – tu nic nie trenujemy).
+- TREŚCI WPISÓW TRAFIAJĄ WYŁĄCZNIE DO PRYWATNEGO repozytorium lonelywerewolf/dziennik-forum (katalog FORUM_DIR).
+  W publicznym repozytorium zbieracza zapisujemy tylko liczniki (status), bez treści.
+- Łagodne tempo: najwyżej raz na godzinę (7–23), lista działu + tylko wątki śledzonych spółek z nową aktywnością,
+  pauza między żądaniami. Odmowa 403/429 albo strona zabezpieczająca → zatrzymanie i zgłoszenie, bez obchodzenia.
+- Wygasła sesja → jedno powiadomienie Telegram „sesja PA wygasła” i przerwa do czasu nowego PA_COOKIE.
+"""
+import datetime as dt, hashlib, html, json, os, re, time, urllib.request, urllib.error
+from collect import jload, jsave, NOW, WAW, match_ticker, text
+
+BASE = "https://portalanaliz.pl/forum/"
+SECTIONS = [3]                 # 3 = SPÓŁKI NOTOWANE NA GPW W WARSZAWIE
+LIST_PAGES = 2                 # co godzinę: 2 pierwsze strony działu (wątki z nową aktywnością są na górze)
+FULL_LIST_EVERY_H = 24         # pełna lista działu raz na dobę (mapa wątek → spółka)
+MIN_GAP_MIN = 55
+PAUSE = 2.0
+
+COOKIE = os.environ.get("PA_COOKIE", "").strip()
+FDIR = os.environ.get("FORUM_DIR", "").strip()
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+
+class Stop(Exception):
+    pass
+
+
+def P(*a):
+    return os.path.join(FDIR, *a)
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Cookie": COOKIE, "Accept-Language": "pl,en;q=0.8",
+                                               "Accept": "text/html,application/xhtml+xml"})
+    try:
+        r = urllib.request.urlopen(req, timeout=40)
+        b = r.read()
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 429, 503):
+            raise Stop(f"HTTP {e.code} – wstrzymuję odczyt forum")
+        raise
+    time.sleep(PAUSE)
+    s = b.decode("utf-8", "replace")
+    if re.search(r"cf-challenge|challenge-platform|Just a moment\.\.\.|captcha", s[:20000], re.I):
+        raise Stop("strona zabezpieczająca (challenge) – wstrzymuję, bez obchodzenia")
+    return s
+
+
+def logged_in(s):
+    return bool(re.search(r"mode=logout", s))
+
+
+def parse_topics(s):
+    """Wątki z listy działu: id, tytuł, liczba odpowiedzi, czas ostatniego wpisu (jeśli jest)."""
+    out = []
+    rows = re.split(r'<li class="row', s)
+    for r in rows[1:]:
+        m = re.search(r'href="\./viewtopic\.php\?(?:[^"]*?&amp;)?t=(\d+)[^"]*"[^>]*class="topictitle"[^>]*>(.*?)</a>', r, re.S) \
+            or re.search(r'class="topictitle"[^>]*href="\./viewtopic\.php\?(?:[^"]*?&amp;)?t=(\d+)[^"]*"[^>]*>(.*?)</a>', r, re.S)
+        if not m:
+            continue
+        tid, title = m.group(1), html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip()
+        rep = re.search(r'class="posts"[^>]*>\s*([\d\s]+)', r)
+        last = re.findall(r'<time datetime="([^"]+)"', r)
+        out.append({"t": tid, "title": title, "replies": int(re.sub(r"\D", "", rep.group(1)) or 0) if rep else None,
+                    "last": last[-1] if last else None})
+    return out
+
+
+def parse_posts(s):
+    posts = []
+    for m in re.finditer(r'<div id="p(\d+)" class="post[^"]*">(.*?)(?=<div id="p\d+" class="post|<div class="action-bar bar-bottom|$)', s, re.S):
+        pid, blk = m.group(1), m.group(2)
+        au = re.search(r'class="username(?:-coloured)?"[^>]*>(.*?)</a>', blk, re.S) or re.search(r'<strong>(?:<a[^>]*>)?([^<]+)', blk)
+        tm = re.search(r'<time datetime="([^"]+)"', blk)
+        ct = re.search(r'<div class="content">(.*?)</div>\s*(?:<div id="sig|<div class="signature|<div class="notice|<dl class="attachbox|$|<div class="back2top)', blk, re.S) \
+            or re.search(r'<div class="content">(.*)', blk, re.S)
+        body = ct.group(1) if ct else ""
+        body = re.sub(r"<blockquote.*?</blockquote>", " [cytat] ", body, flags=re.S)
+        body = re.sub(r"<br\s*/?>", "\n", body)
+        txt = html.unescape(re.sub(r"<[^>]+>", " ", body))
+        txt = re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n", txt)).strip()
+        posts.append({"id": int(pid), "author": html.unescape(re.sub(r"<[^>]+>", "", au.group(1))).strip() if au else None,
+                      "time": tm.group(1) if tm else None, "text": txt[:20000]})
+    return posts
+
+
+def forum():
+    st = {"ok": False}
+    if not COOKIE or not FDIR or not os.path.isdir(FDIR):
+        st.update(ok=True, skipped="brak PA_COOKIE lub prywatnego repozytorium (FORUM_DIR)")
+        return st
+    state = jload(P("state.json"), {"topics": {}, "lastRun": None, "lastFull": None, "expired": False})
+    h = NOW.astimezone(WAW).hour
+    if h < 7 or h >= 23:
+        st.update(ok=True, skipped="poza godzinami 7–23")
+        return st
+    if state.get("lastRun"):
+        if (NOW - dt.datetime.fromisoformat(state["lastRun"])).total_seconds() < MIN_GAP_MIN * 60:
+            st.update(ok=True, skipped="ostatni odczyt < 1 h temu")
+            return st
+    state["lastRun"] = NOW.isoformat(timespec="minutes")
+    full = not state.get("lastFull") or (NOW - dt.datetime.fromisoformat(state["lastFull"])).total_seconds() > FULL_LIST_EVERY_H * 3600
+    new_posts, seen_topics, pages = [], 0, 0
+    try:
+        for f in SECTIONS:
+            start, last_first = 0, None
+            while True:
+                s = fetch(f"{BASE}viewforum.php?f={f}" + (f"&start={start}" if start else ""))
+                pages += 1
+                if not logged_in(s):
+                    if not state.get("expired"):
+                        state["expired"] = True
+                        st["notify_expired"] = True
+                    raise Stop("sesja PA wygasła (brak zalogowania) – potrzebny nowy PA_COOKIE")
+                state["expired"] = False
+                if pages == 1 and not os.path.exists(P("_debug", "viewforum.html")):
+                    os.makedirs(P("_debug"), exist_ok=True)
+                    open(P("_debug", "viewforum.html"), "w", encoding="utf-8").write(s)
+                tops = parse_topics(s)
+                if not tops or (last_first and tops[0]["t"] == last_first):
+                    break
+                last_first = tops[0]["t"]
+                for tp in tops:
+                    seen_topics += 1
+                    old = state["topics"].get(tp["t"], {})
+                    tk = old.get("ticker") or match_ticker(tp["title"])
+                    rec = {**old, "title": tp["title"], "ticker": tk, "replies": tp["replies"], "last": tp["last"]}
+                    changed = (tp["last"] and tp["last"] != old.get("last")) or (tp["replies"] is not None and tp["replies"] != old.get("replies"))
+                    rec["dirty"] = bool(tk) and (changed or not old.get("lastPost"))
+                    state["topics"][tp["t"]] = rec
+                start += len(tops)
+                if not full and start >= LIST_PAGES * len(tops):
+                    break
+                if start > 3000:
+                    break
+        if full:
+            state["lastFull"] = NOW.isoformat(timespec="minutes")
+        # wątki śledzonych spółek z nową aktywnością: najnowsze wpisy (sd=d → od najnowszego)
+        for tid, rec in state["topics"].items():
+            if not rec.get("dirty"):
+                continue
+            s = fetch(f"{BASE}viewtopic.php?t={tid}&sd=d")
+            if not os.path.exists(P("_debug", "viewtopic.html")):
+                open(P("_debug", "viewtopic.html"), "w", encoding="utf-8").write(s)
+            posts = parse_posts(s)
+            first_time = not rec.get("lastPost")
+            fresh = [p for p in posts if p["id"] > (rec.get("lastPost") or 0)]
+            if fresh:
+                rec["lastPost"] = max(p["id"] for p in fresh)
+                for p in fresh:
+                    p.update(ticker=rec["ticker"], topic=tid, topicTitle=rec["title"],
+                             url=f"{BASE}viewtopic.php?p={p['id']}#p{p['id']}", baseline=first_time,
+                             fetchedAt=NOW.isoformat(timespec="minutes"))
+                    new_posts.append(p)
+            rec["dirty"] = False
+        st["ok"] = True
+    except Stop as e:
+        st["stopped"] = str(e)
+    except Exception as e:
+        st["error"] = repr(e)[:200]
+    # zapis (prywatne repozytorium)
+    for p in new_posts:
+        day = (p["time"] or NOW.isoformat())[:10]
+        path = P("posts", p["ticker"], f"{day}.jsonl")
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write(json.dumps(p, ensure_ascii=False) + "\n")
+    recent = [p for p in new_posts if not p["baseline"]]
+    inbox = jload(P("inbox.json"), {"items": []})
+    inbox["items"] = (inbox["items"] + [{k: p[k] for k in ("id", "ticker", "author", "time", "url", "topicTitle")} | {"chars": len(p["text"])}
+                                         for p in recent])[-500:]
+    inbox["updated"] = NOW.isoformat(timespec="minutes")
+    jsave(P("inbox.json"), inbox)
+    jsave(P("state.json"), state)
+    # do publicznego statusu tylko liczniki; do Telegrama krótki skrót (prywatny kanał Szymona)
+    st.update(pages=pages, topics=seen_topics, tracked=sum(1 for r in state["topics"].values() if r.get("ticker")),
+              new=len(recent), baseline=len(new_posts) - len(recent))
+    st["_telegram"] = _tg_digest(recent, st)
+    return st
+
+
+def _tg_digest(posts, st):
+    msgs = []
+    if st.get("notify_expired"):
+        msgs.append("⚠️ <b>Portal Analiz: sesja wygasła</b>\nZaloguj się na portalanaliz.pl (z „Zapamiętaj mnie”), skopiuj ciasteczko (F12 → Network → Request Headers → cookie) i zaktualizuj sekret PA_COOKIE w repozytorium dziennik-dane.")
+    by = {}
+    for p in posts:
+        by.setdefault(p["ticker"], []).append(p)
+    for tk, ps in by.items():
+        best = max(ps, key=lambda p: len(p["text"]))
+        ex = html.escape(best["text"][:280])
+        msgs.append(f"💬 <b>{tk}</b> · forum PA: {len(ps)} nowe wpisy ({html.escape(', '.join(sorted({p['author'] or '?' for p in ps})))})\n"
+                    f"Najdłuższy ({html.escape(best['author'] or '?')}): {ex}…\n{best['url']}")
+    return msgs

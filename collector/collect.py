@@ -822,8 +822,9 @@ if __name__ == "__main__":
     jobs = [("bossa", bossa), ("strefa", strefa), ("articles", articles), ("recs", recs), ("gpw", gpw), ("gpw_archive", gpw_archive), ("tiingo", tiingo), ("nasdaq", nasdaq_fallback), ("us_news", us_news), ("quotes", build_quotes), ("nbp", nbp), ("insiders", insiders), ("conditions", conditions)]
     try:
         import extra
-        import espi
+        import espi, forum
         jobs.insert(1, ("espi_text", espi.espi_text))
+        jobs.append(("forum", forum.forum))
         jobs += [("fundamentals", extra.fundamentals), ("calendar", extra.calendar), ("pwpa", extra.pwpa), ("macro", extra.macro)]
     except Exception as e:
         STATUS["sources"]["extra_import"] = {"ok": False, "error": repr(e)[:200]}
@@ -833,8 +834,15 @@ if __name__ == "__main__":
     save_feeds()
     save_blocks()
     STATUS["blocked"] = {h: b["until"] for h, b in (_BLOCKS or {}).items() if b.get("until", "") > NOW.isoformat()}
+    # wiadomości z forum PA (tylko w prywatnym kanale Telegram; do publicznego statusu bez treści)
+    fmsgs = STATUS["sources"].get("forum", {}).pop("_telegram", None) or []
     try:
         import notify
+        if fmsgs and notify.TOKEN:
+            chat = jload(D("telegram.json"), {}).get("chat_id")
+            for m in fmsgs[:6]:
+                if chat:
+                    notify.tg("sendMessage", chat_id=chat, parse_mode="HTML", text=m[:3900], disable_web_page_preview="true")
         run("telegram", notify.run)
     except Exception as e:
         STATUS["sources"]["telegram"] = {"ok": False, "error": repr(e)[:200]}

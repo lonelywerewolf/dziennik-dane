@@ -25,6 +25,8 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TIINGO_TOKEN: ${{ secrets.TIINGO_TOKEN }}
+          PA_COOKIE: ${{ secrets.PA_COOKIE }}
+          FORUM_TOKEN: ${{ secrets.FORUM_TOKEN }}
         run: bash collector/loop.sh
       - name: Następca (z weryfikacją startu)
         if: always()
