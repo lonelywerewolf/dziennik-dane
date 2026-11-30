@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 26
  },
  "duplicatesRemoved": 43,
- "total": 127,
+ "total": 128,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -595,6 +595,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444091",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:38",
     "kind": "espi",
