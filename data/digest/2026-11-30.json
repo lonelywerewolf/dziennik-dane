@@ -5,17 +5,17 @@
   "wyniki": 9,
   "rekomendacje": 6,
   "korporacyjne": 13,
-  "makro_pl": 15,
+  "makro_pl": 16,
   "swiat_rynki": 5,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 30
+  "pozostale": 31
  },
- "duplicatesRemoved": 50,
- "total": 147,
+ "duplicatesRemoved": 51,
+ "total": 151,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -401,6 +401,15 @@
   ],
   "makro_pl": [
    {
+    "time": "11:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 232/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/tabela-kursow-srednich-nbp-nr-232anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:32",
     "kind": "news",
     "ticker": null,
@@ -641,7 +650,17 @@
     "flags": []
    }
   ],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "11:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUES AKCJI SEKTORA PRYWATNEGO FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271722",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [
    {
     "time": "09:53",
@@ -673,6 +692,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CIS: Aktualizacja zapowiedzi - Wizyta marszałek Senatu na Węgrzech (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444102",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:33",
     "kind": "news",
