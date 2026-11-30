@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 11,
   "rekomendacje": 6,
-  "korporacyjne": 35,
+  "korporacyjne": 37,
   "makro_pl": 26,
-  "swiat_rynki": 6,
+  "swiat_rynki": 7,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
   "fundusze_drobne": 6,
   "twoje_spolki": 6,
   "obserwowane": 0,
-  "pozostale": 48
+  "pozostale": 49
  },
- "duplicatesRemoved": 89,
- "total": 250,
+ "duplicatesRemoved": 93,
+ "total": 258,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -121,12 +121,12 @@
   ],
   "wyniki": [
    {
-    "time": "15:19",
-    "kind": "pap",
+    "time": "15:23",
+    "kind": "news",
     "ticker": null,
     "title": "Prefinansowanie potrzeb pożyczkowych budżetu '27 wynikające z odkupu SPW na aukcjach zamiany wynosi ok. 4 proc. - MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444183",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/prefinansowanie-potrzeb-pozyczkowych-budzetu-27-wynikajace-z-odkupu-spw-na",
+    "src": "strefainwestorow",
     "flags": [
      "wyniki"
     ]
@@ -289,6 +289,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLIMEX-MOSTOSTAL: Informacja o transakcjach na akcjach Spółki uzyskana w trybie art. 19 MAR.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271769",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WISE FINANCE S.A.: Otrzymanie odpisu pozwu dotyczącego umowy kredytu hipotecznego z dnia 13 grudnia 2007 roku zawartej z Getin Noble Bank S.A. w upadłości",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271768",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:23",
     "kind": "news",
@@ -900,6 +922,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ARTIFEX MUNDI S.A.: Rejestracja akcji serii E w depozycie papierów wartościowych i podwyższenie kapitału zakładowego Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271770",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:48",
     "kind": "espi",
     "ticker": null,
@@ -1128,6 +1159,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "mBank rusza z pilotażem nowej aplikacji mobilnej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/mbank-rusza-z-pilotazem-nowej-aplikacji-mobilnej",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:19",
     "kind": "pap",
