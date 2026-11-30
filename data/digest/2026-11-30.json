@@ -1,31 +1,40 @@
 {
  "date": "2026-11-30",
  "counts": {
-  "podsumowania": 14,
+  "podsumowania": 15,
   "wyniki": 12,
   "rekomendacje": 6,
   "korporacyjne": 47,
   "makro_pl": 30,
-  "swiat_rynki": 9,
+  "swiat_rynki": 11,
   "energetyka_surowce": 4,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 7,
   "obserwowane": 0,
-  "pozostale": 65
+  "pozostale": 68
  },
- "duplicatesRemoved": 116,
- "total": 328,
+ "duplicatesRemoved": 123,
+ "total": 341,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "17:23",
+    "time": "17:31",
     "kind": "pap",
     "ticker": null,
-    "title": "DZIEŃ NA FX/FI: EUR/PLN stabilny; rentowności SPW spadały po danych o inflacji i PKB",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444245",
+    "title": "WIG20 na zamknięciu wyniósł 4106,64 pkt (0,40%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444255",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: EUR/PLN stabilny; rentowności SPW spadały po danych o inflacji i PKB",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/dzien-na-fxfi-eurpln-stabilny-rentownosci-spw-spadaly-po-danych-o-inflacji-i",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1104,6 +1113,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "17:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "UNIFIED FACTORY S.A.: Termin rozprawy sądowej dotyczącej zwrotu VAT dla Unified Factory S.A. za okres 07-08.2015.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271805",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Krajowe zapotrzebowanie na gaz w '25 wyniosło 19,9 mld m sześc. - ME",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444254",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:06",
     "kind": "news",
     "ticker": null,
@@ -1459,11 +1486,38 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "17:24",
+    "time": "17:33",
     "kind": "pap",
     "ticker": null,
+    "title": "Novavis Group rozpoczął przegląd opcji strategicznych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444257",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia wyniosła w poniedziałek 3,68 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444251",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "news",
+    "ticker": null,
     "title": "Passus zastąpi Bumech w sWIG80",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444248",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/passus-zastapi-bumech-w-swig80",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DANKS S.A.: Spłata pożyczki udzielonej spółce zależnej Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271800",
     "src": "bossa",
     "flags": []
    },
