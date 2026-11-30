@@ -1,15 +1,15 @@
 {
  "last": {
-  "runAt": "2026-11-30T21:29:48+01:00",
+  "runAt": "2026-11-30T21:40:47+01:00",
   "sources": {
    "bossa": {
     "pages": 2,
-    "new": 2,
+    "new": 0,
     "complete": true,
     "newest": "2026-11-30T21:28:00+01:00",
     "oldestSeen": "2026-11-30T18:20:00+01:00",
     "ok": true,
-    "sec": 5.0
+    "sec": 3.9
    },
    "espi_text": {
     "list": 20,
@@ -18,7 +18,7 @@
     "linked": 0,
     "errors": [],
     "ok": true,
-    "sec": 5.6
+    "sec": 4.9
    },
    "strefa": {
     "pages": 2,
@@ -41,14 +41,14 @@
     "oldest": "2025-11-05",
     "newest": "2026-11-30",
     "ok": true,
-    "sec": 3.7
+    "sec": 2.4
    },
    "gpw": {
     "ok": true,
     "items": 20,
     "newest": "30-11-2026 21:12:11",
     "oldestSeen": "30-11-2026 19:07:15",
-    "sec": 10.6
+    "sec": 4.8
    },
    "gpw_archive": {
     "days": 0,
@@ -69,14 +69,16 @@
     "sec": 0.0
    },
    "nasdaq": {
+    "history": 10,
+    "live": 7,
+    "errors": [],
     "ok": true,
-    "skipped": "ostatnio 20:43 – co najwyżej raz na godzinę",
-    "sec": 0.0
+    "sec": 47.3
    },
    "us_news": {
-    "new": 218,
+    "new": 206,
     "sources": {
-     "google": 218
+     "google": 206
     },
     "errors": [
      "nasdaq ASML: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')",
@@ -87,7 +89,7 @@
      "nasdaq TSM: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')"
     ],
     "ok": true,
-    "sec": 6.3
+    "sec": 6.2
    },
    "quotes": {
     "ok": true,
@@ -104,13 +106,13 @@
      "2026-11-30",
      4.4732
     ],
-    "sec": 1.4
+    "sec": 1.2
    },
    "insiders": {
     "new": 0,
     "errors": [],
     "ok": true,
-    "sec": 5.8
+    "sec": 67.4
    },
    "conditions": {
     "checked": 8,
@@ -120,8 +122,12 @@
    },
    "forum": {
     "ok": true,
-    "skipped": "ostatni odczyt < 1 h temu",
-    "sec": 0.0
+    "pages": 2,
+    "topics": 200,
+    "tracked": 7,
+    "new": 0,
+    "baseline": 0,
+    "sec": 5.6
    },
    "fundamentals": {
     "pl": 0,
@@ -141,7 +147,7 @@
     "errors": [],
     "ok": true,
     "pdfPending": 0,
-    "sec": 2.7
+    "sec": 2.5
    },
    "macro": {
     "ok": true,
@@ -162,6 +168,174 @@
   }
  },
  "runs": [
+  {
+   "runAt": "2026-11-30T21:40:47+01:00",
+   "sources": {
+    "bossa": {
+     "pages": 2,
+     "new": 0,
+     "complete": true,
+     "newest": "2026-11-30T21:28:00+01:00",
+     "oldestSeen": "2026-11-30T18:20:00+01:00",
+     "ok": true,
+     "sec": 3.9
+    },
+    "espi_text": {
+     "list": 20,
+     "tracked": 0,
+     "fetched": 0,
+     "linked": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 4.9
+    },
+    "strefa": {
+     "pages": 2,
+     "new": 0,
+     "complete": true,
+     "newest": "2026-11-30T19:27:01+01:00",
+     "oldestSeen": "2026-11-30T12:59:32+01:00",
+     "ok": true,
+     "sec": 2.8
+    },
+    "articles": {
+     "saved": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "recs": {
+     "new": 0,
+     "seen": 291,
+     "total": 316,
+     "oldest": "2025-11-05",
+     "newest": "2026-11-30",
+     "ok": true,
+     "sec": 2.4
+    },
+    "gpw": {
+     "ok": true,
+     "items": 20,
+     "newest": "30-11-2026 21:12:11",
+     "oldestSeen": "30-11-2026 19:07:15",
+     "sec": 4.8
+    },
+    "gpw_archive": {
+     "days": 0,
+     "errors": [],
+     "latest": "2026-11-30",
+     "stored": 281,
+     "ok": true,
+     "sec": 0.0
+    },
+    "tiingo": {
+     "history": 0,
+     "live": 0,
+     "errors": [
+      "api.tiingo.com wstrzymany do 2026-11-30T22:48 (odmowa 429)",
+      "iex: HostBlocked('api.tiingo.com wstrzymany do 2026-11-30T22:48 (odmowa 429)')"
+     ],
+     "ok": false,
+     "sec": 0.0
+    },
+    "nasdaq": {
+     "history": 10,
+     "live": 7,
+     "errors": [],
+     "ok": true,
+     "sec": 47.3
+    },
+    "us_news": {
+     "new": 206,
+     "sources": {
+      "google": 206
+     },
+     "errors": [
+      "nasdaq ASML: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')",
+      "nasdaq AVGO: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')",
+      "nasdaq MPWR: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')",
+      "nasdaq MRVL: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')",
+      "nasdaq NVDA: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')",
+      "nasdaq TSM: HostBlocked('www.nasdaq.com wstrzymany do 2026-11-30T22:37 (odmowa 403)')"
+     ],
+     "ok": true,
+     "sec": 6.2
+    },
+    "quotes": {
+     "ok": true,
+     "tickers": 26,
+     "sec": 0.1
+    },
+    "nbp": {
+     "ok": true,
+     "USD": [
+      "2026-11-30",
+      4.1031
+     ],
+     "EUR": [
+      "2026-11-30",
+      4.4732
+     ],
+     "sec": 1.2
+    },
+    "insiders": {
+     "new": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 67.4
+    },
+    "conditions": {
+     "checked": 8,
+     "met": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "forum": {
+     "ok": true,
+     "pages": 2,
+     "topics": 200,
+     "tracked": 7,
+     "new": 0,
+     "baseline": 0,
+     "sec": 5.6
+    },
+    "fundamentals": {
+     "pl": 0,
+     "us": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "calendar": {
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "pwpa": {
+     "new": 0,
+     "texts": 0,
+     "errors": [],
+     "ok": true,
+     "pdfPending": 0,
+     "sec": 2.5
+    },
+    "macro": {
+     "ok": true,
+     "skipped": true,
+     "sec": 0.0
+    },
+    "telegram": {
+     "ok": true,
+     "sent": 0,
+     "first": false,
+     "commands": [],
+     "sec": 0.4
+    }
+   },
+   "blocked": {
+    "www.nasdaq.com": "2026-11-30T22:37+01:00",
+    "api.tiingo.com": "2026-11-30T22:48+01:00"
+   }
+  },
   {
    "runAt": "2026-11-30T21:29:48+01:00",
    "sources": {
@@ -6145,157 +6319,6 @@
      "ok": true,
      "pdfPending": 0,
      "sec": 3.1
-    },
-    "macro": {
-     "ok": true,
-     "skipped": true,
-     "sec": 0.0
-    },
-    "telegram": {
-     "ok": true,
-     "sent": 0,
-     "first": false,
-     "commands": [],
-     "sec": 0.4
-    }
-   },
-   "blocked": {
-    "api.tiingo.com": "2026-11-30T14:53+01:00"
-   }
-  },
-  {
-   "runAt": "2026-11-30T14:38:34+01:00",
-   "sources": {
-    "bossa": {
-     "pages": 2,
-     "new": 2,
-     "complete": true,
-     "newest": "2026-11-30T14:34:00+01:00",
-     "oldestSeen": "2026-11-30T11:53:00+01:00",
-     "ok": true,
-     "sec": 4.6
-    },
-    "espi_text": {
-     "list": 20,
-     "tracked": 0,
-     "fetched": 0,
-     "linked": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 5.6
-    },
-    "strefa": {
-     "pages": 2,
-     "new": 2,
-     "complete": true,
-     "newest": "2026-11-30T14:34:01+01:00",
-     "oldestSeen": "2026-11-30T07:01:02+01:00",
-     "ok": true,
-     "sec": 3.1
-    },
-    "articles": {
-     "saved": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "recs": {
-     "new": 0,
-     "seen": 285,
-     "total": 310,
-     "oldest": "2025-11-05",
-     "newest": "2026-11-30",
-     "ok": true,
-     "sec": 3.1
-    },
-    "gpw": {
-     "ok": true,
-     "items": 20,
-     "newest": "30-11-2026 14:30:15",
-     "oldestSeen": "30-11-2026 07:42:47",
-     "sec": 6.2
-    },
-    "gpw_archive": {
-     "days": 0,
-     "errors": [],
-     "latest": "2026-11-27",
-     "stored": 280,
-     "ok": true,
-     "sec": 0.0
-    },
-    "tiingo": {
-     "history": 0,
-     "live": 0,
-     "errors": [
-      "api.tiingo.com wstrzymany do 2026-11-30T14:53 (odmowa 429)",
-      "iex: HostBlocked('api.tiingo.com wstrzymany do 2026-11-30T14:53 (odmowa 429)')"
-     ],
-     "ok": false,
-     "sec": 0.0
-    },
-    "nasdaq": {
-     "history": 10,
-     "live": 7,
-     "errors": [],
-     "ok": true,
-     "sec": 53.9
-    },
-    "us_news": {
-     "new": 2,
-     "sources": {
-      "nasdaq": 2
-     },
-     "errors": [],
-     "ok": true,
-     "sec": 19.6
-    },
-    "quotes": {
-     "ok": true,
-     "tickers": 26,
-     "sec": 0.1
-    },
-    "nbp": {
-     "ok": true,
-     "USD": [
-      "2026-11-30",
-      4.1031
-     ],
-     "EUR": [
-      "2026-11-30",
-      4.4732
-     ],
-     "sec": 2.6
-    },
-    "insiders": {
-     "new": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 64.9
-    },
-    "conditions": {
-     "checked": 8,
-     "met": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "fundamentals": {
-     "pl": 0,
-     "us": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "calendar": {
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "pwpa": {
-     "new": 0,
-     "texts": 0,
-     "errors": [],
-     "ok": true,
-     "pdfPending": 0,
-     "sec": 11.7
     },
     "macro": {
      "ok": true,
