@@ -2,20 +2,20 @@
  "date": "2026-11-30",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 10,
+  "wyniki": 11,
   "rekomendacje": 6,
-  "korporacyjne": 33,
-  "makro_pl": 25,
+  "korporacyjne": 34,
+  "makro_pl": 26,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
   "fundusze_drobne": 6,
   "twoje_spolki": 6,
   "obserwowane": 0,
-  "pozostale": 46
+  "pozostale": 48
  },
- "duplicatesRemoved": 85,
- "total": 240,
+ "duplicatesRemoved": 87,
+ "total": 247,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -120,6 +120,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "15:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prefinansowanie potrzeb pożyczkowych budżetu '27 wynikające z odkupu SPW na aukcjach zamiany wynosi ok. 4 proc. - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444183",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "12:10",
     "kind": "news",
@@ -279,12 +290,23 @@
   ],
   "korporacyjne": [
    {
-    "time": "15:09",
-    "kind": "pap",
+    "time": "15:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "P.A. NOVA S.A.: Zawiadomienie o transakcji w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271765",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:17",
+    "kind": "news",
     "ticker": null,
     "title": "Wartość transakcji na rynku wtórnym SPW w październiku spadła 2,4 proc. mdm - MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444176",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/wartosc-transakcji-na-rynku-wtornym-spw-w-pazdzierniku-spadla-24-proc-mdm-mf",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -637,6 +659,15 @@
     "title": "Udział banków w zadłużeniu w SPW na koniec października spadł do 52,2 proc. - MF",
     "url": "https://bossa.pl/analizy/komunikaty#message-444175",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Stan środków na rachunkach budżetowych na koniec listopada wyniesie ok. 200 mld zł - Drop, MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/stan-srodkow-na-rachunkach-budzetowych-na-koniec-listopada-wyniesie-ok-200-mld",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1086,6 +1117,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Nowe kody PKD - sprawdź swój wpis i wprowadź zmianę samodzielnie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444181",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPEES: Rejestracja zmian Statutu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271764",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:47",
     "kind": "pap",
