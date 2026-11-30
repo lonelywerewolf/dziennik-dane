@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 25,
+  "korporacyjne": 26,
   "makro_pl": 22,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 45
  },
- "duplicatesRemoved": 77,
- "total": 218,
+ "duplicatesRemoved": 80,
+ "total": 222,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -269,6 +269,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLSKI HOLDING ROZWOJU S.A.: Zawarcie aneksu zwiększającego wartość Umowy Podwykonawczej.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271756",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:24",
     "kind": "espi",
@@ -538,12 +549,12 @@
   ],
   "makro_pl": [
    {
-    "time": "14:24",
-    "kind": "pap",
+    "time": "14:21",
+    "kind": "news",
     "ticker": null,
     "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW obligacji strukturyzowanych emitowanych przez ING BANK N.V.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444159",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/gpw-w-sprawie-dopuszczenia-do-obrotu-gieldowego-na-glownym-rynku-gpw-obligacji",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
