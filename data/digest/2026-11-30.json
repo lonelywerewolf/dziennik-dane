@@ -2,9 +2,9 @@
  "date": "2026-11-30",
  "counts": {
   "podsumowania": 7,
-  "wyniki": 4,
-  "rekomendacje": 3,
-  "korporacyjne": 3,
+  "wyniki": 6,
+  "rekomendacje": 5,
+  "korporacyjne": 4,
   "makro_pl": 8,
   "swiat_rynki": 3,
   "energetyka_surowce": 2,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 14
+  "pozostale": 17
  },
- "duplicatesRemoved": 26,
- "total": 71,
+ "duplicatesRemoved": 29,
+ "total": 82,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -85,6 +85,26 @@
   ],
   "wyniki": [
    {
+    "time": "08:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Scanway ponad 2-krotnie r/r zwiększył przychody w III kwartale 2026 r. do 7,3 mln zł, backlog na koniec września wzrósł do 64 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/scanway-ponad-2-krotnie-rr-zwiekszyl-przychody-w-iii-kwartale-2026-r-do-73-mln",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "ML System notuje 67% wzrost sprzedaży i dodatni wynik EBITDA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/ml-system-notuje-67-wzrost-sprzedazy-i-dodatni-wynik-ebitda",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "08:02",
     "kind": "news",
     "ticker": null,
@@ -127,6 +147,24 @@
   ],
   "rekomendacje": [
    {
+    "time": "08:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BOŚ obniżył cenę docelową dla akcji DataWalk do 89 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/dm-bos-obnizyl-cene-docelowa-dla-akcji-datawalk-do-89-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BOŚ podniósł cenę docelową akcji Votum do 52,4 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/dm-bos-podniosl-cene-docelowa-akcji-votum-do-524-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:32",
     "kind": "news",
     "ticker": null,
@@ -155,6 +193,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "08:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Scope Fluidics po trzech kwartałach 2026 roku: kontynuacja procesów certyfikacyjnych, nowe granty, patenty i umowy z dystrybutorami",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/scope-fluidics-po-trzech-kwartalach-2026-roku-kontynuacja-procesow",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "08:44",
     "kind": "espi",
@@ -325,6 +374,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "Scanway przekazał drugi instrument optyczny dla Nara Space. Pierwszy został już uruchomiony na orbicie, a wstępne testy drugiego zakończone sukcesem",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/scanway-przekazal-drugi-instrument-optyczny-dla-nara-space-pierwszy-zostal-juz",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kolejny kamień milowy PolTREG na drodze do rejestracji pierwszej na świecie terapii TREG w leczeniu cukrzycy typu 1",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/kolejny-kamien-milowy-poltreg-na-drodze-do-rejestracji-pierwszej-na-swiecie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "Udział PKP Cargo w rynku przewiezionych towarów wg masy spadł rdr po X do 26,08 proc. - UTK",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/udzial-pkp-cargo-w-rynku-przewiezionych-towarow-wg-masy-spadl-rdr-po-x-do-2608",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:17",
     "kind": "news",
