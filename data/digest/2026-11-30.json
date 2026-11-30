@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 20,
+  "korporacyjne": 24,
   "makro_pl": 21,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
   "fundusze_drobne": 5,
-  "twoje_spolki": 4,
+  "twoje_spolki": 5,
   "obserwowane": 0,
-  "pozostale": 41
+  "pozostale": 45
  },
- "duplicatesRemoved": 68,
- "total": 197,
+ "duplicatesRemoved": 72,
+ "total": 210,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -269,6 +269,50 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZREMB-CHOJNICE S.A.: Zawarcie aneksu zwiększającego wartość do umowy o podwykonawstwo.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271752",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VINDEXUS S.A.: Zmiana Uchwały Zarządu Emitenta o wcześniejszym wykupie obligacji Y2",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271750",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Compremum podsumowuje trzy kwartały 2026 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/grupa-compremum-podsumowuje-trzy-kwartaly-2026-roku",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Good For You Medical, spółka zależna MedTech Solutions, podpisała umowę na dostawę stołu chirurgicznego z systemem RTG",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/good-you-medical-spolka-zalezna-medtech-solutions-podpisala-umowe-na-dostawe",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:56",
     "kind": "pap",
@@ -846,6 +890,15 @@
     "flags": []
    },
    {
+    "time": "13:00",
+    "kind": "news",
+    "ticker": "SNT",
+    "title": "Grupa Synektik zainstaluje pierwszy system da Vinci SP w Polsce. Liczba robotów chirurgicznych najnowszych generacji – da Vinci 5 i da Vinci SP – wzrośnie w regionie do dziesięciu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/grupa-synektik-zainstaluje-pierwszy-system-da-vinci-sp-w-polsce-liczba-robotow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:53",
     "kind": "news",
     "ticker": "ASB",
@@ -875,6 +928,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polski rynek kosmetyczny rośnie, ale branża potrzebuje nowych kierunków eksportu - raport",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444153",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AIRWAY MEDIX S.A.: Powołanie Członka Rady Nadzorczej w Airway Medix S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271748",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Spyrosoft chce rozwijać własne produkty niszowe dzięki AI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/spyrosoft-chce-rozwijac-wlasne-produkty-niszowe-dzieki-ai",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPCO GROUP N.V.: Share buyback programme: Acquisition of shares from 23 – 24 November 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271746",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:47",
     "kind": "pap",
