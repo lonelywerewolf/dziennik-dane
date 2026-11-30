@@ -1,15 +1,15 @@
 {
  "last": {
-  "runAt": "2026-11-30T15:00:34+01:00",
+  "runAt": "2026-11-30T15:11:34+01:00",
   "sources": {
    "bossa": {
     "pages": 2,
-    "new": 3,
+    "new": 7,
     "complete": true,
-    "newest": "2026-11-30T14:56:00+01:00",
-    "oldestSeen": "2026-11-30T12:32:00+01:00",
+    "newest": "2026-11-30T15:09:00+01:00",
+    "oldestSeen": "2026-11-30T12:52:00+01:00",
     "ok": true,
-    "sec": 3.8
+    "sec": 5.4
    },
    "espi_text": {
     "list": 20,
@@ -22,12 +22,12 @@
    },
    "strefa": {
     "pages": 2,
-    "new": 0,
+    "new": 1,
     "complete": true,
     "newest": "2026-11-30T14:48:01+01:00",
-    "oldestSeen": "2026-11-30T07:01:02+01:00",
+    "oldestSeen": "2026-11-30T07:11:01+01:00",
     "ok": true,
-    "sec": 5.1
+    "sec": 4.9
    },
    "articles": {
     "saved": 0,
@@ -41,14 +41,14 @@
     "oldest": "2025-11-05",
     "newest": "2026-11-30",
     "ok": true,
-    "sec": 5.8
+    "sec": 3.4
    },
    "gpw": {
     "ok": true,
     "items": 20,
-    "newest": "30-11-2026 14:56:04",
-    "oldestSeen": "30-11-2026 08:22:29",
-    "sec": 5.5
+    "newest": "30-11-2026 15:09:41",
+    "oldestSeen": "30-11-2026 08:25:04",
+    "sec": 9.9
    },
    "gpw_archive": {
     "days": 0,
@@ -63,7 +63,7 @@
     "live": 10,
     "errors": [],
     "ok": true,
-    "sec": 1.4
+    "sec": 1.9
    },
    "nasdaq": {
     "ok": true,
@@ -71,13 +71,13 @@
     "sec": 0.0
    },
    "us_news": {
-    "new": 0,
+    "new": 2,
     "sources": {
-     "nasdaq": 0
+     "nasdaq": 2
     },
     "errors": [],
     "ok": true,
-    "sec": 19.0
+    "sec": 17.6
    },
    "quotes": {
     "ok": true,
@@ -94,13 +94,13 @@
      "2026-11-30",
      4.4732
     ],
-    "sec": 1.8
+    "sec": 2.9
    },
    "insiders": {
     "new": 0,
     "errors": [],
     "ok": true,
-    "sec": 142.4
+    "sec": 72.3
    },
    "conditions": {
     "checked": 8,
@@ -144,6 +144,150 @@
   "blocked": {}
  },
  "runs": [
+  {
+   "runAt": "2026-11-30T15:11:34+01:00",
+   "sources": {
+    "bossa": {
+     "pages": 2,
+     "new": 7,
+     "complete": true,
+     "newest": "2026-11-30T15:09:00+01:00",
+     "oldestSeen": "2026-11-30T12:52:00+01:00",
+     "ok": true,
+     "sec": 5.4
+    },
+    "espi_text": {
+     "list": 20,
+     "tracked": 0,
+     "fetched": 0,
+     "linked": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 8.5
+    },
+    "strefa": {
+     "pages": 2,
+     "new": 1,
+     "complete": true,
+     "newest": "2026-11-30T14:48:01+01:00",
+     "oldestSeen": "2026-11-30T07:11:01+01:00",
+     "ok": true,
+     "sec": 4.9
+    },
+    "articles": {
+     "saved": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "recs": {
+     "new": 0,
+     "seen": 285,
+     "total": 310,
+     "oldest": "2025-11-05",
+     "newest": "2026-11-30",
+     "ok": true,
+     "sec": 3.4
+    },
+    "gpw": {
+     "ok": true,
+     "items": 20,
+     "newest": "30-11-2026 15:09:41",
+     "oldestSeen": "30-11-2026 08:25:04",
+     "sec": 9.9
+    },
+    "gpw_archive": {
+     "days": 0,
+     "errors": [],
+     "latest": "2026-11-27",
+     "stored": 280,
+     "ok": true,
+     "sec": 0.0
+    },
+    "tiingo": {
+     "history": 10,
+     "live": 10,
+     "errors": [],
+     "ok": true,
+     "sec": 1.9
+    },
+    "nasdaq": {
+     "ok": true,
+     "skipped": "dane z Tiingo",
+     "sec": 0.0
+    },
+    "us_news": {
+     "new": 2,
+     "sources": {
+      "nasdaq": 2
+     },
+     "errors": [],
+     "ok": true,
+     "sec": 17.6
+    },
+    "quotes": {
+     "ok": true,
+     "tickers": 26,
+     "sec": 0.1
+    },
+    "nbp": {
+     "ok": true,
+     "USD": [
+      "2026-11-30",
+      4.1031
+     ],
+     "EUR": [
+      "2026-11-30",
+      4.4732
+     ],
+     "sec": 2.9
+    },
+    "insiders": {
+     "new": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 72.3
+    },
+    "conditions": {
+     "checked": 8,
+     "met": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "fundamentals": {
+     "pl": 0,
+     "us": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "calendar": {
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "pwpa": {
+     "new": 0,
+     "texts": 0,
+     "errors": [],
+     "ok": true,
+     "pdfPending": 0,
+     "sec": 2.8
+    },
+    "macro": {
+     "ok": true,
+     "skipped": true,
+     "sec": 0.0
+    },
+    "telegram": {
+     "ok": true,
+     "sent": 0,
+     "first": false,
+     "commands": [],
+     "sec": 0.4
+    }
+   },
+   "blocked": {}
+  },
   {
    "runAt": "2026-11-30T15:00:34+01:00",
    "sources": {
@@ -5909,146 +6053,6 @@
      "ok": true,
      "pdfPending": 0,
      "sec": 2.9
-    },
-    "macro": {
-     "ok": true,
-     "skipped": true,
-     "sec": 0.0
-    },
-    "telegram": {
-     "ok": true,
-     "sent": 0,
-     "first": false,
-     "commands": [],
-     "sec": 0.5
-    }
-   },
-   "blocked": {
-    "api.tiingo.com": "2026-11-30T10:49+01:00"
-   }
-  },
-  {
-   "runAt": "2026-11-30T08:00:36+01:00",
-   "sources": {
-    "bossa": {
-     "pages": 2,
-     "new": 1,
-     "complete": true,
-     "newest": "2026-11-30T07:54:00+01:00",
-     "oldestSeen": "2026-11-27T21:49:00+01:00",
-     "ok": true,
-     "sec": 4.4
-    },
-    "strefa": {
-     "pages": 2,
-     "new": 1,
-     "newest": "2026-11-30T07:37:02+01:00",
-     "oldestSeen": "2026-11-30T05:41:01+01:00",
-     "complete": false,
-     "ok": true,
-     "sec": 5.1
-    },
-    "articles": {
-     "saved": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "recs": {
-     "new": 0,
-     "seen": 283,
-     "total": 308,
-     "oldest": "2025-11-05",
-     "newest": "2026-11-27",
-     "ok": true,
-     "sec": 3.9
-    },
-    "gpw": {
-     "ok": true,
-     "items": 20,
-     "newest": "30-11-2026 07:42:47",
-     "oldestSeen": "27-11-2026 21:49:13",
-     "sec": 7.1
-    },
-    "gpw_archive": {
-     "days": 0,
-     "errors": [],
-     "latest": "2026-11-27",
-     "stored": 280,
-     "ok": true,
-     "sec": 0.0
-    },
-    "tiingo": {
-     "history": 0,
-     "live": 0,
-     "errors": [
-      "api.tiingo.com wstrzymany do 2026-11-30T10:49 (odmowa 429)",
-      "iex: HostBlocked('api.tiingo.com wstrzymany do 2026-11-30T10:49 (odmowa 429)')"
-     ],
-     "ok": false,
-     "sec": 0.0
-    },
-    "nasdaq": {
-     "ok": true,
-     "skipped": "ostatnio 07:49 – co najwyżej raz na godzinę",
-     "sec": 0.0
-    },
-    "us_news": {
-     "new": 1,
-     "sources": {
-      "nasdaq": 1
-     },
-     "errors": [],
-     "ok": true,
-     "sec": 17.7
-    },
-    "quotes": {
-     "ok": true,
-     "tickers": 26,
-     "sec": 0.1
-    },
-    "nbp": {
-     "ok": true,
-     "USD": [
-      "2026-11-27",
-      4.0754
-     ],
-     "EUR": [
-      "2026-11-27",
-      4.4673
-     ],
-     "sec": 1.2
-    },
-    "insiders": {
-     "new": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 6.6
-    },
-    "conditions": {
-     "checked": 8,
-     "met": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "fundamentals": {
-     "pl": 0,
-     "us": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "calendar": {
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "pwpa": {
-     "new": 0,
-     "texts": 0,
-     "errors": [],
-     "ok": true,
-     "pdfPending": 0,
-     "sec": 2.8
     },
     "macro": {
      "ok": true,

@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 29,
-  "makro_pl": 23,
+  "korporacyjne": 33,
+  "makro_pl": 25,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 6,
   "obserwowane": 0,
   "pozostale": 46
  },
- "duplicatesRemoved": 84,
- "total": 232,
+ "duplicatesRemoved": 85,
+ "total": 240,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -278,6 +278,46 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wartość transakcji na rynku wtórnym SPW w październiku spadła 2,4 proc. mdm - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444176",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sigma Defence S.A.: Podpisanie przez Spółkę i jej spółkę zależną umowy o współpracy z Erste Leasing S.A. i Erste F24 S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271763",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "M.W. TRADE: Podpisanie przez Emitenta i spółki z Grupy umowy o współpracy z Erste Leasing S.A. i Erste F24 S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271762",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF planuje w grudniu jeden przetarg sprzedaży SPW z podażą 8-12 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444172",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:56",
     "kind": "espi",
@@ -590,6 +630,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Udział banków w zadłużeniu w SPW na koniec października spadł do 52,2 proc. - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444175",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "W październiku udział inwestorów zagranicznych w SPW wzrósł o 10,3 mld zł do 221,6 mld zł - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/w-pazdzierniku-udzial-inwestorow-zagranicznych-w-spw-wzrosl-o-103-mld-zl-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:34",
     "kind": "news",
@@ -913,6 +971,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "15:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444174",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:10",
     "kind": "pap",
