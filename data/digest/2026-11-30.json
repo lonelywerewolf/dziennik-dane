@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 11,
   "rekomendacje": 6,
-  "korporacyjne": 34,
+  "korporacyjne": 35,
   "makro_pl": 26,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 48
  },
- "duplicatesRemoved": 87,
- "total": 247,
+ "duplicatesRemoved": 89,
+ "total": 250,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -290,6 +290,26 @@
   ],
   "korporacyjne": [
    {
+    "time": "15:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF planuje w grudniu jeden przetarg sprzedaży SPW z podażą 8-12 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/mf-planuje-w-grudniu-jeden-przetarg-sprzedazy-spw-z-podaza-8-12-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZ CORMAY S.A.: Zawarcie ostatecznej umowy sprzedaży nieruchomości położonej w Świdniku oraz wcześniejszy całkowity wykup obligacji serii A PZ CORMAY S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271766",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "15:22",
     "kind": "espi",
     "ticker": null,
@@ -330,15 +350,6 @@
     "flags": [
      "umowa"
     ]
-   },
-   {
-    "time": "15:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "MF planuje w grudniu jeden przetarg sprzedaży SPW z podażą 8-12 mld zł",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444172",
-    "src": "bossa",
-    "flags": []
    },
    {
     "time": "14:56",
@@ -653,12 +664,12 @@
   ],
   "makro_pl": [
    {
-    "time": "15:05",
-    "kind": "pap",
+    "time": "15:22",
+    "kind": "news",
     "ticker": null,
     "title": "Udział banków w zadłużeniu w SPW na koniec października spadł do 52,2 proc. - MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444175",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/udzial-bankow-w-zadluzeniu-w-spw-na-koniec-pazdziernika-spadl-do-522-proc-mf",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
