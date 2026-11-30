@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 8,
   "rekomendacje": 6,
-  "korporacyjne": 10,
+  "korporacyjne": 12,
   "makro_pl": 14,
   "swiat_rynki": 5,
   "energetyka_surowce": 2,
-  "nieruchomosci": 2,
+  "nieruchomosci": 3,
   "fundusze_drobne": 0,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 26
+  "pozostale": 27
  },
- "duplicatesRemoved": 43,
- "total": 128,
+ "duplicatesRemoved": 44,
+ "total": 133,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -238,6 +238,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NANOGROUP S.A.: Skuteczna autotransplantacja nerki świńskiej po perfuzji płynem NanOX 4 Kidney z wykorzystaniem urządzenia NanOX Recovery Box w ośrodku badań przedklinicznych Versa Biomedical",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271720",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Makarony Polskie podsumowują trzeci kwartał 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/makarony-polskie-podsumowuja-trzeci-kwartal-2026-r",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "10:41",
     "kind": "espi",
@@ -545,6 +565,15 @@
   ],
   "nieruchomosci": [
    {
+    "time": "10:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość udzielonych kredytów mieszkaniowych w X wzrosła o 23,9 proc. rdr - BIK",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/wartosc-udzielonych-kredytow-mieszkaniowych-w-x-wzrosla-o-239-proc-rdr-bik",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:03",
     "kind": "news",
     "ticker": null,
@@ -595,6 +624,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W kolejnych miesiącach możliwe przyspieszenie wzrostu cen żywności (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444093",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:05",
     "kind": "pap",
