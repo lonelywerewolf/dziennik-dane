@@ -5,7 +5,7 @@
   "wyniki": 8,
   "rekomendacje": 6,
   "korporacyjne": 5,
-  "makro_pl": 9,
+  "makro_pl": 11,
   "swiat_rynki": 4,
   "energetyka_surowce": 2,
   "nieruchomosci": 1,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 20
  },
- "duplicatesRemoved": 34,
- "total": 100,
+ "duplicatesRemoved": 36,
+ "total": 104,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -293,6 +293,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Skala wpływu poszczególnych składowych na PKB w III kw. 2026 r. - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/skala-wplywu-poszczegolnych-skladowych-na-pkb-w-iii-kw-2026-r-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Inflacja CPI w listopadzie rdr wyniosła 3,1 proc., a mdm -0,2 proc. - GUS (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/inflacja-cpi-w-listopadzie-rdr-wyniosla-31-proc-mdm-02-proc-gus-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:00",
     "kind": "pap",
