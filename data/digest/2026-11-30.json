@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 16,
-  "makro_pl": 18,
-  "swiat_rynki": 5,
+  "korporacyjne": 19,
+  "makro_pl": 19,
+  "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
   "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 40
+  "pozostale": 41
  },
- "duplicatesRemoved": 65,
- "total": 184,
+ "duplicatesRemoved": 66,
+ "total": 191,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -270,6 +270,37 @@
   ],
   "korporacyjne": [
    {
+    "time": "13:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "M4B S.A.: Zamówienie kas samoobsługowych dla spółki Dino Polska S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271740",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORZEŁ S.A.: Orzeł SA: Ogłoszenie o zwołaniu na dzień 29 grudnia 2026 roku Nadzwyczajnego Walnego Zgromadzenia Orzeł S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-14367",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDTECH SOLUTIONS S.A.: Zawarcie przez spółkę zależną od Emitenta umowy w wykonaniu wygranego postępowania przetargowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271738",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "13:07",
     "kind": "espi",
     "ticker": null,
@@ -443,6 +474,15 @@
   ],
   "makro_pl": [
    {
+    "time": "13:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Niższa bieżąca inflacja może zwiększyć szanse na wycofanie się z CPN - Citi (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444138",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:42",
     "kind": "pap",
     "ticker": null,
@@ -606,6 +646,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "13:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 243 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271739",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:00",
     "kind": "news",
@@ -788,6 +837,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK wypłacił w październiku ok. 5,53 mld zł z perspektywy 2021-2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444135",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:33",
     "kind": "espi",
