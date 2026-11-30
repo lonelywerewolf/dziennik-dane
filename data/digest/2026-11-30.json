@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 15,
   "rekomendacje": 6,
-  "korporacyjne": 56,
+  "korporacyjne": 58,
   "makro_pl": 34,
   "swiat_rynki": 15,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 14,
   "twoje_spolki": 7,
   "obserwowane": 0,
-  "pozostale": 78
+  "pozostale": 80
  },
  "duplicatesRemoved": 166,
- "total": 416,
+ "total": 420,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -385,6 +385,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "JUJUBEE S.A.: Podpisanie planu połączenia Jujubee S.A ze spółką Iron Lung S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271825",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ELKOP: Informacja o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Akcjonariuszy ELKOP ESTONIA SE. Notice on Calling an Oextraordinary General Meeting of Shareholders of ELKOP ESTONIA SE.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271824",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "18:48",
     "kind": "news",
@@ -1699,6 +1719,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kernel prowadzi przegląd opcji strategicznych dot. spółek zależnych oraz aktywów grupy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444311",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MABION S.A.: Otrzymanie zawiadomienia o zwiększeniu udziału w ogólnej liczbie głosów w Spółce powyżej 15%.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271826",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:07",
     "kind": "espi",
