@@ -1,24 +1,35 @@
 {
  "date": "2026-11-30",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 12,
   "wyniki": 12,
   "rekomendacje": 6,
   "korporacyjne": 44,
-  "makro_pl": 28,
+  "makro_pl": 29,
   "swiat_rynki": 9,
   "energetyka_surowce": 4,
   "nieruchomosci": 4,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 8,
   "twoje_spolki": 7,
   "obserwowane": 0,
-  "pozostale": 56
+  "pozostale": 57
  },
- "duplicatesRemoved": 104,
- "total": 292,
+ "duplicatesRemoved": 107,
+ "total": 299,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Na giełdzie korekta wzrostowa; najsilniejszy sektor energetyczny",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/dzien-na-gpw-na-gieldzie-korekta-wzrostowa-najsilniejszy-sektor-energetyczny",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "14:48",
     "kind": "news",
@@ -770,12 +781,21 @@
   ],
   "makro_pl": [
    {
-    "time": "16:22",
+    "time": "16:51",
     "kind": "pap",
     "ticker": null,
-    "title": "Wzrost PKB w większości krajów CEE: 2-3 proc. w '27, podwyżki stóp tylko w Polsce - UniCredit (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444211",
+    "title": "Ropa Brent średnio po 86 USD/bbl, złoto w zakresie 3.800-4.200 USD/oz w '27 - UniCredit (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444221",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wzrost PKB w większości krajów CEE: 2-3 proc. w '27, podwyżki stóp tylko w Polsce - UniCredit (opinia)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/wzrost-pkb-w-wiekszosci-krajow-cee-2-3-proc-w-27-podwyzki-stop-tylko-w-polsce",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1183,6 +1203,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "16:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444222",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:36",
     "kind": "espi",
     "ticker": null,
@@ -1315,6 +1344,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "ESA zaakceptowała część kamieni milowych w ramach projektu Camila - Creotech",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/esa-zaakceptowala-czesc-kamieni-milowych-w-ramach-projektu-camila-creotech",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:32",
     "kind": "pap",
