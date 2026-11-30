@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 19,
-  "makro_pl": 19,
+  "korporacyjne": 20,
+  "makro_pl": 21,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
   "fundusze_drobne": 5,
-  "twoje_spolki": 3,
+  "twoje_spolki": 4,
   "obserwowane": 0,
   "pozostale": 41
  },
- "duplicatesRemoved": 66,
- "total": 191,
+ "duplicatesRemoved": 68,
+ "total": 197,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -270,6 +270,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "13:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TELESTRADA SA (51/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444142",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "13:49",
     "kind": "espi",
     "ticker": null,
@@ -473,6 +484,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Inflacja HICP w Niemczech w XI: 2,7 proc. rdr. Konsensus: 2,7 proc. Poprzednio: 2,9 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444146",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transport, rolnictwo, produkcja, obronność, robotyka i kosmos to sektory, w których AI może przynieść Europie korzyści",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444145",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:48",
     "kind": "pap",
@@ -807,6 +836,15 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "13:58",
+    "kind": "espi",
+    "ticker": "SNT",
+    "title": "SYNEKTIK S.A.: Informacja o zawarciu istotnych umów sprzedaży",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271744",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:53",
     "kind": "news",
