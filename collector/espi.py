@@ -81,7 +81,11 @@ def espi_text():
     s = get(f"{BASE}/komunikaty?_={int(time.time())}")
     # wpisy listy: odcinek HTML wokół linku do komunikatu
     entries = []
-    ms = list(re.finditer(r'href="(/komunikat\?geru_id=(\d+)[^"]*)"', s))
+    ms = list(re.finditer(r'href=["\'](?:https?://www\.gpw\.pl)?/?(komunikat\?geru_id=(\d+)[^"\']*)["\']', s))
+    if not ms:   # diagnostyka: zapisz fragment strony, żeby dopasować parser
+        i = s.find("geru_id")
+        jsave(D("espi", "_list_sample.json"), {"at": NOW.isoformat(), "len": len(s), "geru": s.count("geru_id"),
+                                                "sample": s[max(0, i - 1500): i + 2500] if i >= 0 else s[:4000]})
     for k, m in enumerate(ms):
         gid = m.group(2)
         if any(e["gid"] == gid for e in entries):
@@ -97,7 +101,7 @@ def espi_text():
             chunk = text(s[a:b])
         else:
             chunk = text(s[max(prev_end, m.start() - 800): min(nxt, m.end() + 800)])
-        entries.append({"gid": gid, "href": html_unescape(m.group(1)), "chunk": chunk})
+        entries.append({"gid": gid, "href": "/" + html_unescape(m.group(1)), "chunk": chunk})
     st["list"] = len(entries)
     n = 0
     for e in entries:
