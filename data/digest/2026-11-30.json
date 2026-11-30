@@ -2,7 +2,7 @@
  "date": "2026-11-30",
  "counts": {
   "podsumowania": 0,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 0,
   "makro_pl": 0,
@@ -15,11 +15,23 @@
   "pozostale": 1
  },
  "duplicatesRemoved": 1,
- "total": 2,
+ "total": 3,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "05:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wyniki Echo Investment w III kw. 2026 roku vs. konsensus PAP (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444009",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [],
   "makro_pl": [],
