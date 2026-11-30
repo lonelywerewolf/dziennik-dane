@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 15,
+  "korporacyjne": 16,
   "makro_pl": 16,
   "swiat_rynki": 5,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 37
+  "pozostale": 39
  },
- "duplicatesRemoved": 63,
- "total": 174,
+ "duplicatesRemoved": 64,
+ "total": 179,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -269,6 +269,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SUNEX S.A.: Rejestracja połączenia Spółek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271734",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:37",
     "kind": "pap",
@@ -685,6 +694,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "13:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Consolidated financial report according to IFRS as at 30 September 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271735",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:56",
     "kind": "pap",
     "ticker": null,
@@ -744,6 +762,33 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "13:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ME nie planuje rekompensat dla gospodarstw domowych wykorzystujących pellet do ogrzewania",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444127",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 we wtorek wyniesie 5,84 zł/l, dla ON 7,25 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/cena-maksymalna-dla-benzyny-pb95-we-wtorek-wyniesie-584-zll-dla-725-zll",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444125",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:58",
     "kind": "pap",
     "ticker": null,
@@ -776,15 +821,6 @@
     "ticker": null,
     "title": "Green Zebras SA: Przedłużenie terminu obowiązywania listu intencyjnego dotyczącego współpracy z VAXiCAN",
     "url": "https://bossa.pl/analizy/komunikaty#message-271727",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "12:04",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Cena maksymalna dla benzyny Pb95 we wtorek wyniesie 5,84 zł/l, dla ON 7,25 zł/l",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444109",
     "src": "bossa",
     "flags": []
    },
