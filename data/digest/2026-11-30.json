@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 15,
   "rekomendacje": 6,
-  "korporacyjne": 60,
+  "korporacyjne": 63,
   "makro_pl": 34,
   "swiat_rynki": 16,
   "energetyka_surowce": 4,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 80
  },
- "duplicatesRemoved": 170,
- "total": 427,
+ "duplicatesRemoved": 171,
+ "total": 431,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -385,6 +385,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KANCELARIA PRAWNA - INKASO WEC S.A.: Zawiadomienia z art. 69 Ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271835",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "19:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ELKOP: Informacja dotycząca realizacji umowy wymiany akcji oraz umorzenia akcji własnych Emitenta. Information concerning the implementation of the share exchange agreement and the redemption of the Issuer's own shares.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271834",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "19:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ADATEX S.A.: Raport z wykorzystania środków z emisji obligacji serii A oraz B",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271833",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "19:37",
     "kind": "espi",
