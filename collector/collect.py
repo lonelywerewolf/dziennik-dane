@@ -822,6 +822,8 @@ if __name__ == "__main__":
     jobs = [("bossa", bossa), ("strefa", strefa), ("articles", articles), ("recs", recs), ("gpw", gpw), ("gpw_archive", gpw_archive), ("tiingo", tiingo), ("nasdaq", nasdaq_fallback), ("us_news", us_news), ("quotes", build_quotes), ("nbp", nbp), ("insiders", insiders), ("conditions", conditions)]
     try:
         import extra
+        import espi
+        jobs.insert(1, ("espi_text", espi.espi_text))
         jobs += [("fundamentals", extra.fundamentals), ("calendar", extra.calendar), ("pwpa", extra.pwpa), ("macro", extra.macro)]
     except Exception as e:
         STATUS["sources"]["extra_import"] = {"ok": False, "error": repr(e)[:200]}

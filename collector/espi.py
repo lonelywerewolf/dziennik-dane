@@ -1,0 +1,204 @@
+"""Pełne treści komunikatów ESPI/EBI dla spółek z portfela i obserwowanych.
+
+bossa.pl podaje na liście tylko tytuł komunikatu (treść ładuje się dopiero w przeglądarce), więc pozycje w feedzie
+miały sam nagłówek, np. „Powiadomienie o transakcjach w trybie art. 19 MAR” – bez informacji, kto, co i za ile.
+Ten moduł bierze ostatnie komunikaty z publicznej listy gpw.pl/komunikaty, dla śledzonych spółek otwiera stronę
+komunikatu (pełna treść + załączniki PDF, np. formularz powiadomienia MAR), zapisuje tekst w data/espi/{dzień}/{id}.txt
+i dopina go do pozycji w feedzie (pole espi). Raporty, panel i Telegram dostają dzięki temu treść, nie tylko tytuł.
+
+Zwykłe pobieranie stron publicznych przez collect.get (z wstrzymaniem hosta po odmowie 403/429) – bez obchodzenia zabezpieczeń.
+"""
+import datetime as dt, io, os, re, time, urllib.parse
+from collect import get, opener, jload, jsave, text, NOW, D, ROOT, WAW, match_ticker, feed_day
+
+BASE = "https://www.gpw.pl"
+SEEN = D("espi", "_seen.json")
+MAX_DETAILS = 25          # limit otwieranych komunikatów na przebieg
+
+
+def _dt(s):
+    m = re.search(r"(\d\d)-(\d\d)-(\d{4})\s+(\d\d):(\d\d)(?::(\d\d))?", s or "")
+    if not m:
+        return None
+    d, mo, y, h, mi, se = m.groups()
+    return dt.datetime(int(y), int(mo), int(d), int(h), int(mi), int(se or 0), tzinfo=WAW)
+
+
+def _section(t, start, ends):
+    i = t.find(start)
+    if i < 0:
+        return ""
+    t = t[i + len(start):]
+    cut = min([j for j in (t.find(e) for e in ends) if j > 0] or [len(t)])
+    return t[:cut].strip()
+
+
+def _pdf_text(url):
+    try:
+        from pypdf import PdfReader
+    except ImportError:
+        return ""
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/pdf,*/*"})
+    b = opener.open(req, timeout=60).read()
+    pdf = PdfReader(io.BytesIO(b))
+    return "\n".join((p.extract_text() or "") for p in pdf.pages[:4])
+
+
+MAR_FIELDS = [("rodzaj", r"Rodzaj transakcji\s*[:\-]?\s*(.{3,120}?)(?:\s{2,}|\n|Cena|d\))"),
+              ("cena", r"Cena\(?-?y?\)?\s*(?:i\s*wolumen\(?-?y?\)?)?\s*[:\-]?\s*(.{3,160}?)(?:\n|Informacje zbiorcze|d\))"),
+              ("data", r"Data transakcji\s*[:\-]?\s*(.{6,60}?)(?:\n|f\)|Miejsce)"),
+              ("kto", r"(?:Imię i nazwisko|Nazwa/nazwisko|Nazwisko)\s*[:\-]?\s*(.{3,80}?)(?:\n|2\.|Powód)"),
+              ("stanowisko", r"Stanowisko\s*/?\s*status\s*[:\-]?\s*(.{3,100}?)(?:\n|b\))")]
+
+
+def mar_summary(t):
+    """Najważniejsze pola formularza art. 19 MAR (kto, stanowisko, rodzaj, cena i wolumen, data) – jeśli są w tekście."""
+    out = {}
+    flat = re.sub(r"[ \t]+", " ", t)
+    for k, rx in MAR_FIELDS:
+        m = re.search(rx, flat, re.I | re.S)
+        if m:
+            out[k] = re.sub(r"\s+", " ", m.group(1)).strip(" .;:")[:160]
+    side = None
+    blob = (out.get("rodzaj") or "") + " " + flat[:4000]
+    if re.search(r"\bnabyci|\bkupn|\bzakup", out.get("rodzaj", ""), re.I):
+        side = "kupno"
+    elif re.search(r"\bzbyci|\bsprzeda", out.get("rodzaj", ""), re.I):
+        side = "sprzedaż"
+    elif re.search(r"\bnabyci|\bkupn", blob, re.I) and not re.search(r"\bzbyci|\bsprzeda", blob, re.I):
+        side = "kupno"
+    elif re.search(r"\bzbyci|\bsprzeda", blob, re.I) and not re.search(r"\bnabyci|\bkupn", blob, re.I):
+        side = "sprzedaż"
+    if side:
+        out["strona"] = side
+    return out
+
+
+def espi_text():
+    st = {"list": 0, "tracked": 0, "fetched": 0, "linked": 0, "errors": []}
+    seen = jload(SEEN, {"ids": {}})
+    s = get(f"{BASE}/komunikaty?_={int(time.time())}")
+    # wpisy listy: odcinek HTML wokół linku do komunikatu
+    entries = []
+    ms = list(re.finditer(r'href="(/komunikat\?geru_id=(\d+)[^"]*)"', s))
+    for k, m in enumerate(ms):
+        gid = m.group(2)
+        if any(e["gid"] == gid for e in entries):
+            continue
+        # odcinek tylko tego wpisu: od poprzedniego linku do następnego (inny geru_id)
+        prev_end = next((ms[j].end() for j in range(k - 1, -1, -1) if ms[j].group(2) != gid), max(0, m.start() - 600))
+        nxt = next((ms[j].start() for j in range(k + 1, len(ms)) if ms[j].group(2) != gid), m.end() + 600)
+        # najlepiej: element listy (<li>/<tr>/<div class=...item>) otaczający link
+        a = max(s.rfind("<li", 0, m.start()), s.rfind("<tr", 0, m.start()))
+        b_li, b_tr = s.find("</li>", m.end()), s.find("</tr>", m.end())
+        b = min([x for x in (b_li, b_tr) if x > 0] or [-1])
+        if a > prev_end - 200 and 0 < b <= max(nxt, m.end()) + 800 and b - a < 4000:
+            chunk = text(s[a:b])
+        else:
+            chunk = text(s[max(prev_end, m.start() - 800): min(nxt, m.end() + 800)])
+        entries.append({"gid": gid, "href": html_unescape(m.group(1)), "chunk": chunk})
+    st["list"] = len(entries)
+    n = 0
+    for e in entries:
+        if e["gid"] in seen["ids"]:
+            continue
+        t = match_ticker(e["chunk"])
+        if not t:
+            seen["ids"][e["gid"]] = None          # nie dotyczy śledzonych spółek
+            continue
+        st["tracked"] += 1
+        if n >= MAX_DETAILS:
+            break
+        n += 1
+        url = BASE + e["href"]
+        try:
+            page = get(url)
+            body = text(page)
+            when = _dt(body) or NOW
+            subject = _section(body, "Temat", ["Podstawa prawna", "Treść raportu"])[:300]
+            content = _section(body, "Treść raportu", ["MESSAGE", "Załączniki", "PODPISY", "Podpisy"])[:8000]
+            atts = []
+            for a in re.finditer(r'href="([^"]+\.pdf)"', page, re.I):
+                href = urllib.parse.urljoin(BASE, html_unescape(a.group(1)))
+                if href not in atts:
+                    atts.append(href)
+            att_text = ""
+            for href in atts[:2]:
+                try:
+                    att_text += "\n\n[Załącznik] " + href + "\n" + _pdf_text(href)[:12000]
+                except Exception as ex:
+                    st["errors"].append(f"PDF {href[-40:]}: {ex!r}"[:140])
+            full = f"{subject}\n{url}\n\n{content}{att_text}"
+            day = when.date().isoformat()
+            path = D("espi", day, f"{e['gid']}.txt")
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            open(path, "w", encoding="utf-8").write(full)
+            ticker = match_ticker(subject, content[:500], e["chunk"]) or t
+            info = {"url": url, "file": os.path.relpath(path, ROOT), "subject": subject,
+                    "excerpt": re.sub(r"\s+", " ", content)[:700]}
+            if re.search(r"art\.? ?19|MAR|obowiązki zarządcze|transakcj", subject + " " + content[:600], re.I):
+                mar = mar_summary(content + "\n" + att_text)
+                if mar:
+                    info["mar"] = mar
+            seen["ids"][e["gid"]] = {"ticker": ticker, "ts": when.isoformat(), "info": info}
+            st["fetched"] += 1
+            # dopięcie do pozycji z bossa (ta sama spółka, czas ±3 min; ESPI w bossa ma godzinę bez sekund)
+            f = feed_day(day)
+            best = None
+            for it in f["items"]:
+                if it.get("ticker") != ticker or it.get("kind") != "espi" or it.get("espi"):
+                    continue
+                try:
+                    diff = abs((dt.datetime.fromisoformat(it["ts"]) - when).total_seconds())
+                except Exception:
+                    continue
+                if diff <= 180 and (best is None or diff < best[0]):
+                    best = (diff, it)
+            if best:
+                best[1]["espi"] = info
+                st["linked"] += 1
+            else:   # brak w bossa (jeszcze) – dodaj własną pozycję, żeby treść nie przepadła
+                f_id = f"gpw-espi-{e['gid']}"
+                seen["ids"][e["gid"]]["own"] = f_id
+                if f_id not in f["_ids"]:
+                    f["_ids"].add(f_id)
+                    f["items"].append({"id": f_id, "date": day, "time": when.strftime("%H:%M"), "ts": when.isoformat(), "src": "gpw", "kind": "espi",
+                                       "company": None, "title": subject or "Komunikat ESPI", "ticker": ticker, "url": url, "espi": info})
+            time.sleep(1)
+        except Exception as ex:
+            st["errors"].append(f"{e['gid']}: {ex!r}"[:140])
+    # pozycje z bossa, które pojawiły się PO pobraniu treści z gpw.pl – dopnij treść i usuń zastępczą pozycję gpw-espi
+    for gid, rec in list(seen["ids"].items()):
+        if not rec or rec.get("done"):
+            continue
+        try:
+            when = dt.datetime.fromisoformat(rec["ts"])
+        except Exception:
+            continue
+        f = feed_day(when.date().isoformat())
+        for it in f["items"]:
+            if it.get("src") == "bossa" and it.get("kind") == "espi" and it.get("ticker") == rec["ticker"] and not it.get("espi"):
+                try:
+                    if abs((dt.datetime.fromisoformat(it["ts"]) - when).total_seconds()) <= 180:
+                        it["espi"] = rec["info"]
+                        rec["done"] = True
+                        st["linked"] += 1
+                        if rec.get("own"):
+                            f["items"] = [x for x in f["items"] if x["id"] != rec["own"]]
+                        break
+                except Exception:
+                    pass
+        if not rec.get("own"):
+            rec["done"] = True      # od razu dopięte do pozycji z bossa
+    # porządek: pamiętaj ostatnie 3000 identyfikatorów
+    if len(seen["ids"]) > 3000:
+        seen["ids"] = dict(list(seen["ids"].items())[-3000:])
+    jsave(SEEN, seen)
+    st["ok"] = st["list"] > 0
+    return st
+
+
+def html_unescape(s):
+    import html
+    return html.unescape(s)

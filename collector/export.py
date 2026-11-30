@@ -91,6 +91,21 @@ def prices(manifest):
         manifest["prices"][d] = jsave(E("prices", d + ".json"), doc)
 
 
+def _espi_text(i):
+    """Treść komunikatu ESPI pobrana z gpw.pl (collector/espi.py): podsumowanie MAR + początek treści + link do pełnej wersji."""
+    e = i.get("espi")
+    if not e:
+        return ""
+    out = []
+    m = e.get("mar") or {}
+    if m:
+        out.append("Transakcja insidera: " + ", ".join(f"{k}: {v}" for k, v in m.items()))
+    if e.get("excerpt"):
+        out.append(e["excerpt"])
+    out.append("Pełna treść: " + e.get("url", ""))
+    return "\n".join(out)
+
+
 def feed(manifest):
     global US_NEWS
     US_NEWS = {}
@@ -105,7 +120,7 @@ def feed(manifest):
         items = []
         for i in src["items"]:
             items.append({"id": i["id"], "time": i.get("time"), "ticker": i.get("ticker"), "kind": "espi" if i.get("kind") == "espi" else ("skrot" if i.get("kind") == "skrot" else "news"),
-                          "title": (i.get("company") + ": " if i.get("company") else "") + i["title"], "text": "", "source": {"bossa": "bossa.pl (PAP/ESPI)", "strefainwestorow": "strefainwestorow.pl (PAP)"}.get(i.get("src"), i.get("src")),
+                          "title": (i.get("company") + ": " if i.get("company") else "") + i["title"], "text": _espi_text(i), "source": {"bossa": "bossa.pl (PAP/ESPI)", "strefainwestorow": "strefainwestorow.pl (PAP)"}.get(i.get("src"), i.get("src")),
                           "url": i.get("url")})
         for u in US_NEWS.get(day, []):
             items.append({"id": "us-" + u["id"], "time": u["time"][11:16], "ticker": u["ticker"], "kind": "news", "title": f"{u['ticker']}: {u['title']}",

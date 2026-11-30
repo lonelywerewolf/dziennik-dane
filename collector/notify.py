@@ -64,13 +64,21 @@ def run():
                 continue
             title = it.get("title", "")
             own = "🔴" if any(c["ticker"] == t for c in COMP) else "👀"
-            if INSIDER.search(title):
-                side = "🟢 insider KUPUJE" if BUY.search(title) else "🔻 insider SPRZEDAJE" if SELL.search(title) else "👤 transakcja insidera (kupno/sprzedaż – w treści komunikatu)"
-                msgs.append(f"{side} · <b>{esc(t)}</b> {esc(it.get('time'))}\n{esc((it.get('company') + ': ') if it.get('company') else '')}{esc(title)}\n{esc(it.get('url'))}")
+            ex = it.get("espi") or {}
+            mar = ex.get("mar") or {}
+            link = ex.get("url") or it.get("url")
+            if INSIDER.search(title) or mar:
+                strona = mar.get("strona") or ("kupno" if BUY.search(title) else "sprzedaż" if SELL.search(title) else "")
+                side = "🟢 insider KUPUJE" if strona == "kupno" else "🔻 insider SPRZEDAJE" if strona == "sprzedaż" else "👤 transakcja insidera"
+                det = "; ".join(f"{k}: {v}" for k, v in mar.items() if k != "strona")
+                if not det:
+                    det = (ex.get("excerpt") or "")[:300] or "(treści nie udało się jeszcze pobrać – sprawdzi raport)"
+                msgs.append(f"{side} · <b>{esc(t)}</b> {esc(it.get('time'))}\n{esc((it.get('company') + ': ') if it.get('company') else '')}{esc(title)}\n{esc(det)}\n{esc(link)}")
                 continue
             if it.get("kind") == "espi" or KEYWORDS.search(title):
                 kind = "ESPI" if it.get("kind") == "espi" else "PAP"
-                msgs.append(f"{own} <b>{esc(t)}</b> · {kind} {esc(it.get('time'))}\n{esc((it.get('company') + ': ') if it.get('company') else '')}{esc(it['title'])}\n{esc(it.get('url'))}")
+                exc = (ex.get("excerpt") or "")[:350]
+                msgs.append(f"{own} <b>{esc(t)}</b> · {kind} {esc(it.get('time'))}\n{esc((it.get('company') + ': ') if it.get('company') else '')}{esc(it['title'])}" + (f"\n{esc(exc)}…" if exc else "") + f"\n{esc(link)}")
 
     # 2) raporty PWPA i rekomendacje
     for it in jload(D("pwpa.json"), {"items": []})["items"][:80]:
