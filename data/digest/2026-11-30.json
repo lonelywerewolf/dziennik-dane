@@ -2,20 +2,20 @@
  "date": "2026-11-30",
  "counts": {
   "podsumowania": 5,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 5,
+  "makro_pl": 6,
   "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 9
+  "pozostale": 11
  },
- "duplicatesRemoved": 13,
- "total": 37,
+ "duplicatesRemoved": 14,
+ "total": 42,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -67,6 +67,15 @@
   ],
   "wyniki": [
    {
+    "time": "07:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "GTC w III kw. miało 19,1 mln euro straty netto j.d. wobec konsensusu 7,1 mln euro straty netto j.d.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/gtc-w-iii-kw-mialo-191-mln-euro-straty-netto-jd-wobec-konsensusu-71-mln-euro",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:01",
     "kind": "news",
     "ticker": null,
@@ -92,6 +101,15 @@
   "rekomendacje": [],
   "korporacyjne": [],
   "makro_pl": [
+   {
+    "time": "07:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444037",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:24",
     "kind": "pap",
@@ -175,6 +193,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KGL S.A.: Q",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271707",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba obywateli Ukrainy ze statusem ochrony czasowej w Polsce w październiku kolejny raz spadła",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444035",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:07",
     "kind": "espi",
