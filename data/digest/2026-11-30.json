@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 24,
-  "makro_pl": 21,
+  "korporacyjne": 25,
+  "makro_pl": 22,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
   "fundusze_drobne": 5,
-  "twoje_spolki": 5,
+  "twoje_spolki": 6,
   "obserwowane": 0,
   "pozostale": 45
  },
- "duplicatesRemoved": 72,
- "total": 210,
+ "duplicatesRemoved": 77,
+ "total": 218,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -269,6 +269,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:24",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ALLEGRO.EU S.A.: Allegro informuje o transakcjach związanych z programem skupu akcji własnych, przeprowadzonych w dniach 23 i 25 listopada 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271754",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:16",
     "kind": "espi",
@@ -528,6 +537,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW obligacji strukturyzowanych emitowanych przez ING BANK N.V.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444159",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:03",
     "kind": "pap",
@@ -881,6 +899,17 @@
   ],
   "twoje_spolki": [
    {
+    "time": "14:20",
+    "kind": "news",
+    "ticker": "SNT",
+    "title": "Synektik ma umowy na dostawę systemu robotycznego da Vinci SP za max. 22,5 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/synektik-ma-umowy-na-dostawe-systemu-robotycznego-da-vinci-sp-za-max-225-mln-zl",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "13:58",
     "kind": "espi",
     "ticker": "SNT",
@@ -929,12 +958,12 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "14:15",
-    "kind": "pap",
+    "time": "14:11",
+    "kind": "news",
     "ticker": null,
     "title": "Polski rynek kosmetyczny rośnie, ale branża potrzebuje nowych kierunków eksportu - raport",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444153",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/polski-rynek-kosmetyczny-rosnie-ale-branza-potrzebuje-nowych-kierunkow-eksportu",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
