@@ -1,0 +1,44 @@
+name: Forum PA – test ręczny
+# Jednorazowy/ręczny odczyt forum Portalu Analiz bez czekania na główny zbieracz.
+# W logach (publicznych) tylko liczniki – treści trafiają wyłącznie do prywatnego repozytorium dziennik-forum.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/forum-ping"]
+permissions:
+  contents: read
+concurrency:
+  group: forum-test
+  cancel-in-progress: false
+jobs:
+  forum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Odczyt forum
+        env:
+          PA_COOKIE: ${{ secrets.PA_COOKIE }}
+          FORUM_TOKEN: ${{ secrets.FORUM_TOKEN }}
+        run: |
+          set -u
+          [ -n "${PA_COOKIE:-}" ] || { echo "::error::brak sekretu PA_COOKIE"; exit 1; }
+          [ -n "${FORUM_TOKEN:-}" ] || { echo "::error::brak sekretu FORUM_TOKEN"; exit 1; }
+          git clone -q --depth 1 "https://x-access-token:${FORUM_TOKEN}@github.com/lonelywerewolf/dziennik-forum" ../forum || { echo "::error::brak dostępu do dziennik-forum (FORUM_TOKEN)"; exit 1; }
+          export FORUM_DIR="$(cd ../forum && pwd)"
+          python - <<'PY'
+          import sys, json
+          sys.path.insert(0, "collector")
+          import forum
+          st = forum.forum()
+          st.pop("_telegram", None)
+          print("WYNIK:", json.dumps(st, ensure_ascii=False))
+          PY
+          cd "$FORUM_DIR"
+          git config user.name "zbieracz-bot"; git config user.email "zbieracz-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -q -m "Forum – test $(TZ=Europe/Warsaw date +'%F %H:%M')"; git push -q; }
+          echo "zapisano do prywatnego repozytorium"
