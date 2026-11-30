@@ -23,6 +23,7 @@ jobs:
         env:
           PA_COOKIE: ${{ secrets.PA_COOKIE }}
           FORUM_TOKEN: ${{ secrets.FORUM_TOKEN }}
+          FORUM_FORCE: "1"
         run: |
           set -u
           [ -n "${PA_COOKIE:-}" ] || { echo "::error::brak sekretu PA_COOKIE"; exit 1; }
@@ -34,7 +35,7 @@ jobs:
           sys.path.insert(0, "collector")
           import forum
           st = forum.forum()
-          st.pop("_telegram", None)
+          print("TELEGRAM:", len(st.pop("_telegram", None) or []), "wiadomości (w teście nie wysyłam)")
           print("WYNIK:", json.dumps(st, ensure_ascii=False))
           PY
           cd "$FORUM_DIR"

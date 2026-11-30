@@ -33,11 +33,52 @@ def P(*a):
     return os.path.join(FDIR, *a)
 
 
+# Słoik ciasteczek: phpBB przy logowaniu „zapamiętaj mnie” wymienia klucz (…_k) i sesję (…_sid) przy użyciu,
+# więc trzeba wysyłać ZAWSZE najnowsze wartości z nagłówków Set-Cookie i pamiętać je między przebiegami
+# (plik .session.json w PRYWATNYM repozytorium; zmiana sekretu PA_COOKIE = nowy start słoika).
+JAR = {}
+
+
+def _seed():
+    out = {}
+    for part in COOKIE.split(";"):
+        if "=" in part:
+            k, v = part.strip().split("=", 1)
+            out[k.strip()] = v.strip()
+    return out
+
+
+def jar_load():
+    global JAR
+    seed_hash = hashlib.sha256(COOKIE.encode()).hexdigest()[:16]
+    saved = jload(P(".session.json"), {})
+    JAR = saved.get("cookies") if saved.get("seed") == seed_hash and saved.get("cookies") else _seed()
+    return seed_hash
+
+
+def jar_save(seed_hash):
+    jsave(P(".session.json"), {"seed": seed_hash, "cookies": JAR, "saved": NOW.isoformat(timespec="minutes"),
+                               "uwaga": "dane sesji – nie kopiować, nie publikować"})
+
+
+def _absorb(headers):
+    for sc in headers.get_all("Set-Cookie") or []:
+        nv = sc.split(";", 1)[0]
+        if "=" in nv:
+            k, v = nv.split("=", 1)
+            k, v = k.strip(), v.strip()
+            if v in ("", "deleted"):
+                continue          # nie kasujemy sesji na podstawie pojedynczej odpowiedzi
+            JAR[k] = v
+
+
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Cookie": COOKIE, "Accept-Language": "pl,en;q=0.8",
+    cookie = "; ".join(f"{k}={v}" for k, v in JAR.items())
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Cookie": cookie, "Accept-Language": "pl,en;q=0.8",
                                                "Accept": "text/html,application/xhtml+xml"})
     try:
         r = urllib.request.urlopen(req, timeout=40)
+        _absorb(r.headers)
         b = r.read()
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 429, 503):
@@ -95,15 +136,21 @@ def forum():
         st.update(ok=True, skipped="brak PA_COOKIE lub prywatnego repozytorium (FORUM_DIR)")
         return st
     state = jload(P("state.json"), {"topics": {}, "lastRun": None, "lastFull": None, "expired": False})
+    force = os.environ.get("FORUM_FORCE") == "1"     # ręczny test – bez limitu godzin i odstępu
     h = NOW.astimezone(WAW).hour
-    if h < 7 or h >= 23:
+    if not force and (h < 7 or h >= 23):
         st.update(ok=True, skipped="poza godzinami 7–23")
         return st
-    if state.get("lastRun"):
+    if state.get("lastRun") and not force:
         if (NOW - dt.datetime.fromisoformat(state["lastRun"])).total_seconds() < MIN_GAP_MIN * 60:
             st.update(ok=True, skipped="ostatni odczyt < 1 h temu")
             return st
     state["lastRun"] = NOW.isoformat(timespec="minutes")
+    seed_hash = jar_load()
+    if state.get("expired") and state.get("expiredSeed") == seed_hash:
+        jsave(P("state.json"), state)
+        st.update(ok=True, skipped="sesja wygasła – czekam na nowy PA_COOKIE")
+        return st
     full = not state.get("lastFull") or (NOW - dt.datetime.fromisoformat(state["lastFull"])).total_seconds() > FULL_LIST_EVERY_H * 3600
     new_posts, seen_topics, pages = [], 0, 0
     try:
@@ -114,8 +161,8 @@ def forum():
                 pages += 1
                 if not logged_in(s):
                     if not state.get("expired"):
-                        state["expired"] = True
                         st["notify_expired"] = True
+                    state["expired"], state["expiredSeed"] = True, seed_hash
                     raise Stop("sesja PA wygasła (brak zalogowania) – potrzebny nowy PA_COOKIE")
                 state["expired"] = False
                 if pages == 1 and not os.path.exists(P("_debug", "viewforum.html")):
@@ -177,6 +224,7 @@ def forum():
     inbox["updated"] = NOW.isoformat(timespec="minutes")
     jsave(P("inbox.json"), inbox)
     jsave(P("state.json"), state)
+    jar_save(seed_hash)
     # do publicznego statusu tylko liczniki; do Telegrama krótki skrót (prywatny kanał Szymona)
     st.update(pages=pages, topics=seen_topics, tracked=sum(1 for r in state["topics"].values() if r.get("ticker")),
               new=len(recent), baseline=len(new_posts) - len(recent))
