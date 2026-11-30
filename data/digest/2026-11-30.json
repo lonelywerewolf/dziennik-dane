@@ -2,11 +2,11 @@
  "date": "2026-11-30",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 7,
+  "wyniki": 8,
   "rekomendacje": 6,
   "korporacyjne": 5,
   "makro_pl": 9,
-  "swiat_rynki": 3,
+  "swiat_rynki": 4,
   "energetyka_surowce": 2,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 20
  },
- "duplicatesRemoved": 33,
- "total": 97,
+ "duplicatesRemoved": 34,
+ "total": 100,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -102,6 +102,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "09:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Strata netto ML System po trzech kwartałach '26 zmniejszyła się do 12,9 mln zł z 36,7 mln zł w '25",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/strata-netto-ml-system-po-trzech-kwartalach-26-zmniejszyla-sie-do-129-mln-zl-z",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:12",
     "kind": "news",
@@ -367,6 +376,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny gazu w Europie rosną po zniżce w tym miesiącu łącznie o ok. 18 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444072",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:38",
     "kind": "pap",
