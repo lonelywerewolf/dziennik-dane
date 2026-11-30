@@ -5,17 +5,17 @@
   "wyniki": 10,
   "rekomendacje": 6,
   "korporacyjne": 16,
-  "makro_pl": 16,
+  "makro_pl": 17,
   "swiat_rynki": 5,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 39
  },
  "duplicatesRemoved": 64,
- "total": 179,
+ "total": 181,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -443,6 +443,15 @@
   ],
   "makro_pl": [
    {
+    "time": "13:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ORZEŁ SA (10/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444130",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:39",
     "kind": "news",
     "ticker": null,
@@ -693,6 +702,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "13:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444129",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:09",
     "kind": "espi",
