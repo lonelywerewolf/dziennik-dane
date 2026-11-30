@@ -12,10 +12,10 @@
   "fundusze_drobne": 2,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 32
+  "pozostale": 34
  },
- "duplicatesRemoved": 54,
- "total": 156,
+ "duplicatesRemoved": 55,
+ "total": 159,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -702,12 +702,30 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "12:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Green Zebras SA: Przedłużenie terminu obowiązywania listu intencyjnego dotyczącego współpracy z VAXiCAN",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271727",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:04",
     "kind": "pap",
     "ticker": null,
     "title": "Cena maksymalna dla benzyny Pb95 we wtorek wyniesie 5,84 zł/l, dla ON 7,25 zł/l",
     "url": "https://bossa.pl/analizy/komunikaty#message-444109",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Scanway planuje gotowość do montażu dużych teleskopów na I kw. '27; spółka wchodzi w etap dostaw",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/scanway-planuje-gotowosc-do-montazu-duzych-teleskopow-na-i-kw-27-spolka-wchodzi",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
