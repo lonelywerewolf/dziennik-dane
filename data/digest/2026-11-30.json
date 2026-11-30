@@ -2,7 +2,7 @@
  "date": "2026-11-30",
  "counts": {
   "podsumowania": 17,
-  "wyniki": 14,
+  "wyniki": 15,
   "rekomendacje": 6,
   "korporacyjne": 56,
   "makro_pl": 34,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 14,
   "twoje_spolki": 7,
   "obserwowane": 0,
-  "pozostale": 77
+  "pozostale": 78
  },
- "duplicatesRemoved": 165,
- "total": 413,
+ "duplicatesRemoved": 166,
+ "total": 416,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -178,6 +178,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "19:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CPI FIM S.A.: CPI FIM SA - wyniki finansowe za 3Q 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271822",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "17:58",
     "kind": "news",
@@ -1688,6 +1699,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KERNEL HOLDING S.A.: REVIEW OF STRATEGIC OPTIONS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271821",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:48",
     "kind": "news",
