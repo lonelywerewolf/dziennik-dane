@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 8,
   "rekomendacje": 6,
-  "korporacyjne": 5,
+  "korporacyjne": 7,
   "makro_pl": 13,
-  "swiat_rynki": 4,
+  "swiat_rynki": 5,
   "energetyka_surowce": 2,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 21
  },
- "duplicatesRemoved": 40,
- "total": 111,
+ "duplicatesRemoved": 41,
+ "total": 116,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -239,6 +239,28 @@
   ],
   "korporacyjne": [
    {
+    "time": "10:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Do 29 XI podpisano umowy na 73,7 proc. funduszy UE na lata 2021-2027 - MFiPR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444080",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "10:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kontrakty i umowy spółek - przegląd tygodniowy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/kontrakty-i-umowy-spolek-przeglad-tygodniowy",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "08:56",
     "kind": "espi",
     "ticker": null,
@@ -413,6 +435,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "10:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao współfinansuje budowę nowego bloku gazowo-parowego PGE w Rybniku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/bank-pekao-wspolfinansuje-budowe-nowego-bloku-gazowo-parowego-pge-w-rybniku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:19",
     "kind": "pap",
     "ticker": null,
@@ -512,6 +543,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Ligawki znów zabrzmiały w Ciechanowcu. Pielęgnujemy tradycje polskiej wsi (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444081",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:59",
     "kind": "espi",
