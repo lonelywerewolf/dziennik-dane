@@ -91,6 +91,55 @@ def fetch(url):
     return s
 
 
+def fetch_bytes(url, limit=6_000_000):
+    hdr = {"User-Agent": UA, "Accept": "image/*,application/pdf,*/*"}
+    if url.startswith(BASE):
+        hdr["Cookie"] = "; ".join(f"{k}={v}" for k, v in JAR.items())
+    r = urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=60)
+    if url.startswith(BASE):
+        _absorb(r.headers)
+    ctype = r.headers.get("Content-Type", "")
+    b = r.read(limit + 1)
+    time.sleep(PAUSE)
+    if len(b) > limit:
+        raise ValueError("plik za duży")
+    return b, ctype
+
+
+EXT = {"image/png": "png", "image/jpeg": "jpg", "image/gif": "gif", "image/webp": "webp", "application/pdf": "pdf"}
+
+
+def save_media(p, ticker, max_items=8):
+    """Obrazki (wykresy, tabele, wyliczenia) i załączniki z wpisu → img/{TICKER}/{id}_{n}.{ext} w prywatnym repozytorium.
+    PDF – dodatkowo tekst (pypdf) w pliku .txt obok."""
+    saved = []
+    for n, m in enumerate((p.get("images") or []) + (p.get("files") or [])):
+        if n >= max_items:
+            break
+        try:
+            b, ctype = fetch_bytes(m["src"])
+            ext = EXT.get(ctype.split(";")[0].strip()) or (re.search(r"\.(png|jpe?g|gif|webp|pdf|xlsx?|csv|docx?)$", (m.get("alt") or m.get("name") or ""), re.I) or [None, "bin"])[1].lower()
+            path = P("img", ticker, f"{p['id']}_{n}.{ext}")
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            open(path, "wb").write(b)
+            rec = {"file": os.path.relpath(path, FDIR), "alt": m.get("alt") or m.get("name") or "", "bytes": len(b)}
+            if ext == "pdf":
+                try:
+                    import io
+                    from pypdf import PdfReader
+                    t = "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(b)).pages[:15])
+                    open(path[:-4] + ".txt", "w", encoding="utf-8").write(t)
+                    rec["text"] = os.path.relpath(path[:-4] + ".txt", FDIR)
+                except Exception:
+                    pass
+            saved.append(rec)
+        except Stop:
+            raise
+        except Exception as e:
+            saved.append({"error": repr(e)[:120], "src": m["src"][-60:]})
+    return saved
+
+
 def logged_in(s):
     return bool(re.search(r"mode=logout", s))
 
@@ -125,7 +174,19 @@ def parse_posts(s):
         body = re.sub(r"<br\s*/?>", "\n", body)
         txt = html.unescape(re.sub(r"<[^>]+>", " ", body))
         txt = re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n", txt)).strip()
-        posts.append({"id": int(pid), "author": html.unescape(re.sub(r"<[^>]+>", "", au.group(1))).strip() if au else None,
+        imgs, files = [], []
+        for im in re.finditer(r'<img[^>]*class="postimage"[^>]*>', blk):
+            tag = im.group(0)
+            src = re.search(r'src="([^"]+)"', tag)
+            alt = re.search(r'alt="([^"]*)"', tag)
+            if src and "smilies" not in src.group(1):
+                u = html.unescape(src.group(1))
+                imgs.append({"src": BASE + u[2:] if u.startswith("./") else u, "alt": html.unescape(alt.group(1)) if alt else ""})
+        for a in re.finditer(r'<a[^>]+href="(\./download/file\.php\?id=\d+[^"]*)"[^>]*>([^<]+)</a>', blk):
+            name = html.unescape(a.group(2)).strip()
+            if re.search(r"\.(pdf|xlsx?|csv|docx?)$", name, re.I):
+                files.append({"src": BASE + html.unescape(a.group(1))[2:], "name": name})
+        posts.append({"images": imgs, "files": files, "id": int(pid), "author": html.unescape(re.sub(r"<[^>]+>", "", au.group(1))).strip() if au else None,
                       "time": tm.group(1) if tm else None, "text": txt[:20000]})
     return posts
 
@@ -200,11 +261,27 @@ def forum():
             if fresh:
                 rec["lastPost"] = max(p["id"] for p in fresh)
                 for p in fresh:
+                    recent_enough = (p.get("time") or "") >= (NOW - dt.timedelta(days=7)).isoformat()[:10]
+                    if (p.get("images") or p.get("files")) and (not first_time or recent_enough):
+                        p["media"] = save_media(p, rec["ticker"])
+                    p.pop("images", None); p.pop("files", None)
                     p.update(ticker=rec["ticker"], topic=tid, topicTitle=rec["title"],
                              url=f"{BASE}viewtopic.php?p={p['id']}#p{p['id']}", baseline=first_time,
                              fetchedAt=NOW.isoformat(timespec="minutes"))
                     new_posts.append(p)
             rec["dirty"] = False
+        # jednorazowo: obrazki z zastanych wpisów z ostatnich 7 dni (pierwszy odczyt był bez obrazków)
+        if not state.get("mediaV"):
+            midx = jload(P("media.json"), {})
+            for tid, rec in state["topics"].items():
+                if not rec.get("ticker"):
+                    continue
+                for p in parse_posts(fetch(f"{BASE}viewtopic.php?t={tid}&sd=d")):
+                    if (p.get("images") or p.get("files")) and (p.get("time") or "") >= (NOW - dt.timedelta(days=7)).isoformat()[:10] and str(p["id"]) not in midx:
+                        midx[str(p["id"])] = {"ticker": rec["ticker"], "author": p["author"], "time": p["time"],
+                                              "url": f"{BASE}viewtopic.php?p={p['id']}#p{p['id']}", "media": save_media(p, rec["ticker"])}
+            jsave(P("media.json"), midx)
+            state["mediaV"] = 1
         st["ok"] = True
     except Stop as e:
         st["stopped"] = str(e)
@@ -218,8 +295,14 @@ def forum():
         with open(path, "a", encoding="utf-8") as fh:
             fh.write(json.dumps(p, ensure_ascii=False) + "\n")
     recent = [p for p in new_posts if not p["baseline"]]
+    if any(p.get("media") for p in new_posts):
+        midx = jload(P("media.json"), {})
+        for p in new_posts:
+            if p.get("media"):
+                midx[str(p["id"])] = {"ticker": p["ticker"], "author": p["author"], "time": p["time"], "url": p["url"], "media": p["media"]}
+        jsave(P("media.json"), midx)
     inbox = jload(P("inbox.json"), {"items": []})
-    inbox["items"] = (inbox["items"] + [{k: p[k] for k in ("id", "ticker", "author", "time", "url", "topicTitle")} | {"chars": len(p["text"])}
+    inbox["items"] = (inbox["items"] + [{k: p[k] for k in ("id", "ticker", "author", "time", "url", "topicTitle")} | {"chars": len(p["text"]), "media": len(p.get("media") or [])}
                                          for p in recent])[-500:]
     inbox["updated"] = NOW.isoformat(timespec="minutes")
     jsave(P("inbox.json"), inbox)
