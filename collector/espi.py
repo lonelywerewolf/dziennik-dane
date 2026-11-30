@@ -109,7 +109,7 @@ def espi_text():
             continue
         t = match_ticker(e["chunk"])
         if not t:
-            seen["ids"][e["gid"]] = None          # nie dotyczy śledzonych spółek
+            seen["ids"][e["gid"]] = {"skip": e["chunk"][:140]}   # nie dotyczy śledzonych spółek (fragment do kontroli dopasowania)
             continue
         st["tracked"] += 1
         if n >= MAX_DETAILS:
@@ -174,7 +174,7 @@ def espi_text():
             st["errors"].append(f"{e['gid']}: {ex!r}"[:140])
     # pozycje z bossa, które pojawiły się PO pobraniu treści z gpw.pl – dopnij treść i usuń zastępczą pozycję gpw-espi
     for gid, rec in list(seen["ids"].items()):
-        if not rec or rec.get("done"):
+        if not rec or rec.get("done") or rec.get("skip"):
             continue
         try:
             when = dt.datetime.fromisoformat(rec["ts"])
