@@ -1,12 +1,12 @@
 {
  "date": "2026-11-30",
  "counts": {
-  "podsumowania": 6,
+  "podsumowania": 7,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 2,
+  "korporacyjne": 3,
   "makro_pl": 8,
-  "swiat_rynki": 2,
+  "swiat_rynki": 3,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -14,11 +14,20 @@
   "obserwowane": 0,
   "pozostale": 14
  },
- "duplicatesRemoved": 24,
- "total": 66,
+ "duplicatesRemoved": 26,
+ "total": 71,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Poniedziałkowa sesja może rozpocząć się od zwyżek",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/dzien-na-gpw-poniedzialkowa-sesja-moze-rozpoczac-sie-od-zwyzek",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:18",
     "kind": "news",
@@ -147,6 +156,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "08:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TECH ROBOTICS SA: Zawarcie umowy na dostawę zrobotyzowanych mobilnych celów Robotic Target 2WD",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271713",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "08:16",
     "kind": "espi",
     "ticker": null,
@@ -169,12 +189,12 @@
   ],
   "makro_pl": [
    {
-    "time": "08:12",
-    "kind": "pap",
+    "time": "08:38",
+    "kind": "news",
     "ticker": null,
     "title": "Wicepremier Domański zapowiada powrót do projektów ustaw podnoszących progi podatkowe",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444045",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/wicepremier-domanski-zapowiada-powrot-do-projektow-ustaw-podnoszacych-progi",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -242,6 +262,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "08:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zapasy gazu w magazynach UE wynoszą 65,5 proc., w Polsce prawie 92 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444056",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:37",
     "kind": "news",
