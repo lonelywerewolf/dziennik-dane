@@ -1,24 +1,33 @@
 {
  "date": "2026-11-30",
  "counts": {
-  "podsumowania": 10,
+  "podsumowania": 11,
   "wyniki": 10,
   "rekomendacje": 6,
-  "korporacyjne": 26,
-  "makro_pl": 22,
+  "korporacyjne": 27,
+  "makro_pl": 23,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 4,
   "fundusze_drobne": 5,
   "twoje_spolki": 6,
   "obserwowane": 0,
-  "pozostale": 45
+  "pozostale": 46
  },
- "duplicatesRemoved": 80,
- "total": 222,
+ "duplicatesRemoved": 83,
+ "total": 229,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "14:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Futures w USA rosną; dolar umacnia się",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/dzien-na-rynkach-futures-w-usa-rosna-dolar-umacnia-sie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:24",
     "kind": "news",
@@ -269,6 +278,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INTERBUD-LUBLIN S.A.: Zawarcie przez spółkę zależną od Emitenta aneksu do przedwstępnej umowy nabycia nieruchomości.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271758",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:34",
     "kind": "espi",
@@ -548,6 +568,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Konferencja NBP w czwartek 3 grudnia o godz. 15.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/konferencja-nbp-w-czwartek-3-grudnia-o-godz-1500",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:21",
     "kind": "news",
@@ -968,6 +997,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Zwiększamy cyberbezpieczeństwo Polski – nowe rozwiązania i działania systemowe (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444167",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:11",
     "kind": "news",
