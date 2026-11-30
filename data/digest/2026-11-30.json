@@ -4,9 +4,9 @@
   "podsumowania": 17,
   "wyniki": 15,
   "rekomendacje": 6,
-  "korporacyjne": 58,
+  "korporacyjne": 59,
   "makro_pl": 34,
-  "swiat_rynki": 15,
+  "swiat_rynki": 16,
   "energetyka_surowce": 4,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 80
  },
- "duplicatesRemoved": 166,
- "total": 420,
+ "duplicatesRemoved": 168,
+ "total": 424,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -385,6 +385,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:33",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MILITARY GROUP S.A.: Zajęcie wierzytelności z rachunku bankowego Spółki i złożenie wniosku o spłatę zobowiązania w układzie ratalnym",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271828",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:18",
     "kind": "espi",
@@ -1311,6 +1320,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "19:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444316",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:49",
     "kind": "news",
     "ticker": null,
@@ -1721,15 +1739,6 @@
   "pozostale": [
    {
     "time": "19:18",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Kernel prowadzi przegląd opcji strategicznych dot. spółek zależnych oraz aktywów grupy",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444311",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "19:18",
     "kind": "espi",
     "ticker": null,
     "title": "MABION S.A.: Otrzymanie zawiadomienia o zwiększeniu udziału w ogólnej liczbie głosów w Spółce powyżej 15%.",
@@ -1744,6 +1753,15 @@
     "title": "KERNEL HOLDING S.A.: REVIEW OF STRATEGIC OPTIONS",
     "url": "https://bossa.pl/analizy/komunikaty#message-271821",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kernel prowadzi przegląd opcji strategicznych dot. spółek zależnych oraz aktywów grupy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261130/kernel-prowadzi-przeglad-opcji-strategicznych-dot-spolek-zaleznych-oraz-aktywow",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
