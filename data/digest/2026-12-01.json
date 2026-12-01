@@ -10,12 +10,12 @@
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
-  "twoje_spolki": 1,
+  "twoje_spolki": 2,
   "obserwowane": 0,
   "pozostale": 9
  },
  "duplicatesRemoved": 9,
- "total": 37,
+ "total": 38,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -195,6 +195,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [
+   {
+    "time": "08:14",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "W USA komisja ds. wywiadu wycofała się z przesłuchania szefa Nvidii",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444376",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:58",
     "kind": "pap",
