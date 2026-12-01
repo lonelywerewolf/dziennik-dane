@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 1,
   "korporacyjne": 11,
-  "makro_pl": 19,
+  "makro_pl": 21,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 34
+  "pozostale": 36
  },
- "duplicatesRemoved": 33,
- "total": 129,
+ "duplicatesRemoved": 35,
+ "total": 135,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -278,6 +278,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sejm nie będzie głosować w bieżącym tygodniu nad odrzuceniem weta prezydenta ws. podatków - marszałek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444444",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NIEWIADÓW POLSKA GRUPA MILITARNA S.A.: Zawarcie memorandum z FORCIT dotyczącego planowanej produkcji Hailstorm w Polsce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271880",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:56",
     "kind": "news",
@@ -614,6 +632,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Niewiadów - PGM ma memorandum z Oy Forcit dot. współpracy przemysłowej w Polsce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444443",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MKiDN: Wigilia wpisana na Listę Niematerialnego Dziedzictwa UNESCO (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444439",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:52",
     "kind": "espi",
