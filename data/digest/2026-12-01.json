@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 2,
-  "makro_pl": 9,
-  "swiat_rynki": 3,
+  "korporacyjne": 3,
+  "makro_pl": 12,
+  "swiat_rynki": 4,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 17
+  "pozostale": 19
  },
- "duplicatesRemoved": 22,
- "total": 74,
+ "duplicatesRemoved": 23,
+ "total": 82,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -152,6 +152,15 @@
   ],
   "korporacyjne": [
    {
+    "time": "09:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "4MASS S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia 4MASS S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271861",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:20",
     "kind": "espi",
     "ticker": null,
@@ -175,6 +184,33 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Niemczech w przemyśle w XI: 55,1 pkt. Wstępnie: 55,0 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444399",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: OKI coraz bliżej. Ministerstwo Finansów uruchomiło stronę informacyjną (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444398",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI we Francji w przemyśle w XI: 47,6 pkt. Wstępnie: 47,9 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444397",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:08",
     "kind": "pap",
@@ -258,6 +294,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "Atal rozpoczyna sprzedaż inwestycji we Wrocławiu na 86 mieszkań",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/atal-rozpoczyna-sprzedaz-inwestycji-we-wroclawiu-na-86-mieszkan",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:19",
     "kind": "pap",
@@ -358,6 +403,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Rozszerzenie Systemu Dozoru Elektronicznego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444396",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Monitor kadrowy - zestawienie od 24 do 30 listopada",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/monitor-kadrowy-zestawienie-od-24-do-30-listopada",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:10",
     "kind": "news",
