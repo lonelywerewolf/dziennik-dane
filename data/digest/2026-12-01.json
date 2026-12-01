@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 1,
   "korporacyjne": 14,
-  "makro_pl": 23,
+  "makro_pl": 26,
   "swiat_rynki": 8,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 39
+  "pozostale": 40
  },
- "duplicatesRemoved": 43,
- "total": 154,
+ "duplicatesRemoved": 47,
+ "total": 162,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -323,6 +323,33 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "YOSHI INNOVATION SA (26/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444461",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "600 mln zł w obligacjach na rozbudowę polskiej floty handlowej - premier",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/600-mln-zl-w-obligacjach-na-rozbudowe-polskiej-floty-handlowej-premier",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ZUS zrezygnował z 5 mld zł dotacji z budżetu państwa dla FUS na 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444458",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:32",
     "kind": "news",
@@ -713,6 +740,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cloud Technologies w I kw. '27 chce zaktualizować strategię; podtrzymuje plany jednej akwizycji rocznie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/cloud-technologies-w-i-kw-27-chce-zaktualizowac-strategie-podtrzymuje-plany",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:49",
     "kind": "news",
