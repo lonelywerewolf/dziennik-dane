@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 5,
   "rekomendacje": 1,
-  "korporacyjne": 17,
-  "makro_pl": 26,
+  "korporacyjne": 20,
+  "makro_pl": 27,
   "swiat_rynki": 8,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 42
+  "pozostale": 43
  },
- "duplicatesRemoved": 49,
- "total": 171,
+ "duplicatesRemoved": 51,
+ "total": 178,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -182,6 +182,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CARLSON INVESTMENTS SE (30/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444475",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "13:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Yoshi lnnovation S.A.: Zwołanie Nadzwyczajnego Walnego Zgromadzenia Yoshi Innovation S.A. na dzień 29 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271896",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ICE CODE GAMES S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 30 listopada 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271895",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "13:13",
     "kind": "espi",
@@ -367,6 +398,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Z tytułu KPO do Polski napłynęło 18,49 mld euro - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444477",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:58",
     "kind": "pap",
@@ -793,6 +833,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w środę wyniesie 5,86 zł/l, dla ON 7,22 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444472",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:08",
     "kind": "pap",
