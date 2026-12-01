@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 7,
+  "korporacyjne": 8,
   "makro_pl": 16,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 31
  },
- "duplicatesRemoved": 27,
- "total": 107,
+ "duplicatesRemoved": 28,
+ "total": 112,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -160,6 +160,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUMECH DEFENSE PARTNERS S.A.: Informacja o transakcjach na prawach poboru akcji serii E",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271870",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:44",
     "kind": "espi",
@@ -520,6 +529,35 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444424",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SCANWAY S.A.: Rezygnacja Członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271869",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "11:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NFOŚiGW analizuje możliwość dalszego wspierania rozwoju elektromobilności",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444422",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:03",
     "kind": "pap",
