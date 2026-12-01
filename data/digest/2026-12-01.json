@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 7,
   "rekomendacje": 1,
-  "korporacyjne": 38,
-  "makro_pl": 34,
+  "korporacyjne": 39,
+  "makro_pl": 35,
   "swiat_rynki": 13,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 55
+  "pozostale": 57
  },
- "duplicatesRemoved": 88,
- "total": 273,
+ "duplicatesRemoved": 89,
+ "total": 278,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -217,6 +217,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ghelamco zawarło przyrzeczoną umowę sprzedaży nieruchomości przy placu Europejskim za 54,4 mln euro",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444551",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "16:27",
     "kind": "espi",
@@ -624,6 +635,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "16:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Prezydent swoim wetem wyrządził krzywdę milionom polskich rodzin (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444549",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:05",
     "kind": "pap",
@@ -1286,12 +1306,30 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "16:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CEZ, a.s.: Interest Payment Notice",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271932",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:30",
     "kind": "pap",
     "ticker": null,
     "title": "MKiDN: W oczekiwaniu na pierwszą gwiazdkę – wystawa o polskich tradycjach wigilijnych w galerii Okno na Kulturę (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-444547",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Getin Holding nabył akcje FaktorOne",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/getin-holding-nabyl-akcje-faktorone",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
