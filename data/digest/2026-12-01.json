@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 1,
   "korporacyjne": 12,
-  "makro_pl": 22,
+  "makro_pl": 23,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 38
  },
- "duplicatesRemoved": 37,
- "total": 141,
+ "duplicatesRemoved": 38,
+ "total": 144,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -289,6 +289,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rząd wróci do kwestii zmian w podatkach po wecie prezydenta; szanse na wejście w życie od '28 - premier",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/rzad-wroci-do-kwestii-zmian-w-podatkach-po-wecie-prezydenta-szanse-na-wejscie-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:22",
     "kind": "news",
@@ -594,6 +603,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "12:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444449",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:34",
     "kind": "espi",
     "ticker": null,
@@ -653,20 +671,20 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "12:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "80 GW uwolnionych mocy dzięki reformie przyłączeń do sieci - PSE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/80-gw-uwolnionych-mocy-dzieki-reformie-przylaczen-do-sieci-pse",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:24",
     "kind": "espi",
     "ticker": null,
     "title": "BNP PARIBAS BANK POLSKA SA: Terminy publikacji raportów okresowych przez BNP Paribas Bank Polska S.A. w 2027 r.",
     "url": "https://bossa.pl/analizy/komunikaty#message-271883",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "12:12",
-    "kind": "pap",
-    "ticker": null,
-    "title": "80 GW uwolnionych mocy dzięki reformie przyłączeń do sieci - PSE",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444445",
     "src": "bossa",
     "flags": []
    },
