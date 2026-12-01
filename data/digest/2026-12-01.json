@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 5,
   "rekomendacje": 1,
-  "korporacyjne": 24,
+  "korporacyjne": 26,
   "makro_pl": 29,
   "swiat_rynki": 8,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 5,
   "nieruchomosci": 0,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 47
+  "pozostale": 49
  },
- "duplicatesRemoved": 61,
- "total": 198,
+ "duplicatesRemoved": 62,
+ "total": 205,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -182,6 +182,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOMPAP: Nabycie akcji przez Prezesa Zarządu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271909",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "14:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tauron Dystrybucja zawarł umowę na dostawę 200 tys. liczników zdalnego odczytu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/tauron-dystrybucja-zawarl-umowe-na-dostawe-200-tys-licznikow-zdalnego-odczytu",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:26",
     "kind": "espi",
@@ -781,6 +804,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLENERGIA: NIEPRAWOMOCNY WYROK ZASĄDZAJĄCY OBOWIĄZEK ZAPŁATY PRZEZ JERONIMO MARTINS POLSKA S.A. NA RZECZ SPÓŁKI ZALEŻNEJ EMITENTA – POLENERGIA OBRÓT S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271910",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:04",
     "kind": "pap",
     "ticker": null,
@@ -819,6 +851,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "14:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444498",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:09",
     "kind": "pap",
@@ -897,11 +938,20 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "14:31",
+    "time": "14:37",
     "kind": "pap",
     "ticker": null,
-    "title": "Bank Pekao w I kw. '27 udostępni nową aplikację mobilną",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444493",
+    "title": "MRiRW: Tańsze kredyty obrotowe już dostępne dla rolników (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444496",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Więcej polskiej żywności na rynku senegalskim – rozmowy o rozwoju eksportu (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444495",
     "src": "bossa",
     "flags": []
    },
@@ -912,6 +962,15 @@
     "title": "Zmiana kalkulacji podstawy dla podatku bankowego stabilizowałaby POLSTR na koniec miesiąca - GPW Benchmark",
     "url": "https://bossa.pl/analizy/komunikaty#message-444491",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao w I kw. '27 udostępni nową aplikację mobilną",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/bank-pekao-w-i-kw-27-udostepni-nowa-aplikacje-mobilna",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
