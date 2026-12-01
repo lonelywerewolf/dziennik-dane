@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 5,
   "rekomendacje": 1,
-  "korporacyjne": 20,
-  "makro_pl": 27,
+  "korporacyjne": 21,
+  "makro_pl": 29,
   "swiat_rynki": 8,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 43
+  "pozostale": 44
  },
- "duplicatesRemoved": 51,
- "total": 178,
+ "duplicatesRemoved": 53,
+ "total": 184,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -182,6 +182,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CDRL S.A.: Informacja o transakcjach osoby pełniącej obowiązki zarządcze, otrzymana w trybie art. 19 ust. 1 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-10687",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "13:19",
     "kind": "pap",
@@ -399,12 +411,30 @@
   ],
   "makro_pl": [
    {
+    "time": "13:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF OBLIGACJI SKARBOWYCH DŁUGOTERMINOWYCH PORTFELOWY FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271899",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:23",
     "kind": "pap",
     "ticker": null,
     "title": "Z tytułu KPO do Polski napłynęło 18,49 mld euro - MF",
     "url": "https://bossa.pl/analizy/komunikaty#message-444477",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Fitch nadał obligacjom hybrydowym Enei ostateczny rating \"BB+\"",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/fitch-nadal-obligacjom-hybrydowym-enei-ostateczny-rating-bb",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -833,6 +863,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MPAY SA (25/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444481",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:15",
     "kind": "pap",
