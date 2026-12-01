@@ -2,20 +2,20 @@
  "date": "2026-12-01",
  "counts": {
   "podsumowania": 12,
-  "wyniki": 5,
+  "wyniki": 6,
   "rekomendacje": 1,
-  "korporacyjne": 33,
-  "makro_pl": 32,
+  "korporacyjne": 34,
+  "makro_pl": 33,
   "swiat_rynki": 10,
   "energetyka_surowce": 6,
-  "nieruchomosci": 0,
+  "nieruchomosci": 1,
   "fundusze_drobne": 9,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 54
  },
- "duplicatesRemoved": 73,
- "total": 237,
+ "duplicatesRemoved": 76,
+ "total": 245,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,18 @@
   ],
   "wyniki": [
    {
+    "time": "15:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Komunikat o wynikach wezwania do zapisywania się na sprzedaż akcji REMAK ENERGOMONTAŻ SA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/komunikat-o-wynikach-wezwania-do-zapisywania-sie-na-sprzedaz-akcji-remak",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie",
+     "wyniki"
+    ]
+   },
+   {
     "time": "13:10",
     "kind": "espi",
     "ticker": null,
@@ -193,6 +205,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IPOPEMA BENEFIT 3 FIZ AN: PC-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271919",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:33",
     "kind": "espi",
@@ -549,11 +570,20 @@
   ],
   "makro_pl": [
    {
-    "time": "15:24",
-    "kind": "pap",
+    "time": "15:41",
+    "kind": "news",
     "ticker": null,
     "title": "Premier zwrócił się do ministerstw o koordynację z MAP ws. programu Local Content",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444515",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/premier-zwrocil-sie-do-ministerstw-o-koordynacje-z-map-ws-programu-local",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rząd przyjął przepisy dotyczące importu spoza UE m.in. wołowiny, soi, kawy i kakao",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444522",
     "src": "bossa",
     "flags": []
    },
@@ -985,7 +1015,17 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "15:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Archicom rozpoczyna sprzedaż 95 mieszkań w Łodzi",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/archicom-rozpoczyna-sprzedaz-95-mieszkan-w-lodzi",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
    {
     "time": "15:28",
@@ -1100,6 +1140,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Thorium Space: komunikat o wprowadzeniu akcji serii A, H i K do obrotu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/thorium-space-komunikat-o-wprowadzeniu-akcji-serii-h-i-k-do-obrotu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:32",
     "kind": "pap",
