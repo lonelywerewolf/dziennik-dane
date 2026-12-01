@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 11,
-  "makro_pl": 21,
+  "korporacyjne": 12,
+  "makro_pl": 22,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 37
+  "pozostale": 38
  },
- "duplicatesRemoved": 35,
- "total": 136,
+ "duplicatesRemoved": 37,
+ "total": 141,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -161,6 +161,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "12:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "Play oraz Orange Polska z długoterminową umową o roamingu bilateralnym",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/play-oraz-orange-polska-z-dlugoterminowa-umowa-o-roamingu-bilateralnym",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "11:45",
     "kind": "espi",
     "ticker": null,
@@ -278,6 +289,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Niewiadów Polska Grupa Militarna i fiński FORCIT planują wspólną produkcję systemów Hailstorm w Polsce",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/niewiadow-polska-grupa-militarna-i-finski-forcit-planuja-wspolna-produkcje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:11",
     "kind": "pap",
@@ -632,6 +652,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:24",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BNP PARIBAS BANK POLSKA SA: Terminy publikacji raportów okresowych przez BNP Paribas Bank Polska S.A. w 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271883",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:12",
     "kind": "pap",
