@@ -5,17 +5,17 @@
   "wyniki": 8,
   "rekomendacje": 2,
   "korporacyjne": 43,
-  "makro_pl": 38,
+  "makro_pl": 39,
   "swiat_rynki": 14,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 62
+  "pozostale": 63
  },
- "duplicatesRemoved": 96,
- "total": 305,
+ "duplicatesRemoved": 98,
+ "total": 309,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -283,12 +283,12 @@
   ],
   "korporacyjne": [
    {
-    "time": "17:49",
-    "kind": "pap",
+    "time": "17:55",
+    "kind": "news",
     "ticker": null,
     "title": "GPW: w sprawie zawieszenia obrotu na Catalyst obligacjami serii Y2 spółki GIEŁDA PRAW MAJĄTKOWYCH VINDEXUS S.A.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444575",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/gpw-w-sprawie-zawieszenia-obrotu-na-catalyst-obligacjami-serii-y2-spolki-gielda",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -742,6 +742,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RPP zatwierdziła plan finansowy NBP na 2027 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444576",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:28",
     "kind": "espi",
@@ -1449,11 +1458,11 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "17:47",
+    "time": "18:02",
     "kind": "pap",
     "ticker": null,
-    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na rynku NewConnect akcji zwykłych na okaziciela serii B spółki PHOENIX SYSTEMS S.A.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444574",
+    "title": "BGK rozszerza od 1 grudnia gwarancję Agromax",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444577",
     "src": "bossa",
     "flags": []
    },
@@ -1464,6 +1473,15 @@
     "title": "Stawka Polonia spadła we wtorek do 3,53 proc.",
     "url": "https://bossa.pl/analizy/komunikaty#message-444565",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na rynku NewConnect akcji zwykłych na okaziciela serii B spółki PHOENIX SYSTEMS S.A.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/gpw-w-sprawie-wyznaczenia-pierwszego-dnia-notowania-w-alternatywnym-systemie",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
