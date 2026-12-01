@@ -1,10 +1,10 @@
 {
  "date": "2026-12-01",
  "counts": {
-  "podsumowania": 6,
-  "wyniki": 2,
+  "podsumowania": 7,
+  "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 8,
   "swiat_rynki": 3,
   "energetyka_surowce": 1,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 11
+  "pozostale": 14
  },
- "duplicatesRemoved": 11,
- "total": 44,
+ "duplicatesRemoved": 13,
+ "total": 52,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Grudzień na parkiecie może rozpocząć się od wzrostów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/dzien-na-gpw-grudzien-na-parkiecie-moze-rozpoczac-sie-od-wzrostow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:25",
     "kind": "news",
@@ -76,6 +85,15 @@
   ],
   "wyniki": [
    {
+    "time": "08:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pekabex wyraźnie poprawia marżowość sprzedaży w trzecim kwartale",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/pekabex-wyraznie-poprawia-marzowosc-sprzedazy-w-trzecim-kwartale",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:01",
     "kind": "news",
     "ticker": null,
@@ -95,7 +113,19 @@
    }
   ],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "08:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "2 grudnia upływa termin składania zapisów na sprzedaż akcji Żabka Group w wezwaniu – pozostał jeden dzień na podjęcie decyzji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/2-grudnia-uplywa-termin-skladania-zapisow-na-sprzedaz-akcji-zabka-group-w",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie"
+    ]
+   }
+  ],
   "makro_pl": [
    {
     "time": "07:38",
@@ -234,6 +264,35 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Tarczyński sukcesywnie rośnie, realizując strategię rozwojową",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/grupa-tarczynski-sukcesywnie-rosnie-realizujac-strategie-rozwojowa",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rynek półprzewodników wzrośnie do 2,6 bln USD w 2027 r.; podwyższono prognozy na 2026 r. - WSTS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444381",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "08:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie rosną po najmocniejszym miesięcznym spadku od 15 lat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/ceny-miedzi-w-londynie-rosna-po-najmocniejszym-miesiecznym-spadku-od-15-lat",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:30",
     "kind": "news",
