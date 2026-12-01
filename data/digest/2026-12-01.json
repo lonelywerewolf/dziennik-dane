@@ -4,9 +4,9 @@
   "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 9,
+  "korporacyjne": 10,
   "makro_pl": 17,
-  "swiat_rynki": 5,
+  "swiat_rynki": 6,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 33
  },
- "duplicatesRemoved": 28,
- "total": 117,
+ "duplicatesRemoved": 29,
+ "total": 120,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -160,6 +160,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IZOLACJA: Zmiany w składzie Zarządu Spółki Izolacja-Jarocin S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271875",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "11:37",
     "kind": "espi",
@@ -411,6 +422,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "11:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF NASDAQ-100 PLN-HEDGED PORTFELOWY FIZ: Raport bieżący nr 241 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271876",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:31",
     "kind": "pap",
