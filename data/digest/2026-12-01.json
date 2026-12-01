@@ -7,7 +7,7 @@
   "korporacyjne": 53,
   "makro_pl": 39,
   "swiat_rynki": 15,
-  "energetyka_surowce": 6,
+  "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
@@ -15,7 +15,7 @@
   "pozostale": 64
  },
  "duplicatesRemoved": 104,
- "total": 328,
+ "total": 329,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1342,6 +1342,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "19:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENERGY S.A.: Otrzymanie zlecenia na wykonanie instalacji fotowoltaicznych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271952",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:51",
     "kind": "news",
