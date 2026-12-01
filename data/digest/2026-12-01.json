@@ -1,11 +1,11 @@
 {
  "date": "2026-12-01",
  "counts": {
-  "podsumowania": 3,
+  "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 0,
+  "makro_pl": 1,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
@@ -15,10 +15,19 @@
   "pozostale": 2
  },
  "duplicatesRemoved": 1,
- "total": 6,
+ "total": 8,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "06:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przegląd prasy gospodarczej we wtorek, 1 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444355",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:00",
     "kind": "pap",
@@ -50,7 +59,17 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Konsensus PAP: Stabilizacja stóp proc. NBP w grudniu, a potem do końca 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444354",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
   "energetyka_surowce": [],
   "nieruchomosci": [],
