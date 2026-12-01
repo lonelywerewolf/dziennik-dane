@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 1,
   "korporacyjne": 1,
-  "makro_pl": 8,
+  "makro_pl": 9,
   "swiat_rynki": 3,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 2,
   "obserwowane": 0,
   "pozostale": 16
  },
- "duplicatesRemoved": 17,
- "total": 62,
+ "duplicatesRemoved": 19,
+ "total": 66,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -138,6 +138,24 @@
   ],
   "makro_pl": [
    {
+    "time": "09:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźnik PMI dla przemysłu w Polsce w XI 50,5 pkt. vs 50,0 pkt. w X - S&P Global",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444388",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Banki udzieliły w październiku kredytów na cele konsumpcyjne za 11.526 mln zł - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/banki-udzielily-w-pazdzierniku-kredytow-na-cele-konsumpcyjne-za-11526-mln-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:03",
     "kind": "news",
     "ticker": null,
@@ -170,15 +188,6 @@
     "ticker": null,
     "title": "Indeks PMI w Chinach w przemyśle wg RatingDog w XI: 51,6 pkt. Konsensus: 51,4 pkt.",
     "url": "https://bossa.pl/analizy/komunikaty#message-444364",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "07:31",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Banki udzieliły w X kredytów na cele konsumpcyjne za 11.526 mln zł - NBP",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444363",
     "src": "bossa",
     "flags": []
    },
@@ -270,6 +279,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "09:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "Asakura ogłosiła zaproszenie do składania ofert sprzedaży do 764.708 akcji BioMaximy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/asakura-oglosila-zaproszenie-do-skladania-ofert-sprzedazy-do-764708-akcji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:46",
     "kind": "espi",
