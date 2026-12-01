@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 5,
   "rekomendacje": 1,
-  "korporacyjne": 30,
-  "makro_pl": 29,
+  "korporacyjne": 31,
+  "makro_pl": 31,
   "swiat_rynki": 9,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 8,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 50
  },
- "duplicatesRemoved": 66,
- "total": 217,
+ "duplicatesRemoved": 68,
+ "total": 224,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -193,6 +193,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Powiadomienie od Venture Fundusz Inwestycyjny Zamknięty o transakcji na akcjach Spółki otrzymane w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271915",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "14:55",
     "kind": "espi",
@@ -517,6 +528,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Rząd przyjął projekt zmian w Kodeksie postępowania karnego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444508",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MKiŚ: Rząd przyjął projekt o ochronie przed produktami i towarami powodującymi wylesianie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444507",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:37",
     "kind": "news",
@@ -921,6 +950,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "15:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444511",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:56",
     "kind": "news",
     "ticker": null,
@@ -1015,6 +1053,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Państwa członkowskie UE uzgodniły stanowisko w sprawie łączności satelitarnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444509",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:37",
     "kind": "pap",
