@@ -1,10 +1,10 @@
 {
  "date": "2026-12-01",
  "counts": {
-  "podsumowania": 7,
+  "podsumowania": 8,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 1,
+  "korporacyjne": 2,
   "makro_pl": 9,
   "swiat_rynki": 3,
   "energetyka_surowce": 3,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 2,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 16
+  "pozostale": 17
  },
  "duplicatesRemoved": 19,
- "total": 66,
+ "total": 69,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4126,04 pkt (0,47%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444390",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:34",
     "kind": "news",
@@ -124,6 +133,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "09:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sygnis S.A.: Zawarcie ramowej umowy agencyjnej w zakresie pozyskiwania klientów i pośredniczenia przy sprzedaży produktów dual-use Sygnis",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271860",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "08:32",
     "kind": "news",
@@ -320,6 +340,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kurs Bumechu spada o ponad 14 proc. do 5,86 zł podczas, gdy indeks sWIG80 rośnie o 0,7 proc.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/kurs-bumechu-spada-o-ponad-14-proc-do-586-zl-podczas-gdy-indeks-swig80-rosnie-o",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:58",
     "kind": "news",
