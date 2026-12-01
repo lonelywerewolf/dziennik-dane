@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 15,
   "wyniki": 7,
-  "rekomendacje": 1,
-  "korporacyjne": 39,
-  "makro_pl": 36,
+  "rekomendacje": 2,
+  "korporacyjne": 40,
+  "makro_pl": 37,
   "swiat_rynki": 14,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 60
  },
- "duplicatesRemoved": 92,
- "total": 288,
+ "duplicatesRemoved": 93,
+ "total": 293,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -234,6 +234,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "17:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Noble Securities obniżyło cenę docelową akcji Tauronu do 8,69 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/noble-securities-obnizylo-cene-docelowa-akcji-tauronu-do-869-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:56",
     "kind": "news",
     "ticker": null,
@@ -244,6 +253,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TELGAM S.A.: Transakcje zrealizowane przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271935",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "16:40",
     "kind": "pap",
@@ -662,6 +683,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rząd chce przyjąć w I kw. '27 kryteria pozacenowe dla przyszłych aukcji dla offshore'u",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444560",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:54",
     "kind": "pap",
@@ -1350,6 +1380,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OVID WORKS S.A.: Zawarcie umów dotyczących sprzedaży składników majątkowych związanych z marką „Hyperbook” na rzecz ZIKOM S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271936",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:48",
     "kind": "pap",
