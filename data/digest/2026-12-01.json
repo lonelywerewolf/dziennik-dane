@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 7,
   "wyniki": 3,
-  "rekomendacje": 0,
+  "rekomendacje": 1,
   "korporacyjne": 1,
   "makro_pl": 8,
   "swiat_rynki": 3,
-  "energetyka_surowce": 2,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
   "pozostale": 16
  },
- "duplicatesRemoved": 13,
- "total": 56,
+ "duplicatesRemoved": 17,
+ "total": 62,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -112,7 +112,17 @@
     "flags": []
    }
   ],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "08:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon DM obniżył cenę docelową akcji Dadelo do 95 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/trigon-dm-obnizyl-cene-docelowa-akcji-dadelo-do-95-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
    {
     "time": "08:32",
@@ -128,12 +138,12 @@
   ],
   "makro_pl": [
    {
-    "time": "07:38",
-    "kind": "pap",
+    "time": "09:03",
+    "kind": "news",
     "ticker": null,
-    "title": "Banki udzieliły w X kredytów przedsiębiorstwom na kwotę 11.345 mln zł - NBP",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444368",
-    "src": "bossa",
+    "title": "Banki udzieliły w październiku kredytów przedsiębiorstwom na kwotę 11.345 mln zł - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/banki-udzielily-w-pazdzierniku-kredytow-przedsiebiorstwom-na-kwote-11345-mln-zl",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -232,6 +242,15 @@
   "energetyka_surowce": [
    {
     "time": "08:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sprzedaż węgla w Polsce w X wyniosła 3,91 mln t. wobec 3,55 mln t. we IX - ARP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/sprzedaz-wegla-w-polsce-w-x-wyniosla-391-mln-t-wobec-355-mln-t-we-ix-arp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:51",
     "kind": "pap",
     "ticker": null,
     "title": "Ceny węgla energetycznego w X spadły o 7,8 proc. mdm - ARP",
@@ -283,6 +302,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "Średnie oprocentowanie nowo przyjętych depozytów od gosp. domowych w październiku wyniosło 2,98 proc.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/srednie-oprocentowanie-nowo-przyjetych-depozytow-od-gosp-domowych-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:42",
     "kind": "espi",
@@ -363,15 +391,6 @@
     "ticker": null,
     "title": "INSTALKRK: QSr",
     "url": "https://bossa.pl/analizy/komunikaty#message-271857",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "07:39",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Średnie oprocentowanie nowo przyjętych depozytów od gosp. domowych w X wyniosło 2,98 proc.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444370",
     "src": "bossa",
     "flags": []
    },
