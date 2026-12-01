@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 8,
+  "korporacyjne": 9,
   "makro_pl": 17,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
-  "twoje_spolki": 2,
+  "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 32
+  "pozostale": 33
  },
  "duplicatesRemoved": 28,
- "total": 114,
+ "total": 117,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -160,6 +160,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MBANK HIPOTECZNY: Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271873",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:12",
     "kind": "espi",
@@ -518,6 +527,15 @@
   ],
   "twoje_spolki": [
    {
+    "time": "11:34",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "Trump rozważa nabycie przez USA udziałów w Nvidii – Semafor",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444428",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:14",
     "kind": "pap",
     "ticker": "NVDA",
@@ -574,6 +592,15 @@
     "title": "NFOŚiGW analizuje możliwość dalszego wspierania rozwoju elektromobilności",
     "url": "https://bossa.pl/analizy/komunikaty#message-444422",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ultimate Games: Plane Mechanic Simulator zmierza na PS5 i XSX",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/ultimate-games-plane-mechanic-simulator-zmierza-na-ps5-i-xsx",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
