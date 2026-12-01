@@ -2,11 +2,11 @@
  "date": "2026-12-01",
  "counts": {
   "podsumowania": 12,
-  "wyniki": 6,
+  "wyniki": 7,
   "rekomendacje": 1,
-  "korporacyjne": 34,
-  "makro_pl": 33,
-  "swiat_rynki": 10,
+  "korporacyjne": 36,
+  "makro_pl": 34,
+  "swiat_rynki": 13,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 11,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 54
  },
- "duplicatesRemoved": 76,
- "total": 248,
+ "duplicatesRemoved": 79,
+ "total": 258,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,18 @@
   ],
   "wyniki": [
    {
+    "time": "15:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "W wyniku wezwania na akcje Remak-Energomontaż zawarto transakcje na 1.231.646 akcji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/w-wyniku-wezwania-na-akcje-remak-energomontaz-zawarto-transakcje-na-1231646",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie",
+     "wyniki"
+    ]
+   },
+   {
     "time": "15:41",
     "kind": "news",
     "ticker": null,
@@ -205,6 +217,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GETIN: Zawarcie umowy nabycia akcji FaktorOne S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271922",
+    "src": "bossa",
+    "flags": [
+     "umowa",
+     "insider"
+    ]
+   },
+   {
+    "time": "16:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GHELAMCO INVEST SP. Z O.O.: Zawarcie przyrzeczonej umowy sprzedaży oraz umowy przenoszącej prawa użytkowania wieczystego nieruchomości oraz prawa własności posadowionego na jednej z tych nieruchomości budynku, usytuowanych w Warszawie przy placu Europejskim 4 i 4a oraz powiązanych składników majątkowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271921",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:45",
     "kind": "espi",
@@ -570,6 +605,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w przemyśle USA w listopadzie: 53,8 pkt. Wstępnie: 54,5 pkt. Poprzednio: 54,9 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444533",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:41",
     "kind": "news",
     "ticker": null,
@@ -868,6 +912,33 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "16:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0907 USD i 174,37 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/euro-w-ebc-10907-usd-i-17437-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba wakatów w USA wg JOLTS w październiku: 7,739 mln; Konsensus: 7,432 mln",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444531",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks ISM w przemyśle w USA w XI: 55,4 pkt. Konsensus: 55 pkt. Poprzednio: 55,5 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444529",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:31",
     "kind": "news",
