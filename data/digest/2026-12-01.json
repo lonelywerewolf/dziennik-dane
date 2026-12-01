@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 1,
   "korporacyjne": 4,
-  "makro_pl": 13,
+  "makro_pl": 14,
   "swiat_rynki": 4,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 21
  },
  "duplicatesRemoved": 24,
- "total": 87,
+ "total": 89,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -195,6 +195,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "SKRM ma w czwartek rozpatrzyć projekt ustawy dot. obliga giełdowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444406",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:01",
     "kind": "pap",
@@ -439,6 +448,15 @@
     "title": "BEEIN S.A.: Powołanie Rady Naukowo-Technologicznej beeIN S.A.",
     "url": "https://bossa.pl/analizy/komunikaty#message-271863",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "beeIN S.A. powołuje Radę Naukowo-Technologiczną. Eksperci z Politechniki Warszawskiej zwiększają zaangażowanie w projekcie autorskich pomp ciepła",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/beein-sa-powoluje-rade-naukowo-technologiczna-eksperci-z-politechniki",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
