@@ -2,20 +2,20 @@
  "date": "2026-12-01",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 3,
+  "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 12,
+  "korporacyjne": 14,
   "makro_pl": 23,
-  "swiat_rynki": 7,
+  "swiat_rynki": 8,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 38
+  "pozostale": 39
  },
- "duplicatesRemoved": 38,
- "total": 144,
+ "duplicatesRemoved": 43,
+ "total": 154,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -121,6 +121,17 @@
   ],
   "wyniki": [
    {
+    "time": "12:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Fabrity optymistycznie ocenia perspektywy wyników, szuka podmiotów do przejęcia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/fabrity-optymistycznie-ocenia-perspektywy-wynikow-szuka-podmiotow-do-przejecia",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "08:31",
     "kind": "news",
     "ticker": null,
@@ -160,6 +171,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MASSMEDICA S.A.: Podpisanie umowy o dofinansowanie realizacji projektu \"URSA MAIOR\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271886",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUNICO SE: Zawiadomienie o zawarciu transakcji przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze w Spółce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271885",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "12:00",
     "kind": "news",
@@ -499,6 +533,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych wyemitowanych przez RAIFFEISEN BANK INTERNATIONAL AG",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/gpw-w-sprawie-dopuszczenia-do-obrotu-gieldowego-na-glownym-rynku-gpw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:56",
     "kind": "news",
     "ticker": null,
@@ -670,6 +713,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Od 2028 r. unijna opłata graniczna CBAM ma objąć AGD, o co zabiegała Polska",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/od-2028-r-unijna-oplata-graniczna-cbam-ma-objac-agd-o-co-zabiegala-polska",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:27",
     "kind": "news",
