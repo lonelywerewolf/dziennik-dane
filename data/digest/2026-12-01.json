@@ -1,10 +1,10 @@
 {
  "date": "2026-12-01",
  "counts": {
-  "podsumowania": 17,
+  "podsumowania": 18,
   "wyniki": 8,
   "rekomendacje": 2,
-  "korporacyjne": 43,
+  "korporacyjne": 44,
   "makro_pl": 39,
   "swiat_rynki": 14,
   "energetyka_surowce": 6,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 63
+  "pozostale": 64
  },
- "duplicatesRemoved": 98,
- "total": 309,
+ "duplicatesRemoved": 101,
+ "total": 315,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Giełdy w Europie na plusach; sektor IT w centrum uwagi",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/dzien-na-rynkach-gieldy-w-europie-na-plusach-sektor-it-w-centrum-uwagi",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:33",
     "kind": "pap",
@@ -282,6 +291,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Komunikat o nieziszczeniu się warunków wezwania do zapisywania się na sprzedaż akcji ECHO INVESTMENT S.A. oraz o podjęciu decyzji o nabyciu akcji pomimo nieziszczenia się warunków wezwania",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/komunikat-o-nieziszczeniu-sie-warunkow-wezwania-do-zapisywania-sie-na-sprzedaz",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie",
+     "insider"
+    ]
+   },
    {
     "time": "17:55",
     "kind": "news",
@@ -1464,6 +1485,15 @@
     "title": "BGK rozszerza od 1 grudnia gwarancję Agromax",
     "url": "https://bossa.pl/analizy/komunikaty#message-444577",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/zamkniecia-na-gieldach-w-europie-tabela",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
