@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 5,
-  "makro_pl": 14,
+  "korporacyjne": 6,
+  "makro_pl": 15,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 23
+  "pozostale": 26
  },
- "duplicatesRemoved": 26,
- "total": 95,
+ "duplicatesRemoved": 27,
+ "total": 102,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -152,6 +152,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "10:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NANOGROUP S.A.: Powiadomienie o transakcji, o której mowa w art. 19 ust. 1 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271865",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
     "time": "10:30",
     "kind": "espi",
     "ticker": null,
@@ -206,6 +217,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Wielkiej Brytanii w przemyśle w XI: 53 pkt. Wstępnie: 52,7 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444412",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:14",
     "kind": "news",
@@ -421,6 +441,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "10:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FUNDUSZ DŁUGU KORPORACYJNEGO RENTIER FIZ: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-14752",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:05",
     "kind": "news",
     "ticker": null,
@@ -461,6 +490,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W okresie I-IX eksport towarów rolno-spożywczych z Polski wzrósł o 1,6 proc. rdr do 44,2 mld euro - KOWR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444416",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORANGEPL: Zmiana terminu raportów rocznych za 2026 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271867",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444410",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:25",
     "kind": "news",
