@@ -5,17 +5,17 @@
   "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 2,
+  "makro_pl": 7,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 5
  },
- "duplicatesRemoved": 6,
- "total": 20,
+ "duplicatesRemoved": 7,
+ "total": 27,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -89,6 +89,51 @@
   "korporacyjne": [],
   "makro_pl": [
    {
+    "time": "07:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stopa bezrobocia w Japonii w X: 2,4 proc. Konsensus: 2,4 proc. Poprzednio: 2,4 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444366",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444365",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Chinach w przemyśle wg RatingDog w XI: 51,6 pkt. Konsensus: 51,4 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444364",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Banki udzieliły w X kredytów na cele konsumpcyjne za 11.526 mln zł - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444363",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Banki udzieliły w X kredytów na nieruchomości mieszkaniowe za 11.172 mln zł - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/banki-udzielily-w-x-kredytow-na-nieruchomosci-mieszkaniowe-za-11172-mln-zl-nbp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:50",
     "kind": "news",
     "ticker": null,
@@ -124,6 +169,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Azoty przedłużyła porozumienia z instytucjami finansującymi",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/grupa-azoty-przedluzyla-porozumienia-z-instytucjami-finansujacymi",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:51",
     "kind": "pap",
