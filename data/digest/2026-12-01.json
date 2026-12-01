@@ -1,24 +1,33 @@
 {
  "date": "2026-12-01",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 1,
   "korporacyjne": 39,
-  "makro_pl": 35,
+  "makro_pl": 36,
   "swiat_rynki": 13,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 59
  },
  "duplicatesRemoved": 89,
- "total": 278,
+ "total": 282,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Giełda rośnie na fali globalnego optymizmu; motorem wzrostów energetyka",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/dzien-na-gpw-gielda-rosnie-na-fali-globalnego-optymizmu-motorem-wzrostow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:45",
     "kind": "news",
@@ -635,6 +644,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "16:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Miliardy z KPO i Funduszy Europejskich na politykę senioralną (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444555",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:37",
     "kind": "pap",
@@ -1305,6 +1323,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zestawienie publikowanych w ostatnim czasie cen wybranych towarów (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444554",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CEZ, a.s.: Notes Redemption Notice",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271933",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:39",
     "kind": "espi",
