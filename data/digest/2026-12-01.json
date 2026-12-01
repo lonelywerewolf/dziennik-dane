@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "counts": {
-  "podsumowania": 10,
+  "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 1,
   "korporacyjne": 7,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 27
+  "pozostale": 28
  },
  "duplicatesRemoved": 27,
- "total": 105,
+ "total": 107,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "10:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Główne indeksy rosną czwarty raz z rzędu; PGE zyskuje ponad 5 proc.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/dzien-na-gpw-glowne-indeksy-rosna-czwarty-raz-z-rzedu-pge-zyskuje-ponad-5-proc",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:34",
     "kind": "news",
@@ -511,6 +520,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny konsumpcyjne w strefie euro w XI: +3,7 proc. rdr. Konsensus: +3,8 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444420",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:48",
     "kind": "pap",
