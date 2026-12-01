@@ -2,20 +2,20 @@
  "date": "2026-12-01",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 4,
+  "wyniki": 5,
   "rekomendacje": 1,
-  "korporacyjne": 14,
+  "korporacyjne": 17,
   "makro_pl": 26,
   "swiat_rynki": 8,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 40
+  "pozostale": 42
  },
- "duplicatesRemoved": 47,
- "total": 162,
+ "duplicatesRemoved": 49,
+ "total": 171,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -121,6 +121,17 @@
   ],
   "wyniki": [
    {
+    "time": "13:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Kombinat Konopny S.A.: Szacunkowe dane dotyczące sprzedaży detalicznej w kanale e-commerce w listopadzie 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271891",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "12:42",
     "kind": "news",
     "ticker": null,
@@ -171,6 +182,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MPAY S.A.: Zawarcie przez KDPW S.A. umowy o rejestrację akcji serii U i W Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271893",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ICE CODE GAMES S.A.: Zawiadomienia akcjonariuszy w trybie art. 69 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271892",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Massmedica ma umowę z PARP na dofinansowanie projektu URSA MAIOR w wysokości ok. 6,9 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444463",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "12:48",
     "kind": "espi",
@@ -673,6 +717,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "13:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444466",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:33",
     "kind": "pap",
     "ticker": null,
@@ -740,6 +793,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Do Polski w X napłynęło 673,67 mln euro środków z UE - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444464",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "Do Polski w październiku napłynęło 673,67 mln euro środków z UE - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/do-polski-w-pazdzierniku-naplynelo-67367-mln-euro-srodkow-z-ue-mf",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:51",
     "kind": "news",
