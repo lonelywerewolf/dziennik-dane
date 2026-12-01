@@ -4,18 +4,18 @@
   "podsumowania": 18,
   "wyniki": 8,
   "rekomendacje": 2,
-  "korporacyjne": 53,
+  "korporacyjne": 54,
   "makro_pl": 39,
-  "swiat_rynki": 15,
+  "swiat_rynki": 16,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 65
+  "pozostale": 66
  },
  "duplicatesRemoved": 104,
- "total": 330,
+ "total": 333,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -291,6 +291,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEKPOL S.A.: Zawarcie aneksu do umowy kredytowej z PKO BP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271954",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "19:29",
     "kind": "espi",
@@ -1206,6 +1217,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "20:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OVID WORKS S.A.: Otrzymanie końcowej transzy i pełne rozliczenie dofinansowania projektu gry „Venexia” w ramach programu Kreatywna Europa MEDIA – przyznanie dofinansowania w maksymalnej wysokości 200 000 EUR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271953",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:47",
     "kind": "pap",
     "ticker": null,
@@ -1585,6 +1605,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "20:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Software Mansion złożył do KNF prospekt dotyczący dopuszczenia akcji do obrotu na GPW",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444596",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:58",
     "kind": "pap",
