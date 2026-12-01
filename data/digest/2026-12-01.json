@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 4,
+  "korporacyjne": 5,
   "makro_pl": 14,
-  "swiat_rynki": 4,
+  "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 23
  },
- "duplicatesRemoved": 24,
- "total": 89,
+ "duplicatesRemoved": 26,
+ "total": 95,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -152,6 +152,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "10:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PASSUS S.A.: Zawarcie umowy znaczącej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271864",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "10:01",
     "kind": "espi",
     "ticker": null,
@@ -196,12 +207,12 @@
   ],
   "makro_pl": [
    {
-    "time": "10:18",
-    "kind": "pap",
+    "time": "10:14",
+    "kind": "news",
     "ticker": null,
     "title": "SKRM ma w czwartek rozpatrzyć projekt ustawy dot. obliga giełdowego",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444406",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/skrm-ma-w-czwartek-rozpatrzyc-projekt-ustawy-dot-obliga-gieldowego",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -324,6 +335,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "10:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Łatwiejszy dostęp do biegłych sądowych i bardziej dostępne sądy (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444409",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:59",
     "kind": "news",
     "ticker": null,
@@ -441,6 +461,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKO BP współuczestniczyło w finansowaniu konsorcjalnym o wartości 850 mln euro w Rumunii",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/pko-bp-wspoluczestniczylo-w-finansowaniu-konsorcjalnym-o-wartosci-850-mln-euro",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "The Arab Contractors partnerem Feerum w ekspansji zagranicznej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261201/arab-contractors-partnerem-feerum-w-ekspansji-zagranicznej",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:02",
     "kind": "espi",
