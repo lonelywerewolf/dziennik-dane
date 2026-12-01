@@ -5,17 +5,17 @@
   "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 7,
+  "makro_pl": 8,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 5
+  "pozostale": 9
  },
- "duplicatesRemoved": 7,
- "total": 27,
+ "duplicatesRemoved": 8,
+ "total": 33,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -88,6 +88,15 @@
   "rekomendacje": [],
   "korporacyjne": [],
   "makro_pl": [
+   {
+    "time": "07:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Banki udzieliły w X kredytów przedsiębiorstwom na kwotę 11.345 mln zł - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444368",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:34",
     "kind": "pap",
@@ -169,6 +178,44 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W grudniu 128 konkursów z funduszy europejskich o wartości ponad 4,5 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444372",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INSTALKRK: QSr",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271857",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Średnie oprocentowanie nowo przyjętych depozytów od gosp. domowych w X wyniosło 2,98 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444370",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INSTALKRK: Korekta metadanych ESAP w raporcie kwartalnym QSr 3/2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271856",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "07:16",
     "kind": "news",
