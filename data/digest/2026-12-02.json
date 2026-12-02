@@ -9,13 +9,13 @@
   "swiat_rynki": 8,
   "energetyka_surowce": 8,
   "nieruchomosci": 0,
-  "fundusze_drobne": 9,
+  "fundusze_drobne": 10,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 45
+  "pozostale": 46
  },
- "duplicatesRemoved": 87,
- "total": 222,
+ "duplicatesRemoved": 88,
+ "total": 225,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -806,6 +806,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "15:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444768",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:44",
     "kind": "pap",
     "ticker": null,
@@ -909,6 +918,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GEOTRANS S.A.: Zawarcie umów pożyczek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272026",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:09",
     "kind": "news",
