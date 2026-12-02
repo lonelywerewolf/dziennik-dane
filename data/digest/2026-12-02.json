@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 2,
   "korporacyjne": 40,
-  "makro_pl": 17,
-  "swiat_rynki": 9,
+  "makro_pl": 18,
+  "swiat_rynki": 11,
   "energetyka_surowce": 8,
   "nieruchomosci": 0,
   "fundusze_drobne": 11,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 46
+  "pozostale": 47
  },
- "duplicatesRemoved": 91,
- "total": 239,
+ "duplicatesRemoved": 93,
+ "total": 245,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -596,6 +596,15 @@
   ],
   "makro_pl": [
    {
+    "time": "15:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dalsze decyzje RPP nadal zależne od danych, polityka fiskalna, ceny energii i płace ryzykami dla CPI - RPP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/dalsze-decyzje-rpp-nadal-zalezne-od-danych-polityka-fiskalna-ceny-energii-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:37",
     "kind": "news",
     "ticker": null,
@@ -752,6 +761,24 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "16:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0856 USD i 175,17 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/euro-w-ebc-10856-usd-i-17517-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CELON PHARMA S.A.: Przyznanie 15.000 akcji serii C w ramach warunkowego podwyższenia kapitału zakładowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272036",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:53",
     "kind": "news",
@@ -1032,6 +1059,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 01.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272037",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:06",
     "kind": "espi",
