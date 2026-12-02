@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 32,
+  "korporacyjne": 34,
   "makro_pl": 16,
   "swiat_rynki": 8,
   "energetyka_surowce": 8,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 46
  },
- "duplicatesRemoved": 88,
- "total": 225,
+ "duplicatesRemoved": 89,
+ "total": 228,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -164,6 +164,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DOM DEVELOPMENT S.A.: Informacja o transakcjach na akcjach Emitenta uzyskanych w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272029",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZUK: Wykaz akcjonariuszy posiadających, co najmniej 5% ogólnej liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu ZUK Stąporków S.A. w dniu 2 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272027",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "15:02",
     "kind": "espi",
