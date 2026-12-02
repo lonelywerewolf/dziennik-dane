@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 0,
   "makro_pl": 3,
-  "swiat_rynki": 0,
+  "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 6
+  "pozostale": 7
  },
  "duplicatesRemoved": 0,
- "total": 15,
+ "total": 17,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -88,7 +88,17 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wypełnienie magazynów gazu w Polsce spadło do 90 proc. wg stanu na 1 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444617",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:34",
@@ -115,6 +125,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny ropy na świecie zwyżkują po najsilniejszym wzroście we wtorek od ponad 2 miesięcy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444618",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:59",
     "kind": "pap",
