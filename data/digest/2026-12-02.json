@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 43,
+  "korporacyjne": 45,
   "makro_pl": 18,
   "swiat_rynki": 11,
   "energetyka_surowce": 8,
   "nieruchomosci": 0,
   "fundusze_drobne": 13,
-  "twoje_spolki": 2,
+  "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 49
  },
- "duplicatesRemoved": 95,
- "total": 255,
+ "duplicatesRemoved": 97,
+ "total": 260,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -175,6 +175,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MENNICA: Zamówienie znacznej wartości",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272047",
+    "src": "bossa",
+    "flags": [
+     "umowa",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "16:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Otrzymanie zawiadomienia od akcjonariusza w trybie art. 69 ust. 1 pkt 2 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272046",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "16:32",
     "kind": "news",
@@ -1098,6 +1121,15 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "16:45",
+    "kind": "pap",
+    "ticker": "XTB",
+    "title": "DZIEŃ NA GPW: Na giełdzie pozytywna sesja; rosną m.in. Tauron i XTB",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444798",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:27",
     "kind": "news",
