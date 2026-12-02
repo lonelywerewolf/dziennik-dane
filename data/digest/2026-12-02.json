@@ -2,20 +2,20 @@
  "date": "2026-12-02",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 24,
+  "korporacyjne": 27,
   "makro_pl": 15,
   "swiat_rynki": 6,
   "energetyka_surowce": 7,
   "nieruchomosci": 0,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 8,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 44
  },
- "duplicatesRemoved": 61,
- "total": 178,
+ "duplicatesRemoved": 68,
+ "total": 190,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -114,6 +114,15 @@
   ],
   "wyniki": [
    {
+    "time": "13:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zysk netto sektora bankowego w I-X '26 wyniósł 36,6 mld zł, spadł o 9,1 proc. rdr - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/zysk-netto-sektora-bankowego-w-i-x-26-wyniosl-366-mld-zl-spadl-o-91-proc-rdr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:30",
     "kind": "news",
     "ticker": null,
@@ -146,6 +155,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MO-BRUK S.A.: Nabycie przez Mo-BRUK S.A. 5% udziałów w EL-KAJO sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272011",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEKABEX: Zawarcie znaczącej umowy przez spółkę zależną Poznańskiej Korporacji Budowlanej Pekabex S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272010",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "INCUVO SA (14/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444736",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:58",
     "kind": "espi",
@@ -669,12 +709,21 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
-    "time": "13:31",
-    "kind": "pap",
+    "time": "14:07",
+    "kind": "news",
     "ticker": null,
     "title": "Krzysztof Boryczko dołączył do zespołu inwestycyjnego Skarbiec TFI",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444719",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/krzysztof-boryczko-dolaczyl-do-zespolu-inwestycyjnego-skarbiec-tfi",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Quercus TFI wchodzi na rynek funduszy ETF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/quercus-tfi-wchodzi-na-rynek-funduszy-etf",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
