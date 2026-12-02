@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 9,
-  "makro_pl": 6,
+  "korporacyjne": 10,
+  "makro_pl": 7,
   "swiat_rynki": 3,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 18
+  "pozostale": 20
  },
- "duplicatesRemoved": 21,
- "total": 71,
+ "duplicatesRemoved": 22,
+ "total": 76,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -117,6 +117,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "09:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "Newag ma umowę wykonawczą na dostawę elektrycznych zespołów trakcyjnych za 177,8 mln zł netto",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/newag-ma-umowe-wykonawcza-na-dostawe-elektrycznych-zespolow-trakcyjnych-za-1778",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "09:45",
     "kind": "espi",
     "ticker": null,
@@ -215,6 +226,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Ziemia dla gospodarstw rodzinnych – rozmowy z samorządem rolniczym (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444651",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:39",
     "kind": "news",
@@ -343,6 +363,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Lidl Polska przeznaczy w 2027 roku ponad 280 mln zł na podwyżki i nowe miejsca pracy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444650",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "ONGENO domyka przygotowania do przeszczepów, inwestorzy wchodzą przy wycenie 300 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/ongeno-domyka-przygotowania-do-przeszczepow-inwestorzy-wchodza-przy-wycenie-300",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:40",
     "kind": "pap",
