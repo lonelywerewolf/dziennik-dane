@@ -1,11 +1,11 @@
 {
  "date": "2026-12-02",
  "counts": {
-  "podsumowania": 9,
-  "wyniki": 0,
+  "podsumowania": 10,
+  "wyniki": 1,
   "rekomendacje": 1,
-  "korporacyjne": 13,
-  "makro_pl": 7,
+  "korporacyjne": 15,
+  "makro_pl": 8,
   "swiat_rynki": 3,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
@@ -14,11 +14,20 @@
   "obserwowane": 0,
   "pozostale": 26
  },
- "duplicatesRemoved": 24,
- "total": 90,
+ "duplicatesRemoved": 30,
+ "total": 101,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "10:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: WIG20 i WIG lekko korygują się; słabe są banki i Grupa Kęty",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/dzien-na-gpw-wig20-i-wig-lekko-koryguja-sie-slabe-sa-banki-i-grupa-kety",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:27",
     "kind": "news",
@@ -103,7 +112,17 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "10:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tauron zakłada wzrost EBITDA do poziomu powyżej 9 mld zł w 2030 r. oraz powyżej 13 mld zł w 2035 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/tauron-zaklada-wzrost-ebitda-do-poziomu-powyzej-9-mld-zl-w-2030-r-oraz-powyzej",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "rekomendacje": [
    {
     "time": "08:42",
@@ -116,6 +135,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "INSIDE PARK SA (18/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444671",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "10:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tauron zakłada wypłatę 0,3-0,5 zł dywidendy na akcję w latach 2027-28, w 2035 r. - 0,9 zł/akcję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/tauron-zaklada-wyplate-03-05-zl-dywidendy-na-akcje-w-latach-2027-28-w-2035-r-09",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
    {
     "time": "10:45",
     "kind": "espi",
@@ -259,6 +300,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "Stopa bezrobocia w październiku w Polsce wyniosła 3,6 proc. - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/stopa-bezrobocia-w-pazdzierniku-w-polsce-wyniosla-36-proc-eurostat",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:00",
     "kind": "pap",
