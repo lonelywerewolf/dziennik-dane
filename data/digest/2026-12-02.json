@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 17,
-  "makro_pl": 8,
-  "swiat_rynki": 3,
+  "korporacyjne": 18,
+  "makro_pl": 9,
+  "swiat_rynki": 4,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 27
+  "pozostale": 28
  },
- "duplicatesRemoved": 35,
- "total": 111,
+ "duplicatesRemoved": 37,
+ "total": 117,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KUBOTA S.A.: Informacja o otrzymaniu powiadomień, o których mowa w art. 19 ust. 1 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-13545",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "11:20",
     "kind": "espi",
@@ -332,6 +343,15 @@
   ],
   "makro_pl": [
    {
+    "time": "11:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wraz z wdrożeniem PKD 2025 nastąpi uporządkowanie danych w rejestrach REGON i CEIDG - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/wraz-z-wdrozeniem-pkd-2025-nastapi-uporzadkowanie-danych-w-rejestrach-regon-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:00",
     "kind": "news",
     "ticker": null,
@@ -405,6 +425,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "11:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nową daninę gazową będzie płacić jedynie Orlen - Wojnarowski",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/nowa-danine-gazowa-bedzie-placic-jedynie-orlen-wojnarowski",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:41",
     "kind": "news",
@@ -514,6 +543,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ORGANIC FARMA ZDROWIA SA (22/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444680",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:17",
     "kind": "pap",
