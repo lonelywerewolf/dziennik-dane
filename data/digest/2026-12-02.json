@@ -4,7 +4,7 @@
   "podsumowania": 6,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 1,
+  "korporacyjne": 2,
   "makro_pl": 4,
   "swiat_rynki": 2,
   "energetyka_surowce": 1,
@@ -15,7 +15,7 @@
   "pozostale": 11
  },
  "duplicatesRemoved": 0,
- "total": 27,
+ "total": 28,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -87,6 +87,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "09:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "XTPL S.A.: Zawiadomienia otrzymane w trybie art. 69 i art. 87 ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271960",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "08:45",
     "kind": "pap",
