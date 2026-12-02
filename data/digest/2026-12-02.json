@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 10,
   "wyniki": 3,
-  "rekomendacje": 1,
-  "korporacyjne": 30,
+  "rekomendacje": 2,
+  "korporacyjne": 31,
   "makro_pl": 16,
-  "swiat_rynki": 7,
+  "swiat_rynki": 8,
   "energetyka_surowce": 8,
   "nieruchomosci": 0,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 9,
   "twoje_spolki": 2,
   "obserwowane": 0,
   "pozostale": 45
  },
- "duplicatesRemoved": 81,
- "total": 211,
+ "duplicatesRemoved": 87,
+ "total": 221,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -145,6 +145,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "14:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Noble Securities obniżyło ceny docelowe akcji spółek z sektora biotechnologicznego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/noble-securities-obnizylo-ceny-docelowe-akcji-spolek-z-sektora",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:42",
     "kind": "news",
     "ticker": null,
@@ -155,6 +164,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEKPOL S.A.: Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie Dekpol S.A. w dniu 2 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272023",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:33",
     "kind": "espi",
@@ -628,6 +646,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych emitowanych przez ING BANK N.V.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/gpw-w-sprawie-dopuszczenia-do-obrotu-gieldowego-na-glownym-rynku-gpw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:15",
     "kind": "news",
     "ticker": null,
@@ -767,6 +794,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "14:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444760",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:07",
     "kind": "news",
