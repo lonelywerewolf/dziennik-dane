@@ -4,8 +4,8 @@
   "podsumowania": 15,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 58,
-  "makro_pl": 21,
+  "korporacyjne": 60,
+  "makro_pl": 22,
   "swiat_rynki": 14,
   "energetyka_surowce": 10,
   "nieruchomosci": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 60
  },
- "duplicatesRemoved": 111,
- "total": 314,
+ "duplicatesRemoved": 112,
+ "total": 318,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -222,6 +222,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Prefa Group S.A.: Przywrócenie terminu do wniesienia zażalenia na postanowienie o oddaleniu wniosku o ogłoszenie upadłości oraz zawarcie umowy dotyczącej postępowania restrukturyzacyjnego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272066",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "19:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Quest Craft S.A.: Zawarcie umowy wydawniczej z PlayWay S.A. dla gry „Wasteland Gunsmith Simulator”.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272065",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:52",
     "kind": "espi",
@@ -846,6 +868,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao zakończył budowę księgi popytu na obligacje AT1 o wartości 500 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/bank-pekao-zakonczyl-budowe-ksiegi-popytu-na-obligacje-at1-o-wartosci-500-mln",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:12",
     "kind": "pap",
