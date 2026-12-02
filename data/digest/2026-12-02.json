@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 11,
+  "korporacyjne": 13,
   "makro_pl": 7,
   "swiat_rynki": 3,
-  "energetyka_surowce": 2,
+  "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 26
  },
- "duplicatesRemoved": 22,
- "total": 83,
+ "duplicatesRemoved": 24,
+ "total": 90,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -117,12 +117,34 @@
   ],
   "korporacyjne": [
    {
+    "time": "10:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TAURON POLSKA ENERGIA S.A.: Przyjęcie polityki dywidendowej na lata 2026-2035",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271971",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
     "time": "10:26",
     "kind": "espi",
     "ticker": null,
     "title": "ZE PAK S.A.: Powołanie do Zarządu ZE PAK SA",
     "url": "https://bossa.pl/analizy/komunikaty#message-271970",
     "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "10:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość aktywów pod zarządzaniem Quercus TFI na koniec listopada 2026 r. wyniosła 9,69 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/wartosc-aktywow-pod-zarzadzaniem-quercus-tfi-na-koniec-listopada-2026-r",
+    "src": "strefainwestorow",
     "flags": [
      "zarząd"
     ]
@@ -332,6 +354,24 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "10:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TAURON PE SA (1/2026) Informacja o stanie stosowania Dobrych Praktyk 2021",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444664",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TAURON POLSKA ENERGIA S.A.: Przyjęcie Aktualizacji Strategii Grupy TAURON do 2035 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271972",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:37",
     "kind": "news",
     "ticker": null,
@@ -384,6 +424,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Ruszyła platforma edukacyjna \"Dbaj o finanse\" i kampania \"Warto oszczędzać\" (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444660",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:39",
     "kind": "pap",
