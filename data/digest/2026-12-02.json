@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 1,
   "korporacyjne": 29,
-  "makro_pl": 15,
-  "swiat_rynki": 6,
+  "makro_pl": 16,
+  "swiat_rynki": 7,
   "energetyka_surowce": 8,
   "nieruchomosci": 0,
   "fundusze_drobne": 8,
-  "twoje_spolki": 1,
+  "twoje_spolki": 2,
   "obserwowane": 0,
   "pozostale": 45
  },
- "duplicatesRemoved": 76,
- "total": 202,
+ "duplicatesRemoved": 80,
+ "total": 209,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -469,6 +469,15 @@
   ],
   "makro_pl": [
    {
+    "time": "14:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nie ma pewności, że w grudniu dojdzie do porozumienia ws. budżetu UE na lata 2028–2034 - Bartol",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444755",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:47",
     "kind": "pap",
     "ticker": null,
@@ -607,6 +616,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "14:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orlen został sponsorem tytularnym Stadionu Narodowego, w planach modernizacja obiektu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/orlen-zostal-sponsorem-tytularnym-stadionu-narodowego-w-planach-modernizacja",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:37",
     "kind": "espi",
@@ -812,6 +830,15 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "14:27",
+    "kind": "news",
+    "ticker": "NVDA",
+    "title": "DZIEŃ NA RYNKACH: Futures w USA głównie na minusach; Nvidia w centrum uwagi",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/dzien-na-rynkach-futures-w-usa-glownie-na-minusach-nvidia-w-centrum-uwagi",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:26",
     "kind": "pap",
