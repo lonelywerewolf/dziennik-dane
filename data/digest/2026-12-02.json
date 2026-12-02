@@ -4,7 +4,7 @@
   "podsumowania": 15,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 60,
+  "korporacyjne": 61,
   "makro_pl": 22,
   "swiat_rynki": 14,
   "energetyka_surowce": 10,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 60
  },
- "duplicatesRemoved": 112,
- "total": 318,
+ "duplicatesRemoved": 114,
+ "total": 321,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -222,6 +222,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Prefa Group S.A.: Odwołanie Zwyczajnego Walnego Zgromadzenia PREFA GROUP S.A. zwołanego na dzień 4 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272068",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "19:06",
     "kind": "espi",
@@ -869,21 +880,21 @@
   ],
   "makro_pl": [
    {
+    "time": "19:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przy braku presji płacowej i niższej inflacji bazowej RPP może obserwować gospodarkę (opinia)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/przy-braku-presji-placowej-i-nizszej-inflacji-bazowej-rpp-moze-obserwowac",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "18:35",
     "kind": "news",
     "ticker": null,
     "title": "Bank Pekao zakończył budowę księgi popytu na obligacje AT1 o wartości 500 mln zł",
     "url": "https://strefainwestorow.pl/wiadomosci/20261202/bank-pekao-zakonczyl-budowe-ksiegi-popytu-na-obligacje-at1-o-wartosci-500-mln",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "18:12",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Przy braku presji płacowej i niższej inflacji bazowej RPP może obserwować gospodarkę (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444832",
-    "src": "bossa",
     "flags": []
    },
    {
