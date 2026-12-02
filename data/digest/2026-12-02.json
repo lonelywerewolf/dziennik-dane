@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 20,
+  "korporacyjne": 21,
   "makro_pl": 15,
   "swiat_rynki": 4,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 6,
   "nieruchomosci": 0,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 36
  },
- "duplicatesRemoved": 44,
- "total": 142,
+ "duplicatesRemoved": 47,
+ "total": 149,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zremb Chojnice z pierwszym zamówieniem w ramach dużego kontraktu na potrzeby obrony powietrznej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/zremb-chojnice-z-pierwszym-zamowieniem-w-ramach-duzego-kontraktu-na-potrzeby",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "12:52",
     "kind": "espi",
@@ -543,6 +554,24 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "JSW S.A.: Powołanie Członka Rady Nadzorczej JSW S.A. – uzupełnienie informacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271985",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tauron chce maksymalnie wykorzystywać preferencyjne źródła finansowania",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/tauron-chce-maksymalnie-wykorzystywac-preferencyjne-zrodla-finansowania",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:49",
     "kind": "pap",
     "ticker": null,
@@ -581,6 +610,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "13:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444706",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:52",
     "kind": "pap",
