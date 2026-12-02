@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 10,
   "wyniki": 3,
-  "rekomendacje": 2,
-  "korporacyjne": 40,
+  "rekomendacje": 3,
+  "korporacyjne": 41,
   "makro_pl": 18,
   "swiat_rynki": 11,
   "energetyka_surowce": 8,
   "nieruchomosci": 0,
-  "fundusze_drobne": 11,
+  "fundusze_drobne": 13,
   "twoje_spolki": 2,
   "obserwowane": 0,
   "pozostale": 47
  },
- "duplicatesRemoved": 93,
- "total": 245,
+ "duplicatesRemoved": 94,
+ "total": 250,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -145,6 +145,17 @@
   ],
   "rekomendacje": [
    {
+    "time": "16:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VIDIS S.A.: Rekomendacja Zarządu w sprawie podziału zysku netto za rok obrotowy 2025/2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272040",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "14:52",
     "kind": "news",
     "ticker": null,
@@ -164,6 +175,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CELON PHARMA S.A.: Powiadomienia o objęciu akcji serii C Celon Pharma S.A. przez osoby pełniące obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272038",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "15:35",
     "kind": "pap",
@@ -937,6 +959,24 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "16:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444791",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INVESTOR FIZ: ZWCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272041",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:32",
     "kind": "pap",
