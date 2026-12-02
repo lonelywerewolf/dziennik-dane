@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 3,
   "korporacyjne": 45,
-  "makro_pl": 18,
+  "makro_pl": 19,
   "swiat_rynki": 11,
-  "energetyka_surowce": 8,
+  "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 13,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 49
  },
- "duplicatesRemoved": 97,
- "total": 260,
+ "duplicatesRemoved": 98,
+ "total": 263,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -661,6 +661,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RPP nie odnotowała poprawy perspektyw inflacji, może dalej nie zmieniać stóp (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444801",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:55",
     "kind": "news",
     "ticker": null,
@@ -928,6 +937,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "16:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FOTO VOLT EKO ENERGIA S.A.: Nakaz zapłaty",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272048",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:12",
     "kind": "news",
     "ticker": null,
@@ -1122,12 +1140,12 @@
   ],
   "twoje_spolki": [
    {
-    "time": "16:45",
-    "kind": "pap",
+    "time": "16:34",
+    "kind": "news",
     "ticker": "XTB",
     "title": "DZIEŃ NA GPW: Na giełdzie pozytywna sesja; rosną m.in. Tauron i XTB",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444798",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/dzien-na-gpw-na-gieldzie-pozytywna-sesja-rosna-min-tauron-i-xtb",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
