@@ -5,17 +5,17 @@
   "wyniki": 2,
   "rekomendacje": 1,
   "korporacyjne": 18,
-  "makro_pl": 10,
+  "makro_pl": 14,
   "swiat_rynki": 4,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 29
  },
- "duplicatesRemoved": 38,
- "total": 120,
+ "duplicatesRemoved": 39,
+ "total": 126,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -343,6 +343,44 @@
   ],
   "makro_pl": [
    {
+    "time": "12:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "9 krajów UE chce dodatkowych 12,1 mld euro pożyczek SAFE, wśród zainteresowanych nie ma Polski - KE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444689",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VINDEXUS S.A.: Korekta raportu bieżącego nr 29/2026 – Dokonanie warunkowego przydziału obligacji serii A3",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271980",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "12:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Fitch spodziewa się wzrostu długu większości krajów CEE; mediana 56 proc. PKB w 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444686",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stopa bezrobocia w strefie euro w październiku: 6,6 proc. Konsensus: 6,5 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444685",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:47",
     "kind": "news",
     "ticker": null,
@@ -561,6 +599,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Obroty akcjami na GPW w listopadzie wzrosły o 68,6 proc. rdr do 59,8 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/obroty-akcjami-na-gpw-w-listopadzie-wzrosly-o-686-proc-rdr-do-598-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:43",
     "kind": "pap",
