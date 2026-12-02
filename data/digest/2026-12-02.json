@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 27,
+  "korporacyjne": 29,
   "makro_pl": 15,
   "swiat_rynki": 6,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 8,
   "nieruchomosci": 0,
   "fundusze_drobne": 8,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 44
+  "pozostale": 45
  },
- "duplicatesRemoved": 68,
- "total": 190,
+ "duplicatesRemoved": 76,
+ "total": 202,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -155,6 +155,27 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GEOTRANS S.A.: Nabycie udziałów w spółce Nefrytowa sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272015",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Nickel Financing sp. z o.o.: Podsumowanie emisji obligacji serii B",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272013",
+    "src": "bossa",
+    "flags": [
+     "emisja",
+     "umowa"
+    ]
+   },
    {
     "time": "14:06",
     "kind": "espi",
@@ -643,6 +664,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "Hitachi Energy zainwestuje 168 mln zł w nową fabrykę w Ciechanowie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/hitachi-energy-zainwestuje-168-mln-zl-w-nowa-fabryke-w-ciechanowie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:04",
     "kind": "news",
     "ticker": null,
@@ -794,6 +824,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Scope Fluidics chce rozszerzyć sieć dystrybutorów; panel UNI FAST Pro GN wejdzie do sprzedaży w '27",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/scope-fluidics-chce-rozszerzyc-siec-dystrybutorow-panel-uni-fast-pro-gn-wejdzie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:47",
     "kind": "pap",
