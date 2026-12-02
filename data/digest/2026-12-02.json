@@ -1,24 +1,44 @@
 {
  "date": "2026-12-02",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 51,
-  "makro_pl": 19,
-  "swiat_rynki": 11,
+  "korporacyjne": 52,
+  "makro_pl": 20,
+  "swiat_rynki": 12,
   "energetyka_surowce": 10,
   "nieruchomosci": 0,
   "fundusze_drobne": 16,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 50
+  "pozostale": 53
  },
  "duplicatesRemoved": 105,
- "total": 283,
+ "total": 291,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444819",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4202,44 pkt (0,17%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444817",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "news",
@@ -193,6 +213,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CAVATINA HOLDING S.A.: Podjęcie przez Zarząd Spółki uchwały ws. emisji obligacji serii P2026C oraz związanego z nią nabycia obligacji Spółki serii P2023C w celu ich umorzenia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272053",
+    "src": "bossa",
+    "flags": [
+     "emisja",
+     "zarząd"
+    ]
+   },
    {
     "time": "17:27",
     "kind": "news",
@@ -743,6 +775,15 @@
   ],
   "makro_pl": [
    {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prace nad nowelizacją specustawy jądrowej w I połowie 2027 r. - Masłowski, ME",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444816",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:02",
     "kind": "news",
     "ticker": null,
@@ -917,6 +958,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zapasy ropy w USA w ubiegłym tygodniu wzrosły o 3,29 mln baryłek - DoE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444822",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:13",
     "kind": "news",
@@ -1287,6 +1337,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NOVATURAS AB: Change of the Chair of the Board of AB Novaturas",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272055",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła w środę do 3,42 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444820",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "JUJUBEE S.A.: Zawarcie umów objęcia akcji zwykłych na okaziciela serii S",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272054",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "pap",
