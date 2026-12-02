@@ -4,7 +4,7 @@
   "podsumowania": 15,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 63,
+  "korporacyjne": 64,
   "makro_pl": 22,
   "swiat_rynki": 14,
   "energetyka_surowce": 10,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 16,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 67
+  "pozostale": 68
  },
  "duplicatesRemoved": 118,
- "total": 335,
+ "total": 337,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -222,6 +222,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "21:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VIDIS S.A.: Ogłoszenie o zwołaniu Zwyczajnego Walnego Zgromadzenia VIDIS S.A. wraz z projektami uchwał",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272075",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "21:26",
     "kind": "espi",
@@ -1505,6 +1514,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "21:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Placówka KredoBanku, ukraińskiego banku należącego do PKO BP, zniszczona w rosyjskim ataku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444861",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "21:27",
     "kind": "news",
