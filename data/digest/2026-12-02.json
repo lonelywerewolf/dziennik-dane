@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 10,
+  "korporacyjne": 11,
   "makro_pl": 7,
   "swiat_rynki": 3,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 21
  },
  "duplicatesRemoved": 22,
- "total": 77,
+ "total": 79,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -116,6 +116,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "10:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZE PAK S.A.: Powołanie do Zarządu ZE PAK SA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271970",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "09:59",
     "kind": "news",
@@ -360,7 +371,17 @@
     "flags": []
    }
   ],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "10:26",
+    "kind": "pap",
+    "ticker": "VRT",
+    "title": "Vertiv sfinalizował przejęcie King Environmental Services",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444654",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
    {
