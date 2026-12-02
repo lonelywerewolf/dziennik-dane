@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 21,
+  "korporacyjne": 23,
   "makro_pl": 15,
-  "swiat_rynki": 4,
+  "swiat_rynki": 5,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
   "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 36
+  "pozostale": 39
  },
- "duplicatesRemoved": 47,
- "total": 149,
+ "duplicatesRemoved": 48,
+ "total": 156,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks wniosków o kredyt hipoteczny MBA w USA: -3,6 proc. Poprzednio: +6,1 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444712",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORZEŁ S.A.: ORZEŁ SA: POWIADOMIENIE O TRANSAKCJI W TRYBIE ART. 19 UST. 1 ROZPORZĄDZENIA MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271987",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "13:02",
     "kind": "news",
@@ -516,6 +536,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SYN2BIO S.A.: Rejestracja obniżenia kapitału zakładowego Emitenta w drodze umorzenia akcji własnych oraz zmiany statutu Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271989",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:45",
     "kind": "news",
     "ticker": null,
@@ -678,6 +707,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w czwartek wyniesie 5,96 zł/l, dla ON 7,29 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444714",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OVID WORKS S.A.: Rozpoczęcie przeglądu opcji strategicznych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271986",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Działania audytowe KAS w zakresie środków publicznych (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444708",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:52",
     "kind": "pap",
