@@ -1,24 +1,33 @@
 {
  "date": "2026-12-02",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 4,
-  "makro_pl": 4,
+  "korporacyjne": 6,
+  "makro_pl": 5,
   "swiat_rynki": 2,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 14
  },
- "duplicatesRemoved": 0,
- "total": 35,
+ "duplicatesRemoved": 3,
+ "total": 43,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Europie na giełdach indeksy na plusach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444640",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:16",
     "kind": "pap",
@@ -108,6 +117,28 @@
   ],
   "korporacyjne": [
    {
+    "time": "09:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erbud podpisał umowę na budowę budynku zamieszkania zbiorowego we Wrocławiu za 107,9 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444643",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NEWAG S.A.: Zawarcie umowy wykonawczej na dostawę elektrycznych zespołów trakcyjnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271964",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "09:19",
     "kind": "espi",
     "ticker": null,
@@ -153,6 +184,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF OBLIGACJI SKARBOWYCH DŁUGOTERMINOWYCH PORTFELOWY FIZ: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271963",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:34",
     "kind": "espi",
@@ -245,6 +285,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rynek samochodów luksusowych w Polsce może wzrosnąć o ponad 32 proc. w 2026 r. - KPMG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444639",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:25",
     "kind": "pap",
