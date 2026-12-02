@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 41,
+  "korporacyjne": 43,
   "makro_pl": 18,
   "swiat_rynki": 11,
   "energetyka_surowce": 8,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 13,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 47
+  "pozostale": 49
  },
- "duplicatesRemoved": 94,
- "total": 250,
+ "duplicatesRemoved": 95,
+ "total": 255,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -176,6 +176,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "16:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Vidis chce wypłacić łącznie 1,6 mln zł dywidendy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/vidis-chce-wyplacic-lacznie-16-mln-zl-dywidendy",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
     "time": "16:16",
     "kind": "espi",
     "ticker": null,
@@ -185,6 +196,15 @@
     "flags": [
      "zarząd"
     ]
+   },
+   {
+    "time": "16:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Eurohold z sukcesem zadebiutował na Giełdzie Papierów Wartościowych we Frankfurcie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/eurohold-z-sukcesem-zadebiutowal-na-gieldzie-papierow-wartosciowych-we",
+    "src": "strefainwestorow",
+    "flags": []
    },
    {
     "time": "15:35",
@@ -1099,6 +1119,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PCC ROKITA S.A.: Zmiana statutu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272043",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "FARM INNOVATIONS SA (12/2026) Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444792",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:13",
     "kind": "espi",
