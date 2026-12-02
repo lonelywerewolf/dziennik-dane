@@ -4,7 +4,7 @@
   "podsumowania": 15,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 56,
+  "korporacyjne": 57,
   "makro_pl": 21,
   "swiat_rynki": 13,
   "energetyka_surowce": 10,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 16,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 60
  },
- "duplicatesRemoved": 110,
- "total": 307,
+ "duplicatesRemoved": 111,
+ "total": 312,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -222,6 +222,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANK PEKAO S.A.: Decyzja o emisji obligacji Additional Tier 1 (AT1) o łącznej wartości nominalnej 500.000.000 PLN",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272061",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "18:25",
     "kind": "espi",
@@ -1404,6 +1415,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sigma Defence S.A.: Wydanie przez Sąd Zamówień Publicznych wyroku w sprawie skargi Spółki na orzeczenie KIO z 10 lipca 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272063",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "M.W. TRADE: Wydanie przez Sąd Okręgowy w Warszawie – Sąd Zamówień Publicznych wyroku w sprawie skargi spółki zależnej na orzeczenie KIO z dnia 10 lipca 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272062",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KERNEL HOLDING S.A.: NOTIFICATION OF MANAGER’S TRANSACTION",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272060",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:55",
     "kind": "news",
