@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 18,
-  "makro_pl": 14,
+  "korporacyjne": 20,
+  "makro_pl": 15,
   "swiat_rynki": 4,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 5,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 31
+  "pozostale": 36
  },
- "duplicatesRemoved": 41,
- "total": 130,
+ "duplicatesRemoved": 44,
+ "total": 142,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZREMB-CHOJNICE S.A.: Otrzymanie zamówienia na realizację dostaw na rzecz podmiotu z jednego z krajów NATO.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271983",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GETIN: Nabycie akcji FaktorOne S.A. i zawarcie umowy dodatkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271982",
+    "src": "bossa",
+    "flags": [
+     "umowa",
+     "insider"
+    ]
+   },
    {
     "time": "11:37",
     "kind": "espi",
@@ -342,6 +365,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Spotkanie z samorządowcami woj. dolnośląskiego nt. przyszłości regionu w nowej perspektywie finansowej UE (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444694",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:38",
     "kind": "news",
@@ -550,6 +582,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "12:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444699",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:17",
     "kind": "espi",
     "ticker": null,
@@ -599,6 +640,51 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Thorium Space i Sieć Badawcza Łukasiewicz – Instytut Lotnictwa podpisały porozumienie o współpracy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444702",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż supermarketów w Polsce w październiku wzrosła rdr o 2,8 proc. - PIH, CMR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444698",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż sklepów małoformatowych w X wzrosła o 3,9 proc. rdr - PIH, CMR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444697",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: AI Act - od dziś nowe zasady korzystania ze sztucznej inteligencji (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444696",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Eksport z Polski w październiku wzrósł o 2,7 proc. mdm – KIG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444695",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:33",
     "kind": "espi",
