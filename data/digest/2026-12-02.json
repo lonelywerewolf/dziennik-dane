@@ -1,24 +1,33 @@
 {
  "date": "2026-12-02",
  "counts": {
-  "podsumowania": 10,
+  "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 45,
+  "korporacyjne": 46,
   "makro_pl": 19,
   "swiat_rynki": 11,
-  "energetyka_surowce": 9,
+  "energetyka_surowce": 10,
   "nieruchomosci": 0,
-  "fundusze_drobne": 13,
+  "fundusze_drobne": 16,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 50
  },
- "duplicatesRemoved": 98,
- "total": 263,
+ "duplicatesRemoved": 101,
+ "total": 273,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:48",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - środa, 2 grudnia 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/skrot-wiadomosci-sroda-2-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:58",
     "kind": "news",
@@ -175,6 +184,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "S4E S.A.: Odpowiedzi na pytania akcjonariusza – stosowanie zasady 1.13 „Dobrych Praktyk Spółek Notowanych na NewConnect”",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272050",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "16:45",
     "kind": "espi",
@@ -661,12 +681,12 @@
   ],
   "makro_pl": [
    {
-    "time": "16:56",
-    "kind": "pap",
+    "time": "17:02",
+    "kind": "news",
     "ticker": null,
     "title": "RPP nie odnotowała poprawy perspektyw inflacji, może dalej nie zmieniać stóp (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444801",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/rpp-nie-odnotowala-poprawy-perspektyw-inflacji-moze-dalej-nie-zmieniac-stop",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -937,6 +957,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "16:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COAL ENERGY S.A.: Signing of a memorandum of cooperation concerning the financing of a timber harvesting project in Spain",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272049",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:51",
     "kind": "espi",
     "ticker": null,
@@ -1020,6 +1049,33 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "17:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444808",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.01",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261202/ofe-wartosci-jednostek-rozrachunkowych-z-20261201",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444805",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:23",
     "kind": "pap",
@@ -1169,6 +1225,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Mapa drogowa dla SMR-ów w najbliższych tygodniach - Gajda, ME",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444807",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:31",
     "kind": "espi",
