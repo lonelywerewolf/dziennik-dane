@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 56,
+  "korporacyjne": 57,
   "makro_pl": 17,
   "swiat_rynki": 18,
   "energetyka_surowce": 12,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 57
  },
- "duplicatesRemoved": 91,
- "total": 286,
+ "duplicatesRemoved": 93,
+ "total": 289,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -197,6 +197,26 @@
   ],
   "korporacyjne": [
    {
+    "time": "16:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MENNICA: Informacja o częściowym wyborze oferty Emitenta w przetargu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272153",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Erste Group kupi wszystkie akcje zgłoszone w wezwaniu na Erste Bank Polska mimo niespełnienia jednego z warunków",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/erste-group-kupi-wszystkie-akcje-zgloszone-w-wezwaniu-na-erste-bank-polska-mimo",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie"
+    ]
+   },
+   {
     "time": "16:34",
     "kind": "news",
     "ticker": null,
@@ -205,17 +225,6 @@
     "src": "strefainwestorow",
     "flags": [
      "umowa"
-    ]
-   },
-   {
-    "time": "16:33",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Erste Group kupi wszystkie akcje zgłoszone w wezwaniu na Erste Bank Polska mimo niespełnienia jednego z warunków",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445084",
-    "src": "bossa",
-    "flags": [
-     "wezwanie"
     ]
    },
    {
