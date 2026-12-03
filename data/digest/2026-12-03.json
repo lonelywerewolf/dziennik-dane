@@ -4,9 +4,9 @@
   "podsumowania": 6,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 2,
+  "korporacyjne": 3,
   "makro_pl": 4,
-  "swiat_rynki": 7,
+  "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
@@ -15,7 +15,7 @@
   "pozostale": 8
  },
  "duplicatesRemoved": 19,
- "total": 53,
+ "total": 55,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -110,6 +110,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "09:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZUK: Zmiany osobowe w organach nadzorującym i zarządzającym ZUK Stąporków S.A. – sprostowanie.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272083",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "07:34",
     "kind": "news",
     "ticker": null,
@@ -171,6 +182,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny gazu w Europie spadają pomimo niskich jego zapasów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444902",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:40",
     "kind": "pap",
