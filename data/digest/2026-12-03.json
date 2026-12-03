@@ -1,9 +1,9 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 9,
+  "podsumowania": 10,
   "wyniki": 4,
-  "rekomendacje": 0,
+  "rekomendacje": 1,
   "korporacyjne": 7,
   "makro_pl": 10,
   "swiat_rynki": 9,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 15
+  "pozostale": 17
  },
- "duplicatesRemoved": 24,
- "total": 89,
+ "duplicatesRemoved": 25,
+ "total": 94,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Na giełdzie spadki, ale WIG Energia rośnie i jest na historycznym maksimum",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444935",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:21",
     "kind": "news",
@@ -148,7 +157,17 @@
     ]
    }
   ],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "09:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon DM podwyższył cenę docelową akcji Ailleron do 23,2 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/trigon-dm-podwyzszyl-cene-docelowa-akcji-ailleron-do-232-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
    {
     "time": "10:35",
@@ -515,6 +534,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Gdańsk najszybciej rosnącym dużym portem w UE, przeładunki wzrosły o 138 proc. w dekadę",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444936",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444934",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:56",
     "kind": "pap",
