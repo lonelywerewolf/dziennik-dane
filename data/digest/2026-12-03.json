@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 29
+  "pozostale": 30
  },
- "duplicatesRemoved": 42,
- "total": 135,
+ "duplicatesRemoved": 46,
+ "total": 140,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -653,6 +653,24 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "12:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polska zwolniona z wkładu solidarnościowego w ramach paktu migracyjnego na 2027 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444968",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w piątek wyniesie 5,99 zł/l, dla ON 7,28 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/cena-maksymalna-dla-benzyny-pb95-w-piatek-wyniesie-599-zll-dla-728-zll",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:32",
     "kind": "pap",
     "ticker": null,
@@ -685,15 +703,6 @@
     "ticker": null,
     "title": "Phoenix Systems Spółka Akcyjna (1/2026) Inne informacje",
     "url": "https://bossa.pl/analizy/komunikaty#message-444955",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "12:13",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Cena maksymalna dla benzyny Pb95 w piątek wyniesie 5,99 zł/l, dla ON 7,28 zł/l",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444951",
     "src": "bossa",
     "flags": []
    },
