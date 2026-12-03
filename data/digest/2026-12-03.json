@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 55,
-  "makro_pl": 16,
+  "korporacyjne": 56,
+  "makro_pl": 17,
   "swiat_rynki": 18,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
   "fundusze_drobne": 11,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 56
+  "pozostale": 57
  },
- "duplicatesRemoved": 87,
- "total": 279,
+ "duplicatesRemoved": 91,
+ "total": 286,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -197,6 +197,28 @@
   ],
   "korporacyjne": [
    {
+    "time": "16:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK i EBI zawarły umowę na 1 mld zł na rozwój społecznego mieszkalnictwa czynszowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/bgk-i-ebi-zawarly-umowe-na-1-mld-zl-na-rozwoj-spolecznego-mieszkalnictwa",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erste Group kupi wszystkie akcje zgłoszone w wezwaniu na Erste Bank Polska mimo niespełnienia jednego z warunków",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445084",
+    "src": "bossa",
+    "flags": [
+     "wezwanie"
+    ]
+   },
+   {
     "time": "16:30",
     "kind": "espi",
     "ticker": null,
@@ -314,17 +336,6 @@
     "src": "bossa",
     "flags": [
      "zarząd"
-    ]
-   },
-   {
-    "time": "16:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "BGK i EBI zawarły umowę na 1 mld zł na rozwój społecznego mieszkalnictwa czynszowego",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445064",
-    "src": "bossa",
-    "flags": [
-     "umowa"
     ]
    },
    {
@@ -796,6 +807,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Litwski Sejm wstępnie poparł 33-procentowy podatek od nadzwyczajnych zysków firm naftowych, w tym Orlen Lietuva",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445086",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:49",
     "kind": "pap",
     "ticker": null,
@@ -942,12 +962,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "16:26",
-    "kind": "pap",
+    "time": "16:21",
+    "kind": "news",
     "ticker": null,
     "title": "Euro w EBC: 1,0827 USD i 173,61 JPY",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445081",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/euro-w-ebc-10827-usd-i-17361-jpy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1108,6 +1128,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "16:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "W marcu mają być uwolnione lokalizacje dla farm wiatrowych o mocy 3 GW - MON, PSEW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/w-marcu-maja-byc-uwolnione-lokalizacje-dla-farm-wiatrowych-o-mocy-3-gw-mon-psew",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:41",
     "kind": "news",
     "ticker": null,
@@ -1132,15 +1161,6 @@
     "title": "Premier Tusk liczy na porozumienie z Czechami ws. podatku m. in. na Orlen",
     "url": "https://strefainwestorow.pl/wiadomosci/20261203/premier-tusk-liczy-na-porozumienie-z-czechami-ws-podatku-m-na-orlen",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "14:37",
-    "kind": "pap",
-    "ticker": null,
-    "title": "W marcu mają być uwolnione lokalizacje dla farm wiatrowych o mocy 3 GW - MON, PSEW",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445010",
-    "src": "bossa",
     "flags": []
    },
    {
@@ -1383,6 +1403,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Koncernowi Meta grozi kara za oszukańcze reklamy na Facebooku i Instagramie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/koncernowi-meta-grozi-kara-za-oszukancze-reklamy-na-facebooku-i-instagramie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:24",
     "kind": "pap",
