@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 29,
+  "korporacyjne": 33,
   "makro_pl": 14,
   "swiat_rynki": 15,
-  "energetyka_surowce": 10,
+  "energetyka_surowce": 11,
   "nieruchomosci": 2,
   "fundusze_drobne": 7,
   "twoje_spolki": 4,
   "obserwowane": 0,
   "pozostale": 51
  },
- "duplicatesRemoved": 74,
- "total": 223,
+ "duplicatesRemoved": 76,
+ "total": 230,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -187,6 +187,50 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kluczowym czynnikiem CPN; jego brak oznacza wzrost CPI poza cel i działanie RPP - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445043",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przy przedłużeniu pakietu \"CPN\" inflacja ma więcej szans na utrzymanie się w celu - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445042",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RPP ma \"jastrzębie spojrzenie\" na gospodarkę i przygotowuje się do jakiejś decyzji - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445041",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Jeśli szok energetyczny się utrzyma, a program CPN wygaśnie, to CPI w I poł. '27 wzrośnie pow. 3,5 proc. - prezes NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/jesli-szok-energetyczny-sie-utrzyma-program-cpn-wygasnie-cpi-w-i-pol-27",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "15:21",
     "kind": "pap",
@@ -768,6 +812,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "15:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LW BOGDANKA S.A.: Zawarcie Aneksów do umów wieloletnich na dostawę węgla ze spółkami ENEA Wytwarzanie sp. z o.o. oraz ENEA Elektrownia Połaniec sp. z.o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272141",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:49",
     "kind": "news",
