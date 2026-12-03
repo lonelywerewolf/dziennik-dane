@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 12,
   "wyniki": 4,
   "rekomendacje": 3,
   "korporacyjne": 57,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 59
  },
- "duplicatesRemoved": 93,
- "total": 289,
+ "duplicatesRemoved": 94,
+ "total": 293,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:46",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - czwartek, 3 grudnia 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/skrot-wiadomosci-czwartek-3-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:06",
     "kind": "news",
@@ -1412,6 +1421,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HiProMine S.A.: Przydział akcji serii T oraz zakończenie subskrypcji akcji serii T",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272155",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LPP: QSr",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272154",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:37",
     "kind": "news",
