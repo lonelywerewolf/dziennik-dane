@@ -2,20 +2,20 @@
  "date": "2026-12-03",
  "counts": {
   "podsumowania": 12,
-  "wyniki": 4,
+  "wyniki": 6,
   "rekomendacje": 3,
-  "korporacyjne": 57,
+  "korporacyjne": 58,
   "makro_pl": 17,
   "swiat_rynki": 18,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
-  "fundusze_drobne": 11,
+  "fundusze_drobne": 12,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 61
  },
- "duplicatesRemoved": 94,
- "total": 293,
+ "duplicatesRemoved": 98,
+ "total": 303,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -134,6 +134,24 @@
   ],
   "wyniki": [
    {
+    "time": "17:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "LPP spodziewa się w 2027/28 r. ok. 31-31,5 mld zł przychodów i 55-56 proc. marży brutto na sprzedaży",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/lpp-spodziewa-sie-w-202728-r-ok-31-315-mld-zl-przychodow-i-55-56-proc-marzy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa LPP miała w III kw. 2,259 mld zł EBITDA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/grupa-lpp-miala-w-iii-kw-2259-mld-zl-ebitda",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:39",
     "kind": "espi",
     "ticker": null,
@@ -205,6 +223,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PKP CARGO S.A. W RESTRUKTURYZACJI: Zakończenie postępowania w sprawie sprzedaży prawa użytkowania wieczystego w rejonie ul. Golędzinowskiej w Warszawie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272156",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:47",
     "kind": "espi",
@@ -1276,6 +1303,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "17:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SPYROSOFT S.A.: Ustalenie zasad przeprowadzenia skupu akcji własnych oraz ogłoszenie zaproszenia do składania ofert sprzedaży akcji Spyrosoft S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272157",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:01",
     "kind": "pap",
     "ticker": null,
@@ -1421,6 +1457,26 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIRBUD S.A.: Korekta raportu bieżącego nr 65/2026 z dn. 1.12.2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272159",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "17:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DGA: Sprzedaż części akcji firmy PTWP S.A",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272158",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:02",
     "kind": "espi",
