@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 10,
   "wyniki": 4,
-  "rekomendacje": 2,
-  "korporacyjne": 16,
+  "rekomendacje": 3,
+  "korporacyjne": 17,
   "makro_pl": 14,
   "swiat_rynki": 14,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 8,
   "nieruchomosci": 2,
   "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 42
+  "pozostale": 43
  },
  "duplicatesRemoved": 61,
- "total": 179,
+ "total": 183,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -159,6 +159,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "14:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC opublikowało rekomendację ws. migracji do kryptografii postkwantowej (opis)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445005",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:49",
     "kind": "pap",
     "ticker": null,
@@ -178,6 +187,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272126",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "13:25",
     "kind": "pap",
@@ -609,6 +629,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny paliw spadły w tygodniu do 30 listopada; diesel potaniał najmocniej - KE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445002",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:38",
     "kind": "espi",
     "ticker": null,
@@ -763,6 +792,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Blisko 3 tys. umów o pracę w miejsce „śmieciówek” po wejściu w życie reformy PIP (opis)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445003",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:13",
     "kind": "pap",
