@@ -10,12 +10,12 @@
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 2,
-  "twoje_spolki": 2,
+  "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 33
+  "pozostale": 34
  },
- "duplicatesRemoved": 48,
- "total": 147,
+ "duplicatesRemoved": 50,
+ "total": 151,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -651,6 +651,15 @@
   ],
   "twoje_spolki": [
    {
+    "time": "13:07",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "Chipy Nvidii pomogły w wyszkoleniu AI chińskiego satelity, który pomógł Iranowi atakować bazy USA - CNBC",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444976",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:00",
     "kind": "espi",
     "ticker": "SNT",
@@ -673,6 +682,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUNICO SE: Informacja o podpisaniu przez Emitenta Listu Intencyjnego ze spółką Mostostal Kraków S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272116",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:01",
     "kind": "espi",
