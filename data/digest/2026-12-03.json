@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 7,
   "makro_pl": 10,
-  "swiat_rynki": 8,
+  "swiat_rynki": 9,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 14
+  "pozostale": 15
  },
  "duplicatesRemoved": 24,
- "total": 87,
+ "total": 89,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -321,6 +321,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "10:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COLUMBUS ENERGY S.A.: Złożenie pozwu o zapłatę przeciwko Wojewódzkiemu Funduszowi Ochrony Środowiska i Gospodarki Wodnej w Łodzi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272094",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:06",
     "kind": "pap",
     "ticker": null,
@@ -506,6 +515,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kolejne propozycje ws. podatków również będą zawierały źródła finansowania zmian - Neneman, MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444932",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:40",
     "kind": "pap",
