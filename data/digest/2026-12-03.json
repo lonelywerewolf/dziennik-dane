@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 24,
+  "korporacyjne": 29,
   "makro_pl": 14,
   "swiat_rynki": 15,
   "energetyka_surowce": 10,
   "nieruchomosci": 2,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 7,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 51
  },
- "duplicatesRemoved": 70,
- "total": 210,
+ "duplicatesRemoved": 74,
+ "total": 223,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -188,6 +188,50 @@
   ],
   "korporacyjne": [
    {
+    "time": "15:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RPP wciąż dostrzega ryzyko inflacyjne ze strony szoków energetycznych - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445037",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "RPP pozostaje gotowa do działania przy nasileniu ryzyka inflacyjnego - prezes NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/rpp-pozostaje-gotowa-do-dzialania-przy-nasileniu-ryzyka-inflacyjnego-prezes-nbp",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Szok energetyczny nie rozlewa się na inne ceny, CPI bazowa oscyluje w okolicach 3 proc. - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445035",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wzrost PKB Polski w '27 znacząco niższy niż w '26; nie tworzy to napięć inflacyjnych - prezes NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/wzrost-pkb-polski-w-27-znaczaco-nizszy-niz-w-26-nie-tworzy-napiec-inflacyjnych",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "15:13",
     "kind": "espi",
     "ticker": null,
@@ -196,6 +240,17 @@
     "src": "bossa",
     "flags": [
      "akcjonariat"
+    ]
+   },
+   {
+    "time": "15:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polenergia chce pozyskać do ok. 800 mln euro z emisji akcji w latach 2027-2030",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/polenergia-chce-pozyskac-do-ok-800-mln-euro-z-emisji-akcji-w-latach-2027-2030",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
     ]
    },
    {
@@ -826,6 +881,24 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445030",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445029",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:12",
     "kind": "pap",
     "ticker": null,
@@ -915,6 +988,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRPiPS: 3 grudnia. Postanowienia Konwencji przekładamy na konkretne działania (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445036",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NIEWIADÓW POLSKA GRUPA MILITARNA S.A.: Rejestracja przez Sąd Rejestrowy zmiany Statutu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272139",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:12",
     "kind": "pap",
