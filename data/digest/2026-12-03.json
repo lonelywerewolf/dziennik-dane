@@ -1,24 +1,33 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 13,
+  "podsumowania": 14,
   "wyniki": 8,
   "rekomendacje": 3,
-  "korporacyjne": 62,
-  "makro_pl": 17,
+  "korporacyjne": 66,
+  "makro_pl": 18,
   "swiat_rynki": 18,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
-  "fundusze_drobne": 12,
+  "fundusze_drobne": 13,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 61
+  "pozostale": 62
  },
- "duplicatesRemoved": 101,
- "total": 313,
+ "duplicatesRemoved": 105,
+ "total": 325,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4160,71 pkt (-0,99%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445111",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:16",
     "kind": "news",
@@ -253,6 +262,38 @@
   ],
   "korporacyjne": [
    {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "KRUK wychodzi z emisją obligacji do wartości 450 mln zł oraz chce zrealizować opcję call dla obligacji serii AL4",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/kruk-wychodzi-z-emisja-obligacji-do-wartosci-450-mln-zl-oraz-chce-zrealizowac",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Argumenol kupi akcje ZE PAK zgłoszone w wezwaniu mimo braku umowy o współpracy ze spółką",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445109",
+    "src": "bossa",
+    "flags": [
+     "wezwanie",
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DGA: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia DGA S.A. - na dzień 30.12.2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272163",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:25",
     "kind": "espi",
     "ticker": null,
@@ -276,6 +317,28 @@
    },
    {
     "time": "17:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "I kw. '27 kluczowy dla decyzji RPP, prezes NBP jest optymistą ws. braku podwyżek stóp (opis)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/i-kw-27-kluczowy-dla-decyzji-rpp-prezes-nbp-jest-optymista-ws-braku-podwyzek",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zawiadomienie w sprawie nieziszczenia się warunku określonego w wezwaniu do zapisywania się na sprzedaż akcji ZE PAK S.A.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/zawiadomienie-w-sprawie-nieziszczenia-sie-warunku-okreslonego-w-wezwaniu-do",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie"
+    ]
+   },
+   {
+    "time": "17:17",
     "kind": "espi",
     "ticker": null,
     "title": "KRUK S.A.: Emisja obligacji w ramach Pierwszego Programu Bezprospektowych Emisji Obligacji",
@@ -283,17 +346,6 @@
     "src": "bossa",
     "flags": [
      "emisja"
-    ]
-   },
-   {
-    "time": "17:16",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Zawiadomienie w sprawie nieziszczenia się warunku określonego w wezwaniu do zapisywania się na sprzedaż akcji ZE PAK S.A.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445100",
-    "src": "bossa",
-    "flags": [
-     "wezwanie"
     ]
    },
    {
@@ -925,6 +977,15 @@
   ],
   "makro_pl": [
    {
+    "time": "17:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW obligacji strukturyzowanych wyemitowanych przez MORGAN STANLEY & CO. INTERNATIONAL PLC",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445112",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:42",
     "kind": "pap",
     "ticker": null,
@@ -1376,6 +1437,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "17:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WITTCHEN S.A.: Ogłoszenie zaproszenia do składania ofert sprzedaży akcji Wittchen S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272165",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:07",
     "kind": "espi",
     "ticker": null,
@@ -1530,6 +1600,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ROAD STUDIO S.A.: Informacje nt. dodatków DLC do Drug Dealer Simulator 2.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272164",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:14",
     "kind": "espi",
