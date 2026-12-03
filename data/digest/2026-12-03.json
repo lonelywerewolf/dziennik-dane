@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 3,
+  "wyniki": 4,
   "rekomendacje": 0,
   "korporacyjne": 7,
   "makro_pl": 10,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 14
  },
  "duplicatesRemoved": 24,
- "total": 85,
+ "total": 87,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -106,6 +106,18 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "10:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENERGOINSTAL S.A.: Wyniki prac nad wyborem nowej firmy Spółki i rekomendacja Zarządu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272093",
+    "src": "bossa",
+    "flags": [
+     "wyniki",
+     "zarząd"
+    ]
+   },
    {
     "time": "08:39",
     "kind": "news",
@@ -494,6 +506,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Holcim Polska przejął trzy zakłady wydobywcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444930",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:33",
     "kind": "pap",
