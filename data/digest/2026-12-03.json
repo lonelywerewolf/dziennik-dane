@@ -1,24 +1,33 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 10,
+  "podsumowania": 11,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 42,
+  "korporacyjne": 47,
   "makro_pl": 16,
-  "swiat_rynki": 16,
+  "swiat_rynki": 17,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 11,
   "twoje_spolki": 4,
   "obserwowane": 0,
   "pozostale": 55
  },
- "duplicatesRemoved": 80,
- "total": 252,
+ "duplicatesRemoved": 83,
+ "total": 265,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Nastroje na giełdzie pogorszyły się wraz z silną przeceną kryptowalut",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dzien-na-gpw-nastroje-na-gieldzie-pogorszyly-sie-wraz-z-silna-przecena",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:07",
     "kind": "news",
@@ -187,6 +196,61 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Delko wypłaci 0,35 zł dywidendy na akcję oraz 0,65 zł nadzwyczajnej dywidendy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/delko-wyplaci-035-zl-dywidendy-na-akcje-oraz-065-zl-nadzwyczajnej-dywidendy",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "16:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zamówienia w przemyśle w USA w X: +1 proc. Konsensus: +0,4 proc. Poprzednio: +2 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445071",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MAZOP GROUP SA (11/2026) Podjęcie przez zarząd emitenta decyzji o podwyższeniu kapitału zakładowego emitenta w granicach kapitału docelowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445067",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "16:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK i EBI zawarły umowę na 1 mld zł na rozwój społecznego mieszkalnictwa czynszowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445064",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PKO BANK HIPOTECZNY S.A.: Rezygnacja członka Rady Nadzorczej PKO Banku Hipotecznego S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272146",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "15:56",
     "kind": "pap",
@@ -791,6 +855,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks ISM w usługach w USA w XI: 55,8 pkt. Konsensus: 54,5 pkt. Poprzednio: 54,5 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445068",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:26",
     "kind": "news",
     "ticker": null,
@@ -1068,6 +1141,33 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "16:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445066",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445062",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.02",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/ofe-wartosci-jednostek-rozrachunkowych-z-20261202",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:36",
     "kind": "espi",
