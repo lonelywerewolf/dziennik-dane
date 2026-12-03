@@ -5,7 +5,7 @@
   "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 4,
-  "makro_pl": 4,
+  "makro_pl": 6,
   "swiat_rynki": 8,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 9
  },
- "duplicatesRemoved": 21,
- "total": 68,
+ "duplicatesRemoved": 23,
+ "total": 72,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -182,6 +182,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rząd bierze pod uwagę przedłużenie \"CPN\", ale decyzja jeszcze nie zapadła - Domański",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444914",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Z firm powstałych w 2025 pierwszy rok przetrwało 64,8 proc. podmiotów - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/z-firm-powstalych-w-2025-pierwszy-rok-przetrwalo-648-proc-podmiotow-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:56",
     "kind": "pap",
