@@ -2,7 +2,7 @@
  "date": "2026-12-03",
  "counts": {
   "podsumowania": 5,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 2,
   "makro_pl": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 5
  },
- "duplicatesRemoved": 14,
- "total": 40,
+ "duplicatesRemoved": 15,
+ "total": 43,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -66,6 +66,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "08:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grodno szacuje przychody w listopadzie '26 na 128,7 mln zł; wzrost o 33 proc. rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/grodno-szacuje-przychody-w-listopadzie-26-na-1287-mln-zl-wzrost-o-33-proc-rdr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:50",
     "kind": "espi",
@@ -244,6 +253,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TECNOVATICA S.A.: Zawarcie przez Emitenta Umów o zachowaniu poufności",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272081",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:03",
     "kind": "news",
