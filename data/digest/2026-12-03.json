@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 7
+  "pozostale": 8
  },
- "duplicatesRemoved": 17,
- "total": 50,
+ "duplicatesRemoved": 19,
+ "total": 53,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -239,21 +239,21 @@
   ],
   "energetyka_surowce": [
    {
-    "time": "08:02",
-    "kind": "pap",
+    "time": "08:52",
+    "kind": "news",
     "ticker": null,
-    "title": "Indeks cen energii spadł w listopadzie o 20 proc. mdm",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444890",
-    "src": "bossa",
+    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/notowania-metali-bazowych-wegla-i-paliw-tabela",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
-    "time": "06:32",
-    "kind": "pap",
+    "time": "08:47",
+    "kind": "news",
     "ticker": null,
-    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444875",
-    "src": "bossa",
+    "title": "Indeks cen energii spadł w listopadzie o 20 proc. mdm",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/indeks-cen-energii-spadl-w-listopadzie-o-20-proc-mdm",
+    "src": "strefainwestorow",
     "flags": []
    }
   ],
@@ -282,6 +282,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rynek mocy zapewni rezerwy 3 grudnia, system działa bezpiecznie - PSE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/rynek-mocy-zapewni-rezerwy-3-grudnia-system-dziala-bezpiecznie-pse",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:39",
     "kind": "espi",
