@@ -10,12 +10,12 @@
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 3
  },
  "duplicatesRemoved": 1,
- "total": 10,
+ "total": 11,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -84,7 +84,17 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "06:51",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "Alice Huang poprosiła szefa Nvidii o pracę w tej firmie - kongresmen Gregory Meeks",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444878",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
    {
