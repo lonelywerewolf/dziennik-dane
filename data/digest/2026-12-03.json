@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 6,
-  "makro_pl": 9,
+  "korporacyjne": 7,
+  "makro_pl": 10,
   "swiat_rynki": 8,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 11
+  "pozostale": 13
  },
  "duplicatesRemoved": 24,
- "total": 81,
+ "total": 85,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -139,6 +139,18 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "10:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROSNACK S.A.: Zawiadomienie o transakcjach wykonanych przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272092",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
     "time": "10:05",
     "kind": "pap",
     "ticker": null,
@@ -204,6 +216,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w usługach w Wielkiej Brytanii w XI: 53,3 pkt. Wstępnie: 52,0 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444926",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:02",
     "kind": "pap",
@@ -473,6 +494,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444927",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Radix Ventures zainwestował w 1 mln euro w Rivus Batteries",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444925",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:15",
     "kind": "pap",
