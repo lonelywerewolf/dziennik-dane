@@ -4,18 +4,18 @@
   "podsumowania": 16,
   "wyniki": 8,
   "rekomendacje": 4,
-  "korporacyjne": 73,
-  "makro_pl": 22,
+  "korporacyjne": 74,
+  "makro_pl": 23,
   "swiat_rynki": 20,
   "energetyka_surowce": 13,
   "nieruchomosci": 2,
   "fundusze_drobne": 14,
   "twoje_spolki": 5,
   "obserwowane": 0,
-  "pozostale": 77
+  "pozostale": 78
  },
  "duplicatesRemoved": 127,
- "total": 381,
+ "total": 384,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -290,6 +290,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SZAR S.A.: OGŁOSZENIE O ZWOŁANIU NWZA SZAR SA NA DZIEŃ 29.12.2026R",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272179",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:26",
     "kind": "espi",
@@ -1077,6 +1086,15 @@
   ],
   "makro_pl": [
    {
+    "time": "19:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sejm uchwalił ustawę zamrażającą ceny gazu w 2027 r. m.in. dla gospodarstw domowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445155",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:32",
     "kind": "pap",
     "ticker": null,
@@ -1781,6 +1799,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "XTPL S.A.: Warunkowa rejestracja akcji zwykłych na okaziciela serii Z Spółki w depozycie papierów wartościowych prowadzonym przez KDPW S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272178",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:51",
     "kind": "espi",
