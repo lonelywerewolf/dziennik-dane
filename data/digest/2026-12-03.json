@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 8,
-  "makro_pl": 10,
+  "korporacyjne": 10,
+  "makro_pl": 12,
   "swiat_rynki": 9,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 22
+  "pozostale": 24
  },
- "duplicatesRemoved": 28,
- "total": 103,
+ "duplicatesRemoved": 34,
+ "total": 115,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -170,6 +170,26 @@
   ],
   "korporacyjne": [
    {
+    "time": "11:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IRON WOLF STUDIO S.A.: Zawarcie umowy pożyczki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272100",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "11:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "QVITI SA wzmacnia zaplecze kliniczne i przygotowuje się do debiutu na warszawskim parkiecie. Wejście na NewConnect planowane na pierwszą połowę 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/qviti-sa-wzmacnia-zaplecze-kliniczne-i-przygotowuje-sie-do-debiutu-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:18",
     "kind": "espi",
     "ticker": null,
@@ -258,6 +278,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MICHAEL/STRÖM OBLIGACJI KORPORACYJNYCH FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272099",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 235/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/tabela-kursow-srednich-nbp-nr-235anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:32",
     "kind": "pap",
@@ -546,20 +584,38 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "11:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Gdańsk najszybciej rosnącym dużym portem w UE, przeładunki wzrosły o 138 proc. w dekadę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/gdansk-najszybciej-rosnacym-duzym-portem-w-ue-przeladunki-wzrosly-o-138-proc-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "W systemie od Palantir Technologies nie będą przetwarzane dane obywateli - MON",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/w-systemie-od-palantir-technologies-nie-beda-przetwarzane-dane-obywateli-mon",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Allegro uruchomiło w Piotrkowie Trybunalskim nowy hub przeładunkowy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/allegro-uruchomilo-w-piotrkowie-trybunalskim-nowy-hub-przeladunkowy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:31",
     "kind": "espi",
     "ticker": null,
     "title": "P.A. NOVA S.A.: Otrzymanie zawiadomienia o zmianie stanu posiadania akcji",
     "url": "https://bossa.pl/analizy/komunikaty#message-272096",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "11:30",
-    "kind": "pap",
-    "ticker": null,
-    "title": "W systemie od Palantir Technologies nie będą przetwarzane dane obywateli - MON",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444940",
     "src": "bossa",
     "flags": []
    },
@@ -585,18 +641,18 @@
     "time": "11:11",
     "kind": "news",
     "ticker": null,
-    "title": "Creotech Quantum podpisała porozumienie o współpracy z Merqury Cybersecurity. Celem integracja technologii QKD z istniejącą infrastrukturą sieciową",
-    "url": "https://strefainwestorow.pl/wiadomosci/20261203/creotech-quantum-podpisala-porozumienie-o-wspolpracy-z-merqury-cybersecurity",
+    "title": "W listopadzie zarejestrowano o 14,3 proc. więcej nowych samochodów rdr - PZPM",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/w-listopadzie-zarejestrowano-o-143-proc-wiecej-nowych-samochodow-rdr-pzpm",
     "src": "strefainwestorow",
     "flags": []
    },
    {
-    "time": "11:09",
-    "kind": "pap",
+    "time": "11:11",
+    "kind": "news",
     "ticker": null,
-    "title": "Gdańsk najszybciej rosnącym dużym portem w UE, przeładunki wzrosły o 138 proc. w dekadę",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444936",
-    "src": "bossa",
+    "title": "Creotech Quantum podpisała porozumienie o współpracy z Merqury Cybersecurity. Celem integracja technologii QKD z istniejącą infrastrukturą sieciową",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/creotech-quantum-podpisala-porozumienie-o-wspolpracy-z-merqury-cybersecurity",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
