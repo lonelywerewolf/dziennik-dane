@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 2,
   "makro_pl": 4,
-  "swiat_rynki": 4,
+  "swiat_rynki": 5,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 3
+  "pozostale": 4
  },
- "duplicatesRemoved": 12,
- "total": 34,
+ "duplicatesRemoved": 13,
+ "total": 37,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -134,6 +134,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "08:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Porozumienie dieslowe z Rosją przyniosło skutek, nie jest porażką - minister energii USA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444892",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:01",
     "kind": "news",
     "ticker": null,
@@ -217,6 +226,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie rosną 3. dzień",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/ceny-miedzi-w-londynie-rosna-3-dzien",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:01",
     "kind": "news",
