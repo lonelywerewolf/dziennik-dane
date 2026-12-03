@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 19,
+  "korporacyjne": 22,
   "makro_pl": 14,
   "swiat_rynki": 15,
-  "energetyka_surowce": 9,
+  "energetyka_surowce": 10,
   "nieruchomosci": 2,
   "fundusze_drobne": 4,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 44
+  "pozostale": 46
  },
- "duplicatesRemoved": 66,
- "total": 194,
+ "duplicatesRemoved": 69,
+ "total": 203,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -187,6 +187,38 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDICALGORITHMICS S.A.: Powiadomienie o transakcji osoby blisko związanej z osobami pełniącymi obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272134",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "14:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLENERGIA: PODJĘCIE UCHWAŁY ZARZĄDU W SPRAWIE ZAINICJOWANIA PROCESU UDZIELENIA ZARZĄDOWI NOWEGO UPOWAŻNIENIA DO PODWYŻSZANIA KAPITAŁU ZAKŁADOWEGO SPÓŁKI W GRANICACH KAPITAŁU DOCELOWEGO SPÓŁKI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272133",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Uzupełnienie dokumentów, które mają być przedmiotem obrad Nadzwyczajnego Walnego Zgromadzenia Grupy Azoty S.A. zwołanego na dzień 7 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272132",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:36",
     "kind": "espi",
@@ -660,6 +692,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Premier Tusk liczy na porozumienie z Czechami ws. podatku m. in. na Orlen",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/premier-tusk-liczy-na-porozumienie-z-czechami-ws-podatku-m-na-orlen",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:37",
     "kind": "pap",
     "ticker": null,
@@ -843,6 +884,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dadelo utworzyło spółkę zależną w Czechach; zakłada rozpoczęcie działalności w '27",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dadelo-utworzylo-spolke-zalezna-w-czechach-zaklada-rozpoczecie-dzialalnosci-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KBJ SA (11/2026) Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445018",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:50",
     "kind": "espi",
