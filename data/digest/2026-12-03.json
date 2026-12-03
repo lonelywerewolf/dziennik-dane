@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 3,
+  "korporacyjne": 4,
   "makro_pl": 4,
   "swiat_rynki": 8,
-  "energetyka_surowce": 4,
-  "nieruchomosci": 0,
+  "energetyka_surowce": 7,
+  "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 9
  },
- "duplicatesRemoved": 20,
- "total": 62,
+ "duplicatesRemoved": 21,
+ "total": 68,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -138,6 +138,15 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "09:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEKAO BANK HIPOTECZNY: Powiadomienie o transakcji na instrumentach finansowych Pekao Banku Hipotecznego S.A. dokonanych przez Bank Polska Kasa Opieki S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272086",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:06",
     "kind": "espi",
@@ -288,6 +297,33 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "09:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Notice of the General Meeting",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272088",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Number of voting rights",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272087",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Resolution Proposals of ENEFI Asset Management Plc. for the General Meeting",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272085",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:27",
     "kind": "espi",
     "ticker": null,
@@ -324,7 +360,17 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "09:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wartość sprzedaży nieruchomości luksusowych w '26 spadnie o 18,5 proc. do ok. 0,93 mld zł - KPMG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444912",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
    {
     "time": "07:01",
