@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 10,
+  "korporacyjne": 13,
   "makro_pl": 12,
   "swiat_rynki": 12,
   "energetyka_surowce": 7,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 27
  },
- "duplicatesRemoved": 36,
- "total": 121,
+ "duplicatesRemoved": 39,
+ "total": 129,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -169,6 +169,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Otrzymanie zawiadomienia od akcjonariusza w trybie art. 69 ust. 1 pkt 2 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272105",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao przeprowadził dla ENEA S.A. pierwszą rynkową emisję obligacji hybrydowych o wartości 2,5 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/bank-pekao-przeprowadzil-dla-enea-sa-pierwsza-rynkowa-emisje-obligacji",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "11:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "QVIT planuje w pierwszej połowie 2027 r. zadebiutować na rynku NewConnect",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/qvit-planuje-w-pierwszej-polowie-2027-r-zadebiutowac-na-rynku-newconnect",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:50",
     "kind": "espi",
@@ -610,6 +641,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Udział chińskich producentów aut w polskim rynku na koniec listopada wyniósł 14,2 proc. - Samar",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444957",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Phoenix Systems Spółka Akcyjna (1/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444955",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:13",
     "kind": "pap",
