@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 47,
+  "korporacyjne": 52,
   "makro_pl": 16,
   "swiat_rynki": 17,
   "energetyka_surowce": 12,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 55
  },
- "duplicatesRemoved": 83,
- "total": 265,
+ "duplicatesRemoved": 85,
+ "total": 272,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -196,6 +196,62 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Komunikat w sprawie nieziszczenia się warunku zastrzeżonego w wezwaniu do zapisywania się na sprzedaż akcji ERSTE BANK POLSKA S.A. oraz decyzji o nabyciu akcji pomimo nieziszczenia się tego warunku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445077",
+    "src": "bossa",
+    "flags": [
+     "wezwanie",
+     "insider"
+    ]
+   },
+   {
+    "time": "16:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezes NBP jest optymistą; zakłada, że pod pewnymi warunkami nie będzie podwyżki stóp",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445075",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "16:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Pierwszy kwartał '27 r. kluczowy dla decyzji RPP - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445074",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "16:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GAMIVO SA (16/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445073",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "16:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PTWP S.A.: Powiadomienie o transakcji w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272147",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "16:06",
     "kind": "news",
@@ -855,6 +911,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cognor notuje rekordowy portfel zamówień, liczy na dalsze wzrosty m.in. z obronności (wywiad)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/cognor-notuje-rekordowy-portfel-zamowien-liczy-na-dalsze-wzrosty-min-z",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:01",
     "kind": "pap",
     "ticker": null,
@@ -897,15 +962,6 @@
     "title": "GPW: w sprawie dopuszczenia i wprowadzenia do obrotu giełdowego na Głównym Rynku GPW akcji zwykłych na okaziciela serii H spółki KRUK S.A.",
     "url": "https://strefainwestorow.pl/wiadomosci/20261203/gpw-w-sprawie-dopuszczenia-i-wprowadzenia-do-obrotu-gieldowego-na-glownym-rynku",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "12:16",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Cognor notuje rekordowy portfel zamówień, liczy na dalsze wzrosty m.in. z obronności (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444953",
-    "src": "bossa",
     "flags": []
    },
    {
