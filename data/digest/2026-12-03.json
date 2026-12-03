@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 52,
+  "korporacyjne": 55,
   "makro_pl": 16,
-  "swiat_rynki": 17,
+  "swiat_rynki": 18,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
   "fundusze_drobne": 11,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 55
+  "pozostale": 56
  },
- "duplicatesRemoved": 85,
- "total": 272,
+ "duplicatesRemoved": 87,
+ "total": 279,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -196,6 +196,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLENERGIA: ZWOŁANIE NADZWYCZAJNEGO WALNEGO ZGROMADZENIA SPÓŁKI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272151",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zamówienia na dobra trwałe w USA w październiku: 0,2 proc. mdm. Wstępnie: 0,2 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445080",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:24",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PTWP S.A.: Zawiadomienie akcjonariusza o zmianie udziału w ogólnej liczbie głosów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272149",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "16:19",
     "kind": "pap",
@@ -911,6 +942,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0827 USD i 173,61 JPY",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445081",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:06",
     "kind": "news",
     "ticker": null,
@@ -1343,6 +1383,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Polsko-czeskie rozmowy o przyszłości europejskiego rolnictwa (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445078",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:44",
     "kind": "pap",
