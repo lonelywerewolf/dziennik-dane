@@ -1,24 +1,33 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 7,
+  "podsumowania": 9,
   "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 3,
   "makro_pl": 4,
   "swiat_rynki": 8,
-  "energetyka_surowce": 3,
+  "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 8
+  "pozostale": 9
  },
- "duplicatesRemoved": 19,
- "total": 57,
+ "duplicatesRemoved": 20,
+ "total": 62,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Europie na giełdach indeksy w górę - najdłuższa seria zwyżek od VIII",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dzien-na-rynkach-w-europie-na-gieldach-indeksy-w-gore-najdluzsza-seria-zwyzek",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:15",
     "kind": "pap",
@@ -27,6 +36,17 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-444903",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "09:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: W centrum uwagi krajowego rynku konferencja prezesa NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dzien-na-fxfi-w-centrum-uwagi-krajowego-rynku-konferencja-prezesa-nbp",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
    },
    {
     "time": "08:28",
@@ -268,6 +288,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "09:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Supervisory Board and Audit Committee consolidated REPORT",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272084",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:54",
     "kind": "news",
     "ticker": null,
@@ -320,6 +349,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ukraina zbuduje linię kolejową o europejskim rozstawie torów, wiodącą do Lwowa",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444906",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:49",
     "kind": "news",
