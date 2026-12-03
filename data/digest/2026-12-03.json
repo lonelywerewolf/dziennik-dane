@@ -6,16 +6,16 @@
   "rekomendacje": 1,
   "korporacyjne": 10,
   "makro_pl": 12,
-  "swiat_rynki": 9,
+  "swiat_rynki": 11,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 24
+  "pozostale": 25
  },
  "duplicatesRemoved": 35,
- "total": 116,
+ "total": 119,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -389,6 +389,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bitcoin najsłabszy od ponad dwóch lat wobec obaw o bezpieczeństwo kryptografii AI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444952",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 246 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272102",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:48",
     "kind": "espi",
     "ticker": null,
@@ -583,6 +601,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w piątek wyniesie 5,99 zł/l, dla ON 7,28 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444951",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:52",
     "kind": "news",
