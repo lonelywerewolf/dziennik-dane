@@ -1,24 +1,33 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 15,
+  "podsumowania": 16,
   "wyniki": 8,
   "rekomendacje": 3,
-  "korporacyjne": 67,
-  "makro_pl": 19,
+  "korporacyjne": 68,
+  "makro_pl": 21,
   "swiat_rynki": 19,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
   "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 69
+  "pozostale": 71
  },
- "duplicatesRemoved": 117,
- "total": 349,
+ "duplicatesRemoved": 119,
+ "total": 357,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Indeksy w Europie na plusach; najdłuższa seria wzrostów od VIII",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445134",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:50",
     "kind": "pap",
@@ -273,12 +282,21 @@
   ],
   "korporacyjne": [
    {
-    "time": "18:00",
+    "time": "18:08",
     "kind": "pap",
     "ticker": null,
-    "title": "Ton komunikacji prezesa NBP w grudniu wyraźnie mniej jastrzębi (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445128",
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445132",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ton komunikacji prezesa NBP w grudniu wyraźnie mniej jastrzębi (opinia)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/ton-komunikacji-prezesa-nbp-w-grudniu-wyraznie-mniej-jastrzebi-opinia",
+    "src": "strefainwestorow",
     "flags": [
      "zarząd"
     ]
@@ -999,6 +1017,24 @@
   ],
   "makro_pl": [
    {
+    "time": "18:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Współpraca gospodarcza, bezpieczeństwo i przyszłość Europy w centrum polsko-czeskich konsultacji międzyrządowych (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445133",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "SZAR SA (19/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445129",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:55",
     "kind": "news",
     "ticker": null,
@@ -1649,6 +1685,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/zamkniecia-na-gieldach-w-europie-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUNICO SE: Przyjęcie Strategii rozwoju Grupy Kapitałowej EQUNICO na lata 2027-2029",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272167",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:00",
     "kind": "pap",
