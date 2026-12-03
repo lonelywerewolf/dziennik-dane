@@ -4,18 +4,18 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 0,
-  "makro_pl": 1,
+  "korporacyjne": 2,
+  "makro_pl": 3,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 3
  },
- "duplicatesRemoved": 4,
- "total": 14,
+ "duplicatesRemoved": 7,
+ "total": 22,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -58,8 +58,49 @@
   ],
   "wyniki": [],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "07:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Średnia ważona cena kontraktu na dostawy w '27 na rynku gazu spadła w XI mdm o 3,69 proc. - TGE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/srednia-wazona-cena-kontraktu-na-dostawy-w-27-na-rynku-gazu-spadla-w-xi-mdm-o",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "07:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Średnia cena kontraktu na dostawy energii na TGE w XI wzrosła do 1 098,2 zł/MWh",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/srednia-cena-kontraktu-na-dostawy-energii-na-tge-w-xi-wzrosla-do-1-0982-zlmwh",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "makro_pl": [
+   {
+    "time": "07:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444883",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Chinach w usługach w XI wg RatingDog: 51,4 pkt. Konsensus: 50,6 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444879",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:33",
     "kind": "pap",
@@ -83,7 +124,17 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "07:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKO TFI odnotowało w listopadzie napływ aktywów netto na poziomie 0,7 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/pko-tfi-odnotowalo-w-listopadzie-naplyw-aktywow-netto-na-poziomie-07-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [
    {
     "time": "06:51",
