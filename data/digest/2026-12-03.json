@@ -1,24 +1,35 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 5,
-  "wyniki": 2,
+  "podsumowania": 6,
+  "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 2,
   "makro_pl": 4,
-  "swiat_rynki": 6,
+  "swiat_rynki": 7,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 5
+  "pozostale": 7
  },
- "duplicatesRemoved": 15,
- "total": 43,
+ "duplicatesRemoved": 17,
+ "total": 50,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Czwartkowa sesja może rozpocząć się nieznacznie pod kreską",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dzien-na-gpw-czwartkowa-sesja-moze-rozpoczac-sie-nieznacznie-pod-kreska",
+    "src": "strefainwestorow",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "08:05",
     "kind": "news",
@@ -66,6 +77,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "08:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Silne wzrosty przychodów Grodna w listopadzie 2026 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/silne-wzrosty-przychodow-grodna-w-listopadzie-2026-roku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:21",
     "kind": "news",
@@ -151,6 +171,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "08:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zapasy gazu w magazynach UE wynoszą niecałe 64 proc., w Polsce poniżej 90 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444899",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:16",
     "kind": "pap",
@@ -253,6 +282,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DANKS S.A.: Zmiana regulaminu programu skupu akcji własnych Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272082",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Erste Group obniżył wycenę dla akcji spółki Noctiluca do 81,4 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/erste-group-obnizyl-wycene-dla-akcji-spolki-noctiluca-do-814-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:28",
     "kind": "espi",
