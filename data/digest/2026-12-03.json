@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 7,
+  "korporacyjne": 8,
   "makro_pl": 10,
   "swiat_rynki": 9,
   "energetyka_surowce": 7,
@@ -12,20 +12,20 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 17
+  "pozostale": 20
  },
- "duplicatesRemoved": 25,
- "total": 94,
+ "duplicatesRemoved": 26,
+ "total": 99,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "11:09",
-    "kind": "pap",
+    "time": "11:07",
+    "kind": "news",
     "ticker": null,
     "title": "DZIEŃ NA GPW: Na giełdzie spadki, ale WIG Energia rośnie i jest na historycznym maksimum",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444935",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dzien-na-gpw-na-gieldzie-spadki-ale-wig-energia-rosnie-i-jest-na-historycznym",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -169,6 +169,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NOVINA S.A.: Nabycie akcji Emitenta w ramach skupu akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272095",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "10:35",
     "kind": "espi",
@@ -534,6 +545,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Creotech Quantum ma porozumienie o współpracy z Merqury Cybersecurity",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444938",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRP: Wizyta Prezydenta RP wraz z Małżonką w Stanach Zjednoczonych Ameryki (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-444937",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Creotech Quantum podpisała porozumienie o współpracy z Merqury Cybersecurity. Celem integracja technologii QKD z istniejącą infrastrukturą sieciową",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/creotech-quantum-podpisala-porozumienie-o-wspolpracy-z-merqury-cybersecurity",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:09",
     "kind": "pap",
