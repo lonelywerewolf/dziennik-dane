@@ -1,24 +1,35 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 14,
+  "podsumowania": 15,
   "wyniki": 8,
   "rekomendacje": 3,
   "korporacyjne": 66,
-  "makro_pl": 18,
-  "swiat_rynki": 18,
+  "makro_pl": 19,
+  "swiat_rynki": 19,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
   "fundusze_drobne": 13,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 64
+  "pozostale": 65
  },
- "duplicatesRemoved": 106,
- "total": 328,
+ "duplicatesRemoved": 113,
+ "total": 339,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445122",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:32",
     "kind": "pap",
@@ -262,6 +273,18 @@
   ],
   "korporacyjne": [
    {
+    "time": "17:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Argumenol kupi akcje ZE PAK zgłoszone w wezwaniu mimo braku umowy o współpracy ze spółką",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/argumenol-kupi-akcje-ze-pak-zgloszone-w-wezwaniu-mimo-braku-umowy-o-wspolpracy",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie",
+     "umowa"
+    ]
+   },
+   {
     "time": "17:30",
     "kind": "news",
     "ticker": null,
@@ -270,18 +293,6 @@
     "src": "strefainwestorow",
     "flags": [
      "emisja"
-    ]
-   },
-   {
-    "time": "17:30",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Argumenol kupi akcje ZE PAK zgłoszone w wezwaniu mimo braku umowy o współpracy ze spółką",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445109",
-    "src": "bossa",
-    "flags": [
-     "wezwanie",
-     "umowa"
     ]
    },
    {
@@ -977,12 +988,21 @@
   ],
   "makro_pl": [
    {
-    "time": "17:34",
+    "time": "17:44",
     "kind": "pap",
     "ticker": null,
-    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW obligacji strukturyzowanych wyemitowanych przez MORGAN STANLEY & CO. INTERNATIONAL PLC",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445112",
+    "title": "Kruk chce wyemitować obligacje do 450 mln zł oraz wykonać przedterminowy wykup obligacji serii AL4",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445119",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW obligacji strukturyzowanych wyemitowanych przez MORGAN STANLEY & CO. INTERNATIONAL PLC",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/gpw-w-sprawie-wprowadzenia-do-obrotu-gieldowego-na-glownym-rynku-gpw-obligacji",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1140,6 +1160,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych wyemitowanych przez RAIFFEISEN BANK INTERNATIONAL AG",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/gpw-w-sprawie-dopuszczenia-do-obrotu-gieldowego-na-glownym-rynku-gpw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:21",
     "kind": "news",
@@ -1600,6 +1629,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: Komunikat",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445120",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:39",
     "kind": "pap",
