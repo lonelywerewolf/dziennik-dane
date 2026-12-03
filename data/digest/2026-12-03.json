@@ -4,28 +4,28 @@
   "podsumowania": 16,
   "wyniki": 8,
   "rekomendacje": 3,
-  "korporacyjne": 68,
+  "korporacyjne": 69,
   "makro_pl": 21,
   "swiat_rynki": 19,
   "energetyka_surowce": 12,
   "nieruchomosci": 2,
   "fundusze_drobne": 14,
-  "twoje_spolki": 4,
+  "twoje_spolki": 5,
   "obserwowane": 0,
   "pozostale": 71
  },
- "duplicatesRemoved": 119,
- "total": 357,
+ "duplicatesRemoved": 121,
+ "total": 361,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "18:09",
-    "kind": "pap",
+    "time": "18:20",
+    "kind": "news",
     "ticker": null,
     "title": "DZIEŃ NA RYNKACH: Indeksy w Europie na plusach; najdłuższa seria wzrostów od VIII",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445134",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dzien-na-rynkach-indeksy-w-europie-na-plusach-najdluzsza-seria-wzrostow-od-viii",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -281,6 +281,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COMPERIA.PL S.A.: Zawarcie aneksu do umowy o kredyt w rachunku bieżącym Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272168",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:08",
     "kind": "pap",
@@ -1642,6 +1653,15 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": "DIG",
+    "title": "Po sesji 18 XII WIG20 bez zmian; w mWIG40 Comp i Digital Network zastąpią AmRest i Asseco SEE - GPW Benchmark",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/po-sesji-18-xii-wig20-bez-zmian-w-mwig40-comp-i-digital-network-zastapia-amrest",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:01",
     "kind": "news",
