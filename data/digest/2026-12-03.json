@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 33,
+  "korporacyjne": 37,
   "makro_pl": 14,
-  "swiat_rynki": 15,
+  "swiat_rynki": 16,
   "energetyka_surowce": 11,
   "nieruchomosci": 2,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 8,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 51
+  "pozostale": 55
  },
- "duplicatesRemoved": 76,
- "total": 230,
+ "duplicatesRemoved": 78,
+ "total": 242,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -187,6 +187,50 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezes NBP skłonny zaproponować zarządowi NBP dalsze zakupy złota",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445053",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RPP czeka na styczeń i wiedzę o losach programu \"CPN\" - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445052",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RPP nie kieruje się kursem złotego przy swoich decyzjach - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445050",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wahania PLN nie są wielkie - prezes NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445047",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "15:34",
     "kind": "pap",
@@ -674,6 +718,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI spada o 0,8 proc., a S&P500 traci 0,5 proc.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/po-otwarciu-sesji-dji-spada-o-08-proc-sp500-traci-05-proc",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:31",
     "kind": "pap",
     "ticker": null,
@@ -934,6 +987,17 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Korekta raportu bieżącego nr 64/2026 dot. powiadomienia notyfikacyjnego od Venture Fundusz Inwestycyjny Zamknięty",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272142",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
     "time": "15:13",
     "kind": "pap",
     "ticker": null,
@@ -1041,6 +1105,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MSZ: Wicepremier Radosław Sikorski weźmie udział w konferencji ministerialnej poświęconej rosyjskiej flocie złomu i przeciwdziałaniu obchodzeniu sankcji (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445051",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Polska wśród liderów europejskiej AI. Powstaje European Future AI Initiative (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445049",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Geoff Keighley zachęca fanów Wiedźmina do oglądania gali The Game Awards",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/geoff-keighley-zacheca-fanow-wiedzmina-do-ogladania-gali-game-awards",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Krajowy plan migracji do kryptografii postkwantowej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445046",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:18",
     "kind": "pap",
