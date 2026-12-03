@@ -4,18 +4,18 @@
   "podsumowania": 16,
   "wyniki": 8,
   "rekomendacje": 3,
-  "korporacyjne": 69,
+  "korporacyjne": 70,
   "makro_pl": 22,
-  "swiat_rynki": 19,
+  "swiat_rynki": 20,
   "energetyka_surowce": 13,
   "nieruchomosci": 2,
   "fundusze_drobne": 14,
   "twoje_spolki": 5,
   "obserwowane": 0,
-  "pozostale": 75
+  "pozostale": 77
  },
- "duplicatesRemoved": 123,
- "total": 369,
+ "duplicatesRemoved": 125,
+ "total": 375,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -281,6 +281,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUMECH DEFENSE PARTNERS S.A.: Informacja o transakcjach na prawach poboru akcji serii E",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272174",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:19",
     "kind": "espi",
@@ -1228,6 +1237,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445149",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:41",
     "kind": "news",
     "ticker": null,
@@ -1723,6 +1741,26 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUDIMEX: Rezygnacja członka Rady Nadzorczej Budimex S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272175",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "18:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KUBOTA S.A.: Otrzymanie zawiadomień o zmianie udziału w ogólnej liczbie głosów Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272173",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:43",
     "kind": "espi",
