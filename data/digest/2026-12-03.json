@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 37,
-  "makro_pl": 14,
+  "korporacyjne": 42,
+  "makro_pl": 16,
   "swiat_rynki": 16,
-  "energetyka_surowce": 11,
+  "energetyka_surowce": 12,
   "nieruchomosci": 2,
   "fundusze_drobne": 8,
   "twoje_spolki": 4,
   "obserwowane": 0,
   "pozostale": 55
  },
- "duplicatesRemoved": 78,
- "total": 242,
+ "duplicatesRemoved": 80,
+ "total": 252,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -187,6 +187,61 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MSWiA: Polska i Czechy zacieśniają współpracę policyjną. Ministrowie Marcin Kierwiński i Lubomír Metnar podpisali nową umowę o bezpieczeństwie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445061",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezes NBP skłonny do dalszych zakupów złota, kolejny cel np. 800 t. (aktl.)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/prezes-nbp-sklonny-do-dalszych-zakupow-zlota-kolejny-cel-np-800-t-aktl",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DELKO S.A.: Lista akcjonariuszy posiadających co najmniej 5% głosów na WZA Spółki w dniu 3 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272145",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "15:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DELKO S.A.: Informacja dotycząca decyzji Zwyczajnego Walnego Zgromadzenia Delko SA w sprawie wypłaty dywidendy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272144",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "15:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DELKO S.A.: Treść uchwał podjętych przez Zwyczajne Walne Zgromadzenie Akcjonariuszy w dniu 3 grudnia 2026 r",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272143",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "15:45",
     "kind": "pap",
@@ -590,6 +645,24 @@
   ],
   "makro_pl": [
    {
+    "time": "15:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI composite w USA w listopadzie: 53,7 pkt. Wstępnie: 54,6 pkt. Poprzednio: 55,9 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445056",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w usługach USA w listopadzie: 53,8 pkt. Wstępnie: 54,7 pkt. Poprzednio: 56,1 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445055",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:09",
     "kind": "espi",
     "ticker": null,
@@ -865,6 +938,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "15:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bogdanka zawarła z Enea Wytwarzanie i Enea EP aneksy do umów na dostawę węgla",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/bogdanka-zawarla-z-enea-wytwarzanie-i-enea-ep-aneksy-do-umow-na-dostawe-wegla",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:28",
     "kind": "espi",
