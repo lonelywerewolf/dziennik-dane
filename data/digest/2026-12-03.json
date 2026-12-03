@@ -3,8 +3,8 @@
  "counts": {
   "podsumowania": 16,
   "wyniki": 8,
-  "rekomendacje": 3,
-  "korporacyjne": 71,
+  "rekomendacje": 4,
+  "korporacyjne": 72,
   "makro_pl": 22,
   "swiat_rynki": 20,
   "energetyka_surowce": 13,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 77
  },
- "duplicatesRemoved": 125,
- "total": 376,
+ "duplicatesRemoved": 127,
+ "total": 380,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -253,6 +253,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "19:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rekomendacje MC ws. kryptografii postkwantowej dobrym sygnałem; zagrożenia HNDL realne - AI Chamber",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445153",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:26",
     "kind": "pap",
     "ticker": null,
@@ -282,12 +291,12 @@
   ],
   "korporacyjne": [
    {
-    "time": "19:05",
-    "kind": "pap",
+    "time": "19:13",
+    "kind": "news",
     "ticker": null,
     "title": "B.Handlowy zakłada ok. 18 proc. ROE w '29; chce nadal wypłacać min. 75 proc. zysku na dywidendę - strategia",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445151",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/bhandlowy-zaklada-ok-18-proc-roe-w-29-chce-nadal-wyplacac-min-75-proc-zysku-na",
+    "src": "strefainwestorow",
     "flags": [
      "dywidenda"
     ]
@@ -299,6 +308,15 @@
     "title": "BUMECH DEFENSE PARTNERS S.A.: Informacja o transakcjach na prawach poboru akcji serii E",
     "url": "https://bossa.pl/analizy/komunikaty#message-272174",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "LPP stawia na wzrost organiczny, nie myśli o przejęciach",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/lpp-stawia-na-wzrost-organiczny-nie-mysli-o-przejeciach",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
