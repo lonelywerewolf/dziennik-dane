@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
  "counts": {
-  "podsumowania": 12,
-  "wyniki": 6,
+  "podsumowania": 13,
+  "wyniki": 8,
   "rekomendacje": 3,
-  "korporacyjne": 58,
+  "korporacyjne": 62,
   "makro_pl": 17,
   "swiat_rynki": 18,
   "energetyka_surowce": 12,
@@ -14,11 +14,22 @@
   "obserwowane": 0,
   "pozostale": 61
  },
- "duplicatesRemoved": 98,
- "total": 303,
+ "duplicatesRemoved": 101,
+ "total": 313,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Złoty lekko osłabił się po wypowiedzi prezesa NBP; możliwy brak podwyżek stóp w '27",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/dzien-na-fxfi-zloty-lekko-oslabil-sie-po-wypowiedzi-prezesa-nbp-mozliwy-brak",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "16:46",
     "kind": "skrot",
@@ -134,6 +145,24 @@
   ],
   "wyniki": [
    {
+    "time": "17:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "LPP fashion posts PLN 2.26 bln EBITDA in Q3 vs approx. PLN 2 bln expected by market",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/lpp-fashion-posts-pln-226-bln-ebitda-q3-vs-approx-pln-2-bln-expected-market",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przychody grupy LPP w okresie 1 XI-1 XII wzrosły o 24 proc. rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/przychody-grupy-lpp-w-okresie-1-xi-1-xii-wzrosly-o-24-proc-rdr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:13",
     "kind": "news",
     "ticker": null,
@@ -223,6 +252,50 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPEES: Rezygnacja Prezesa Zarządu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272162",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRUK S.A.: Przedterminowy całościowy wykup obligacji w ramach Pierwszego Programu Bezprospektowych Emisji Obligacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272161",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "17:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRUK S.A.: Emisja obligacji w ramach Pierwszego Programu Bezprospektowych Emisji Obligacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272160",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "17:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zawiadomienie w sprawie nieziszczenia się warunku określonego w wezwaniu do zapisywania się na sprzedaż akcji ZE PAK S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445100",
+    "src": "bossa",
+    "flags": [
+     "wezwanie"
+    ]
+   },
    {
     "time": "17:05",
     "kind": "espi",
