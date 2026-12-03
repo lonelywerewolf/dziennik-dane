@@ -2,11 +2,11 @@
  "date": "2026-12-03",
  "counts": {
   "podsumowania": 4,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 2,
   "makro_pl": 3,
-  "swiat_rynki": 0,
+  "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 3
  },
- "duplicatesRemoved": 7,
- "total": 22,
+ "duplicatesRemoved": 9,
+ "total": 26,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -56,7 +56,19 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "07:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRODNO S.A.: Szacunkowe przychody za listopad 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272080",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [
    {
@@ -102,16 +114,26 @@
     "flags": []
    },
    {
-    "time": "06:33",
-    "kind": "pap",
+    "time": "06:34",
+    "kind": "news",
     "ticker": null,
     "title": "Rentowności obligacji wybranych państw (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-444876",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/rentownosci-obligacji-wybranych-panstw-tabela",
+    "src": "strefainwestorow",
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy w dół; w centrum uwagi sytuacja w cieśninie Ormuz i zapasy paliw w USA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261203/ceny-ropy-w-dol-w-centrum-uwagi-sytuacja-w-ciesninie-ormuz-i-zapasy-paliw-w-usa",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:32",
