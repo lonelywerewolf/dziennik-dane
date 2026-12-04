@@ -4,7 +4,7 @@
   "podsumowania": 13,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 41,
+  "korporacyjne": 42,
   "makro_pl": 25,
   "swiat_rynki": 12,
   "energetyka_surowce": 6,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 50
+  "pozostale": 51
  },
- "duplicatesRemoved": 82,
- "total": 247,
+ "duplicatesRemoved": 83,
+ "total": 250,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -214,6 +214,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezes Benefit Systems Robert Sokołowski złożył rezygnację",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/prezes-benefit-systems-robert-sokolowski-zlozyl-rezygnacje",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "17:12",
     "kind": "espi",
@@ -1160,6 +1171,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SPYROSOFT S.A.: Zawiadomienia o zmianie udziału w ogólnej liczbie głosów w Spółce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272271",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:13",
     "kind": "espi",
