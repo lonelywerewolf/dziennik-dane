@@ -3,9 +3,9 @@
  "counts": {
   "podsumowania": 10,
   "wyniki": 4,
-  "rekomendacje": 2,
+  "rekomendacje": 3,
   "korporacyjne": 7,
-  "makro_pl": 12,
+  "makro_pl": 14,
   "swiat_rynki": 4,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 19
  },
- "duplicatesRemoved": 23,
- "total": 85,
+ "duplicatesRemoved": 25,
+ "total": 90,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -157,6 +157,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "11:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MSiT: Aktualizacja rekomendacji dotyczących udziału zawodników z Rosji we współzawodnictwie sportowym na terenie Polski (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445228",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:13",
     "kind": "news",
     "ticker": null,
@@ -251,6 +260,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Sejm rozpoczyna prace nad ustawą o pieczy współdzielonej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445226",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 236/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/tabela-kursow-srednich-nbp-nr-236anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:15",
     "kind": "pap",
