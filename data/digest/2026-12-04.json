@@ -4,7 +4,7 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 3,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 6
  },
- "duplicatesRemoved": 4,
- "total": 16,
+ "duplicatesRemoved": 7,
+ "total": 22,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -58,15 +58,25 @@
   ],
   "wyniki": [],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "08:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "Erosion zadebiutuje 2 kwietnia 2027 r. - Plot Twist i Lyrical Games ogłaszają datę premiery i zapraszają na otwarte playtesty na Steam",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/erosion-zadebiutuje-2-kwietnia-2027-r-plot-twist-i-lyrical-games-oglaszaja-date",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "makro_pl": [
    {
-    "time": "08:09",
-    "kind": "pap",
+    "time": "08:13",
+    "kind": "news",
     "ticker": null,
     "title": "BGK zaakceptował warunki sprzedaży obligacji FPC0931 o wartości 1 mld zł",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445186",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/bgk-zaakceptowal-warunki-sprzedazy-obligacji-fpc0931-o-wartosci-1-mld-zl",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -91,12 +101,12 @@
   "swiat_rynki": [],
   "energetyka_surowce": [
    {
-    "time": "07:49",
-    "kind": "pap",
+    "time": "08:15",
+    "kind": "news",
     "ticker": null,
     "title": "Notowania metali bazowych, węgla i paliw (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445185",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/notowania-metali-bazowych-wegla-i-paliw-tabela",
+    "src": "strefainwestorow",
     "flags": []
    }
   ],
@@ -105,6 +115,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANCO SANTANDER S.A.: Changes to the reporting of the Group’s financial information in the US, effective from the fourth quarter of 2026, following the completion of the Webster acquisition",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272186",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Plot Twist ujawnia Reboop na PC Gaming Show: Most Wanted – drugi projekt studia powstaje z Infogrames, labelem wydawniczym Atari",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/plot-twist-ujawnia-reboop-na-pc-gaming-show-most-wanted-drugi-projekt-studia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:49",
     "kind": "news",
@@ -127,18 +155,18 @@
     "time": "07:02",
     "kind": "news",
     "ticker": null,
-    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
-    "url": "https://strefainwestorow.pl/wiadomosci/20261204/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-04",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-04",
     "src": "strefainwestorow",
     "flags": []
    },
    {
-    "time": "06:00",
-    "kind": "pap",
+    "time": "07:02",
+    "kind": "news",
     "ticker": null,
-    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-04",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445176",
-    "src": "bossa",
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "src": "strefainwestorow",
     "flags": []
    }
   ]
