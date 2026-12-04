@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 13,
-  "makro_pl": 14,
+  "korporacyjne": 14,
+  "makro_pl": 15,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 24
+  "pozostale": 26
  },
- "duplicatesRemoved": 32,
- "total": 111,
+ "duplicatesRemoved": 34,
+ "total": 117,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -241,6 +241,17 @@
    },
    {
     "time": "12:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "B. Handlowy chce maksymalizować wypłaty dywidend; w kredytach chce rosnąć szybciej niż rynek",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/b-handlowy-chce-maksymalizowac-wyplaty-dywidend-w-kredytach-chce-rosnac",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "12:08",
     "kind": "espi",
     "ticker": null,
     "title": "PTWP S.A.: Powiadomienie o transakcji w trybie art. 19 MAR",
@@ -325,6 +336,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Premier w Sejmie: Wotum nieufności dla ministra od PiS to największy komplement (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445249",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:46",
     "kind": "pap",
@@ -563,6 +583,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CIS: Wizyta marszałek Senatu w Londynie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445253",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:43",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ROCKGAME S.A.: Ustalenie daty premiery pełnej wersji gry pt. Train Station Project",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272211",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:13",
     "kind": "pap",
