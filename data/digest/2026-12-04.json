@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 20,
-  "makro_pl": 21,
+  "korporacyjne": 22,
+  "makro_pl": 23,
   "swiat_rynki": 5,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 37
+  "pozostale": 39
  },
- "duplicatesRemoved": 51,
- "total": 159,
+ "duplicatesRemoved": 55,
+ "total": 169,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -185,6 +185,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUMECH DEFENSE PARTNERS S.A.: Informacja o transakcjach na prawach poboru akcji serii E",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272239",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KPPD: Aneks do umowy kaucji z RDLP Szczecinek.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272237",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:50",
     "kind": "espi",
@@ -403,6 +423,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przed zbliżającymi się wyborami rząd będzie prowadził akomodacyjną politykę fiskalną - Citi (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445292",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Część członków RPP w XI było za dostosowaniem poziomu stóp proc. - minutes RPP z XI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/czesc-czlonkow-rpp-w-xi-bylo-za-dostosowaniem-poziomu-stop-proc-minutes-rpp-z",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:34",
     "kind": "pap",
@@ -723,11 +761,29 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "13:43",
+    "time": "14:05",
     "kind": "pap",
     "ticker": null,
+    "title": "MS: Łatwiejsze dochodzenie roszczeń wobec banków i odciążenie sądów (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445296",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:01",
+    "kind": "news",
+    "ticker": null,
     "title": "EBI i banki rozwoju chcą przeznaczyć 500 mln euro na fundusze inwestujące w sektor obronności",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445289",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/ebi-i-banki-rozwoju-chca-przeznaczyc-500-mln-euro-na-fundusze-inwestujace-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATENDE S.A.: Zawarcie istotnych umów z klientem z sektora publicznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272238",
     "src": "bossa",
     "flags": []
    },
