@@ -1,12 +1,12 @@
 {
  "date": "2026-12-04",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 12,
   "wyniki": 4,
   "rekomendacje": 3,
   "korporacyjne": 37,
   "makro_pl": 23,
-  "swiat_rynki": 11,
+  "swiat_rynki": 12,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 9,
@@ -14,11 +14,20 @@
   "obserwowane": 0,
   "pozostale": 46
  },
- "duplicatesRemoved": 78,
- "total": 227,
+ "duplicatesRemoved": 79,
+ "total": 230,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Główne indeksy kończą tydzień na plusach; rynki będą pod wpływem Fed i notowań USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/dzien-na-gpw-glowne-indeksy-koncza-tydzien-na-plusach-rynki-beda-pod-wplywem",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:36",
     "kind": "news",
@@ -807,6 +816,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "16:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INTERBUD-LUBLIN S.A.: Zawarcie przez spółkę zależną umów o wykonanie poszczególnych robót budowlanych w ramach inwestycji „Zielony Felin”",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272263",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:04",
     "kind": "pap",
