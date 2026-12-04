@@ -4,8 +4,8 @@
   "podsumowania": 9,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 6,
-  "makro_pl": 11,
+  "korporacyjne": 7,
+  "makro_pl": 12,
   "swiat_rynki": 4,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
@@ -15,7 +15,7 @@
   "pozostale": 18
  },
  "duplicatesRemoved": 21,
- "total": 79,
+ "total": 81,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -166,6 +166,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "11:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ONDE S.A.: Otrzymanie polecenia rozpoczęcia prac dla umowy o wartości ok. 63,4 mln zł netto na wykonanie robót budowlanych dla Magazynu Energii.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272196",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "10:00",
     "kind": "pap",
     "ticker": null,
@@ -229,6 +240,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sejm uchwalił ustawę budżetową na rok 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445222",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:15",
     "kind": "pap",
