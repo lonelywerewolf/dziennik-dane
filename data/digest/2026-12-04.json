@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 37,
-  "makro_pl": 23,
+  "korporacyjne": 41,
+  "makro_pl": 25,
   "swiat_rynki": 12,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 48
+  "pozostale": 50
  },
  "duplicatesRemoved": 82,
- "total": 239,
+ "total": 247,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -214,6 +214,51 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SPYROSOFT S.A.: Informacje o transakcjach na akcjach Spółki otrzymane na podstawie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272269",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "17:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BENEFIT SYSTEMS S.A.: Rezygnacja Prezesa Zarządu Benefit Systems S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272267",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ECC GAMES S.A.: Informacja o transakcjach wykonywanych przez osoby pełniące obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272266",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "17:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZORTRAX S.A.: Zawarcie umowy dotyczącej pozyskania finansowania strategicznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272265",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "16:27",
     "kind": "espi",
@@ -614,6 +659,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - obligacja SCM012",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445348",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Benchmark: sprostowanie daty wyjścia obligacji SCM012 z indeksu POLCBF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/gpw-benchmark-sprostowanie-daty-wyjscia-obligacji-scm012-z-indeksu-polcbf",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:39",
     "kind": "news",
@@ -1097,6 +1160,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "URTESTE S.A.: Warunkowa rejestracja akcji serii I w depozycie papierów wartościowych prowadzonym przez KDPW S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272270",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "European Defence Group S.A.: Aktualizacja informacji na temat planów spółki zależnej w zakresie rynków kapitałowych.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272268",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:59",
     "kind": "pap",
