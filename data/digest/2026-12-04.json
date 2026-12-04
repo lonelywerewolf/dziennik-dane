@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 16,
-  "makro_pl": 19,
+  "korporacyjne": 19,
+  "makro_pl": 21,
   "swiat_rynki": 5,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 35
+  "pozostale": 37
  },
- "duplicatesRemoved": 47,
- "total": 146,
+ "duplicatesRemoved": 51,
+ "total": 158,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -185,6 +185,40 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Podpisano umowy na zakup zestawów rakietowych Piorun dla Litwy i Holandii w ramach zamówień z SAFE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445288",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:41",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ALL IN! GAMES S.A.: Transakcje zrealizowane przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272235",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "13:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CREOTECH INSTRUMENTS S.A.: Zamknięcie transakcji przewidzianej Umową Inwestycyjną – wniesienie przez Spółkę ZCP do spółki zależnej Creotech Geo P.S.A. oraz realizacja inwestycji przez Inwestora",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272231",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:12",
     "kind": "espi",
@@ -358,6 +392,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: S. Krajewski o działaniach dla rolnictwa. Sejm odrzucił wniosek o wotum nieufności (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445282",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Produkcja usług we wrześniu w Polsce wzrosła o 6,2 proc. rdr - Eurostat (popr.)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445280",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:29",
     "kind": "pap",
@@ -581,6 +633,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "W kolejnych dniach ceny paliw na stacjach nie powinny rosnąć - BM Reflex",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/w-kolejnych-dniach-ceny-paliw-na-stacjach-nie-powinny-rosnac-bm-reflex",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:04",
     "kind": "news",
     "ticker": null,
@@ -650,6 +711,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "EBI i banki rozwoju chcą przeznaczyć 500 mln euro na fundusze inwestujące w sektor obronności",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445289",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COMP: Uchwały podjęte na Nadzwyczajnym Walnym Zgromadzeniu Comp S.A. w dniu 4 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272233",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:21",
     "kind": "espi",
