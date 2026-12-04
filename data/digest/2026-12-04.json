@@ -10,12 +10,12 @@
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
   "fundusze_drobne": 11,
-  "twoje_spolki": 0,
+  "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 67
+  "pozostale": 68
  },
  "duplicatesRemoved": 94,
- "total": 302,
+ "total": 306,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1423,9 +1423,46 @@
     "flags": []
    }
   ],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "22:17",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "\"Strategiczny partner” Nvidii powiązany z chińskim państwem - media",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445399",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "22:15",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "DZIEŃ NA RYNKACH: Giełdy w USA wyraźnie w dół, Spadkom przewodziła Nvidia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445398",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "21:04",
+    "kind": "news",
+    "ticker": "NVDA",
+    "title": "Dzień na rynkach: giełdy w USA wyraźnie w dół, Nvidia liderem spadków",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/dzien-na-rynkach-gieldy-w-usa-wyraznie-w-dol-nvidia-liderem-spadkow",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "22:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ADVANCED MEDICAL EQUIPMENT SA (15/2026) Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445400",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "22:03",
     "kind": "pap",
