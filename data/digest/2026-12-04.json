@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 19,
+  "korporacyjne": 20,
   "makro_pl": 21,
   "swiat_rynki": 5,
   "energetyka_surowce": 5,
@@ -15,7 +15,7 @@
   "pozostale": 37
  },
  "duplicatesRemoved": 51,
- "total": 158,
+ "total": 159,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -185,6 +185,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COMP: Wykaz akcjonariuszy Spółki posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu Comp S.A. w dniu 4 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272236",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "13:42",
     "kind": "pap",
