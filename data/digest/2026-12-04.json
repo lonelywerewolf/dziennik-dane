@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 14
+  "pozostale": 16
  },
  "duplicatesRemoved": 16,
- "total": 64,
+ "total": 66,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -356,6 +356,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445214",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ANALIZY ONLINE S.A.: Informacja poufna – łączna wartość aktywów netto zgromadzonych na platformie KupFundusz.pl na dzień 30 listopada 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272195",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:25",
     "kind": "espi",
