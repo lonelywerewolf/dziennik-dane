@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
  "counts": {
-  "podsumowania": 16,
+  "podsumowania": 17,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 46,
+  "korporacyjne": 48,
   "makro_pl": 26,
   "swiat_rynki": 14,
   "energetyka_surowce": 6,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 55
+  "pozostale": 58
  },
- "duplicatesRemoved": 85,
- "total": 266,
+ "duplicatesRemoved": 86,
+ "total": 273,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Mieszane nastroje na giełdach w Europie; w centrum uwagi payrolls i AI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/dzien-na-rynkach-mieszane-nastroje-na-gieldach-w-europie-w-centrum-uwagi",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:33",
     "kind": "pap",
@@ -243,6 +252,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKP Cargo: zarządca masy sanacyjnej rozpoczyna realizację programu zmian w 10 obszarach",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/pkp-cargo-zarzadca-masy-sanacyjnej-rozpoczyna-realizacje-programu-zmian-w-10",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "18:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zarządca PKP Cargo rozpoczyna realizację programu zmian",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445372",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "18:02",
     "kind": "pap",
@@ -1269,6 +1300,35 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Sąd odmówił wstrzymania decyzji o odwołaniu Michała Sopińskiego z funkcji Rektora-Komendanta AWS (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445371",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "18:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANK PEKAO S.A.: Daty przekazywania przez Bank Polska Kasa Opieki S.A. raportów okresowych w 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272275",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CAPITEA S.A.: Wykreślenie z rejestru zastawów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272274",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:53",
     "kind": "news",
