@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 7,
+  "korporacyjne": 9,
   "makro_pl": 14,
   "swiat_rynki": 4,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 24
  },
- "duplicatesRemoved": 26,
- "total": 94,
+ "duplicatesRemoved": 30,
+ "total": 103,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -186,6 +186,40 @@
   ],
   "korporacyjne": [
    {
+    "time": "12:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COMP: Zawiadomienia o transakcjach na akcjach Spółki zawartych przez osobę pełniącą obowiązki zarządcze oraz osobę blisko z nią związaną",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272202",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "12:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PTWP S.A.: Powiadomienie o transakcji w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272200",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "11:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF nie widzi jednoznacznych argumentów za stopą NBP w kredytach hipotecznych - Drop, MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/mf-nie-widzi-jednoznacznych-argumentow-za-stopa-nbp-w-kredytach-hipotecznych",
+    "src": "strefainwestorow",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "11:29",
     "kind": "espi",
     "ticker": null,
@@ -194,17 +228,6 @@
     "src": "bossa",
     "flags": [
      "umowa"
-    ]
-   },
-   {
-    "time": "10:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "MF nie widzi jednoznacznych argumentów za stopą NBP w kredytach hipotecznych - Drop, MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445207",
-    "src": "bossa",
-    "flags": [
-     "akcjonariat"
     ]
    },
    {
@@ -480,6 +503,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "infMeta odrzuca zarzuty Komisji Europejskiej w sprawie oszukańczych reklam",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445239",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "W przyszłym tygodniu cena Pb95 może znaleźć się w przedziale 5,92-6,05 zł/l - e-petrol",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/w-przyszlym-tygodniu-cena-pb95-moze-znalezc-sie-w-przedziale-592-605-zll-e",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w weekend i poniedziałek wyniesie 5,98 zł/l, dla ON 7,22 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445235",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:01",
     "kind": "espi",
