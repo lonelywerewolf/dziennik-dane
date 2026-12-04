@@ -1,15 +1,15 @@
 {
  "last": {
-  "runAt": "2026-12-04T15:14:26+01:00",
+  "runAt": "2026-12-04T15:25:26+01:00",
   "sources": {
    "bossa": {
     "pages": 2,
-    "new": 4,
+    "new": 1,
     "complete": true,
-    "newest": "2026-12-04T15:09:00+01:00",
+    "newest": "2026-12-04T15:24:00+01:00",
     "oldestSeen": "2026-12-04T13:00:00+01:00",
     "ok": true,
-    "sec": 5.3
+    "sec": 5.5
    },
    "espi_text": {
     "list": 20,
@@ -18,7 +18,7 @@
     "linked": 0,
     "errors": [],
     "ok": true,
-    "sec": 9.6
+    "sec": 16.6
    },
    "strefa": {
     "pages": 2,
@@ -41,14 +41,14 @@
     "oldest": "2025-11-05",
     "newest": "2026-12-03",
     "ok": true,
-    "sec": 7.9
+    "sec": 2.8
    },
    "gpw": {
     "ok": true,
     "items": 20,
-    "newest": "04-12-2026 15:05:34",
-    "oldestSeen": "04-12-2026 12:50:47",
-    "sec": 7.3
+    "newest": "04-12-2026 15:25:34",
+    "oldestSeen": "04-12-2026 12:57:47",
+    "sec": 15.2
    },
    "gpw_archive": {
     "days": 0,
@@ -72,13 +72,13 @@
     "sec": 0.0
    },
    "us_news": {
-    "new": 14,
+    "new": 9,
     "sources": {
-     "nasdaq": 14
+     "nasdaq": 9
     },
     "errors": [],
     "ok": true,
-    "sec": 19.5
+    "sec": 18.5
    },
    "quotes": {
     "ok": true,
@@ -101,7 +101,7 @@
     "new": 0,
     "errors": [],
     "ok": true,
-    "sec": 6.3
+    "sec": 7.9
    },
    "conditions": {
     "checked": 8,
@@ -111,8 +111,12 @@
    },
    "forum": {
     "ok": true,
-    "skipped": "ostatni odczyt < 1 h temu",
-    "sec": 0.0
+    "pages": 2,
+    "topics": 200,
+    "tracked": 7,
+    "new": 0,
+    "baseline": 0,
+    "sec": 6.3
    },
    "fundamentals": {
     "pl": 0,
@@ -132,7 +136,7 @@
     "errors": [],
     "ok": true,
     "pdfPending": 0,
-    "sec": 6.2
+    "sec": 3.1
    },
    "macro": {
     "ok": true,
@@ -144,12 +148,166 @@
     "sent": 0,
     "first": false,
     "commands": [],
-    "sec": 0.4
+    "sec": 0.5
    }
   },
   "blocked": {}
  },
  "runs": [
+  {
+   "runAt": "2026-12-04T15:25:26+01:00",
+   "sources": {
+    "bossa": {
+     "pages": 2,
+     "new": 1,
+     "complete": true,
+     "newest": "2026-12-04T15:24:00+01:00",
+     "oldestSeen": "2026-12-04T13:00:00+01:00",
+     "ok": true,
+     "sec": 5.5
+    },
+    "espi_text": {
+     "list": 20,
+     "tracked": 0,
+     "fetched": 0,
+     "linked": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 16.6
+    },
+    "strefa": {
+     "pages": 2,
+     "new": 0,
+     "complete": true,
+     "newest": "2026-12-04T14:36:01+01:00",
+     "oldestSeen": "2026-12-04T07:02:01+01:00",
+     "ok": true,
+     "sec": 3.2
+    },
+    "articles": {
+     "saved": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "recs": {
+     "new": 0,
+     "seen": 284,
+     "total": 320,
+     "oldest": "2025-11-05",
+     "newest": "2026-12-03",
+     "ok": true,
+     "sec": 2.8
+    },
+    "gpw": {
+     "ok": true,
+     "items": 20,
+     "newest": "04-12-2026 15:25:34",
+     "oldestSeen": "04-12-2026 12:57:47",
+     "sec": 15.2
+    },
+    "gpw_archive": {
+     "days": 0,
+     "errors": [],
+     "latest": "2026-12-03",
+     "stored": 284,
+     "ok": true,
+     "sec": 0.0
+    },
+    "tiingo": {
+     "history": 0,
+     "live": 10,
+     "errors": [],
+     "historySkipped": "historia co 3 h / po zamknięciu USA (limit Tiingo)",
+     "ok": false,
+     "sec": 0.2
+    },
+    "nasdaq": {
+     "ok": true,
+     "skipped": "ostatnio 14:39 – co najwyżej raz na godzinę",
+     "sec": 0.0
+    },
+    "us_news": {
+     "new": 9,
+     "sources": {
+      "nasdaq": 9
+     },
+     "errors": [],
+     "ok": true,
+     "sec": 18.5
+    },
+    "quotes": {
+     "ok": true,
+     "tickers": 26,
+     "sec": 0.1
+    },
+    "nbp": {
+     "ok": true,
+     "USD": [
+      "2026-12-04",
+      4.1175
+     ],
+     "EUR": [
+      "2026-12-04",
+      4.449
+     ],
+     "sec": 1.4
+    },
+    "insiders": {
+     "new": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 7.9
+    },
+    "conditions": {
+     "checked": 8,
+     "met": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "forum": {
+     "ok": true,
+     "pages": 2,
+     "topics": 200,
+     "tracked": 7,
+     "new": 0,
+     "baseline": 0,
+     "sec": 6.3
+    },
+    "fundamentals": {
+     "pl": 0,
+     "us": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "calendar": {
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "pwpa": {
+     "new": 0,
+     "texts": 0,
+     "errors": [],
+     "ok": true,
+     "pdfPending": 0,
+     "sec": 3.1
+    },
+    "macro": {
+     "ok": true,
+     "skipped": true,
+     "sec": 0.0
+    },
+    "telegram": {
+     "ok": true,
+     "sent": 0,
+     "first": false,
+     "commands": [],
+     "sec": 0.5
+    }
+   },
+   "blocked": {}
+  },
   {
    "runAt": "2026-12-04T15:14:26+01:00",
    "sources": {
@@ -6035,156 +6193,6 @@
      "ok": true,
      "pdfPending": 0,
      "sec": 2.9
-    },
-    "macro": {
-     "ok": true,
-     "skipped": true,
-     "sec": 0.0
-    },
-    "telegram": {
-     "ok": true,
-     "sent": 0,
-     "first": false,
-     "commands": [],
-     "sec": 0.5
-    }
-   },
-   "blocked": {}
-  },
-  {
-   "runAt": "2026-12-04T08:23:39+01:00",
-   "sources": {
-    "bossa": {
-     "pages": 2,
-     "new": 1,
-     "complete": true,
-     "newest": "2026-12-04T08:21:00+01:00",
-     "oldestSeen": "2026-12-03T18:00:00+01:00",
-     "ok": true,
-     "sec": 4.4
-    },
-    "espi_text": {
-     "list": 20,
-     "tracked": 0,
-     "fetched": 0,
-     "linked": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 5.2
-    },
-    "strefa": {
-     "pages": 2,
-     "new": 5,
-     "newest": "2026-12-04T08:15:14+01:00",
-     "oldestSeen": "2026-12-04T07:02:01+01:00",
-     "complete": false,
-     "ok": true,
-     "sec": 3.3
-    },
-    "articles": {
-     "saved": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "recs": {
-     "new": 0,
-     "seen": 284,
-     "total": 320,
-     "oldest": "2025-11-05",
-     "newest": "2026-12-03",
-     "ok": true,
-     "sec": 3.4
-    },
-    "gpw": {
-     "ok": true,
-     "items": 20,
-     "newest": "04-12-2026 08:21:33",
-     "oldestSeen": "03-12-2026 17:17:09",
-     "sec": 5.0
-    },
-    "gpw_archive": {
-     "days": 0,
-     "errors": [],
-     "latest": "2026-12-03",
-     "stored": 284,
-     "ok": true,
-     "sec": 0.0
-    },
-    "tiingo": {
-     "history": 0,
-     "live": 10,
-     "errors": [],
-     "historySkipped": "historia co 3 h / po zamknięciu USA (limit Tiingo)",
-     "ok": false,
-     "sec": 0.2
-    },
-    "nasdaq": {
-     "ok": true,
-     "skipped": "ostatnio 08:12 – co najwyżej raz na godzinę",
-     "sec": 0.0
-    },
-    "us_news": {
-     "new": 9,
-     "sources": {
-      "nasdaq": 9
-     },
-     "errors": [],
-     "ok": true,
-     "sec": 16.5
-    },
-    "quotes": {
-     "ok": true,
-     "tickers": 26,
-     "sec": 0.1
-    },
-    "nbp": {
-     "ok": true,
-     "USD": [
-      "2026-12-03",
-      4.1002
-     ],
-     "EUR": [
-      "2026-12-03",
-      4.4418
-     ],
-     "sec": 1.6
-    },
-    "insiders": {
-     "new": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 6.4
-    },
-    "conditions": {
-     "checked": 8,
-     "met": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "forum": {
-     "ok": true,
-     "skipped": "ostatni odczyt < 1 h temu",
-     "sec": 0.0
-    },
-    "fundamentals": {
-     "pl": 0,
-     "us": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "calendar": {
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "pwpa": {
-     "new": 1,
-     "texts": 0,
-     "errors": [],
-     "ok": true,
-     "pdfPending": 0,
-     "sec": 3.2
     },
     "macro": {
      "ok": true,
