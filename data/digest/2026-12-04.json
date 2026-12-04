@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 13,
   "wyniki": 4,
   "rekomendacje": 3,
   "korporacyjne": 37,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 47
+  "pozostale": 48
  },
- "duplicatesRemoved": 81,
- "total": 236,
+ "duplicatesRemoved": 82,
+ "total": 239,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:52",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - piątek, 4 grudnia 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/skrot-wiadomosci-piatek-4-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:19",
     "kind": "news",
@@ -1088,6 +1097,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "JUJUBEE SA (14/2026) Zakończenie subskrypcji lub sprzedaży, związanej z wprowadzeniem instrumentów finansowych emitenta do obrotu w alternatywnym systemie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445346",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:47",
     "kind": "news",
