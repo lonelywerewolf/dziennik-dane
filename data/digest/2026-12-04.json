@@ -1,24 +1,42 @@
 {
  "date": "2026-12-04",
  "counts": {
-  "podsumowania": 6,
-  "wyniki": 0,
-  "rekomendacje": 1,
-  "korporacyjne": 3,
+  "podsumowania": 8,
+  "wyniki": 1,
+  "rekomendacje": 2,
+  "korporacyjne": 4,
   "makro_pl": 6,
   "swiat_rynki": 1,
-  "energetyka_surowce": 2,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 9
+  "pozostale": 10
  },
- "duplicatesRemoved": 11,
- "total": 39,
+ "duplicatesRemoved": 14,
+ "total": 49,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4139,37 pkt (-0,51%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445201",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Złoty może osłabiać się nawet do 4,45/EUR, rentowności obligacji w dół",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/dzien-na-fxfi-zloty-moze-oslabiac-sie-nawet-do-445eur-rentownosci-obligacji-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:37",
     "kind": "news",
@@ -74,8 +92,27 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "09:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Equnico chce mocniej wejść na polski rynek i zwiększyć przychody do 1 mld zł w ‘29 (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445202",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "rekomendacje": [
+   {
+    "time": "09:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy w USA zniżkują; obawa o nadpodaż przeważa nad niepokojem o wojnę z Iranem",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/ceny-ropy-w-usa-znizkuja-obawa-o-nadpodaz-przewaza-nad-niepokojem-o-wojne-z",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:45",
     "kind": "news",
@@ -87,6 +124,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "09:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Creotech Quantum podpisał umowę o wartości ok. 11 mln zł na rozwój systemu QKD nowej generacji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/creotech-quantum-podpisal-umowe-o-wartosci-ok-11-mln-zl-na-rozwoj-systemu-qkd",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "09:04",
     "kind": "espi",
@@ -186,6 +234,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "09:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "Barbórka KGHM: odznaczenia dla pracowników Polskiej Miedzi i piękne górnicze tradycje (MediaRoom)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/barborka-kghm-odznaczenia-dla-pracownikow-polskiej-miedzi-i-piekne-gornicze",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:44",
     "kind": "espi",
     "ticker": null,
@@ -209,6 +266,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kurs LPP rośnie o 9,6 proc. do 30.520 zł, podczas gdy WIG20 spada o 0,6 proc.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/kurs-lpp-rosnie-o-96-proc-do-30520-zl-podczas-gdy-wig20-spada-o-06-proc",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:59",
     "kind": "espi",
