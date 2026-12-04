@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 22,
+  "korporacyjne": 25,
   "makro_pl": 23,
   "swiat_rynki": 5,
   "energetyka_surowce": 5,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 39
  },
- "duplicatesRemoved": 55,
- "total": 169,
+ "duplicatesRemoved": 56,
+ "total": 173,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -185,6 +185,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NANOGROUP S.A.: Podpisanie listu intencyjnego dotyczącego finansowania projektów NanoSanguis S.A., w szczególności tzw. substytutu krwi lub objęcia akcji nowej emisji NanoGroup S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272241",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "14:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GEOTRANS S.A.: Zawarcie umowy pożyczki przez spółki zależne od Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272240",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Atende ma umowy o łącznej wartości 154,9 mln zł netto",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/atende-ma-umowy-o-lacznej-wartosci-1549-mln-zl-netto",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:06",
     "kind": "espi",
