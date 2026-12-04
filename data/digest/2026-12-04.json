@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 3,
   "korporacyjne": 55,
-  "makro_pl": 27,
+  "makro_pl": 28,
   "swiat_rynki": 15,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 63
+  "pozostale": 64
  },
- "duplicatesRemoved": 92,
- "total": 293,
+ "duplicatesRemoved": 94,
+ "total": 297,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -896,6 +896,17 @@
     "time": "15:31",
     "kind": "news",
     "ticker": null,
+    "title": "Prognozy dla dolara i euro do złotego. Stopy procentowe bez zmian to ryzyko - ostrzegają analitycy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/prognozy-dla-dolara-i-euro-do-zlotego-stopy-procentowe-bez-zmian-ryzyko",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "15:31",
+    "kind": "news",
+    "ticker": null,
     "title": "Brak wyraźnych sygnałów na podwyżki stóp będzie ciążyć złotemu - Commerzbank (opinia)",
     "url": "https://strefainwestorow.pl/wiadomosci/20261204/brak-wyraznych-sygnalow-na-podwyzki-stop-bedzie-ciazyc-zlotemu-commerzbank",
     "src": "strefainwestorow",
@@ -1393,6 +1404,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "21:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Rosyjski atak powietrzny na terenie Ukrainy (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445392",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "20:10",
     "kind": "espi",
