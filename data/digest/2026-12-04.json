@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 15,
+  "korporacyjne": 16,
   "makro_pl": 16,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 32
+  "pozostale": 35
  },
- "duplicatesRemoved": 41,
- "total": 133,
+ "duplicatesRemoved": 45,
+ "total": 141,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -185,6 +185,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GENOMED S.A.: Zwołanie Nadzwyczajnego Walnego Zgromadzenia Akcjonariuszy Spółki Genomed S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272222",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "12:57",
     "kind": "espi",
@@ -613,6 +624,42 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "13:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Ustalenie tekstu jednolitego Statutu Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272226",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PKO BANK POLSKI S.A.: Daty przekazywania przez PKO Bank Polski S.A. raportów okresowych w 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272224",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRKA: Acquisition of treasury shares",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272221",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w weekend i poniedziałek wyniesie 5,98 zł/l, dla ON 7,22 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/cena-maksymalna-dla-benzyny-pb95-w-weekend-i-poniedzialek-wyniesie-598-zll-dla",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:03",
     "kind": "news",
     "ticker": null,
@@ -700,15 +747,6 @@
     "title": "W przyszłym tygodniu cena Pb95 może znaleźć się w przedziale 5,92-6,05 zł/l - e-petrol",
     "url": "https://strefainwestorow.pl/wiadomosci/20261204/w-przyszlym-tygodniu-cena-pb95-moze-znalezc-sie-w-przedziale-592-605-zll-e",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "12:08",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Cena maksymalna dla benzyny Pb95 w weekend i poniedziałek wyniesie 5,98 zł/l, dla ON 7,22 zł/l",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445235",
-    "src": "bossa",
     "flags": []
    },
    {
