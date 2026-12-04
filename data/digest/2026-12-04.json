@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 28,
+  "korporacyjne": 30,
   "makro_pl": 23,
-  "swiat_rynki": 6,
+  "swiat_rynki": 7,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 40
+  "pozostale": 41
  },
- "duplicatesRemoved": 58,
- "total": 180,
+ "duplicatesRemoved": 61,
+ "total": 187,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -186,6 +186,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "14:33",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SKARBIEC HOLDING S.A.: Wartość aktywów pod zarządzaniem Skarbiec TFI S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272247",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "14:27",
     "kind": "pap",
     "ticker": null,
@@ -194,6 +205,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "14:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Akcjonariusz większościowy Wittchen nie złoży ofert sprzedaży akcji w odpowiedzi na zaproszenie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/akcjonariusz-wiekszosciowy-wittchen-nie-zlozy-ofert-sprzedazy-akcji-w",
+    "src": "strefainwestorow",
+    "flags": [
+     "akcjonariat"
     ]
    },
    {
@@ -701,6 +723,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba nowych miejsc pracy w USA w XI: -6 tys. Konsensus: +90 tys. Poprzednio: +141 tys.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445310",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:21",
     "kind": "espi",
     "ticker": null,
@@ -835,6 +866,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PGZ przekazuje MESKO 368,75 mln zł na zwiększenie mocy produkcyjnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445308",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:14",
     "kind": "news",
