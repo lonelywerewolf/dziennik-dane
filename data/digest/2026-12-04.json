@@ -7,15 +7,15 @@
   "korporacyjne": 37,
   "makro_pl": 23,
   "swiat_rynki": 12,
-  "energetyka_surowce": 5,
+  "energetyka_surowce": 6,
   "nieruchomosci": 0,
-  "fundusze_drobne": 9,
+  "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 46
+  "pozostale": 47
  },
- "duplicatesRemoved": 79,
- "total": 230,
+ "duplicatesRemoved": 81,
+ "total": 236,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -927,6 +927,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "16:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Krajowy system elektroenergetyczny działa stabilnie - PSE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/krajowy-system-elektroenergetyczny-dziala-stabilnie-pse",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:15",
     "kind": "news",
     "ticker": null,
@@ -974,6 +983,24 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "16:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445343",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.03",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/ofe-wartosci-jednostek-rozrachunkowych-z-20261203",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:05",
     "kind": "espi",
@@ -1061,6 +1088,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Monnari za najważniejszy cel w 2027 roku stawia sobie poprawę rentowności",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/monnari-za-najwazniejszy-cel-w-2027-roku-stawia-sobie-poprawe-rentownosci",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:18",
     "kind": "pap",
