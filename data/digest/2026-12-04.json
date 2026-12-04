@@ -6,16 +6,16 @@
   "rekomendacje": 3,
   "korporacyjne": 32,
   "makro_pl": 23,
-  "swiat_rynki": 7,
+  "swiat_rynki": 8,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 42
+  "pozostale": 43
  },
- "duplicatesRemoved": 66,
- "total": 198,
+ "duplicatesRemoved": 70,
+ "total": 204,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -125,6 +125,15 @@
   ],
   "wyniki": [
    {
+    "time": "15:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Equnico chce mocniej wejść na polski rynek i zwiększyć przychody do 1 mld zł w ‘29 (wywiad)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/equnico-chce-mocniej-wejsc-na-polski-rynek-i-zwiekszyc-przychody-do-1-mld-zl-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:11",
     "kind": "news",
     "ticker": null,
@@ -155,15 +164,6 @@
      "wyniki",
      "umowa"
     ]
-   },
-   {
-    "time": "09:16",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Equnico chce mocniej wejść na polski rynek i zwiększyć przychody do 1 mld zł w ‘29 (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445202",
-    "src": "bossa",
-    "flags": []
    }
   ],
   "rekomendacje": [
@@ -545,6 +545,24 @@
   ],
   "makro_pl": [
    {
+    "time": "15:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Brak wyraźnych sygnałów na podwyżki stóp będzie ciążyć złotemu - Commerzbank (opinia)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/brak-wyraznych-sygnalow-na-podwyzki-stop-bedzie-ciazyc-zlotemu-commerzbank",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Produkcja usług we wrześniu w Polsce wzrosła o 6,2 proc. rdr - Eurostat (popr.)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/produkcja-uslug-we-wrzesniu-w-polsce-wzrosla-o-62-proc-rdr-eurostat-popr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:59",
     "kind": "pap",
     "ticker": null,
@@ -568,15 +586,6 @@
     "ticker": null,
     "title": "MRiRW: S. Krajewski o działaniach dla rolnictwa. Sejm odrzucił wniosek o wotum nieufności (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-445282",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "13:34",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Produkcja usług we wrześniu w Polsce wzrosła o 6,2 proc. rdr - Eurostat (popr.)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445280",
     "src": "bossa",
     "flags": []
    },
@@ -691,15 +700,6 @@
     ]
    },
    {
-    "time": "09:22",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Brak wyraźnych sygnałów na podwyżki stóp będzie ciążyć złotemu - Commerzbank (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445203",
-    "src": "bossa",
-    "flags": []
-   },
-   {
     "time": "08:55",
     "kind": "pap",
     "ticker": null,
@@ -755,6 +755,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "15:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: 25 mln euro – ok. 111 mln zł dla polskich sadowników! Minister dotrzymał słowa (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445324",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:33",
     "kind": "pap",
@@ -917,6 +926,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NANOGROUP S.A.: Wybór projektu ONCODEX-VET spółki zależnej NanoSanguis S.A. do dofinansowania w ramach programu Fundusze Europejskie dla Nowoczesnej Gospodarki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272254",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:24",
     "kind": "pap",
