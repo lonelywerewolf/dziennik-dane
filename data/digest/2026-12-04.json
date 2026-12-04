@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "counts": {
-  "podsumowania": 9,
+  "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 2,
   "korporacyjne": 7,
@@ -12,13 +12,24 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 18
+  "pozostale": 19
  },
- "duplicatesRemoved": 21,
- "total": 81,
+ "duplicatesRemoved": 23,
+ "total": 85,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Indeksy w Europie głównie na plusach; kontrakty w USA spadają",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/dzien-na-rynkach-indeksy-w-europie-glownie-na-plusach-kontrakty-w-usa-spadaja",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:08",
     "kind": "news",
@@ -241,21 +252,21 @@
   ],
   "makro_pl": [
    {
-    "time": "11:23",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Sejm uchwalił ustawę budżetową na rok 2027",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445222",
-    "src": "bossa",
-    "flags": []
-   },
-   {
     "time": "11:15",
     "kind": "pap",
     "ticker": null,
     "title": "Sprzedaż detaliczna w strefie euro w X: +0,4 proc. mdm. Konsensus: +0,3 proc.",
     "url": "https://bossa.pl/analizy/komunikaty#message-445221",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sejm uchwalił ustawę budżetową na rok 2027",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/sejm-uchwalil-ustawe-budzetowa-na-rok-2027",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -432,6 +443,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Co się zmienia w podatkach? Sprawdź najnowsze rozwiązania (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445225",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:08",
     "kind": "pap",
