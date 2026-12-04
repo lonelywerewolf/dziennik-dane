@@ -1,24 +1,33 @@
 {
  "date": "2026-12-04",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 9,
   "wyniki": 3,
   "rekomendacje": 2,
   "korporacyjne": 6,
-  "makro_pl": 8,
+  "makro_pl": 10,
   "swiat_rynki": 4,
-  "energetyka_surowce": 3,
+  "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 16
+  "pozostale": 18
  },
- "duplicatesRemoved": 16,
- "total": 66,
+ "duplicatesRemoved": 21,
+ "total": 77,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Główne indeksy lekko rosną; najsilniejszy sektor odzieżowy, ale spadają banki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/dzien-na-gpw-glowne-indeksy-lekko-rosna-najsilniejszy-sektor-odziezowy-ale",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:15",
     "kind": "pap",
@@ -212,6 +221,15 @@
   ],
   "makro_pl": [
    {
+    "time": "11:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sprzedaż detaliczna w Polsce w październiku wzrosła o 3,3 proc. rdr - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/sprzedaz-detaliczna-w-polsce-w-pazdzierniku-wzrosla-o-33-proc-rdr-eurostat",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:25",
     "kind": "pap",
     "ticker": null,
@@ -219,6 +237,17 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-445210",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "10:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "OECD prognozuje spowolnienie dynamiki PKB Polski w '27 do 2,8 proc., a w '28 do 2,6 proc.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/oecd-prognozuje-spowolnienie-dynamiki-pkb-polski-w-27-do-28-proc-w-28-do-26",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
    },
    {
     "time": "09:22",
@@ -324,6 +353,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Moc zainstalowana w farmach OZE wzrośnie w Polsce do 47,7 GW w 2031 r. - PMR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/moc-zainstalowana-w-farmach-oze-wzrosnie-w-polsce-do-477-gw-w-2031-r-pmr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:12",
     "kind": "news",
     "ticker": null,
@@ -356,6 +394,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445219",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska powinna rozpocząć konsolidację fiskalną w '27, żeby sfinansować obronę i starzenie populacji - OECD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/polska-powinna-rozpoczac-konsolidacje-fiskalna-w-27-zeby-sfinansowac-obrone-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:46",
     "kind": "pap",
