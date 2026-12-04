@@ -4,8 +4,8 @@
   "podsumowania": 17,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 49,
-  "makro_pl": 26,
+  "korporacyjne": 50,
+  "makro_pl": 27,
   "swiat_rynki": 14,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
@@ -15,7 +15,7 @@
   "pozostale": 60
  },
  "duplicatesRemoved": 89,
- "total": 279,
+ "total": 281,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PCC ROKITA S.A.: Otrzymanie powiadomień z art. 69 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272280",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "18:24",
     "kind": "espi",
@@ -781,6 +792,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "19:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Z samorządowcami woj. lubuskiego o nowej polityce spójności (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445379",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:38",
     "kind": "news",
