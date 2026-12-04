@@ -2,9 +2,9 @@
  "date": "2026-12-04",
  "counts": {
   "podsumowania": 8,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 5,
+  "korporacyjne": 6,
   "makro_pl": 7,
   "swiat_rynki": 3,
   "energetyka_surowce": 3,
@@ -15,7 +15,7 @@
   "pozostale": 11
  },
  "duplicatesRemoved": 16,
- "total": 56,
+ "total": 58,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -94,6 +94,18 @@
   ],
   "wyniki": [
    {
+    "time": "10:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEEIN S.A.: Zawarcie umowy ramowej o współpracy handlowej o szacunkowej wartości 3,6 mln zł brutto",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272192",
+    "src": "bossa",
+    "flags": [
+     "wyniki",
+     "umowa"
+    ]
+   },
+   {
     "time": "09:16",
     "kind": "pap",
     "ticker": null,
@@ -124,6 +136,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "10:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF nie widzi jednoznacznych argumentów za stopą NBP w kredytach hipotecznych - Drop, MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445207",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "09:27",
     "kind": "news",
