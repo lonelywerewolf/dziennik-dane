@@ -2,20 +2,20 @@
  "date": "2026-12-04",
  "counts": {
   "podsumowania": 8,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 2,
   "korporacyjne": 6,
-  "makro_pl": 7,
+  "makro_pl": 8,
   "swiat_rynki": 3,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 14
  },
  "duplicatesRemoved": 16,
- "total": 60,
+ "total": 63,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -93,6 +93,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "10:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wyniki LPP pokazują poprawę LFL, mocny online i wysokie marże w III kw. - DM BOŚ (opinia)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/wyniki-lpp-pokazuja-poprawe-lfl-mocny-online-i-wysokie-marze-w-iii-kw-dm-bos",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "10:02",
     "kind": "espi",
@@ -200,6 +211,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Perspektywy zasiewów pszenicy na 2027 r. ograniczają wysokie koszty produkcji - FAO",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445210",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:22",
     "kind": "pap",
@@ -327,6 +347,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WHITE STONE DEVELOPMENT SP. Z O.O.: Zawarcie znaczących umów przez spółkę zależną Emitenta z osobami prawnymi niepowiązanymi z Emitentem",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272193",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:08",
     "kind": "pap",
