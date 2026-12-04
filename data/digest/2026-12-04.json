@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
  "counts": {
-  "podsumowania": 13,
+  "podsumowania": 16,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 42,
+  "korporacyjne": 44,
   "makro_pl": 25,
   "swiat_rynki": 12,
   "energetyka_surowce": 6,
@@ -12,13 +12,42 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 51
+  "pozostale": 52
  },
  "duplicatesRemoved": 83,
- "total": 250,
+ "total": 256,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445362",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4184,22 pkt (0,57%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445360",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: PLN odreagowuje umocnienie z ostatnich dni; możliwa stabilizacja wokół 4,45/EUR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445357",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:52",
     "kind": "skrot",
@@ -214,6 +243,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PHN S.A.: Powołanie Członka Zarządu ds. Zarządzania Aktywami Nieruchomościowymi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272272",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zortrax ma umowę agencyjną dot. pozyskania finansowania strategicznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445358",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:12",
     "kind": "news",
@@ -1171,6 +1222,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła w piątek do 3,6 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445359",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:20",
     "kind": "espi",
