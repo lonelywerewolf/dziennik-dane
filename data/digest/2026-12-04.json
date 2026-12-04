@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 9,
+  "korporacyjne": 11,
   "makro_pl": 14,
   "swiat_rynki": 4,
   "energetyka_surowce": 4,
@@ -15,7 +15,7 @@
   "pozostale": 24
  },
  "duplicatesRemoved": 30,
- "total": 103,
+ "total": 105,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -185,6 +185,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:24",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INTERSPORT S.A.: Nadzwyczajne Walne Zgromadzenie INTERSPORT Polska S.A. – lista akcjonariuszy powyżej 5%",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272205",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PTWP S.A.: Zawiadomienie akcjonariusza o zmianie udziału w ogólnej liczbie głosów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272204",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "12:11",
     "kind": "espi",
