@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 33,
+  "korporacyjne": 35,
   "makro_pl": 23,
-  "swiat_rynki": 9,
+  "swiat_rynki": 11,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 9,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 45
  },
- "duplicatesRemoved": 75,
- "total": 215,
+ "duplicatesRemoved": 76,
+ "total": 222,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -196,6 +196,27 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROTEL S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Eurotel S.A. wraz z projektami uchwał",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272258",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Informacja o transakcji na obligacjach Emitenta przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272257",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "15:44",
     "kind": "espi",
@@ -767,6 +788,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks nastrojów konsumentów w USA Uniwersytetu Michigan w grudniu wyniósł 55,7 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445334",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0801 USD i 173,95 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261204/euro-w-ebc-10801-usd-i-17395-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:41",
     "kind": "news",
     "ticker": null,
@@ -897,6 +936,26 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "16:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AGENCJA ROZWOJU INNOWACJI S.A.: Ustalenie szczegółowych warunków oferty publicznej akcji serii G oraz rezygnacja z wprowadzenia praw poboru do obrotu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272259",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445331",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:49",
     "kind": "pap",
