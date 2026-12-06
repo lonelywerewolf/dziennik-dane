@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 3
  },
- "duplicatesRemoved": 0,
- "total": 3,
+ "duplicatesRemoved": 1,
+ "total": 5,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
@@ -40,6 +40,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Odsetek byków na GPW wzrósł do 39,1%, spadków oczekuje 26,1% - INI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261206/odsetek-bykow-na-gpw-wzrosl-do-391-spadkow-oczekuje-261-ini",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:51",
     "kind": "pap",
