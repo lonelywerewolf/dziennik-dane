@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 0
+  "pozostale": 2
  },
  "duplicatesRemoved": 0,
- "total": 1,
+ "total": 3,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
@@ -39,6 +39,25 @@
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
-  "pozostale": []
+  "pozostale": [
+   {
+    "time": "14:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KIR analizuje możliwość wzbogacenia sieci międzybankowej o mechanizmy kryptografii postkwantowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445409",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Od połowy marca bezpłatny przejazd autostradą A4 między Krakowem i Katowicami",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445408",
+    "src": "bossa",
+    "flags": []
+   }
+  ]
  }
 }
