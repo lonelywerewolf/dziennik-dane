@@ -4,7 +4,7 @@
   "podsumowania": 0,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 0,
   "swiat_rynki": 1,
   "energetyka_surowce": 0,
@@ -15,13 +15,26 @@
   "pozostale": 3
  },
  "duplicatesRemoved": 1,
- "total": 5,
+ "total": 6,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
   "wyniki": [],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "19:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SIMFABRIC S.A.: Powiadomienie o transakcjach wykonywanych przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272292",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   }
+  ],
   "makro_pl": [],
   "swiat_rynki": [
    {
