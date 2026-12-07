@@ -5,17 +5,17 @@
   "wyniki": 7,
   "rekomendacje": 4,
   "korporacyjne": 15,
-  "makro_pl": 13,
-  "swiat_rynki": 15,
-  "energetyka_surowce": 3,
+  "makro_pl": 15,
+  "swiat_rynki": 16,
+  "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 29
  },
- "duplicatesRemoved": 28,
- "total": 129,
+ "duplicatesRemoved": 31,
+ "total": 137,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -414,6 +414,15 @@
   ],
   "makro_pl": [
    {
+    "time": "12:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wysłuchanie kandydatów Senatu do RPP Leszczyny i Piątkowskiego zaplanowane na 15 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/wysluchanie-kandydatow-senatu-do-rpp-leszczyny-i-piatkowskiego-zaplanowane-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:16",
     "kind": "espi",
     "ticker": null,
@@ -464,6 +473,15 @@
     "ticker": null,
     "title": "Zatrudnienie w Polsce w III kwartale spadło o 0,3 proc. kdk",
     "url": "https://strefainwestorow.pl/wiadomosci/20261207/zatrudnienie-w-polsce-w-iii-kwartale-spadlo-o-03-proc-kdk",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zatrudnienie w Polsce w III kwartale 2026 r. spadło o 0,3% kdk i 0,5% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/zatrudnienie-w-polsce-w-iii-kwartale-2026-r-spadlo-o-03-kdk-i-05-rdr",
     "src": "strefainwestorow",
     "flags": []
    },
@@ -537,12 +555,21 @@
   ],
   "swiat_rynki": [
    {
-    "time": "12:22",
-    "kind": "pap",
+    "time": "12:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF NASDAQ-100 PLN-HEDGED PORTFELOWY FIZ: Raport bieżący nr 245 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272309",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:15",
+    "kind": "news",
     "ticker": null,
     "title": "Phoenix Systems chce rozbudować działy sprzedaży; największy potencjał widzi w segmencie Space",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445489",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/phoenix-systems-chce-rozbudowac-dzialy-sprzedazy-najwiekszy-potencjal-widzi-w",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -676,6 +703,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "12:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "PSE opublikowały mapę drogową rynku energii elektrycznej do 2035 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/pse-opublikowaly-mape-drogowa-rynku-energii-elektrycznej-do-2035-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:04",
     "kind": "news",
     "ticker": null,
@@ -728,6 +764,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Wspólnie z regionami tworzymy strategię inwestowania przyszłej polityki spójności (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445493",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:15",
     "kind": "news",
