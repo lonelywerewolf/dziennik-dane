@@ -6,7 +6,7 @@
   "rekomendacje": 4,
   "korporacyjne": 63,
   "makro_pl": 21,
-  "swiat_rynki": 21,
+  "swiat_rynki": 22,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 14,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 70
  },
- "duplicatesRemoved": 79,
- "total": 316,
+ "duplicatesRemoved": 80,
+ "total": 318,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1253,6 +1253,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "18:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445624",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:15",
     "kind": "news",
