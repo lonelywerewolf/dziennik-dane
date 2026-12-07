@@ -1,24 +1,33 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 15,
+  "podsumowania": 16,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 52,
+  "korporacyjne": 55,
   "makro_pl": 19,
   "swiat_rynki": 20,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 10,
+  "fundusze_drobne": 11,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 56
+  "pozostale": 58
  },
- "duplicatesRemoved": 69,
- "total": 263,
+ "duplicatesRemoved": 70,
+ "total": 271,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Skrót wiadomości - poniedziałek, 7 grudnia, 17.00",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445589",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:08",
     "kind": "news",
@@ -297,6 +306,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272355",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "16:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPEES: Powołanie Prezesa Zarządu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272354",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "16:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KGL S.A.: Zawarcie aneksu do umowy kredytowej z Bankiem Pekao S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272353",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "16:49",
     "kind": "espi",
@@ -1254,6 +1296,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "16:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445587",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:50",
     "kind": "news",
     "ticker": null,
@@ -1386,6 +1437,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Polska żywność podbija światowe rynki. Eksport przekroczył 44 mld euro (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445591",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "BFG wyznaczył PKO BP wymóg MREL TREA na poziomie 15,36% TREA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/bfg-wyznaczyl-pko-bp-wymog-mrel-trea-na-poziomie-1536-trea",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:50",
     "kind": "news",
