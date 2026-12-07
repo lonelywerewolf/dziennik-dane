@@ -2,9 +2,9 @@
  "date": "2026-12-07",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 1,
-  "rekomendacje": 1,
-  "korporacyjne": 3,
+  "wyniki": 2,
+  "rekomendacje": 2,
+  "korporacyjne": 4,
   "makro_pl": 3,
   "swiat_rynki": 7,
   "energetyka_surowce": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 7
  },
- "duplicatesRemoved": 10,
- "total": 43,
+ "duplicatesRemoved": 13,
+ "total": 49,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -103,6 +103,15 @@
   ],
   "wyniki": [
    {
+    "time": "08:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AUTO PARTNER S.A.: Informacja poufna - raport miesięczny o przychodach ze sprzedaży za listopad 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272294",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:28",
     "kind": "news",
     "ticker": null,
@@ -116,6 +125,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "08:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "East Value Research podniósł cenę docelową akcji Noctiluca do 168,73 zł z 162,11 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/east-value-research-podniosl-cene-docelowa-akcji-noctiluca-do-16873-zl-z-16211",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:25",
     "kind": "pap",
     "ticker": null,
@@ -126,6 +144,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "08:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Phoenix Systems Spółka Akcyjna (2/2026) Zawarcie, zmiana treści, wypowiedzenie, rozwiązanie lub wygaśnięcie umowy o wykonywanie zadań Autoryzowanego Doradcy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445444",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "08:04",
     "kind": "pap",
@@ -282,6 +311,24 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "08:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "SGE i PAK PĄTNÓW 2 złożyli wniosek o koncentrację",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/sge-i-pak-patnow-2-zlozyli-wniosek-o-koncentracje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/wskazniki-referencyjne-na-wybranych-rynkach-rozwinietych-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:36",
     "kind": "news",
     "ticker": null,
@@ -291,30 +338,12 @@
     "flags": []
    },
    {
-    "time": "07:16",
-    "kind": "pap",
-    "ticker": null,
-    "title": "SGE i PAK PĄTNÓW 2 złożyli wniosek o koncentrację",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445428",
-    "src": "bossa",
-    "flags": []
-   },
-   {
     "time": "07:03",
     "kind": "news",
     "ticker": null,
     "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-07 - 2026-12-11",
     "url": "https://strefainwestorow.pl/wiadomosci/20261207/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-07-2026-12-11",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "06:39",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445426",
-    "src": "bossa",
     "flags": []
    },
    {
