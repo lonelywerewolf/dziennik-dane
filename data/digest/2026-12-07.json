@@ -5,17 +5,17 @@
   "wyniki": 7,
   "rekomendacje": 4,
   "korporacyjne": 15,
-  "makro_pl": 10,
+  "makro_pl": 12,
   "swiat_rynki": 14,
-  "energetyka_surowce": 2,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 26
+  "pozostale": 28
  },
- "duplicatesRemoved": 25,
- "total": 119,
+ "duplicatesRemoved": 26,
+ "total": 125,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -414,6 +414,24 @@
   ],
   "makro_pl": [
    {
+    "time": "12:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji na okaziciela serii O spółki BUDLEX FINANCE sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445485",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "BUDLEX FINANCE wprowadza obligacje serii O na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/budlex-finance-wprowadza-obligacje-serii-o-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:52",
     "kind": "news",
     "ticker": null,
@@ -640,6 +658,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "12:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Litwa planuje 33% windfall tax na spółki paliwowe, w tym Orlen Lietuva",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/litwa-planuje-33-windfall-tax-na-spolki-paliwowe-w-tym-orlen-lietuva",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:43",
     "kind": "pap",
     "ticker": null,
@@ -683,6 +710,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość aktywów PPK na koniec listopada wyniosła 59,79 mld zł, +37,8% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/wartosc-aktywow-ppk-na-koniec-listopada-wyniosla-5979-mld-zl-378-rdr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Fitch spodziewa się wzrostu długu większości krajów CEE w 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/fitch-spodziewa-sie-wzrostu-dlugu-wiekszosci-krajow-cee-w-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:27",
     "kind": "news",
