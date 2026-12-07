@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 23,
+  "korporacyjne": 25,
   "makro_pl": 16,
-  "swiat_rynki": 17,
+  "swiat_rynki": 18,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 39
+  "pozostale": 40
  },
- "duplicatesRemoved": 43,
- "total": 170,
+ "duplicatesRemoved": 50,
+ "total": 181,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BBI DEVELOPMENT SA: Nabycie akcji w ramach programu skupu akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272326",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "13:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Resort energii czeka na decyzje prezes URE ws. taryf - ME",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/resort-energii-czeka-na-decyzje-prezes-ure-ws-taryf-me",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:31",
     "kind": "espi",
@@ -494,12 +516,12 @@
   ],
   "makro_pl": [
    {
-    "time": "13:06",
-    "kind": "pap",
+    "time": "13:39",
+    "kind": "news",
     "ticker": null,
     "title": "Powołanie członków RPP w projekcie porządku obrad Senatu w dn. 16-18 grudnia",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445506",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/powolanie-czlonkow-rpp-w-projekcie-porzadku-obrad-senatu-w-dn-16-18-grudnia",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -643,6 +665,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "13:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zremb Chojnice i Politechnika Wrocławska mają dofinansowanie na projekt dronowy wykorzystywany m.in. w obronie infrastruktury krytycznej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/zremb-chojnice-i-politechnika-wroclawska-maja-dofinansowanie-na-projekt-dronowy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:10",
     "kind": "espi",
@@ -874,11 +905,20 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "13:28",
-    "kind": "pap",
+    "time": "13:40",
+    "kind": "news",
     "ticker": null,
     "title": "Projekt konsorcjum ze Zremb-Chojnice został wybrany przez NCBR do dofinansowania",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445517",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/projekt-konsorcjum-ze-zremb-chojnice-zostal-wybrany-przez-ncbr-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PASSUS S.A.: Otrzymanie zawiadomienia o zmianie udziału w ogólnej liczbie głosów Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272327",
     "src": "bossa",
     "flags": []
    },
