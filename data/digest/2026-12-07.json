@@ -1,24 +1,33 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 13,
+  "podsumowania": 14,
   "wyniki": 4,
   "rekomendacje": 4,
   "korporacyjne": 13,
-  "makro_pl": 5,
+  "makro_pl": 6,
   "swiat_rynki": 14,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 24
+  "pozostale": 25
  },
- "duplicatesRemoved": 19,
- "total": 100,
+ "duplicatesRemoved": 20,
+ "total": 104,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: WIG20 rośnie 0,4%, zwyżkują spółki konsumenckie, tracą energetyka i Budimex",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/dzien-na-gpw-wig20-rosnie-04-zwyzkuja-spolki-konsumenckie-traca-energetyka-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:07",
     "kind": "pap",
@@ -360,6 +369,15 @@
   ],
   "makro_pl": [
    {
+    "time": "11:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zatrudnienie w Polsce w III kwartale spadło o 0,3 proc. kdk",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445477",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:19",
     "kind": "news",
     "ticker": null,
@@ -585,12 +603,21 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "11:07",
+    "time": "11:10",
     "kind": "pap",
     "ticker": null,
-    "title": "Kurs akcji Phoenix Systems wzrósł w debiucie na NewConnect o 25,6 proc. do 62,8 zł",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445475",
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445476",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kurs akcji Phoenix Systems wzrósł w debiucie na NewConnect o 25,6% do 62,8 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/kurs-akcji-phoenix-systems-wzrosl-w-debiucie-na-newconnect-o-256-do-628-zl",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
