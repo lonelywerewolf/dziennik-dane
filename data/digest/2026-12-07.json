@@ -1,24 +1,33 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 19,
-  "wyniki": 13,
+  "podsumowania": 20,
+  "wyniki": 14,
   "rekomendacje": 4,
-  "korporacyjne": 58,
+  "korporacyjne": 59,
   "makro_pl": 20,
   "swiat_rynki": 20,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 5,
   "nieruchomosci": 0,
-  "fundusze_drobne": 12,
+  "fundusze_drobne": 14,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 68
+  "pozostale": 69
  },
- "duplicatesRemoved": 72,
- "total": 294,
+ "duplicatesRemoved": 75,
+ "total": 304,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Przewaga spadków na europejskich giełdach na początku tygodnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445613",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:42",
     "kind": "pap",
@@ -195,23 +204,35 @@
   ],
   "wyniki": [
    {
-    "time": "17:55",
-    "kind": "pap",
+    "time": "18:01",
+    "kind": "news",
     "ticker": null,
-    "title": "W wyniku wezwania na akcje ZE PAK zawarto transakcje na 14.469.583 akcje",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445610",
-    "src": "bossa",
+    "title": "Wyniki wezwania do zapisywania się na sprzedaż akcji spółki ZEPAK S.A",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/wyniki-wezwania-do-zapisywania-sie-na-sprzedaz-akcji-spolki-zepak-sa",
+    "src": "strefainwestorow",
     "flags": [
      "wezwanie",
      "wyniki"
     ]
    },
    {
-    "time": "17:46",
+    "time": "17:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "W wyniku wezwania na akcje ZE PAK zawarto transakcje na 14,47 mln akcji po 24,50 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/w-wyniku-wezwania-na-akcje-ze-pak-zawarto-transakcje-na-1447-mln-akcji-po-2450",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie",
+     "wyniki"
+    ]
+   },
+   {
+    "time": "17:55",
     "kind": "pap",
     "ticker": null,
-    "title": "Wyniki wezwania do zapisywania się na sprzedaż akcji spółki ZEPAK S.A",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445603",
+    "title": "W wyniku wezwania na akcje ZE PAK zawarto transakcje na 14.469.583 akcje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445610",
     "src": "bossa",
     "flags": [
      "wezwanie",
@@ -368,6 +389,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Uchwały będące przedmiotem obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty S.A. w dniu 7 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272364",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:52",
     "kind": "espi",
@@ -1359,6 +1389,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "17:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "Minister energii: ceny prądu dla gospodarstw domowych w 2027 r. powinny pozostać bez zmian lub spaść",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/minister-energii-ceny-pradu-dla-gospodarstw-domowych-w-2027-r-powinny-pozostac",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:30",
     "kind": "news",
     "ticker": null,
@@ -1397,6 +1436,24 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "18:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Comp zaprasza do składania ofert sprzedaży do 291 667 akcji własnych po 120 zł za akcję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/comp-zaprasza-do-skladania-ofert-sprzedazy-do-291-667-akcji-wlasnych-po-120-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Comp zaprasza do składania ofert sprzedaży do 291.667 akcji spółki po cenie 120 zł za papier",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445611",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:46",
     "kind": "espi",
@@ -1549,12 +1606,21 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "17:54",
-    "kind": "pap",
+    "time": "18:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/zamkniecia-na-gieldach-w-europie-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:00",
+    "kind": "news",
     "ticker": null,
     "title": "GPW Benchmark: Communique - New Tech Capital",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445609",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/gpw-benchmark-communique-new-tech-capital",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
