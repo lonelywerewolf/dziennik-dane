@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 39,
+  "korporacyjne": 43,
   "makro_pl": 19,
   "swiat_rynki": 19,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 6,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 46
+  "pozostale": 48
  },
  "duplicatesRemoved": 59,
- "total": 221,
+ "total": 230,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -289,6 +289,39 @@
   ],
   "korporacyjne": [
    {
+    "time": "15:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezes GPW nie wyklucza w przyszłości wydłużenia godzin handlu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445562",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezes GPW z ostrożnym optymizmem patrzy na rynek IPO w 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445560",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Otrzymanie zawiadomienia od akcjonariusza w trybie art. 69 ust. 1 pkt 2 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272342",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "15:44",
     "kind": "espi",
     "ticker": null,
@@ -297,6 +330,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "15:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezes GPW: w 2027 roku może dojść do około 10 IPO na Głównym Rynku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/prezes-gpw-w-2027-roku-moze-dojsc-do-okolo-10-ipo-na-glownym-rynku",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
     ]
    },
    {
@@ -1094,6 +1138,33 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "15:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445561",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445558",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445557",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:09",
     "kind": "pap",
     "ticker": null,
@@ -1163,6 +1234,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "mBank S.A.: Harmonogram przekazywania raportów okresowych w 2027 r. oraz zmiana terminu publikacji wybranych niezaudytowanych danych finansowych Grupy mBanku S.A. za IV kwartał 2026 r. i raportu rocznego za 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272341",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SYNTHAVERSE SA: Wybór Przewodniczącego Rady Nadzorczej Synthaverse S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272340",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:34",
     "kind": "pap",
