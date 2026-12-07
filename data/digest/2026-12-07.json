@@ -4,18 +4,18 @@
   "podsumowania": 15,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 50,
+  "korporacyjne": 52,
   "makro_pl": 19,
   "swiat_rynki": 20,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 9,
+  "fundusze_drobne": 10,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 54
+  "pozostale": 56
  },
- "duplicatesRemoved": 66,
- "total": 255,
+ "duplicatesRemoved": 69,
+ "total": 263,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -297,6 +297,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INTERBUD-LUBLIN S.A.: Zawarcie przez spółkę zależną od Emitenta umowy nabycia nieruchomości.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272352",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NEWAG S.A.: Otrzymanie powiadomień o transakcjach w trybie art. 19 ust. 1 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272351",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "16:30",
     "kind": "pap",
@@ -1232,12 +1254,21 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
-    "time": "16:40",
-    "kind": "pap",
+    "time": "16:50",
+    "kind": "news",
     "ticker": null,
     "title": "OFE wartości jednostek rozrachunkowych z 2026.12.04",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445580",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/ofe-wartosci-jednostek-rozrachunkowych-z-20261204",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tygodniowa zmiana wartości jednostek OFE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/tygodniowa-zmiana-wartosci-jednostek-ofe",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1356,6 +1387,15 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "16:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "PolTREG otrzymał pozytywną opinię GIF dla wytwarzania terapii CAR-TREG w projekcie PTG-021",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/poltreg-otrzymal-pozytywna-opinie-gif-dla-wytwarzania-terapii-car-treg-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:39",
     "kind": "espi",
     "ticker": null,
@@ -1371,6 +1411,15 @@
     "title": "POLTREG S.A.: Raport Głównego Inspektora Farmaceutycznego (GIF) z pozytywną opinią o inspekcji.",
     "url": "https://bossa.pl/analizy/komunikaty#message-272347",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "PolTREG ma pozytywną opinię GIF dla wytwarzania terapii CAR-TREG w leczeniu stwardnienia rozsianego lub stwardnienia zanikowego bocznego (ALS)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/poltreg-ma-pozytywna-opinie-gif-dla-wytwarzania-terapii-car-treg-w-leczeniu",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
