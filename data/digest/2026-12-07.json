@@ -4,7 +4,7 @@
   "podsumowania": 15,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 48,
+  "korporacyjne": 49,
   "makro_pl": 19,
   "swiat_rynki": 20,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 7,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 51
+  "pozostale": 53
  },
- "duplicatesRemoved": 62,
- "total": 244,
+ "duplicatesRemoved": 65,
+ "total": 250,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -298,12 +298,24 @@
   ],
   "korporacyjne": [
    {
-    "time": "16:18",
-    "kind": "pap",
+    "time": "16:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ERSTE BANK POLSKA S.A.: Informacja o transakcjach osoby blisko związanej z osobami pełniącymi obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272348",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "16:25",
+    "kind": "news",
     "ticker": null,
     "title": "Akcjonariusze Remak-Energomontaż zdecydują ws. wycofania akcji z obrotu na GPW",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445572",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/akcjonariusze-remak-energomontaz-zdecyduja-ws-wycofania-akcji-z-obrotu-na-gpw",
+    "src": "strefainwestorow",
     "flags": [
      "akcjonariat"
     ]
@@ -1315,12 +1327,30 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "16:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Raport Głównego Inspektora Farmaceutycznego (GIF) z pozytywną opinią o inspekcji.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272347",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:12",
     "kind": "pap",
     "ticker": null,
     "title": "Eksport polskiej żywności po 3 kwartałach '26 wyniósł 44,2 mld euro - MRiRW",
     "url": "https://bossa.pl/analizy/komunikaty#message-445570",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polski eksport rolno-spożywczy wzrósł o 1,6% rdr do 44,2 mld euro w trzech kwartałach 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/polski-eksport-rolno-spozywczy-wzrosl-o-16-rdr-do-442-mld-euro-w-trzech",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
