@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 14,
+  "korporacyjne": 15,
   "makro_pl": 10,
   "swiat_rynki": 14,
   "energetyka_surowce": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 26
  },
- "duplicatesRemoved": 24,
- "total": 117,
+ "duplicatesRemoved": 25,
+ "total": 119,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -253,6 +253,15 @@
   ],
   "korporacyjne": [
    {
+    "time": "12:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "THE DUST S.A.: Otrzymanie opinii biegłego z badania planu połączenia The Dust S.A. i Savicon sp. z o. o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272303",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:48",
     "kind": "news",
     "ticker": null,
@@ -405,6 +414,15 @@
   ],
   "makro_pl": [
    {
+    "time": "11:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Obowiązywanie programu CPN kluczowe dla perspektyw stóp proc. – Wnorowski, RPP (wywiad)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/obowiazywanie-programu-cpn-kluczowe-dla-perspektyw-stop-proc-wnorowski-rpp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:50",
     "kind": "news",
     "ticker": null,
@@ -470,15 +488,6 @@
     "flags": [
      "prognoza"
     ]
-   },
-   {
-    "time": "08:42",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Obowiązywanie programu CPN kluczowe dla perspektyw stóp proc. – Wnorowski, RPP (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445442",
-    "src": "bossa",
-    "flags": []
    },
    {
     "time": "07:30",
