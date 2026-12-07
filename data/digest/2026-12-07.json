@@ -4,9 +4,9 @@
   "podsumowania": 6,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 0,
-  "makro_pl": 1,
-  "swiat_rynki": 0,
+  "korporacyjne": 1,
+  "makro_pl": 2,
+  "swiat_rynki": 2,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 6
  },
  "duplicatesRemoved": 7,
- "total": 22,
+ "total": 26,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -86,8 +86,29 @@
     "flags": []
    }
   ],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "07:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDICALGORITHMICS S.A.: Medicalgorithmics S.A. otrzymuje od partnera z Kanady kolejne zamówienie na urządzenia Kardiobeat.ai o wartości 750 tys. USD (ok. 3 088 tys. PLN)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272293",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "makro_pl": [
+   {
+    "time": "07:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445431",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:38",
     "kind": "news",
@@ -98,7 +119,26 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Globalny handel osiągnie rekordowe 41 bln USD w 2026 r. dzięki wzrostowi cen i boomowi na AI - UNCTAD",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445432",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "UNCTAD: globalny handel osiągnie rekordowe 41 bln USD w 2026 r. dzięki wyższym cenom i boomowi na AI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/unctad-globalny-handel-osiagnie-rekordowe-41-bln-usd-w-2026-r-dzieki-wyzszym",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:36",
