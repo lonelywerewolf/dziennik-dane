@@ -1,8 +1,8 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 16,
-  "wyniki": 10,
+  "podsumowania": 17,
+  "wyniki": 11,
   "rekomendacje": 4,
   "korporacyjne": 55,
   "makro_pl": 19,
@@ -12,20 +12,29 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 58
+  "pozostale": 59
  },
- "duplicatesRemoved": 70,
- "total": 271,
+ "duplicatesRemoved": 71,
+ "total": 275,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "17:00",
+    "time": "17:10",
     "kind": "pap",
     "ticker": null,
-    "title": "Skrót wiadomości - poniedziałek, 7 grudnia, 17.00",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445589",
+    "title": "DZIEŃ NA FX/FI: PLN z wyraźnym umocnieniem; do posiedzenia Fed powinien pozostać stabilny",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445593",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:56",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - poniedziałek, 7 grudnia, 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/skrot-wiadomosci-poniedzialek-7-grudnia-1700",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -165,6 +174,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "17:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Poczta Polska planuje zwiększyć przychody do 9,7 mld zł w 2030 r. - strategia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445592",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:54",
     "kind": "news",
@@ -1437,6 +1455,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "MREL-TREA requirement for PKO BP lender set at 15.36 pct",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/mrel-trea-requirement-pko-bp-lender-set-1536-pct",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:00",
     "kind": "pap",
