@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 4,
   "korporacyjne": 12,
-  "makro_pl": 4,
+  "makro_pl": 5,
   "swiat_rynki": 14,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 21
  },
  "duplicatesRemoved": 19,
- "total": 93,
+ "total": 95,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -340,6 +340,17 @@
   ],
   "makro_pl": [
    {
+    "time": "10:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Credit Agricole obniżył prognozę średniorocznej inflacji CPI w Polsce w 2027 r. do 3,5%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/credit-agricole-obnizyl-prognoze-sredniorocznej-inflacji-cpi-w-polsce-w-2027-r",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
     "time": "09:12",
     "kind": "pap",
     "ticker": null,
@@ -553,6 +564,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PCC ROKITA S.A.: Informacja o zakończeniu subskrypcji akcji serii E",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272302",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:34",
     "kind": "pap",
