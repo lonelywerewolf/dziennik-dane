@@ -2,10 +2,10 @@
  "date": "2026-12-07",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 4,
+  "wyniki": 6,
   "rekomendacje": 4,
   "korporacyjne": 13,
-  "makro_pl": 6,
+  "makro_pl": 8,
   "swiat_rynki": 14,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
@@ -15,7 +15,7 @@
   "pozostale": 25
  },
  "duplicatesRemoved": 20,
- "total": 104,
+ "total": 108,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -147,6 +147,24 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "11:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PGZ będzie miała w przyszłym roku 40 mld zł przychodu - Kosiniak-Kamysz",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445479",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "PGZ będzie miała 40 mld zł przychodu w 2027 roku – Kosiniak-Kamysz",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/pgz-bedzie-miala-40-mld-zl-przychodu-w-2027-roku-kosiniak-kamysz",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:02",
     "kind": "news",
@@ -368,6 +386,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: KAS, BIW MF oraz ŻW pod nadzorem Prokuratury Europejskiej rozbijają międzynarodowy proceder przestępczości podatkowej. Fikcyjne faktury na ponad 673 mln zł (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445480",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wysłuchanie dwojga kandydatów do RPP przed komisją Senatu 15 grudnia o godz. 15.00",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445478",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:15",
     "kind": "pap",
