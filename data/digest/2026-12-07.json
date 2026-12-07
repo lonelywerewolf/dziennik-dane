@@ -4,7 +4,7 @@
   "podsumowania": 20,
   "wyniki": 14,
   "rekomendacje": 4,
-  "korporacyjne": 69,
+  "korporacyjne": 70,
   "makro_pl": 24,
   "swiat_rynki": 29,
   "energetyka_surowce": 5,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 78
  },
- "duplicatesRemoved": 86,
- "total": 349,
+ "duplicatesRemoved": 87,
+ "total": 351,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -389,6 +389,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:41",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BOOMBIT S.A.: Powiadomienie o transakcjach na akcjach Spółki dokonanych przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272381",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "20:25",
     "kind": "espi",
