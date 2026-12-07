@@ -1,12 +1,12 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 6,
-  "wyniki": 0,
+  "podsumowania": 8,
+  "wyniki": 1,
   "rekomendacje": 1,
   "korporacyjne": 3,
   "makro_pl": 2,
-  "swiat_rynki": 5,
+  "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,10 +15,28 @@
   "pozostale": 7
  },
  "duplicatesRemoved": 9,
- "total": 35,
+ "total": 39,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Azji na giełdach indeksy przeważnie spadają",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445438",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: giełdy azjatyckie przeważnie spadają, TAIEX traci ponad 5%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/dzien-na-rynkach-gieldy-azjatyckie-przewaznie-spadaja-taiex-traci-ponad-5",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
@@ -74,7 +92,19 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "08:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "W listopadzie sprzedaż mieszkań spadła o 27% – najgorszy wynik od lutego 2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/w-listopadzie-sprzedaz-mieszkan-spadla-o-27-najgorszy-wynik-od-lutego-2026",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   }
+  ],
   "rekomendacje": [
    {
     "time": "07:25",
@@ -142,6 +172,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "08:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Po rekordowym październiku listopad prawie najgorszy w roku pod względem sprzedaży mieszkań - Tabelaofert.pl",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445439",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:21",
     "kind": "news",
