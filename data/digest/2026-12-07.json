@@ -7,7 +7,7 @@
   "korporacyjne": 1,
   "makro_pl": 2,
   "swiat_rynki": 2,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
@@ -15,7 +15,7 @@
   "pozostale": 6
  },
  "duplicatesRemoved": 7,
- "total": 26,
+ "total": 27,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -140,6 +140,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "07:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nie będzie podwyżek cen prądu w przyszłym roku - Rzeczpospolita",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445433",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:36",
     "kind": "pap",
