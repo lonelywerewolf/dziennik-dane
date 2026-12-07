@@ -8,14 +8,14 @@
   "makro_pl": 24,
   "swiat_rynki": 29,
   "energetyka_surowce": 5,
-  "nieruchomosci": 0,
+  "nieruchomosci": 1,
   "fundusze_drobne": 14,
   "twoje_spolki": 5,
   "obserwowane": 0,
-  "pozostale": 75
+  "pozostale": 76
  },
- "duplicatesRemoved": 85,
- "total": 343,
+ "duplicatesRemoved": 86,
+ "total": 346,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1332,12 +1332,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "19:45",
-    "kind": "pap",
+    "time": "19:43",
+    "kind": "news",
     "ticker": null,
     "title": "Trump zagroził, że jeśli dojdzie do shutdownu, wycofa siły z Europy i całego świata",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445642",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/trump-zagrozil-ze-jesli-dojdzie-do-shutdownu-wycofa-sily-z-europy-i-calego",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1642,7 +1642,17 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "19:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CD Projekt RED planuje zwiększyć liczbę deweloperów o ponad 20 proc. do końca '27",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445643",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
    {
     "time": "18:01",
@@ -1824,6 +1834,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Emplocity S.A.: Otrzymanie zawiadomień o zmianie stanu posiadania akcji Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272378",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:35",
     "kind": "pap",
