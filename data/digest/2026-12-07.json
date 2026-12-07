@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 30,
+  "korporacyjne": 32,
   "makro_pl": 18,
   "swiat_rynki": 18,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 42
+  "pozostale": 43
  },
  "duplicatesRemoved": 55,
- "total": 197,
+ "total": 200,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Akcjonariusze Cognor Holding wyrazili zgodę na emisję akcji nr 16 bez prawa poboru",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445541",
+    "src": "bossa",
+    "flags": [
+     "emisja",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "14:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COGNOR HOLDING S.A.: Wykaz akcjonariuszy powyżej 5% na NWZ w dniu 07.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272336",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "14:14",
     "kind": "espi",
@@ -999,6 +1022,15 @@
     "title": "MC: Bezpieczeństwo zawsze pod ręką – alerty RCB trafiają do mObywatela (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-445538",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cognor Holding wyemituje do 27,84 mln nowych akcji bez prawa poboru",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/cognor-holding-wyemituje-do-2784-mln-nowych-akcji-bez-prawa-poboru",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
