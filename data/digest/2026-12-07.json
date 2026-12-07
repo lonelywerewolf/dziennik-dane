@@ -4,7 +4,7 @@
   "podsumowania": 12,
   "wyniki": 4,
   "rekomendacje": 4,
-  "korporacyjne": 6,
+  "korporacyjne": 11,
   "makro_pl": 4,
   "swiat_rynki": 13,
   "energetyka_surowce": 2,
@@ -15,7 +15,7 @@
   "pozostale": 15
  },
  "duplicatesRemoved": 19,
- "total": 80,
+ "total": 85,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -208,12 +208,65 @@
   ],
   "korporacyjne": [
    {
+    "time": "09:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SYNTHAVERSE SA: Otrzymanie korekty powiadomienia o transakcji na akcjach Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272299",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "09:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kontrakty i umowy spółek - przegląd tygodniowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445465",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEKAO BANK HIPOTECZNY: Powiadomienie o transakcji na instrumentach finansowych Pekao Banku Hipotecznego S.A. dokonanych przez Bank Polska Kasa Opieki S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272298",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kontrakty i umowy spółek – przegląd tygodniowy (30 listopada – 6 grudnia 2026)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/kontrakty-i-umowy-spolek-przeglad-tygodniowy-30-listopada-6-grudnia-2026",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "09:50",
     "kind": "pap",
     "ticker": null,
     "title": "R.Power i Statkraft mają umowy komercjalizacji dla projektów PV o mocy 500 MWp i projektu BESS o mocy 250 MW",
     "url": "https://bossa.pl/analizy/komunikaty#message-445463",
     "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "R.Power i Statkraft podpisały umowy komercjalizacji dla farm PV o mocy 500 MWp i magazynu energii 250 MW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/rpower-i-statkraft-podpisaly-umowy-komercjalizacji-dla-farm-pv-o-mocy-500-mwp-i",
+    "src": "strefainwestorow",
     "flags": [
      "umowa"
     ]
