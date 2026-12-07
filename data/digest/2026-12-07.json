@@ -4,18 +4,18 @@
   "podsumowania": 20,
   "wyniki": 14,
   "rekomendacje": 4,
-  "korporacyjne": 63,
-  "makro_pl": 23,
+  "korporacyjne": 65,
+  "makro_pl": 24,
   "swiat_rynki": 28,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 14,
   "twoje_spolki": 5,
   "obserwowane": 0,
-  "pozostale": 72
+  "pozostale": 73
  },
- "duplicatesRemoved": 83,
- "total": 331,
+ "duplicatesRemoved": 85,
+ "total": 337,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -389,6 +389,24 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót akcjami EXCELLENCE na NewConnect od 14 do 28 grudnia 2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/gpw-zawiesza-obrot-akcjami-excellence-na-newconnect-od-14-do-28-grudnia-2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "19:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia obrotu na rynku NewConnect akcjami spółki EXCELLENCE S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445635",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:32",
     "kind": "espi",
@@ -1068,6 +1086,15 @@
     "flags": []
    },
    {
+    "time": "19:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "NOVISA DEVELOPMENT wprowadza obligacje serii A i A1 na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/novisa-development-wprowadza-obligacje-serii-i-a1-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "19:02",
     "kind": "news",
     "ticker": null,
@@ -1272,12 +1299,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "19:11",
-    "kind": "pap",
+    "time": "19:22",
+    "kind": "news",
     "ticker": null,
     "title": "GPW: w sprawie dopuszczenia i wprowadzenia do obrotu giełdowego na Głównym Rynku GPW akcji zwykłych na okaziciela serii Z spółki XTPL S.A.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445633",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/gpw-w-sprawie-dopuszczenia-i-wprowadzenia-do-obrotu-gieldowego-na-glownym-rynku",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1755,6 +1782,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MODIVO S.A.: Zawarcie wstępnego porozumienia dotyczącego utworzenia wspólnego przedsięwzięcia (joint venture) obejmującego działalność Spółki w segmencie off-price oraz rozpoczęcie negocjacji na zasadzie wyłączności",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272373",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:12",
     "kind": "news",
