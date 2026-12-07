@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 37,
+  "korporacyjne": 38,
   "makro_pl": 19,
   "swiat_rynki": 18,
   "energetyka_surowce": 4,
@@ -15,7 +15,7 @@
   "pozostale": 45
  },
  "duplicatesRemoved": 58,
- "total": 216,
+ "total": 217,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -288,6 +288,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDICALGORITHMICS S.A.: Powiadomienie o transakcji osoby blisko związanej z osobami pełniącymi obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272338",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "15:00",
     "kind": "pap",
