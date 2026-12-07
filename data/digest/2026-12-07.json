@@ -1,24 +1,42 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 9,
+  "podsumowania": 11,
   "wyniki": 4,
   "rekomendacje": 2,
   "korporacyjne": 4,
-  "makro_pl": 3,
+  "makro_pl": 4,
   "swiat_rynki": 7,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 8
+  "pozostale": 10
  },
- "duplicatesRemoved": 13,
- "total": 52,
+ "duplicatesRemoved": 15,
+ "total": 59,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4183,94 pkt (-0,01%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445451",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Złoty pozostanie pod dominującym wpływem czynników zewnętrznych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/dzien-na-fxfi-zloty-pozostanie-pod-dominujacym-wplywem-czynnikow-zewnetrznych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:29",
     "kind": "news",
@@ -209,6 +227,17 @@
   ],
   "makro_pl": [
    {
+    "time": "09:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Credit Agricole obniżył prognozę średniorocznej inflacji w Polsce w '27 do 3,5 proc. (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445449",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
     "time": "08:42",
     "kind": "pap",
     "ticker": null,
@@ -328,6 +357,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kurs Benefit Systems spada o 6,4 proc. do 6.475 zł; indeks mWIG40 zniżkuje o 0,6 proc.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/kurs-benefit-systems-spada-o-64-proc-do-6475-zl-indeks-mwig40-znizkuje-o-06",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOOL2PLAY S.A.: Aktualizacja planu wydawniczego Kool2Play S.A. na rok 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272295",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:56",
     "kind": "news",
