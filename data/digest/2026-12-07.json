@@ -4,18 +4,18 @@
   "podsumowania": 15,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 49,
+  "korporacyjne": 50,
   "makro_pl": 19,
   "swiat_rynki": 20,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 9,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 54
  },
- "duplicatesRemoved": 65,
- "total": 250,
+ "duplicatesRemoved": 66,
+ "total": 255,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -297,6 +297,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Bezpieczna cyfrowa przyszłość – podsumowanie konsultacji społecznych MC (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445577",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "16:29",
     "kind": "espi",
@@ -1221,6 +1232,24 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "16:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.04",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445580",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445579",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:12",
     "kind": "pap",
     "ticker": null,
@@ -1326,6 +1355,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PKO BANK POLSKI S.A.: Minimalny wymóg dotyczący funduszy własnych i zobowiązań kwalifikowalnych (MREL) dla PKO Banku Polskiego S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272350",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:26",
     "kind": "espi",
