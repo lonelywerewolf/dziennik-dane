@@ -4,9 +4,9 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 18,
+  "korporacyjne": 21,
   "makro_pl": 16,
-  "swiat_rynki": 16,
+  "swiat_rynki": 17,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 36
  },
- "duplicatesRemoved": 38,
- "total": 156,
+ "duplicatesRemoved": 42,
+ "total": 164,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -253,6 +253,46 @@
   ],
   "korporacyjne": [
    {
+    "time": "13:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EXCELLENCE S.A.: Informacja o transakcjach na akcjach Emitenta uzyskana w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272321",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "13:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ABS INVESTMENT ASI S.A.: Zawarcie umowy zamiany akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272320",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tesla i SpaceX przerywają rozmowy o fuzji z powodu impasu w kwestii wyceny",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/tesla-i-spacex-przerywaja-rozmowy-o-fuzji-z-powodu-impasu-w-kwestii-wyceny",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tesla i SpaceX przerywają rozmowy o fuzji — akcje Tesli spadają o 9%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/tesla-i-spacex-przerywaja-rozmowy-o-fuzji-akcje-tesli-spadaja-o-9",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:09",
     "kind": "espi",
     "ticker": null,
@@ -262,15 +302,6 @@
     "flags": [
      "insider"
     ]
-   },
-   {
-    "time": "13:08",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Tesla i SpaceX przerywają rozmowy o fuzji z powodu impasu w kwestii wyceny",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445508",
-    "src": "bossa",
-    "flags": []
    },
    {
     "time": "12:55",
@@ -593,6 +624,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZREMB-CHOJNICE S.A.: Wybór do dofinansowania przez Narodowe Centrum Badań i Rozwoju projektu badawczo-rozwojowego realizowanego przez Emitenta w ramach konsorcjum z Politechniką Wrocławską.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272318",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:34",
     "kind": "espi",
     "ticker": null,
@@ -791,12 +831,12 @@
   ],
   "twoje_spolki": [
    {
-    "time": "13:00",
-    "kind": "pap",
+    "time": "13:14",
+    "kind": "news",
     "ticker": "VRT",
     "title": "Vertiv ma umowę strategiczną z Infineon Technologies AG dot. krytycznej infrastruktury zasilania",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445502",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/vertiv-ma-umowe-strategiczna-z-infineon-technologies-ag-dot-krytycznej",
+    "src": "strefainwestorow",
     "flags": [
      "umowa"
     ]
@@ -814,20 +854,20 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "13:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "DHL eCommerce Polska ma 10 tys. automatów paczkowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/dhl-ecommerce-polska-ma-10-tys-automatow-paczkowych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:06",
     "kind": "espi",
     "ticker": null,
     "title": "ART GAMES STUDIO S.A.: Objęcie warrantów subskrypcyjnych w ramach programu motywacyjnego",
     "url": "https://bossa.pl/analizy/komunikaty#message-272315",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "13:04",
-    "kind": "pap",
-    "ticker": null,
-    "title": "DHL eCommerce Polska ma 10 tys. automatów paczkowych",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445504",
     "src": "bossa",
     "flags": []
    },
