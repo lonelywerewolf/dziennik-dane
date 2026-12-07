@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 28,
+  "korporacyjne": 30,
   "makro_pl": 18,
   "swiat_rynki": 18,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 41
+  "pozostale": 42
  },
- "duplicatesRemoved": 54,
- "total": 192,
+ "duplicatesRemoved": 55,
+ "total": 197,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,27 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sigma Defence S.A.: Transakcja zrealizowana przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272335",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "14:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COGNOR HOLDING S.A.: treść podjętych uchwał przez Nadzwyczajne Walne Zgromadzenie 07.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272334",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:57",
     "kind": "espi",
@@ -547,21 +568,21 @@
   ],
   "makro_pl": [
    {
-    "time": "14:03",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Oficjalne aktywa rezerwowe w listopadzie spadły do 261,6 mld EUR z 266,8 EUR miesiąc wcześniej - NBP",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445535",
-    "src": "bossa",
-    "flags": []
-   },
-   {
     "time": "13:49",
     "kind": "pap",
     "ticker": null,
     "title": "MF nie przewiduje spreadu korygującego w ramach reformy wskaźników referencyjnych – Drop, MF (wywiad)",
     "url": "https://bossa.pl/analizy/komunikaty#message-445530",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "Oficjalne aktywa rezerwowe w listopadzie spadły do 261,6 mld EUR z 266,8 EUR miesiąc wcześniej - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/oficjalne-aktywa-rezerwowe-w-listopadzie-spadly-do-2616-mld-eur-z-2668-eur",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -920,6 +941,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "14:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445537",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:52",
     "kind": "pap",
     "ticker": null,
@@ -962,6 +992,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Bezpieczeństwo zawsze pod ręką – alerty RCB trafiają do mObywatela (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445538",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:44",
     "kind": "pap",
