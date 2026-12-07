@@ -2,20 +2,20 @@
  "date": "2026-12-07",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 8,
+  "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 36,
+  "korporacyjne": 37,
   "makro_pl": 18,
   "swiat_rynki": 18,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
-  "twoje_spolki": 2,
+  "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 44
+  "pozostale": 45
  },
  "duplicatesRemoved": 57,
- "total": 208,
+ "total": 214,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -148,6 +148,30 @@
   ],
   "wyniki": [
    {
+    "time": "14:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "W wyniku wezwania PROMACK nabędzie 828 748 akcji Hydrapres",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/w-wyniku-wezwania-promack-nabedzie-828-748-akcji-hydrapres",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie",
+     "wyniki"
+    ]
+   },
+   {
+    "time": "14:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W wyniku wezwania na akcje Hydrapres zawarto transakcje na 828.748 akcji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445547",
+    "src": "bossa",
+    "flags": [
+     "wezwanie",
+     "wyniki"
+    ]
+   },
+   {
     "time": "14:36",
     "kind": "news",
     "ticker": null,
@@ -264,6 +288,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF na przetargu sprzedaży 9 grudnia zaoferuje sześć serii obligacji łącznie za 8-12 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445549",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:44",
     "kind": "pap",
@@ -1049,6 +1082,24 @@
   ],
   "twoje_spolki": [
    {
+    "time": "14:51",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "DZIEŃ NA RYNKACH: Futures w USA głównie spadają; sytuacja wokół Nvidii wywiera presję na rynek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445546",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:43",
+    "kind": "news",
+    "ticker": "NVDA",
+    "title": "Dzień na rynkach: futures w USA głównie spadają; problemy Nvidii wywierają presję na sektor AI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/dzien-na-rynkach-futures-w-usa-glownie-spadaja-problemy-nvidii-wywieraja-presje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:14",
     "kind": "news",
     "ticker": "VRT",
@@ -1071,6 +1122,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRP: Wizyta robocza Prezydenta RP w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej – program prasowy (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445548",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:40",
     "kind": "news",
