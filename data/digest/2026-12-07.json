@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 43,
+  "korporacyjne": 46,
   "makro_pl": 19,
-  "swiat_rynki": 19,
+  "swiat_rynki": 20,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 6,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 48
+  "pozostale": 50
  },
- "duplicatesRemoved": 59,
- "total": 230,
+ "duplicatesRemoved": 61,
+ "total": 238,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -289,6 +289,28 @@
   ],
   "korporacyjne": [
    {
+    "time": "16:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "S4E SA (11/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445567",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Złożenie przez akcjonariusza wniosku o zwołanie Nadzwyczajnego Walnego Zgromadzenia Spółki i umieszczenie określonych spraw w jego porządku obrad",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272343",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "15:54",
     "kind": "pap",
     "ticker": null,
@@ -298,6 +320,15 @@
     "flags": [
      "zarząd"
     ]
+   },
+   {
+    "time": "15:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "APS Energia przetestuje układy napędowe w Tramwajach Warszawskich i liczy na ich szerszą komercjalizację",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/aps-energia-przetestuje-uklady-napedowe-w-tramwajach-warszawskich-i-liczy-na",
+    "src": "strefainwestorow",
+    "flags": []
    },
    {
     "time": "15:49",
@@ -924,6 +955,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0865 USD i 174,31 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/euro-w-ebc-10865-usd-i-17431-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:03",
     "kind": "news",
     "ticker": null,
@@ -1234,6 +1274,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLSKI HOLDING ROZWOJU S.A.: Aktualizacja informacji dotyczącej przedsięwzięć inwestycyjnych w obszarze technologii kwantowych, sztucznej inteligencji i cyberbezpieczeństwa.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272346",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SYNTHAVERSE SA: Otrzymanie zawiadomienia o przekroczeniu progu 10% ogólnej liczby głosów w Synthaverse S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272344",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:47",
     "kind": "espi",
