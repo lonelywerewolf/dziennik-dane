@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 10,
   "rekomendacje": 4,
-  "korporacyjne": 38,
+  "korporacyjne": 39,
   "makro_pl": 19,
-  "swiat_rynki": 18,
+  "swiat_rynki": 19,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 45
+  "pozostale": 46
  },
- "duplicatesRemoved": 58,
- "total": 217,
+ "duplicatesRemoved": 59,
+ "total": 221,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -288,6 +288,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "APS ENERGIA S.A.: Zawarcie umowy z Tramwajami Warszawskimi sp. z o.o. na dostawę i testy układu napędowego oraz systemu sterowania",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272339",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:32",
     "kind": "espi",
@@ -869,6 +880,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI rośnie o 0,21%, a S&P500 traci 0,67%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/po-otwarciu-sesji-dji-rosnie-o-021-sp500-traci-067",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:25",
     "kind": "news",
     "ticker": null,
@@ -1143,6 +1163,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRPiPS: Sto lat! - to dopiero początek opowieści. Wizyta u jubilatów w Sosnowcu i Będzinie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445552",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:58",
     "kind": "pap",
