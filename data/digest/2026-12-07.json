@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 4,
   "rekomendacje": 4,
-  "korporacyjne": 4,
+  "korporacyjne": 6,
   "makro_pl": 4,
-  "swiat_rynki": 10,
+  "swiat_rynki": 13,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 15
  },
- "duplicatesRemoved": 17,
- "total": 71,
+ "duplicatesRemoved": 19,
+ "total": 80,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -170,20 +170,20 @@
   ],
   "rekomendacje": [
    {
+    "time": "09:40",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon DM podwyższył cenę docelową akcji Echa, Archicomu i Dom Development, a obniżył Develii i Murapolu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/trigon-dm-podwyzszyl-cene-docelowa-akcji-echa-archicomu-i-dom-development",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:39",
     "kind": "pap",
     "ticker": null,
     "title": "Kepler Cheuvreux obniżył rekomendację dla LPP do \"trzymaj\"",
     "url": "https://bossa.pl/analizy/komunikaty#message-445458",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "09:38",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Trigon DM podwyższył cenę docelową akcji Echa, Archicomu i Dom Development, a obniżył Develii i Murapolu",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445456",
     "src": "bossa",
     "flags": []
    },
@@ -207,6 +207,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "09:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "R.Power i Statkraft mają umowy komercjalizacji dla projektów PV o mocy 500 MWp i projektu BESS o mocy 250 MW",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445463",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Do 6 grudnia podpisano umowy na 72,7 proc. funduszy UE na lata 2021-2027 - MFiPR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445460",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "08:53",
     "kind": "pap",
@@ -293,6 +315,33 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Develia rozpoczęła sprzedaż 205 mieszkań we Wrocławiu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445461",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia rozpoczęła sprzedaż 205 mieszkań w IV etapie projektu Przy Parku Vita we Wrocławiu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/develia-rozpoczela-sprzedaz-205-mieszkan-w-iv-etapie-projektu-przy-parku-vita",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Europa buduje wolniej, Wschód dwa razy szybciej. B-Act wskazuje, co zmieni rynek inwestycji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/europa-buduje-wolniej-wschod-dwa-razy-szybciej-b-act-wskazuje-co-zmieni-rynek",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:38",
     "kind": "pap",
@@ -421,6 +470,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Allegro Pay ma już ponad 3 mln klientów, wolumen usługi rośnie 37% rok do roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/allegro-pay-ma-juz-ponad-3-mln-klientow-wolumen-uslugi-rosnie-37-rok-do-roku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Z Allegro Pay skorzystało ponad 3 miliony klientów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445462",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:30",
     "kind": "news",
