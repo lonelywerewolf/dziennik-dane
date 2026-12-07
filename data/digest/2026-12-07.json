@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 15,
+  "korporacyjne": 16,
   "makro_pl": 15,
   "swiat_rynki": 16,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 30
+  "pozostale": 32
  },
- "duplicatesRemoved": 33,
- "total": 140,
+ "duplicatesRemoved": 35,
+ "total": 145,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Komisja Europejska przyjmie bardziej elastyczne podejście, jeśli chodzi o fuzje firm",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445499",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:00",
     "kind": "espi",
@@ -764,6 +773,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445500",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cena maksymalna benzyny Pb95 we wtorek wyniesie 5,99 zł/l, ON 7,23 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/cena-maksymalna-benzyny-pb95-we-wtorek-wyniesie-599-zll-723-zll",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:31",
     "kind": "news",
