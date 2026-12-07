@@ -2,9 +2,9 @@
  "date": "2026-12-07",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 7,
+  "wyniki": 8,
   "rekomendacje": 4,
-  "korporacyjne": 32,
+  "korporacyjne": 34,
   "makro_pl": 18,
   "swiat_rynki": 18,
   "energetyka_surowce": 4,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 43
  },
- "duplicatesRemoved": 55,
- "total": 200,
+ "duplicatesRemoved": 57,
+ "total": 205,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -148,6 +148,18 @@
   ],
   "wyniki": [
    {
+    "time": "14:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wyniki wezwania do sprzedaży akcji spółki Hydrapres SA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/wyniki-wezwania-do-sprzedazy-akcji-spolki-hydrapres-sa",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie",
+     "wyniki"
+    ]
+   },
+   {
     "time": "11:50",
     "kind": "news",
     "ticker": null,
@@ -252,6 +264,30 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW ma ambicję zwiększania dywidendy na akcję - prezes",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445542",
+    "src": "bossa",
+    "flags": [
+     "dywidenda",
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezes GPW: ambicją jest wzrost dywidendy powyżej 3,40 zł na akcję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/prezes-gpw-ambicja-jest-wzrost-dywidendy-powyzej-340-zl-na-akcje",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda",
+     "zarząd"
+    ]
+   },
    {
     "time": "14:19",
     "kind": "pap",
