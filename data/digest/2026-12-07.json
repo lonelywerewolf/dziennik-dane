@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 2,
+  "wyniki": 4,
   "rekomendacje": 2,
   "korporacyjne": 4,
   "makro_pl": 3,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 7
+  "pozostale": 8
  },
  "duplicatesRemoved": 13,
- "total": 49,
+ "total": 52,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -102,6 +102,24 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "09:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Auto Partner szacuje 419,2 mln zł przychodów w listopadzie 2026, wzrost o 20% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/auto-partner-szacuje-4192-mln-zl-przychodow-w-listopadzie-2026-wzrost-o-20-rdr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Grupa Auto Partner miała w XI ok. 419,2 mln zł przychodów, o 20,04 proc. więcej rdr - szacunki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445446",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:49",
     "kind": "espi",
@@ -310,6 +328,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "KIR analizuje wdrożenie kryptografii postkwantowej w sieci międzybankowej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/kir-analizuje-wdrozenie-kryptografii-postkwantowej-w-sieci-miedzybankowej",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:53",
     "kind": "news",
