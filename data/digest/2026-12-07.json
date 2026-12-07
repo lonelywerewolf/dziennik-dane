@@ -4,7 +4,7 @@
   "podsumowania": 12,
   "wyniki": 4,
   "rekomendacje": 4,
-  "korporacyjne": 12,
+  "korporacyjne": 13,
   "makro_pl": 5,
   "swiat_rynki": 14,
   "energetyka_surowce": 2,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 23
  },
  "duplicatesRemoved": 19,
- "total": 95,
+ "total": 98,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -207,6 +207,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "10:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa MIRBUD z umową na budowę południowej obwodnicy Wadowic",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/grupa-mirbud-z-umowa-na-budowe-poludniowej-obwodnicy-wadowic",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "10:24",
     "kind": "espi",
@@ -564,6 +575,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK z perspektywy UE 2021-2027 do 4 grudnia wypłacił ok. 102,7 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445473",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK wypłacił ok. 102,7 mld zł z perspektywy UE 2021-2027",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/bgk-wyplacil-ok-1027-mld-zl-z-perspektywy-ue-2021-2027",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:36",
     "kind": "espi",
