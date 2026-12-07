@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 8,
   "rekomendacje": 4,
-  "korporacyjne": 34,
+  "korporacyjne": 36,
   "makro_pl": 18,
   "swiat_rynki": 18,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 43
+  "pozostale": 44
  },
  "duplicatesRemoved": 57,
- "total": 205,
+ "total": 208,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -264,6 +264,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Poczta Polska chce do końca roku podpisać umowę z Orlenem ws. przejęcia Orlen Paczki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445545",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Phoenix Systems debiutuje na NewConnect, kurs rośnie na otwarciu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/phoenix-systems-debiutuje-na-newconnect-kurs-rosnie-na-otwarciu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:33",
     "kind": "pap",
@@ -1051,6 +1071,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:40",
+    "kind": "news",
+    "ticker": null,
+    "title": "DataWalk dołącza do House of Europe w Davos, by podkreślić znaczenie suwerenności technologicznej Europy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/datawalk-dolacza-do-house-europe-w-davos-podkreslic-znaczenie-suwerennosci",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:13",
     "kind": "pap",
