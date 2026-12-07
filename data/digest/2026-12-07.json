@@ -9,13 +9,13 @@
   "swiat_rynki": 13,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 15
+  "pozostale": 18
  },
  "duplicatesRemoved": 19,
- "total": 85,
+ "total": 89,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -509,7 +509,17 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "10:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE przekazały do ZUS w ramach tzw. suwaka w I-III kw. 12,086 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445468",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [
    {
     "time": "09:15",
@@ -523,6 +533,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźnik pokrycia wydatków FUS wpływami ze składek wyniósł 81,6% w I-IX 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/wskaznik-pokrycia-wydatkow-fus-wplywami-ze-skladek-wyniosl-816-w-i-ix-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźnik pokrycia wydatków FUS wpływami ze składek w okresie styczeń-wrzesień wyniósł 81,6 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445467",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Innovation Day 2026 już jutro. Rozmowy z analitykami DM BOŚ tylko na miejscu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/gpw-innovation-day-2026-juz-jutro-rozmowy-z-analitykami-dm-bos-tylko-na-miejscu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:47",
     "kind": "news",
