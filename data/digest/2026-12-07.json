@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 13,
   "wyniki": 4,
   "rekomendacje": 4,
   "korporacyjne": 13,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 23
+  "pozostale": 24
  },
  "duplicatesRemoved": 19,
- "total": 98,
+ "total": 100,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Sesja z niewielką zmiennością; rosną spółki konsumenckie, a spada energetyka",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445474",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:15",
     "kind": "news",
@@ -575,6 +584,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kurs akcji Phoenix Systems wzrósł w debiucie na NewConnect o 25,6 proc. do 62,8 zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445475",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:52",
     "kind": "pap",
