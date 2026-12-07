@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 12,
   "wyniki": 4,
-  "rekomendacje": 2,
+  "rekomendacje": 4,
   "korporacyjne": 4,
   "makro_pl": 4,
-  "swiat_rynki": 7,
+  "swiat_rynki": 10,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 11
+  "pozostale": 13
  },
- "duplicatesRemoved": 16,
- "total": 62,
+ "duplicatesRemoved": 17,
+ "total": 71,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -170,6 +170,24 @@
   ],
   "rekomendacje": [
    {
+    "time": "09:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kepler Cheuvreux obniżył rekomendację dla LPP do \"trzymaj\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445458",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Trigon DM podwyższył cenę docelową akcji Echa, Archicomu i Dom Development, a obniżył Develii i Murapolu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445456",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:54",
     "kind": "news",
     "ticker": null,
@@ -276,6 +294,33 @@
   ],
   "swiat_rynki": [
    {
+    "time": "09:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W listopadzie na międzynarodowym rynku węgla negatywne nastroje po wyborach w USA - ARP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445457",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rynek węgla w listopadzie pod presją: wybory w USA osłabiły nastroje, ceny spot spadły",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/rynek-wegla-w-listopadzie-pod-presja-wybory-w-usa-oslabily-nastroje-ceny-spot",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Liczba pozwoleń budowlanych spadła o 5% rdr po XI, listopad najsłabszy od miesięcy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/liczba-pozwolen-budowlanych-spadla-o-5-rdr-po-xi-listopad-najslabszy-od",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:36",
     "kind": "pap",
     "ticker": null,
@@ -363,9 +408,41 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "09:15",
+    "kind": "news",
+    "ticker": "NVDA",
+    "title": "Dzień na rynkach: europejskie indeksy spadają, afery wokół Nvidii osłabiają handel AI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/dzien-na-rynkach-europejskie-indeksy-spadaja-afery-wokol-nvidii-oslabiaja",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Koniunktura w polskim rolnictwie pogorszyła się w IV kw. 2026 r., prognozy bardzo pesymistyczne",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/koniunktura-w-polskim-rolnictwie-pogorszyla-sie-w-iv-kw-2026-r-prognozy-bardzo",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "09:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W IV kw. koniunktura w polskim rolnictwie pogorszyła się; prognozy pesymistyczne - IRG SGH",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445454",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "09:26",
     "kind": "espi",
