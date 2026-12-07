@@ -2,20 +2,20 @@
  "date": "2026-12-07",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 6,
+  "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 13,
-  "makro_pl": 9,
+  "korporacyjne": 14,
+  "makro_pl": 10,
   "swiat_rynki": 14,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 26
  },
- "duplicatesRemoved": 20,
- "total": 109,
+ "duplicatesRemoved": 24,
+ "total": 117,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -148,6 +148,15 @@
   ],
   "wyniki": [
    {
+    "time": "11:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bio Planet zwiększa sprzedaż o 4% w listopadzie. Po 11 miesiącach 2026 r. przychody sięgnęły 300 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/bio-planet-zwieksza-sprzedaz-o-4-w-listopadzie-po-11-miesiacach-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:23",
     "kind": "pap",
     "ticker": null,
@@ -243,6 +252,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKP PLK zgłosiły zamiar przejęcia kontroli nad PKP Telkol",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/pkp-plk-zglosily-zamiar-przejecia-kontroli-nad-pkp-telkol",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:42",
     "kind": "news",
@@ -387,6 +405,24 @@
   ],
   "makro_pl": [
    {
+    "time": "11:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 237/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/tabela-kursow-srednich-nbp-nr-237anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zatrudnienie w Polsce w III kwartale spadło o 0,3 proc. kdk",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/zatrudnienie-w-polsce-w-iii-kwartale-spadlo-o-03-proc-kdk",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:34",
     "kind": "pap",
     "ticker": null,
@@ -410,15 +446,6 @@
     "ticker": null,
     "title": "Wysłuchanie dwojga kandydatów do RPP przed komisją Senatu 15 grudnia o godz. 15.00",
     "url": "https://bossa.pl/analizy/komunikaty#message-445478",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "11:15",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Zatrudnienie w Polsce w III kwartale spadło o 0,3 proc. kdk",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445477",
     "src": "bossa",
     "flags": []
    },
@@ -647,6 +674,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Podwyżki w najbliższym półroczu planuje 39% firm, głównie przez wzrost płacy minimalnej – Randstad",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/podwyzki-w-najblizszym-polroczu-planuje-39-firm-glownie-przez-wzrost-placy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:10",
     "kind": "pap",
