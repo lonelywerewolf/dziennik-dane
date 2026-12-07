@@ -1,10 +1,10 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 17,
+  "podsumowania": 18,
   "wyniki": 11,
   "rekomendacje": 4,
-  "korporacyjne": 56,
+  "korporacyjne": 57,
   "makro_pl": 19,
   "swiat_rynki": 20,
   "energetyka_surowce": 4,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 4,
   "obserwowane": 0,
-  "pozostale": 63
+  "pozostale": 65
  },
  "duplicatesRemoved": 72,
- "total": 281,
+ "total": 285,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4208,02 pkt (0,57%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445601",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:08",
     "kind": "news",
@@ -324,6 +333,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PARTNER AEROSPACE & DEFENSE GROUP S.A.: Zawarcie aneksu nr 3 do umowy pożyczki zawartej dnia 5 marca 2026 r. z Independent Asset Management sp. z o.o. Aerospace & Defense ASI S.K.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272359",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:21",
     "kind": "espi",
@@ -1464,6 +1484,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zestawienie publikowanych w ostatnim czasie cen wybranych towarów (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445599",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SELVITA S.A.: Otrzymanie istotnych zleceń przez spółkę zależną Selvita S.A. / Receipt of Significant Purchase Orders by a Company Affiliated with Selvita S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272358",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:23",
     "kind": "espi",
