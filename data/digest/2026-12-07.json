@@ -6,7 +6,7 @@
   "rekomendacje": 1,
   "korporacyjne": 3,
   "makro_pl": 2,
-  "swiat_rynki": 2,
+  "swiat_rynki": 5,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 7
  },
- "duplicatesRemoved": 8,
- "total": 31,
+ "duplicatesRemoved": 9,
+ "total": 35,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -142,6 +142,33 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "08:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie i Nowym Jorku spadają, a w Chinach idą w górę",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445436",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Miedź na LME tanieje o 1,2% do 12 195 USD/t, w Szanghaju zyskuje 0,46%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/miedz-na-lme-tanieje-o-12-do-12-195-usdt-w-szanghaju-zyskuje-046",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:33",
     "kind": "pap",
