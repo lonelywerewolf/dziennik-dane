@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 21,
+  "podsumowania": 22,
   "wyniki": 14,
   "rekomendacje": 4,
-  "korporacyjne": 70,
-  "makro_pl": 24,
+  "korporacyjne": 71,
+  "makro_pl": 25,
   "swiat_rynki": 29,
   "energetyka_surowce": 5,
   "nieruchomosci": 1,
@@ -15,7 +15,7 @@
   "pozostale": 81
  },
  "duplicatesRemoved": 90,
- "total": 358,
+ "total": 361,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -26,6 +26,15 @@
     "title": "DZIEŃ NA RYNKACH: Giełdy w USA ponownie w dół, rynek czeka na decyzję Fed",
     "url": "https://bossa.pl/analizy/komunikaty#message-445654",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "22:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: giełdy w USA ponownie w dół, akcje Tesli spadają o 10%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/dzien-na-rynkach-gieldy-w-usa-ponownie-w-dol-akcje-tesli-spadaja-o-10",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -398,6 +407,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "22:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Komisja PE za reformą unijnego systemu handlu uprawnieniami do emisji ETS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445655",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "20:41",
     "kind": "espi",
@@ -1141,6 +1161,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "22:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Południowokoreański LG Energy Solution po cyberataku wznowił produkcję m.in. w Polsce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445656",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:14",
     "kind": "pap",
