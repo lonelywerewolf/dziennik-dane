@@ -1,34 +1,155 @@
 {
  "date": "2026-12-07",
  "counts": {
-  "podsumowania": 0,
+  "podsumowania": 6,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 0,
+  "makro_pl": 1,
   "swiat_rynki": 0,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 0
+  "pozostale": 5
  },
- "duplicatesRemoved": 0,
- "total": 0,
+ "duplicatesRemoved": 4,
+ "total": 17,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
-  "podsumowania": [],
+  "podsumowania": [
+   {
+    "time": "06:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przegląd prasy gospodarczej w poniedziałek, 7 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445423",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "TYDZIEŃ W KRAJU: Przetargi sprzedaży obligacji MF i BGK; sygnały ze strony RPP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/tydzien-w-kraju-przetargi-sprzedazy-obligacji-mf-i-bgk-sygnaly-ze-strony-rpp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TYDZIEŃ NA RYNKACH: Decyzje Fed, BoC, RBA, RBNZ, SNB, TCMB, inflacja w USA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445418",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku kapitałowego GPW 2026-12-07 - 2027-02-02",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445416",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium spółek z WIG30 2026-12-07 - 2027-02-02",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445415",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku NewConnect 2026-12-07 - 2027-02-02",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445414",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rentowności obligacji wybranych państw (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/rentownosci-obligacji-wybranych-panstw-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "06:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445424",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
-  "pozostale": []
+  "pozostale": [
+   {
+    "time": "06:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445426",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Biznes i Rynki, 30 listopada - 6 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445421",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Polityka i gospodarka, 30 listopada - 6 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445420",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-07",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445417",
+    "src": "bossa",
+    "flags": []
+   }
+  ]
  }
 }
