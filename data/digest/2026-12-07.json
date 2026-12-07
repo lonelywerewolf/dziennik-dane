@@ -6,16 +6,16 @@
   "rekomendacje": 4,
   "korporacyjne": 68,
   "makro_pl": 24,
-  "swiat_rynki": 28,
+  "swiat_rynki": 29,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 14,
   "twoje_spolki": 5,
   "obserwowane": 0,
-  "pozostale": 74
+  "pozostale": 75
  },
  "duplicatesRemoved": 85,
- "total": 341,
+ "total": 343,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1332,6 +1332,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "19:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Trump zagroził, że jeśli dojdzie do shutdownu, wycofa siły z Europy i całego świata",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445642",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "19:22",
     "kind": "news",
     "ticker": null,
@@ -1822,6 +1831,15 @@
     "title": "Modivo ma wstępne porozumienie z CVC dot. wspólnego JV z markami HalfPrice i ShockPrice",
     "url": "https://bossa.pl/analizy/komunikaty#message-445640",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Modivo i CVC Capital Partners wstępnie porozumieli się ws. JV dla marek HalfPrice i ShockPrice z wyceną 5 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261207/modivo-i-cvc-capital-partners-wstepnie-porozumieli-sie-ws-jv-dla-marek",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
