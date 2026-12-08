@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 40,
+  "korporacyjne": 41,
   "makro_pl": 33,
   "swiat_rynki": 7,
   "energetyka_surowce": 5,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 67
+  "pozostale": 68
  },
  "duplicatesRemoved": 60,
- "total": 229,
+ "total": 231,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -155,6 +155,18 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "15:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "M.W. TRADE: Powiadomienia o transakcjach dokonanych przez osoby blisko związane z osobą pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272461",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "15:27",
     "kind": "espi",
@@ -1033,6 +1045,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rafał Kasprzyk powołany na stanowisko wiceministra w MFiPR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/rafal-kasprzyk-powolany-na-stanowisko-wiceministra-w-mfipr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:06",
     "kind": "espi",
