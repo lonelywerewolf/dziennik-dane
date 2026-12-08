@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 25,
+  "korporacyjne": 27,
   "makro_pl": 28,
   "swiat_rynki": 6,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 54
  },
- "duplicatesRemoved": 49,
- "total": 181,
+ "duplicatesRemoved": 55,
+ "total": 190,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -144,6 +144,29 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PTWP S.A.: Otrzymanie korekty powiadomienia o transakcjach w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272436",
+    "src": "bossa",
+    "flags": [
+     "prognoza",
+     "insider"
+    ]
+   },
+   {
+    "time": "13:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wiceprezes Microsoft wzywa Kongres USA do uchwalenia przepisów o bezpieczeństwie AI do połowy 2027 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/wiceprezes-microsoft-wzywa-kongres-usa-do-uchwalenia-przepisow-o",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:25",
     "kind": "espi",
@@ -768,7 +791,17 @@
     "flags": []
    }
   ],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "13:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ROCKBRIDGE FIZ BI2: ZFP-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272434",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [
    {
     "time": "09:35",
