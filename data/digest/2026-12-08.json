@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 41,
   "makro_pl": 33,
-  "swiat_rynki": 7,
+  "swiat_rynki": 8,
   "energetyka_surowce": 5,
   "nieruchomosci": 1,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 68
  },
  "duplicatesRemoved": 60,
- "total": 231,
+ "total": 233,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -900,6 +900,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI rośnie o 0,23%, a S&P500 zyskuje 0,3%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/po-otwarciu-sesji-dji-rosnie-o-023-sp500-zyskuje-03",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:50",
     "kind": "news",
     "ticker": null,
@@ -1022,6 +1031,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "15:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cognor Holding uruchomi w ciągu dni ofertę do 27,84 mln akcji serii nr 16 – CFO",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/cognor-holding-uruchomi-w-ciagu-dni-oferte-do-2784-mln-akcji-serii-nr-16-cfo",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:30",
     "kind": "espi",
