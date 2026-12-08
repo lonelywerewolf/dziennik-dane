@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 27,
+  "korporacyjne": 30,
   "makro_pl": 28,
   "swiat_rynki": 6,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 54
+  "pozostale": 55
  },
- "duplicatesRemoved": 55,
- "total": 190,
+ "duplicatesRemoved": 58,
+ "total": 197,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -144,6 +144,40 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RELPOL: Informacja o transakcji nabycia akcji Spółki przez Członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272444",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "13:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CREEPY JAR S.A.: Zawiadomienie akcjonariusza o zmianie udziału w ogólnej liczbie głosów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272442",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Akcjonariusz DGA chce zaliczki na poczet dywidendy za 2026 r. w wysokości 5 zł na akcję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/akcjonariusz-dga-chce-zaliczki-na-poczet-dywidendy-za-2026-r-w-wysokosci-5-zl",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda",
+     "akcjonariat"
+    ]
+   },
    {
     "time": "13:32",
     "kind": "espi",
@@ -815,6 +849,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wielton zarejestrował 2 905 przyczep i naczep w I-XI 2026, wzrost o 6,6% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/wielton-zarejestrowal-2-905-przyczep-i-naczep-w-i-xi-2026-wzrost-o-66-rdr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:26",
     "kind": "news",
