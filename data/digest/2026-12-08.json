@@ -4,7 +4,7 @@
   "podsumowania": 12,
   "wyniki": 4,
   "rekomendacje": 0,
-  "korporacyjne": 43,
+  "korporacyjne": 44,
   "makro_pl": 33,
   "swiat_rynki": 9,
   "energetyka_surowce": 5,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 68
+  "pozostale": 69
  },
  "duplicatesRemoved": 60,
- "total": 239,
+ "total": 241,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -175,6 +175,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "16:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KBJ S.A.: Zmiany w składzie Zarządu i Rady Nadzorczej KBJ S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272465",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "16:34",
     "kind": "espi",
@@ -1124,6 +1135,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IZOBLOK S.A.: Doręczenie Spółce decyzji Komisji Nadzoru Finansowego w sprawie udzielenia zezwolenia na wycofanie akcji IZOBLOK S.A. z obrotu na rynku regulowanym prowadzonym przez Giełdę Papierów Wartościowych w Warszawie S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272466",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:08",
     "kind": "news",
