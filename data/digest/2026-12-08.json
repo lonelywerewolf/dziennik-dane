@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 19,
+  "korporacyjne": 20,
   "makro_pl": 25,
   "swiat_rynki": 6,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 44
+  "pozostale": 46
  },
- "duplicatesRemoved": 39,
- "total": 151,
+ "duplicatesRemoved": 40,
+ "total": 155,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "Farm Innovations S.A. podpisała umowę z Colonnade Insurance Société Anonyme i wchodzi na rynek ubezpieczeń dla psów i kotów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/farm-innovations-sa-podpisala-umowe-z-colonnade-insurance-societe-anonyme-i",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:59",
     "kind": "espi",
@@ -679,6 +690,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKP Cargo spodziewa się pierwszych efektów Programu Zmian w I kwartale 2027 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/pkp-cargo-spodziewa-sie-pierwszych-efektow-programu-zmian-w-i-kwartale-2027",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "32 satelity Eutelsat, europejskiego konkurenta Starlinka, wyniesione na orbitę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/32-satelity-eutelsat-europejskiego-konkurenta-starlinka-wyniesione-na-orbite",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:53",
     "kind": "news",
