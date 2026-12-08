@@ -2,10 +2,10 @@
  "date": "2026-12-08",
  "counts": {
   "podsumowania": 13,
-  "wyniki": 4,
+  "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 48,
-  "makro_pl": 34,
+  "korporacyjne": 49,
+  "makro_pl": 35,
   "swiat_rynki": 9,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 72
  },
- "duplicatesRemoved": 61,
- "total": 252,
+ "duplicatesRemoved": 62,
+ "total": 256,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -141,6 +141,15 @@
   ],
   "wyniki": [
    {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ponar Wadowice liczy na kilka miliardów zł przychodów dzięki produkcji armatohaubic i amunicji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/ponar-wadowice-liczy-na-kilka-miliardow-zl-przychodow-dzieki-produkcji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:59",
     "kind": "espi",
     "ticker": null,
@@ -184,6 +193,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "17:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ANSWEAR.COM S.A.: Podpisanie aneksu do umowy zawartej z PKO Faktoring SA przedłużającego dostępne finansowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272476",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:33",
     "kind": "espi",
@@ -705,6 +725,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Senat przyjął ustawę zamrażającą ceny gazu w 2027 r. na poziomie 197,29 zł/MWh",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/senat-przyjal-ustawe-zamrazajaca-ceny-gazu-w-2027-r-na-poziomie-19729-zlmwh",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:51",
     "kind": "news",
