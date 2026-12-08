@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 9,
   "makro_pl": 14,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 23
+  "pozostale": 25
  },
  "duplicatesRemoved": 20,
- "total": 86,
+ "total": 89,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -101,7 +101,17 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "10:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Poczta Polska planuje zwiększyć przychody do 9,7 mld zł w 2030 r. - strategia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/poczta-polska-planuje-zwiekszyc-przychody-do-97-mld-zl-w-2030-r-strategia",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [
    {
@@ -438,6 +448,15 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "10:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przed pierwszym raportem nie będzie decyzji o rozszerzeniu systemu kaucyjnego - minister klimatu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445709",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:54",
     "kind": "pap",
     "ticker": null,
@@ -453,6 +472,15 @@
     "title": "SOPHARMA AD: Notification from Ognian Donev in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 07.12.2026",
     "url": "https://bossa.pl/analizy/komunikaty#message-272389",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie zmiany Regulaminu Alternatywnego Systemu Obrotu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/gpw-w-sprawie-zmiany-regulaminu-alternatywnego-systemu-obrotu",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
