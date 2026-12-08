@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 17,
-  "makro_pl": 24,
-  "swiat_rynki": 5,
+  "korporacyjne": 19,
+  "makro_pl": 25,
+  "swiat_rynki": 6,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 43
+  "pozostale": 44
  },
- "duplicatesRemoved": 31,
- "total": 138,
+ "duplicatesRemoved": 39,
+ "total": 151,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,28 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "11:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FARM INNOVATIONS S.A.: Zawarcie istotnej umowy z Colonnade Insurance Société Anonyme",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272415",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "11:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GEOTRANS S.A.: Cesja przedwstępnej umowy sprzedaży oraz nabycie nieruchomości przez spółkę zależną od Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272413",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:43",
     "kind": "espi",
@@ -326,6 +348,15 @@
     "title": "PZU ETF POLSKIE AKCJE I OBLIGACJE 60/40 PORTFELOWY FIZ: Informacja o niepobieraniu wynagrodzenia przez Towarzystwo",
     "url": "https://bossa.pl/analizy/komunikaty#message-272400",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 238/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/tabela-kursow-srednich-nbp-nr-238anbp2026",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -531,6 +562,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "11:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 249 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272406",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:16",
     "kind": "news",
     "ticker": null,
@@ -639,6 +679,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kongres Bankowości Detalicznej: Polska jako jeden z pierwszych krajów skorzysta z Europejskiego Portfela Tożsamości Cyfrowej (MediaRoom)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/kongres-bankowosci-detalicznej-polska-jako-jeden-z-pierwszych-krajow-skorzysta",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:39",
     "kind": "espi",
