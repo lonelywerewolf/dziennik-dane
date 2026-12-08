@@ -4,7 +4,7 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 3,
+  "korporacyjne": 6,
   "makro_pl": 8,
   "swiat_rynki": 3,
   "energetyka_surowce": 1,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 8
+  "pozostale": 10
  },
- "duplicatesRemoved": 7,
- "total": 35,
+ "duplicatesRemoved": 8,
+ "total": 41,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -59,6 +59,33 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "08:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIRACULUM S.A.: Informacja o transakcjach na akcjach Spółki.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272386",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia obrotu na rynku NewConnect akcjami spółki INDOS S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445682",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót akcjami INDOS na NewConnect – zapowiedź przymusowego wykupu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/gpw-zawiesza-obrot-akcjami-indos-na-newconnect-zapowiedz-przymusowego-wykupu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:58",
     "kind": "news",
@@ -220,6 +247,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie mocno w górę po 2 dniach spadków",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/ceny-miedzi-w-londynie-mocno-w-gore-po-2-dniach-spadkow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DRAGO ENTERTAINMENT S.A.: Ustalenie daty premiery bezpłatnego dodatku do gry Gas Station Simulator – Bikers DLC",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272385",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:00",
     "kind": "pap",
