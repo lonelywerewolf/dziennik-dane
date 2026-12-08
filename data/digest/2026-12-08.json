@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 22,
+  "korporacyjne": 23,
   "makro_pl": 27,
   "swiat_rynki": 6,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 50
  },
  "duplicatesRemoved": 48,
- "total": 171,
+ "total": 173,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -144,6 +144,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DGA: Zgłoszenie przez akcjonariusza żądania umieszczenia dodatkowego punktu porządku obrad na Nadzwyczajne Walne Zgromadzenie DGA S.A. wraz z projektem uchwały",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272428",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "12:39",
     "kind": "espi",
@@ -749,6 +760,15 @@
     "title": "ING BANK ŚLĄSKI S.A.: Szczegółowe informacje dotyczące odkupu VIII transzy akcji własnych w ramach Programu Motywacyjnego dla Identified Staff Banku.",
     "url": "https://bossa.pl/analizy/komunikaty#message-272424",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orange Ventures zwiększa fundusz o 250 mln euro — Polska ważnym centrum innowacji grupy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/orange-ventures-zwieksza-fundusz-o-250-mln-euro-polska-waznym-centrum-innowacji",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
