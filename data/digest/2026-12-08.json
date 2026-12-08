@@ -5,17 +5,17 @@
   "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 9,
-  "makro_pl": 14,
+  "makro_pl": 16,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 28
  },
  "duplicatesRemoved": 20,
- "total": 89,
+ "total": 94,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -208,6 +208,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PLN pozostanie słabszy w '27, niepewność polityczna może ograniczać popyt na obligacje - Erste (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445713",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP obejmie przewodnictwo Europejskiej Konferencji Banknotowej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/nbp-obejmie-przewodnictwo-europejskiej-konferencji-banknotowej",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:47",
     "kind": "news",
@@ -447,6 +465,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Monitor kadrowy - zestawienie od 1 do 7 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445712",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Polska przystąpiła do inicjatywy oznaczenia Finance Europe (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445711",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TRANS POLONIA S.A.: Uzyskanie wyłączności negocjacyjnej w procesie akwizycyjnym",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272391",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:05",
     "kind": "pap",
