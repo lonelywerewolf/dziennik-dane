@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 30,
-  "makro_pl": 28,
+  "korporacyjne": 32,
+  "makro_pl": 29,
   "swiat_rynki": 7,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 5,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 59
  },
  "duplicatesRemoved": 58,
- "total": 200,
+ "total": 206,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -144,6 +144,28 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "14:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Noctiluca otrzymała pierwsze produkcyjne zamówienie NCEIL",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/noctiluca-otrzymala-pierwsze-produkcyjne-zamowienie-nceil",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272449",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "13:49",
     "kind": "espi",
@@ -466,6 +488,15 @@
   ],
   "makro_pl": [
    {
+    "time": "14:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "P4 SP. Z O.O.: Informacja o przedterminowym wykupie na żądanie Emitenta wszystkich wyemitowanych obligacji Serii B",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272448",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:17",
     "kind": "espi",
     "ticker": null,
@@ -787,6 +818,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "PERN wykrył wyciek z rurociągu paliwowego w Mazowieckiem; tłoczenie do Mościsk wstrzymane",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/pern-wykryl-wyciek-z-rurociagu-paliwowego-w-mazowieckiem-tloczenie-do-moscisk",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:47",
     "kind": "news",
     "ticker": null,
@@ -859,12 +899,30 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "14:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AC S.A.: Rejestracja przez Sąd zmiany Statutu AC S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272447",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:03",
     "kind": "espi",
     "ticker": null,
     "title": "FASING: Udzielenie prokury",
     "url": "https://bossa.pl/analizy/komunikaty#message-272446",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska jest otwarta na chińskie inwestycje, które wpisują się politykę local content - Domański",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/polska-jest-otwarta-na-chinskie-inwestycje-ktore-wpisuja-sie-polityke-local",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
