@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 11,
   "makro_pl": 16,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 29
+  "pozostale": 32
  },
- "duplicatesRemoved": 21,
- "total": 98,
+ "duplicatesRemoved": 24,
+ "total": 105,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -102,6 +102,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "10:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zyski linii lotniczych spadną w 2027 r. o 36 proc., mimo rekordowych przychodów - IATA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445720",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:01",
     "kind": "news",
@@ -484,12 +493,39 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "10:28",
+    "time": "10:38",
     "kind": "pap",
     "ticker": null,
-    "title": "Polska przystąpiła do inicjatywy oznaczenia Finance Europe Label",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445715",
+    "title": "Konsolidacja daje spółkom telekomunikacyjnym większą przestrzeń do inwestycji; Grupa Orange stawia m.in. na AI (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445719",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "EXCELLENCE SA (15/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445718",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445716",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska przystąpiła do inicjatywy oznaczenia Finance Europe Label",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/polska-przystapila-do-inicjatywy-oznaczenia-finance-europe-label",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
