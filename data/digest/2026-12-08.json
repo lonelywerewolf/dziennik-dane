@@ -1,24 +1,33 @@
 {
  "date": "2026-12-08",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 7,
-  "makro_pl": 13,
+  "makro_pl": 14,
   "swiat_rynki": 5,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 16
+  "pozostale": 21
  },
- "duplicatesRemoved": 18,
- "total": 71,
+ "duplicatesRemoved": 19,
+ "total": 80,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na FX/FI: we wtorek kurs EUR/PLN powyżej 4,42, notowania obligacji stabilne",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/dzien-na-fxfi-we-wtorek-kurs-eurpln-powyzej-442-notowania-obligacji-stabilne",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:28",
     "kind": "news",
@@ -167,6 +176,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Udział energii ze źródeł odnawialnych w końcowym zużyciu energii w '25 wzrósł rdr do 18,7 proc. - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445705",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:17",
     "kind": "pap",
@@ -375,9 +393,55 @@
    }
   ],
   "fundusze_drobne": [],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "09:35",
+    "kind": "news",
+    "ticker": "CBF",
+    "title": "cyber_Folks: platforma PrestaShop nawiązała współpracę z DHL i udostępniła moduł wysyłkowy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/cyberfolks-platforma-prestashop-nawiazala-wspolprace-z-dhl-i-udostepnila-modul",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Liczba cudzoziemców wykonujących pracę w Polsce na koniec czerwca 2026 wyniosła 1 182,8 tys. osób, +7,6% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/liczba-cudzoziemcow-wykonujacych-prace-w-polsce-na-koniec-czerwca-2026-wyniosla",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba cudzoziemców wykonujących w Polsce pracę wyniosła w końcu czerwca 1.182,8 tys. osób",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445704",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKP Cargo spodziewa się w I kw. ’27 pierwszych efektów wdrażanego Programu Zmian",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445703",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DHL i PrestaShop nawiązali współpracę i udostępnili moduł wysyłkowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445701",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:24",
     "kind": "pap",
@@ -420,6 +484,15 @@
     "ticker": null,
     "title": "Odpływ kapitału portfelowego z rynków wschodzących pogłębił się w listopadzie - raport IIF",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/odplyw-kapitalu-portfelowego-z-rynkow-wschodzacych-poglebil-sie-w-listopadzie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Z rynków wschodzących odpłynęło 22,8 mld USD kapitału portfelowego w listopadzie 2026 – raport IIF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/z-rynkow-wschodzacych-odplynelo-228-mld-usd-kapitalu-portfelowego-w-listopadzie",
     "src": "strefainwestorow",
     "flags": []
    },
