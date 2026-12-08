@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 7,
+  "korporacyjne": 9,
   "makro_pl": 14,
   "swiat_rynki": 5,
-  "energetyka_surowce": 3,
+  "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 23
  },
- "duplicatesRemoved": 19,
- "total": 80,
+ "duplicatesRemoved": 20,
+ "total": 86,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -105,6 +105,28 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "09:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Enea Elektrownia Połaniec Sp. z o.o.: POWIADOMIENIE O TRANSAKCJI W TRYBIE ART. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272390",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "09:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "INDOS: zamiar nabycia akcji w drodze przymusowego wykupu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/indos-zamiar-nabycia-akcji-w-drodze-przymusowego-wykupu",
+    "src": "strefainwestorow",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
     "time": "09:18",
     "kind": "espi",
     "ticker": null,
@@ -177,12 +199,12 @@
   ],
   "makro_pl": [
    {
-    "time": "09:44",
-    "kind": "pap",
+    "time": "09:47",
+    "kind": "news",
     "ticker": null,
-    "title": "Udział energii ze źródeł odnawialnych w końcowym zużyciu energii w '25 wzrósł rdr do 18,7 proc. - GUS",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445705",
-    "src": "bossa",
+    "title": "Hanwha WB Advanced System i Polska Amunicja podpisały porozumienie dot. lokalizacji produkcji w Polsce",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/hanwha-wb-advanced-system-i-polska-amunicja-podpisaly-porozumienie-dot",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -354,6 +376,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "09:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Udział energii ze źródeł odnawialnych w końcowym zużyciu energii w 2025 wzrósł rdr do 18,7%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/udzial-energii-ze-zrodel-odnawialnych-w-koncowym-zuzyciu-energii-w-2025-wzrosl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:34",
     "kind": "news",
     "ticker": null,
@@ -406,6 +437,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Świąteczne zakupy bez przykrych niespodzianek. Jak chronić się przed oszustami w internecie? (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445708",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from Ognian Donev in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 07.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272389",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:42",
     "kind": "news",
