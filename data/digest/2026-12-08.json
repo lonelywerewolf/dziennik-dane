@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 30,
   "makro_pl": 28,
-  "swiat_rynki": 6,
+  "swiat_rynki": 7,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 56
+  "pozostale": 57
  },
  "duplicatesRemoved": 58,
- "total": 198,
+ "total": 200,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -722,6 +722,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Chiny zainteresowane polską inicjatywą globalnej regulacji AI – premier Tusk",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/chiny-zainteresowane-polska-inicjatywa-globalnej-regulacji-ai-premier-tusk",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:48",
     "kind": "espi",
     "ticker": null,
@@ -849,6 +858,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FASING: Udzielenie prokury",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272446",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:52",
     "kind": "espi",
