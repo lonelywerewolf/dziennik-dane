@@ -2,20 +2,20 @@
  "date": "2026-12-08",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 6,
+  "wyniki": 7,
   "rekomendacje": 0,
-  "korporacyjne": 55,
-  "makro_pl": 35,
+  "korporacyjne": 57,
+  "makro_pl": 36,
   "swiat_rynki": 9,
   "energetyka_surowce": 6,
-  "nieruchomosci": 1,
+  "nieruchomosci": 2,
   "fundusze_drobne": 3,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 77
+  "pozostale": 78
  },
- "duplicatesRemoved": 62,
- "total": 269,
+ "duplicatesRemoved": 63,
+ "total": 276,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -150,6 +150,15 @@
   ],
   "wyniki": [
    {
+    "time": "20:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INTERCARS: Informacja o miesięcznych przychodach ze sprzedaży Grupy Kapitałowej Inter Cars.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272485",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:08",
     "kind": "espi",
     "ticker": null,
@@ -211,6 +220,24 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "19:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót obligacjami Bank Pocztowy serii C4 na Catalyst – przedterminowy wykup",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/gpw-zawiesza-obrot-obligacjami-bank-pocztowy-serii-c4-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "19:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza do obrotu 120 468 certyfikatów inwestycyjnych IPOPEMA BENEFIT 3 FIZ AN",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/gpw-dopuszcza-do-obrotu-120-468-certyfikatow-inwestycyjnych-ipopema-benefit-3",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:49",
     "kind": "espi",
@@ -812,6 +839,15 @@
   ],
   "makro_pl": [
    {
+    "time": "19:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPM Vindexus wprowadza obligacje serii A3 na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/gpm-vindexus-wprowadza-obligacje-serii-a3-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:57",
     "kind": "news",
     "ticker": null,
@@ -1270,6 +1306,15 @@
   ],
   "nieruchomosci": [
    {
+    "time": "19:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Benchmark nie skoryguje wartości indeksu WIG-nieruchomości z 2–27 listopada 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/gpw-benchmark-nie-skoryguje-wartosci-indeksu-wig-nieruchomosci-z-2-27-listopada",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:08",
     "kind": "news",
     "ticker": null,
@@ -1328,6 +1373,15 @@
     "title": "MABION S.A.: Otrzymanie zawiadomienia o zmniejszeniu stanu posiadania poniżej 5% ogólnej liczby głosów w Spółce",
     "url": "https://bossa.pl/analizy/komunikaty#message-272483",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Urteste: 106 700 akcji serii I dopuszczonych do obrotu na rynku równoległym GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/urteste-106-700-akcji-serii-i-dopuszczonych-do-obrotu-na-rynku-rownoleglym-gpw",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
