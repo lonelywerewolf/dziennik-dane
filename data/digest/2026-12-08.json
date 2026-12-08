@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 6,
   "rekomendacje": 0,
-  "korporacyjne": 53,
+  "korporacyjne": 55,
   "makro_pl": 35,
   "swiat_rynki": 9,
   "energetyka_surowce": 6,
@@ -15,7 +15,7 @@
   "pozostale": 75
  },
  "duplicatesRemoved": 62,
- "total": 265,
+ "total": 267,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -212,6 +212,18 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "18:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BOOMBIT S.A.: Powiadomienie o transakcjach na akcjach Spółki dokonanych przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272482",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
     "time": "18:45",
     "kind": "espi",
     "ticker": null,
@@ -231,6 +243,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cognor Holding rozpoczął budowę księgi popytu na do 27,84 mln nowych akcji emisji nr 16",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/cognor-holding-rozpoczal-budowe-ksiegi-popytu-na-do-2784-mln-nowych-akcji",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
     ]
    },
    {
