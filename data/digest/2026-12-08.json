@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 32,
-  "makro_pl": 29,
+  "korporacyjne": 33,
+  "makro_pl": 30,
   "swiat_rynki": 7,
   "energetyka_surowce": 5,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 63
  },
  "duplicatesRemoved": 58,
- "total": 206,
+ "total": 212,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -144,6 +144,18 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "14:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VOOLT S.A.: Zawarcie aneksu do umowy inwestycyjnej z Rubicon Partners Ventures ASI sp. z o.o. oraz podjęcie uchwały w sprawie emisji warrantów subskrypcyjnych serii A",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272450",
+    "src": "bossa",
+    "flags": [
+     "emisja",
+     "umowa"
+    ]
+   },
    {
     "time": "14:17",
     "kind": "news",
@@ -487,6 +499,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Play zdecydował o przedterminowym wykupie obligacji serii B o wartości 500 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/play-zdecydowal-o-przedterminowym-wykupie-obligacji-serii-b-o-wartosci-500-mln",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:14",
     "kind": "espi",
@@ -898,6 +919,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Do wykupu w 2026 r. pozostaje dług o wartości nominalnej 4,7 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/do-wykupu-w-2026-r-pozostaje-dlug-o-wartosci-nominalnej-47-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rada m.st. Warszawy zatwierdziła lokalizację projektu Nowe Alternatywy Spółki Edu Pro z grupy Matexi Polska",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/rada-mst-warszawy-zatwierdzila-lokalizacje-projektu-nowe-alternatywy-spolki-edu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Wildlands Interactive SA: Popremierowy raport sprzedażowy gry „Space Mechanic Simulator” na konsole Xbox Series X|S oraz PlayStation 5",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272451",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przedsiębiorcy przed zmianami. Jak przygotować firmę na nowe obowiązki cyfrowe i podatkowe?",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/przedsiebiorcy-przed-zmianami-jak-przygotowac-firme-na-nowe-obowiazki-cyfrowe-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:14",
     "kind": "espi",
