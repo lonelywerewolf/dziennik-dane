@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 36,
+  "korporacyjne": 38,
   "makro_pl": 33,
   "swiat_rynki": 7,
   "energetyka_surowce": 5,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 67
  },
- "duplicatesRemoved": 58,
- "total": 223,
+ "duplicatesRemoved": 60,
+ "total": 227,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -155,6 +155,26 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "15:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CASPAR AM SA: Wartość aktywów pod zarządzaniem i administracją Grupy Kapitałowej Caspar na 30 listopada 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272457",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK zaoferuje na przetargu 10 grudnia cztery serie obligacji FPC za maksymalnie 1,1 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/bgk-zaoferuje-na-przetargu-10-grudnia-cztery-serie-obligacji-fpc-za-maksymalnie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:40",
     "kind": "espi",
