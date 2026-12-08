@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 22,
   "makro_pl": 27,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 48
+  "pozostale": 49
  },
- "duplicatesRemoved": 44,
- "total": 165,
+ "duplicatesRemoved": 45,
+ "total": 168,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -111,6 +111,18 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "12:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NOCTILUCA S.A.: Pozytywne wyniki testów materiałów Noctiluca na linii produkcyjnej oraz pierwsze zamówienie na potrzeby produkcji pilotażowej od chińskiego producenta mikrowyświetlaczy SiOLED do zastosowań VR/AR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272423",
+    "src": "bossa",
+    "flags": [
+     "wyniki",
+     "umowa"
+    ]
+   },
    {
     "time": "11:06",
     "kind": "news",
@@ -730,6 +742,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ING BANK ŚLĄSKI S.A.: Szczegółowe informacje dotyczące odkupu VIII transzy akcji własnych w ramach Programu Motywacyjnego dla Identified Staff Banku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272424",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:36",
     "kind": "news",
