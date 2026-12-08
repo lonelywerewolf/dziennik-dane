@@ -1,24 +1,33 @@
 {
  "date": "2026-12-08",
  "counts": {
-  "podsumowania": 6,
+  "podsumowania": 7,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 6,
-  "makro_pl": 12,
+  "korporacyjne": 7,
+  "makro_pl": 13,
   "swiat_rynki": 4,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 15
  },
  "duplicatesRemoved": 17,
- "total": 62,
+ "total": 67,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4217,74 pkt (0,23%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445695",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:36",
     "kind": "news",
@@ -77,6 +86,18 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "09:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ECC GAMES S.A.: Informacja o transakcjach wykonywanych przez osoby pełniące obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272388",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "08:17",
     "kind": "espi",
@@ -137,6 +158,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wobec licznych ryzyk dla inflacji scenariusz prewencyjnej podwyżki stóp jest na stole – Duda, RPP (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445696",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:45",
     "kind": "news",
@@ -330,6 +360,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Porozumienie Modivo ws. off-price szansą na przyśpiesznie rozwoju (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445698",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pizza Slice od Gaming Factory już na PlayStation 5 i Xbox Series X|S",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/pizza-slice-od-gaming-factory-juz-na-playstation-5-i-xbox-series-xs",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:09",
     "kind": "news",
