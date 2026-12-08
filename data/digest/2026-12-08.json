@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 23,
-  "makro_pl": 27,
+  "korporacyjne": 25,
+  "makro_pl": 28,
   "swiat_rynki": 6,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 50
+  "pozostale": 54
  },
- "duplicatesRemoved": 48,
- "total": 173,
+ "duplicatesRemoved": 49,
+ "total": 181,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -144,6 +144,26 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "hiPower Energy S.A.: Wydłużenie terminu zwrotu pożyczek udzielonych Spółce przez Hydrogenom sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272432",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rząd planuje zmiany w zarządzaniu długiem Skarbu Państwa – projekt ustawy w II kw. 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/rzad-planuje-zmiany-w-zarzadzaniu-dlugiem-skarbu-panstwa-projekt-ustawy-w-ii-kw",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:06",
     "kind": "espi",
@@ -388,6 +408,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF OBLIGACJI SKARBOWYCH DŁUGOTERMINOWYCH PORTFELOWY FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272429",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:13",
     "kind": "news",
@@ -753,6 +782,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Thorium Space: GPW wyznaczyła termin notowania kolejnych akcji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/thorium-space-gpw-wyznaczyla-termin-notowania-kolejnych-akcji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowa moneta kolekcjonerska: „45. rocznica pacyfikacji kopalni Wujek”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/nowa-moneta-kolekcjonerska-45-rocznica-pacyfikacji-kopalni-wujek",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "European Defence Group S.A.: Zawiadomienie o zmniejszeniu udziału w ogólnej liczbie głosów na walnym zgromadzeniu Emitenta.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272430",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Oponeo.pl: COO spodziewa się wzrostu cen opon europejskich producentów w 2027 roku o ok. 5%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/oponeopl-coo-spodziewa-sie-wzrostu-cen-opon-europejskich-producentow-w-2027",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:54",
     "kind": "espi",
