@@ -4,7 +4,7 @@
   "podsumowania": 9,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 11,
+  "korporacyjne": 14,
   "makro_pl": 16,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 35
+  "pozostale": 37
  },
- "duplicatesRemoved": 24,
- "total": 108,
+ "duplicatesRemoved": 25,
+ "total": 114,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -123,6 +123,41 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "11:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezeska Grupy Orange: konsolidacja telekomunikacji we Francji pozwoli zwiększyć inwestycje w AI i cyberbezpieczeństwo",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/prezeska-grupy-orange-konsolidacja-telekomunikacji-we-francji-pozwoli-zwiekszyc",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "10:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CDRL S.A.: Informacja o transakcjach osoby pełniącej obowiązki zarządcze, otrzymana w trybie art. 19 ust. 1 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272395",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "10:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COGNOR HOLDING S.A.: Notyfikacja osoby zarządzającej zgodnie z art. 19 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272394",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "10:27",
     "kind": "pap",
@@ -493,6 +528,24 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "11:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polska ma ważne miejsce w planach Orange Ventures - Heydemann",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445726",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIRACULUM S.A.: Zawiadomienie o zmianie udziału w ogólnej liczbie głosów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272393",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:51",
     "kind": "pap",
     "ticker": null,
@@ -502,12 +555,12 @@
     "flags": []
    },
    {
-    "time": "10:48",
-    "kind": "pap",
+    "time": "10:39",
+    "kind": "news",
     "ticker": null,
     "title": "Renters nabył 68 proc. udziałów Górskiej Grupy Hotelowej",
-    "url": "https://bossa.pl/analizy/komunikaty#message-445721",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261208/renters-nabyl-68-proc-udzialow-gorskiej-grupy-hotelowej",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
