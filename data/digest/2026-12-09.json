@@ -7,15 +7,15 @@
   "korporacyjne": 20,
   "makro_pl": 8,
   "swiat_rynki": 8,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 7,
   "nieruchomosci": 4,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 51
+  "pozostale": 53
  },
- "duplicatesRemoved": 35,
- "total": 151,
+ "duplicatesRemoved": 37,
+ "total": 159,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -507,6 +507,33 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orlen Lietuva może stać się czasowo niewypłacalna przez litewski podatek od nadzwyczajnych zysków",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/orlen-lietuva-moze-stac-sie-czasowo-niewyplacalna-przez-litewski-podatek-od",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Szef Orlen Lietuva ostrzega przed niewypłacalnością spółki z powodu nowego podatku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446046",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "100 proc. liczników zdalnego odczytu. Energa z Grupy ORLEN jako pierwsza w Polsce zrealizowała tę inwestycję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/100-proc-licznikow-zdalnego-odczytu-energa-z-grupy-orlen-jako-pierwsza-w-polsce",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:05",
     "kind": "pap",
     "ticker": null,
@@ -582,6 +609,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "13:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446047",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:42",
     "kind": "pap",
@@ -661,6 +697,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w czwartek wyniesie 5,96 zł/l, dla ON 7,07 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446050",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with rights of \"Sopharma\" AD on 08.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272551",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:05",
     "kind": "pap",
