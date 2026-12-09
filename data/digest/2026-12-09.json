@@ -4,18 +4,18 @@
   "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 21,
-  "makro_pl": 8,
-  "swiat_rynki": 8,
+  "korporacyjne": 22,
+  "makro_pl": 9,
+  "swiat_rynki": 9,
   "energetyka_surowce": 8,
   "nieruchomosci": 4,
   "fundusze_drobne": 6,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 54
+  "pozostale": 56
  },
- "duplicatesRemoved": 39,
- "total": 164,
+ "duplicatesRemoved": 43,
+ "total": 173,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TOYA S.A.: Aneks z dnia 9 grudnia 2026 r. do Umowy o Kredyt w Rachunku Bieżącym nr 09/030/19/Z/VV",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272557",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:31",
     "kind": "espi",
@@ -368,6 +379,15 @@
   ],
   "makro_pl": [
    {
+    "time": "13:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Ministerstwo Sprawiedliwości publikuje uchwały Rady Ławniczej Sądu Najwyższego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446057",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:50",
     "kind": "news",
     "ticker": null,
@@ -443,6 +463,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "13:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Polski drób na rynku chińskim – rozmowy z przedsiębiorcami o odbudowie eksportu (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446059",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:10",
     "kind": "pap",
@@ -717,6 +746,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźnik percepcji korupcji w Polsce wyniósł 53 pkt w 2025 r., poniżej średniej UE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/wskaznik-percepcji-korupcji-w-polsce-wyniosl-53-pkt-w-2025-r-ponizej-sredniej",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polska Chmura i Centralny Ośrodek Informatyki podpisały list intencyjny dotyczący współpracy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446055",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:29",
     "kind": "news",
