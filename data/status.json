@@ -1,31 +1,33 @@
 {
  "last": {
-  "runAt": "2026-12-09T18:26:37+01:00",
+  "runAt": "2026-12-09T18:37:37+01:00",
   "sources": {
    "bossa": {
     "pages": 2,
-    "new": 1,
+    "new": 3,
     "complete": true,
-    "newest": "2026-12-09T18:25:00+01:00",
-    "oldestSeen": "2026-12-09T15:29:00+01:00",
+    "newest": "2026-12-09T18:35:00+01:00",
+    "oldestSeen": "2026-12-09T15:34:00+01:00",
     "ok": true,
-    "sec": 5.9
+    "sec": 4.3
    },
    "espi_text": {
     "list": 20,
-    "tracked": 0,
-    "fetched": 0,
+    "tracked": 1,
+    "fetched": 1,
     "linked": 0,
-    "errors": [],
+    "errors": [
+     "PDF i/Broszura_Produkty_Inwestycyjne_GPW.pdf: RemoteDisconnected('Remote end closed connection without response')"
+    ],
     "ok": true,
-    "sec": 9.7
+    "sec": 10.6
    },
    "strefa": {
     "pages": 2,
-    "new": 0,
+    "new": 3,
     "complete": true,
-    "newest": "2026-12-09T18:04:01+01:00",
-    "oldestSeen": "2026-12-09T10:51:01+01:00",
+    "newest": "2026-12-09T18:29:01+01:00",
+    "oldestSeen": "2026-12-09T11:30:01+01:00",
     "ok": true,
     "sec": 3.6
    },
@@ -46,9 +48,9 @@
    "gpw": {
     "ok": true,
     "items": 20,
-    "newest": "09-12-2026 18:08:55",
-    "oldestSeen": "09-12-2026 14:18:05",
-    "sec": 6.2
+    "newest": "09-12-2026 18:35:34",
+    "oldestSeen": "09-12-2026 14:25:46",
+    "sec": 6.1
    },
    "gpw_archive": {
     "days": 0,
@@ -56,7 +58,7 @@
     "latest": "2026-12-08",
     "stored": 287,
     "ok": true,
-    "sec": 4.5
+    "sec": 3.3
    },
    "tiingo": {
     "history": 0,
@@ -64,7 +66,7 @@
     "errors": [],
     "historySkipped": "historia co 3 h / po zamknięciu USA (limit Tiingo)",
     "ok": false,
-    "sec": 0.1
+    "sec": 0.2
    },
    "nasdaq": {
     "ok": true,
@@ -78,7 +80,7 @@
     },
     "errors": [],
     "ok": true,
-    "sec": 16.6
+    "sec": 18.2
    },
    "quotes": {
     "ok": true,
@@ -95,13 +97,13 @@
      "2026-12-09",
      4.4513
     ],
-    "sec": 2.2
+    "sec": 1.9
    },
    "insiders": {
     "new": 0,
     "errors": [],
     "ok": true,
-    "sec": 6.5
+    "sec": 6.7
    },
    "conditions": {
     "checked": 8,
@@ -132,7 +134,7 @@
     "errors": [],
     "ok": true,
     "pdfPending": 0,
-    "sec": 6.1
+    "sec": 3.1
    },
    "macro": {
     "ok": true,
@@ -141,15 +143,167 @@
    },
    "telegram": {
     "ok": true,
-    "sent": 0,
+    "sent": 1,
     "first": false,
     "commands": [],
-    "sec": 0.5
+    "sec": 0.9
    }
   },
   "blocked": {}
  },
  "runs": [
+  {
+   "runAt": "2026-12-09T18:37:37+01:00",
+   "sources": {
+    "bossa": {
+     "pages": 2,
+     "new": 3,
+     "complete": true,
+     "newest": "2026-12-09T18:35:00+01:00",
+     "oldestSeen": "2026-12-09T15:34:00+01:00",
+     "ok": true,
+     "sec": 4.3
+    },
+    "espi_text": {
+     "list": 20,
+     "tracked": 1,
+     "fetched": 1,
+     "linked": 0,
+     "errors": [
+      "PDF i/Broszura_Produkty_Inwestycyjne_GPW.pdf: RemoteDisconnected('Remote end closed connection without response')"
+     ],
+     "ok": true,
+     "sec": 10.6
+    },
+    "strefa": {
+     "pages": 2,
+     "new": 3,
+     "complete": true,
+     "newest": "2026-12-09T18:29:01+01:00",
+     "oldestSeen": "2026-12-09T11:30:01+01:00",
+     "ok": true,
+     "sec": 3.6
+    },
+    "articles": {
+     "saved": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "recs": {
+     "new": 0,
+     "seen": 284,
+     "total": 322,
+     "oldest": "2025-11-05",
+     "newest": "2026-12-09",
+     "ok": true,
+     "sec": 2.9
+    },
+    "gpw": {
+     "ok": true,
+     "items": 20,
+     "newest": "09-12-2026 18:35:34",
+     "oldestSeen": "09-12-2026 14:25:46",
+     "sec": 6.1
+    },
+    "gpw_archive": {
+     "days": 0,
+     "errors": [],
+     "latest": "2026-12-08",
+     "stored": 287,
+     "ok": true,
+     "sec": 3.3
+    },
+    "tiingo": {
+     "history": 0,
+     "live": 10,
+     "errors": [],
+     "historySkipped": "historia co 3 h / po zamknięciu USA (limit Tiingo)",
+     "ok": false,
+     "sec": 0.2
+    },
+    "nasdaq": {
+     "ok": true,
+     "skipped": "ostatnio 18:13 – co najwyżej raz na godzinę",
+     "sec": 0.0
+    },
+    "us_news": {
+     "new": 8,
+     "sources": {
+      "nasdaq": 8
+     },
+     "errors": [],
+     "ok": true,
+     "sec": 18.2
+    },
+    "quotes": {
+     "ok": true,
+     "tickers": 26,
+     "sec": 0.1
+    },
+    "nbp": {
+     "ok": true,
+     "USD": [
+      "2026-12-09",
+      4.0958
+     ],
+     "EUR": [
+      "2026-12-09",
+      4.4513
+     ],
+     "sec": 1.9
+    },
+    "insiders": {
+     "new": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 6.7
+    },
+    "conditions": {
+     "checked": 8,
+     "met": 1,
+     "ok": true,
+     "sec": 0.0
+    },
+    "forum": {
+     "ok": true,
+     "skipped": "ostatni odczyt < 1 h temu",
+     "sec": 0.0
+    },
+    "fundamentals": {
+     "pl": 0,
+     "us": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "calendar": {
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "pwpa": {
+     "new": 0,
+     "texts": 0,
+     "errors": [],
+     "ok": true,
+     "pdfPending": 0,
+     "sec": 3.1
+    },
+    "macro": {
+     "ok": true,
+     "skipped": true,
+     "sec": 0.0
+    },
+    "telegram": {
+     "ok": true,
+     "sent": 1,
+     "first": false,
+     "commands": [],
+     "sec": 0.9
+    }
+   },
+   "blocked": {}
+  },
   {
    "runAt": "2026-12-09T18:26:37+01:00",
    "sources": {
@@ -6038,156 +6192,6 @@
      "first": false,
      "commands": [],
      "sec": 0.3
-    }
-   },
-   "blocked": {}
-  },
-  {
-   "runAt": "2026-12-09T11:32:21+01:00",
-   "sources": {
-    "bossa": {
-     "pages": 2,
-     "new": 0,
-     "complete": true,
-     "newest": "2026-12-09T11:03:00+01:00",
-     "oldestSeen": "2026-12-08T15:59:00+01:00",
-     "ok": true,
-     "sec": 5.2
-    },
-    "espi_text": {
-     "list": 20,
-     "tracked": 0,
-     "fetched": 0,
-     "linked": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 5.4
-    },
-    "strefa": {
-     "ok": false,
-     "error": "<HTTPError 503: 'Service Unavailable'>",
-     "sec": 84.3
-    },
-    "articles": {
-     "saved": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "recs": {
-     "new": 0,
-     "seen": 0,
-     "total": 320,
-     "oldest": "2025-11-05",
-     "newest": "2026-12-03",
-     "errors": [
-      "https://strefainwestorow.pl/rekomendacje: TimeoutError('The read operation timed out')",
-      "https://strefainwestorow.pl/rekomendacje/lista-rekomendacji/wszystkie: TimeoutError('The read operation timed out')"
-     ],
-     "ok": true,
-     "sec": 200.8
-    },
-    "gpw": {
-     "ok": true,
-     "items": 20,
-     "newest": "09-12-2026 10:24:22",
-     "oldestSeen": "08-12-2026 18:49:59",
-     "sec": 5.2
-    },
-    "gpw_archive": {
-     "days": 0,
-     "errors": [],
-     "latest": "2026-12-08",
-     "stored": 287,
-     "ok": true,
-     "sec": 0.0
-    },
-    "tiingo": {
-     "history": 0,
-     "live": 10,
-     "errors": [],
-     "historySkipped": "historia co 3 h / po zamknięciu USA (limit Tiingo)",
-     "ok": false,
-     "sec": 0.2
-    },
-    "nasdaq": {
-     "ok": true,
-     "skipped": "ostatnio 10:48 – co najwyżej raz na godzinę",
-     "sec": 0.0
-    },
-    "us_news": {
-     "new": 9,
-     "sources": {
-      "nasdaq": 9
-     },
-     "errors": [],
-     "ok": true,
-     "sec": 20.5
-    },
-    "quotes": {
-     "ok": true,
-     "tickers": 26,
-     "sec": 0.1
-    },
-    "nbp": {
-     "ok": true,
-     "USD": [
-      "2026-12-08",
-      4.0913
-     ],
-     "EUR": [
-      "2026-12-08",
-      4.4382
-     ],
-     "sec": 1.7
-    },
-    "insiders": {
-     "new": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 5.8
-    },
-    "conditions": {
-     "checked": 8,
-     "met": 1,
-     "ok": true,
-     "sec": 0.0
-    },
-    "forum": {
-     "ok": true,
-     "skipped": "ostatni odczyt < 1 h temu",
-     "sec": 0.0
-    },
-    "fundamentals": {
-     "pl": 0,
-     "us": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "calendar": {
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "pwpa": {
-     "new": 0,
-     "texts": 0,
-     "errors": [],
-     "ok": true,
-     "pdfPending": 0,
-     "sec": 2.8
-    },
-    "macro": {
-     "ok": true,
-     "skipped": true,
-     "sec": 0.0
-    },
-    "telegram": {
-     "ok": true,
-     "sent": 0,
-     "first": false,
-     "commands": [],
-     "sec": 0.4
     }
    },
    "blocked": {}

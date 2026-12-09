@@ -4,18 +4,18 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 6,
-  "korporacyjne": 68,
-  "makro_pl": 20,
+  "korporacyjne": 69,
+  "makro_pl": 21,
   "swiat_rynki": 20,
   "energetyka_surowce": 11,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 85
+  "pozostale": 86
  },
- "duplicatesRemoved": 67,
- "total": 322,
+ "duplicatesRemoved": 70,
+ "total": 328,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -310,6 +310,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEST: Ustanowienie publicznego programu emisji obligacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272612",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "18:08",
     "kind": "espi",
@@ -1010,6 +1021,15 @@
   ],
   "makro_pl": [
    {
+    "time": "18:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Z samorządowcami woj. lubelskiego o rozwoju regionu w nowej polityce spójności (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446175",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:20",
     "kind": "pap",
     "ticker": null,
@@ -1674,6 +1694,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF: ryzyko ICT to jedno z systemowych ryzyk polskiego rynku finansowego, banki muszą inwestować w cyberbezpieczeństwo",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/knf-ryzyko-ict-jedno-z-systemowych-ryzyk-polskiego-rynku-finansowego-banki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:25",
     "kind": "pap",
