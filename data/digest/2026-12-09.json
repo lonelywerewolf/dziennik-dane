@@ -4,18 +4,18 @@
   "podsumowania": 4,
   "wyniki": 4,
   "rekomendacje": 0,
-  "korporacyjne": 1,
-  "makro_pl": 2,
+  "korporacyjne": 3,
+  "makro_pl": 3,
   "swiat_rynki": 5,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 10
+  "pozostale": 11
  },
- "duplicatesRemoved": 0,
- "total": 32,
+ "duplicatesRemoved": 2,
+ "total": 39,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -99,6 +99,26 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "09:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NOVINA S.A.: Zbycie pakietu wierzytelności",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272505",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WIELTON S.A.: Zawarcie z Korporacją Ubezpieczeń Kredytów Eksportowych S.A. aneksu do umowy generalnej o udzielanie gwarancji ubezpieczeniowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272504",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "07:03",
     "kind": "news",
     "ticker": null,
@@ -111,6 +131,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "W środę dla SPW i PLN kluczowe posiedzenie Fed",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/w-srode-dla-spw-i-pln-kluczowe-posiedzenie-fed",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:34",
     "kind": "news",
@@ -219,6 +248,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "09:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUES AKCJI SEKTORA PRYWATNEGO FIZ: WCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272503",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:08",
     "kind": "espi",
     "ticker": null,
@@ -240,6 +278,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polski sektor ubezpieczeń w stabilnej kondycji, wyzwaniem ubezpieczenia komunikacyjne – KNF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/polski-sektor-ubezpieczen-w-stabilnej-kondycji-wyzwaniem-ubezpieczenia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:05",
     "kind": "news",
