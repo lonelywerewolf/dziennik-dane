@@ -4,18 +4,18 @@
   "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 25,
+  "korporacyjne": 31,
   "makro_pl": 9,
   "swiat_rynki": 9,
   "energetyka_surowce": 8,
   "nieruchomosci": 4,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 7,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 60
  },
- "duplicatesRemoved": 45,
- "total": 181,
+ "duplicatesRemoved": 48,
+ "total": 192,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -147,6 +147,60 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "14:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REINO CAPITAL SA: Nabycie 100% udziałów spółki Greenstone Asset Management",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272569",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Helio wypłaci 2,50 zł dywidendy na akcję za rok obrotowy 2025/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/helio-wyplaci-250-zl-dywidendy-na-akcje-za-rok-obrotowy-20252026",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "14:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HELIO S.A.: Podjęcie przez Zwyczajne Walne Zgromadzenie uchwały o wypłacie dywidendy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272568",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "14:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COGNOR HOLDING S.A.: Notyfikacja osoby zarządzającej zgodnie z art. 19 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272567",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "14:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "XBS PRO-LOG SA (16/2026) Decyzja o wypłacie dywidendy oraz informacje dotyczące dywidendy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446070",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
     "time": "13:56",
     "kind": "espi",
     "ticker": null,
@@ -175,6 +229,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "13:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "XBS Pro-Log wypłaci 4,60 zł dywidendy na akcję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/xbs-pro-log-wyplaci-460-zl-dywidendy-na-akcje",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
     ]
    },
    {
@@ -690,6 +755,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446072",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:21",
     "kind": "pap",
     "ticker": null,
@@ -777,6 +851,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Odporność gospodarcza Polski mogła się skończyć przez brak przestrzeni fiskalnej (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446075",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:55",
     "kind": "pap",
