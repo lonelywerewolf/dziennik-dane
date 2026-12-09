@@ -4,18 +4,18 @@
   "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 20,
+  "korporacyjne": 21,
   "makro_pl": 8,
   "swiat_rynki": 8,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 8,
   "nieruchomosci": 4,
   "fundusze_drobne": 6,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 54
  },
- "duplicatesRemoved": 37,
- "total": 159,
+ "duplicatesRemoved": 39,
+ "total": 164,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VOTUM S.A.: Zgoda Rady Nadzorczej Votum S.A. na wypłatę drugiej zaliczki na poczet dywidendy za 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272555",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
    {
     "time": "13:12",
     "kind": "espi",
@@ -507,6 +518,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny maksymalne paliw na 10 grudnia: Pb95 po 5,96 zł/l, ON po 7,07 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/ceny-maksymalne-paliw-na-10-grudnia-pb95-po-596-zll-po-707-zll",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:22",
     "kind": "news",
     "ticker": null,
@@ -697,6 +717,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska Chmura i COI podpisały list intencyjny ws. cyfryzacji i zamówień publicznych w IT",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/polska-chmura-i-coi-podpisaly-list-intencyjny-ws-cyfryzacji-i-zamowien",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:26",
     "kind": "pap",
