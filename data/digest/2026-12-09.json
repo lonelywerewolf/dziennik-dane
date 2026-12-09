@@ -4,9 +4,9 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 6,
-  "korporacyjne": 72,
-  "makro_pl": 22,
-  "swiat_rynki": 23,
+  "korporacyjne": 73,
+  "makro_pl": 23,
+  "swiat_rynki": 24,
   "energetyka_surowce": 11,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
@@ -15,7 +15,7 @@
   "pozostale": 88
  },
  "duplicatesRemoved": 73,
- "total": 340,
+ "total": 343,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -310,6 +310,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BLACK PEARL S.A.: Zwołanie Nadzwyczajnego Walnego Zgromadzenia.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272618",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:56",
     "kind": "espi",
@@ -1056,6 +1065,15 @@
   ],
   "makro_pl": [
    {
+    "time": "20:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W USA Izba Reprezentantów przegłosowała tymczasowy budżet, zbliżając się do uniknięcia shutdownu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446189",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "20:41",
     "kind": "pap",
     "ticker": null,
@@ -1257,6 +1275,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "20:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rynkowe wskaźniki oczekiwań inflacyjnych zaczęły kształtować się w pożądanym kierunku – Warsh, Fed",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446188",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "20:40",
     "kind": "pap",
