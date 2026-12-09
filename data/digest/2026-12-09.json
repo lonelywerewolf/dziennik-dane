@@ -6,16 +6,16 @@
   "rekomendacje": 6,
   "korporacyjne": 66,
   "makro_pl": 19,
-  "swiat_rynki": 19,
+  "swiat_rynki": 20,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 82
+  "pozostale": 84
  },
  "duplicatesRemoved": 65,
- "total": 310,
+ "total": 313,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1149,6 +1149,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "17:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Gaz-System bada zapotrzebowanie rynku na wykorzystanie gazu odnawialnego i niskoemisyjnego w instalacjach LNG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446167",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:30",
     "kind": "news",
     "ticker": null,
@@ -1611,6 +1620,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446166",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique - REMAK",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446165",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:30",
     "kind": "news",
