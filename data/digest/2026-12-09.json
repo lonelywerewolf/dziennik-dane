@@ -6,16 +6,16 @@
   "rekomendacje": 4,
   "korporacyjne": 48,
   "makro_pl": 12,
-  "swiat_rynki": 13,
+  "swiat_rynki": 15,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 69
+  "pozostale": 70
  },
- "duplicatesRemoved": 60,
- "total": 251,
+ "duplicatesRemoved": 61,
+ "total": 255,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -841,12 +841,30 @@
   ],
   "swiat_rynki": [
    {
-    "time": "15:58",
+    "time": "16:04",
     "kind": "pap",
     "ticker": null,
-    "title": "Euro w EBC: 1,0880 USD i 175,38 JPY",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446123",
+    "title": "Zapasy hurtowników w USA w X: +1 proc. mdm. Wstępnie: +0,9 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446126",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż domów na rynku wtórnym w USA w XI: 3,49 mln. Konsensus: 3,65 mln. Poprzednio: 3,72 mln",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446125",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0880 USD i 175,38 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/euro-w-ebc-10880-usd-i-17538-jpy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1222,6 +1240,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HELIO S.A.: Powołanie członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272596",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:51",
     "kind": "pap",
