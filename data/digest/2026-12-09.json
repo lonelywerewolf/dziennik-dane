@@ -6,16 +6,16 @@
   "rekomendacje": 4,
   "korporacyjne": 47,
   "makro_pl": 12,
-  "swiat_rynki": 11,
-  "energetyka_surowce": 9,
+  "swiat_rynki": 12,
+  "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 66
+  "pozostale": 67
  },
- "duplicatesRemoved": 57,
- "total": 240,
+ "duplicatesRemoved": 58,
+ "total": 244,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -819,6 +819,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI spada o 0,2%, a S&P500 traci 0,11%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/po-otwarciu-sesji-dji-spada-o-02-sp500-traci-011",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:15",
     "kind": "pap",
     "ticker": null,
@@ -919,6 +928,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "15:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pekao TFI: banki i spółki konsumenckie z dobrymi perspektywami, energetyka pod presją",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/pekao-tfi-banki-i-spolki-konsumenckie-z-dobrymi-perspektywami-energetyka-pod",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:18",
     "kind": "pap",
@@ -1173,6 +1191,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "VARSAV GAME STUDIOS SA (15/2026) Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446116",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:32",
     "kind": "espi",
