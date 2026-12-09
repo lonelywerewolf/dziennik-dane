@@ -4,18 +4,18 @@
   "podsumowania": 8,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 32,
-  "makro_pl": 9,
+  "korporacyjne": 36,
+  "makro_pl": 10,
   "swiat_rynki": 11,
   "energetyka_surowce": 9,
   "nieruchomosci": 4,
   "fundusze_drobne": 8,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 60
+  "pozostale": 62
  },
- "duplicatesRemoved": 50,
- "total": 202,
+ "duplicatesRemoved": 51,
+ "total": 210,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -176,6 +176,48 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272577",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "14:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "XBS PRO-LOG SA (17/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446089",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SONEL S.A.: Rezygnacja Członka Zarządu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272575",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HELIO S.A.: Treść projektów uchwał, które nie zostały podjęte przez Zwyczajne Walne Zgromadzenie w dniu 09.12.2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272574",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:18",
     "kind": "espi",
@@ -513,6 +555,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF w ramach sprzedaży dodatkowej uplasowało papiery za 1,74 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446090",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:31",
     "kind": "pap",
@@ -926,6 +977,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa REINO skokowo zwiększa AUM dzięki kolejnej akwizycji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/grupa-reino-skokowo-zwieksza-aum-dzieki-kolejnej-akwizycji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Głosowanie ws. reformy ETS w Parlamencie Europejskim przesunięte na styczeń 2027 – MKiŚ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/glosowanie-ws-reformy-ets-w-parlamencie-europejskim-przesuniete-na-styczen-2027",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:06",
     "kind": "pap",
