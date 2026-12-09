@@ -4,18 +4,18 @@
   "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 10,
+  "korporacyjne": 12,
   "makro_pl": 8,
   "swiat_rynki": 6,
   "energetyka_surowce": 4,
   "nieruchomosci": 3,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 44
+  "pozostale": 46
  },
  "duplicatesRemoved": 22,
- "total": 116,
+ "total": 121,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,26 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENERGOINSTAL S.A.: Uchwały podjęte przez NWZA ENERGOINSTAL SA w dniu 09.12.2026r",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272530",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "THE FARM 51 GROUP S.A.: Decyzja Zarządu dotycząca dalszych działań procesowych w sprawie zastawów na autorskich prawach majątkowych do gier „Chernobylite 1” oraz „Chernobylite 2”",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272529",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "11:35",
     "kind": "news",
@@ -455,6 +475,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "12:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445979",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:11",
     "kind": "espi",
     "ticker": null,
@@ -515,6 +544,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Donev Investments Holding\" AD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 08.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272531",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "THE FARM 51 GROUP S.A.: Złożenie uproszczonego wniosku o otwarcie postępowania sanacyjnego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272528",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:02",
     "kind": "espi",
