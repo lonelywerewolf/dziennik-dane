@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 10,
   "wyniki": 6,
-  "rekomendacje": 2,
-  "korporacyjne": 44,
+  "rekomendacje": 3,
+  "korporacyjne": 46,
   "makro_pl": 12,
   "swiat_rynki": 11,
   "energetyka_surowce": 9,
   "nieruchomosci": 4,
-  "fundusze_drobne": 10,
+  "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 63
+  "pozostale": 65
  },
  "duplicatesRemoved": 55,
- "total": 229,
+ "total": 235,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -179,6 +179,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "15:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DM BDM obniżył cenę docelową akcji Torpolu do 69,3 zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446111",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:14",
     "kind": "news",
     "ticker": null,
@@ -198,6 +207,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANK GOSPODARSTWA KRAJOWEGO: Raport aktualizujący – podsumowanie kosztów subskrypcji obligacji serii 36 o wartości nominalnej 750.000.000 EUR wyemitowanych na rzecz Krajowego Funduszu Drogowego w ramach programu MTN Banku Gospodarstwa Krajowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272588",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GTC zawiadomiło prokuraturę o podejrzeniu popełnienia przestępstw dot. nabycia niemieckich aktywów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446109",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:59",
     "kind": "espi",
@@ -994,6 +1023,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446107",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:06",
     "kind": "pap",
     "ticker": null,
@@ -1117,6 +1155,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OVID WORKS S.A.: Otrzymanie zawiadomienia o zmniejszeniu udziału w ogólnej liczbie głosów poniżej progu 5%",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272587",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "European Defence Group S.A.: Zawiadomienie o pośredniej zmianie stanu posiadania akcji.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272586",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:35",
     "kind": "news",
