@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 6,
-  "korporacyjne": 74,
+  "korporacyjne": 75,
   "makro_pl": 23,
   "swiat_rynki": 24,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 89
+  "pozostale": 90
  },
  "duplicatesRemoved": 76,
- "total": 348,
+ "total": 350,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -310,6 +310,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "22:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NIEWIADÓW POLSKA GRUPA MILITARNA S.A.: Życiorys nowo powołanego Wiceprezesa Zarządu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272619",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "21:06",
     "kind": "pap",
@@ -1803,6 +1814,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "22:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MZ: Kierunki Polityki Lekowej na lata 2027–2032 (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446194",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "21:44",
     "kind": "pap",
