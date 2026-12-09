@@ -2,20 +2,20 @@
  "date": "2026-12-09",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 6,
+  "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 47,
+  "korporacyjne": 48,
   "makro_pl": 12,
-  "swiat_rynki": 12,
+  "swiat_rynki": 13,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 67
+  "pozostale": 69
  },
- "duplicatesRemoved": 58,
- "total": 244,
+ "duplicatesRemoved": 60,
+ "total": 251,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -115,6 +115,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "15:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pekao TFI: dla wzrostów na GPW kluczowe wyniki spółek, wsparciem napływ środków do funduszy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/pekao-tfi-dla-wzrostow-na-gpw-kluczowe-wyniki-spolek-wsparciem-naplyw-srodkow",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "14:18",
     "kind": "pap",
@@ -216,6 +227,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEBICA: Umowa pożyczki z Goodyear S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272595",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:32",
     "kind": "espi",
@@ -819,6 +841,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0880 USD i 175,38 JPY",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446123",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:50",
     "kind": "news",
     "ticker": null,
@@ -1191,6 +1222,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Młodzi przeciwko dezinformacji i radykalizacji. Finał konkursu „Broń się w Necie” (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446119",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bank Kanady podniósł główną stopę proc. o 25 pb. do 2,75 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446121",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:36",
     "kind": "pap",
