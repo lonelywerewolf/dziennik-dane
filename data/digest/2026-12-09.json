@@ -4,8 +4,8 @@
   "podsumowania": 8,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 36,
-  "makro_pl": 10,
+  "korporacyjne": 38,
+  "makro_pl": 12,
   "swiat_rynki": 11,
   "energetyka_surowce": 9,
   "nieruchomosci": 4,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 62
  },
- "duplicatesRemoved": 51,
- "total": 210,
+ "duplicatesRemoved": 53,
+ "total": 216,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -176,6 +176,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HELIO S.A.: Projekty uchwał zgłoszone przez akcjonariusza w trakcie Zwyczajnego Walnego Zgromadzenia w dniu 09.12.2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272579",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "14:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ANSWEAR.COM S.A.: Zawarcie umowy wdrożeniowej kompleksowego systemu intralogistycznego z Element Logic Poland Sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272578",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:32",
     "kind": "espi",
@@ -556,12 +578,30 @@
   ],
   "makro_pl": [
    {
+    "time": "14:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Z samorządowcami Podkarpacia o ich potrzebach w nowym budżecie unijnym (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446093",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:31",
     "kind": "pap",
     "ticker": null,
     "title": "MF w ramach sprzedaży dodatkowej uplasowało papiery za 1,74 mld zł",
     "url": "https://bossa.pl/analizy/komunikaty#message-446090",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF na aukcji dodatkowej sprzedało obligacje za 1,74 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/mf-na-aukcji-dodatkowej-sprzedalo-obligacje-za-174-mld-zl",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
