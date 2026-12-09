@@ -7,7 +7,7 @@
   "korporacyjne": 1,
   "makro_pl": 1,
   "swiat_rynki": 0,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
@@ -15,7 +15,7 @@
   "pozostale": 5
  },
  "duplicatesRemoved": 0,
- "total": 12,
+ "total": 13,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -84,7 +84,17 @@
    }
   ],
   "swiat_rynki": [],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "07:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Notice of the General Meeting",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272497",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
