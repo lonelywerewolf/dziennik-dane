@@ -1,10 +1,10 @@
 {
  "date": "2026-12-09",
  "counts": {
-  "podsumowania": 0,
-  "wyniki": 0,
+  "podsumowania": 2,
+  "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 1,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
@@ -12,16 +12,57 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 1
+  "pozostale": 4
  },
  "duplicatesRemoved": 0,
- "total": 3,
+ "total": 10,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
-  "podsumowania": [],
-  "wyniki": [],
+  "podsumowania": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kalendarium rynku kapitałowego GPW 2026-12-09",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/kalendarium-rynku-kapitalowego-gpw-2026-12-09",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kalendarium rynku NewConnect 2026-12-09",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/kalendarium-rynku-newconnect-2026-12-09",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
+  "wyniki": [
+   {
+    "time": "06:40",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pepco Group: bazowa EBITDA w roku obrotowym 2026 wyniosła 973 mln euro, wzrost o 16% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/pepco-group-bazowa-ebitda-w-roku-obrotowym-2026-wyniosla-973-mln-euro-wzrost-o",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pepco Group proponuje dywidendę za rok obrotowy 2026 w wysokości 22,4 eurocenta na akcję – wzrost o 133%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/pepco-group-proponuje-dywidende-za-rok-obrotowy-2026-w-wysokosci-224-eurocenta",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   }
+  ],
   "makro_pl": [
    {
     "time": "06:38",
@@ -50,6 +91,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon tworzy dwa nowe zespoły doradcze i zatrudnia 10 ekspertów z Deloitte",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/trigon-tworzy-dwa-nowe-zespoly-doradcze-i-zatrudnia-10-ekspertow-z-deloitte",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-09",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-09",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPCO GROUP N.V.: Group Chief Financial Officer succession",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272496",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:13",
     "kind": "news",
