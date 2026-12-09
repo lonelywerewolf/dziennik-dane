@@ -4,18 +4,18 @@
   "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 15,
+  "korporacyjne": 17,
   "makro_pl": 8,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
   "nieruchomosci": 3,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 47
+  "pozostale": 49
  },
- "duplicatesRemoved": 25,
- "total": 129,
+ "duplicatesRemoved": 28,
+ "total": 137,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,26 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENERGOINSTAL S.A.: Wykaz Akcjonariuszy posiadających co najmniej 5% głosów na NWZA ENERGOINSTAL SA w dniu 09.12.2026r",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272541",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "The Farm 51 Group złożył wniosek o otwarcie postępowania sanacyjnego po odmowie zatwierdzenia układu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/farm-51-group-zlozyl-wniosek-o-otwarcie-postepowania-sanacyjnego-po-odmowie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:33",
     "kind": "espi",
@@ -514,6 +534,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "12:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ZUS przekazał do OFE w tym tygodniu 35,7 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446026",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:09",
     "kind": "pap",
     "ticker": null,
@@ -583,6 +612,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "The Farm 51 Group złożył do sądu uproszczony wniosek o otwarcie postępowania sanacyjnego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446029",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Industrial Holding - Doverie\" EAD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 08.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272538",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:13",
     "kind": "espi",
