@@ -2,20 +2,20 @@
  "date": "2026-12-09",
  "counts": {
   "podsumowania": 8,
-  "wyniki": 5,
-  "rekomendacje": 0,
-  "korporacyjne": 31,
+  "wyniki": 6,
+  "rekomendacje": 2,
+  "korporacyjne": 32,
   "makro_pl": 9,
-  "swiat_rynki": 9,
-  "energetyka_surowce": 8,
+  "swiat_rynki": 11,
+  "energetyka_surowce": 9,
   "nieruchomosci": 4,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 8,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 60
  },
- "duplicatesRemoved": 48,
- "total": 192,
+ "duplicatesRemoved": 50,
+ "total": 202,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -94,6 +94,17 @@
   ],
   "wyniki": [
    {
+    "time": "14:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Dla wzrostów na GPW kluczowe wyniki spółek; wsparciem napływ nowych środków - Pekao TFI (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446084",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "09:24",
     "kind": "espi",
     "ticker": null,
@@ -144,8 +155,36 @@
     "flags": []
    }
   ],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "14:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BDM obniżył cenę docelową akcji ZUE do 13,2 zł, podtrzymuje rekomendację „kupuj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/dm-bdm-obnizyl-cene-docelowa-akcji-zue-do-132-zl-podtrzymuje-rekomendacje-kupuj",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DM BDM obniżył cenę docelową akcji ZUE do 13,2 zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446079",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
+   {
+    "time": "14:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VOTUM S.A.: Zaopiniowanie projektów uchwał Nadzwyczajnego Walnego Zgromadzenia przez Radę Nadzorczą Votum S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272573",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:08",
     "kind": "espi",
@@ -560,6 +599,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW w '27 może być słabsza niż USA, pozytywne nastawienie do długu - Quercus TFI (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446081",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRUK S.A.: Rejestracja zmiany kapitału zakładowego KRUK S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272572",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:45",
     "kind": "pap",
     "ticker": null,
@@ -642,6 +699,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "14:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Szanse za wzrosty mają banki i spółki konsumenckie, energetyka pod presją – Pekao TFI (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446085",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:24",
     "kind": "news",
@@ -754,6 +820,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "14:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Quercus TFI: akcje polskie w 2027 r. mogą być słabsze niż amerykańskie, pozytywne nastawienie do długu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/quercus-tfi-akcje-polskie-w-2027-r-moga-byc-slabsze-niz-amerykanskie-pozytywne",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:09",
     "kind": "pap",
