@@ -1,10 +1,10 @@
 {
  "date": "2026-12-09",
  "counts": {
-  "podsumowania": 4,
+  "podsumowania": 5,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 6,
+  "korporacyjne": 8,
   "makro_pl": 5,
   "swiat_rynki": 6,
   "energetyka_surowce": 3,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 23
+  "pozostale": 25
  },
- "duplicatesRemoved": 8,
- "total": 67,
+ "duplicatesRemoved": 10,
+ "total": 74,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: WIG20 na neutralnym poziomie; rynkowi ciąży spadek Orlenu o 4,4%, ale równoważą go banki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/dzien-na-gpw-wig20-na-neutralnym-poziomie-rynkowi-ciazy-spadek-orlenu-o-44-ale",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:22",
     "kind": "news",
@@ -110,6 +119,26 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "11:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF na przetargu sprzedało obligacje za 12,0 mld zł przy popycie 23,5 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/mf-na-przetargu-sprzedalo-obligacje-za-120-mld-zl-przy-popycie-235-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska sprzedała na aukcji uprawnienia do emisji CO2 po 81,72 euro/EUA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/polska-sprzedala-na-aukcji-uprawnienia-do-emisji-co2-po-8172-euroeua",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "10:51",
     "kind": "espi",
@@ -383,6 +412,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "W grudniu 2026 tylko branża TSL z przewagą nastrojów pozytywnych – MIK PIE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/w-grudniu-2026-tylko-branza-tsl-z-przewaga-nastrojow-pozytywnych-mik-pie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość umów o kredyt konsumencki instytucji pożyczkowych w 2026 r. przekroczy 50 mld zł – UKNF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/wartosc-umow-o-kredyt-konsumencki-instytucji-pozyczkowych-w-2026-r-przekroczy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:52",
     "kind": "news",
