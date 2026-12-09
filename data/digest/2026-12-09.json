@@ -1,13 +1,13 @@
 {
  "date": "2026-12-09",
  "counts": {
-  "podsumowania": 18,
+  "podsumowania": 19,
   "wyniki": 7,
   "rekomendacje": 6,
   "korporacyjne": 75,
   "makro_pl": 23,
   "swiat_rynki": 24,
-  "energetyka_surowce": 11,
+  "energetyka_surowce": 12,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
@@ -15,7 +15,7 @@
   "pozostale": 90
  },
  "duplicatesRemoved": 76,
- "total": 351,
+ "total": 353,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -26,6 +26,17 @@
     "title": "DZIEŃ NA RYNKACH: Giełdy w USA w górę, ale Fed prognozuje jeszcze dwie podwyżki stóp proc.",
     "url": "https://bossa.pl/analizy/komunikaty#message-446196",
     "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "21:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: giełdy w USA przy zerowej zmianie, Fed prognozuje jeszcze dwie podwyżki stóp",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/dzien-na-rynkach-gieldy-w-usa-przy-zerowej-zmianie-fed-prognozuje-jeszcze-dwie",
+    "src": "strefainwestorow",
     "flags": [
      "prognoza"
     ]
@@ -1526,6 +1537,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "22:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Final judgment in favour of Termoenergy SRL in Romanian land purchase and registration dispute",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272620",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:04",
     "kind": "news",
