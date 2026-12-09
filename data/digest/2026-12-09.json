@@ -1,24 +1,33 @@
 {
  "date": "2026-12-09",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 6,
   "korporacyjne": 54,
   "makro_pl": 13,
-  "swiat_rynki": 15,
+  "swiat_rynki": 16,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
-  "fundusze_drobne": 13,
+  "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 72
+  "pozostale": 76
  },
- "duplicatesRemoved": 63,
- "total": 272,
+ "duplicatesRemoved": 64,
+ "total": 280,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:04",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - środa, 9 grudnia, 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/skrot-wiadomosci-sroda-9-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:17",
     "kind": "pap",
@@ -952,6 +961,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Komisja Europejska chce ograniczyć zależności gospodarcze UE: szybsze cła i nowy mechanizm reagowania",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/komisja-europejska-chce-ograniczyc-zaleznosci-gospodarcze-ue-szybsze-cla-i-nowy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:04",
     "kind": "pap",
     "ticker": null,
@@ -1219,6 +1237,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "16:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446141",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:20",
     "kind": "news",
     "ticker": null,
@@ -1369,6 +1396,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COMP: Skorzystanie przez zamawiającego z prawa opcji w jednej z umów zawartych przez spółkę zależną",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272604",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Zdrowa gleba – fundament bezpieczeństwa żywnościowego i opłacalnego rolnictwa (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446140",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANK POCZTOWY S.A.: Ustalenie przez Bankowy Fundusz Gwarancyjny minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych (MREL) dla Banku Pocztowego S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272603",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Komisja Europejska chce ograniczyć zależność gospodarczą UE od państw trzecich",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446143",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:34",
     "kind": "pap",
