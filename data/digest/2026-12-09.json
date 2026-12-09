@@ -2,11 +2,11 @@
  "date": "2026-12-09",
  "counts": {
   "podsumowania": 2,
-  "wyniki": 3,
+  "wyniki": 4,
   "rekomendacje": 0,
   "korporacyjne": 1,
   "makro_pl": 2,
-  "swiat_rynki": 0,
+  "swiat_rynki": 1,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
@@ -15,7 +15,7 @@
   "pozostale": 6
  },
  "duplicatesRemoved": 0,
- "total": 18,
+ "total": 20,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -39,6 +39,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "07:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rekordowe wyniki finansowe Pepco, rok transformacji przyniósł efekty",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/rekordowe-wyniki-finansowe-pepco-rok-transformacji-przyniosl-efekty",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "07:16",
     "kind": "news",
@@ -101,7 +112,17 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy spadają – WTI po 82,09 USD, Brent po 90,36 USD; ataki na tankowce utrzymują rynki w napięciu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/ceny-ropy-spadaja-wti-po-8209-usd-brent-po-9036-usd-ataki-na-tankowce-utrzymuja",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "07:38",
