@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 6,
-  "korporacyjne": 69,
+  "korporacyjne": 70,
   "makro_pl": 21,
   "swiat_rynki": 20,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 86
+  "pozostale": 87
  },
- "duplicatesRemoved": 70,
- "total": 328,
+ "duplicatesRemoved": 71,
+ "total": 331,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -310,6 +310,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Phoenix Systems S.A.: Przyjęcie do realizacji pierwszego komercyjnego zamówienia od producenta dronów JPBC Sp. z o.o. i rozpoczęcie komercjalizacji działalności w segmencie Defence.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272614",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:34",
     "kind": "espi",
@@ -1694,6 +1705,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Zakończył się atak powietrzny na Ukrainę; brak zagrożenia na terenie Polski (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446177",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:29",
     "kind": "news",
