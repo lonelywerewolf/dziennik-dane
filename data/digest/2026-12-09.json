@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 6,
-  "korporacyjne": 54,
+  "korporacyjne": 56,
   "makro_pl": 13,
-  "swiat_rynki": 16,
+  "swiat_rynki": 18,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 76
+  "pozostale": 77
  },
  "duplicatesRemoved": 64,
- "total": 280,
+ "total": 285,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -272,6 +272,24 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia obrotu na Catalyst obligacjami na okaziciela serii B spółki P4 sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446148",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ABS INVESTMENT ASI S.A.: Rozliczenie transakcji zamiany akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272605",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:44",
     "kind": "espi",
@@ -961,6 +979,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "17:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zapasy ropy w USA w ubiegłym tygodniu wzrosły o 2,36 mln baryłek - DoE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446146",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "VAXiCAN z dwoma projektami i rekomendowanym finansowaniem NCBR na poziomie 44,4 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/vaxican-z-dwoma-projektami-i-rekomendowanym-finansowaniem-ncbr-na-poziomie-444",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:50",
     "kind": "news",
     "ticker": null,
@@ -1396,6 +1432,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cognor Holding pozyska ponad 111 mln zł brutto na wzmocnienie bilansu oraz dynamiczny rozwój sprzedaży w związku z ożywieniem koniunktury",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/cognor-holding-pozyska-ponad-111-mln-zl-brutto-na-wzmocnienie-bilansu-oraz",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:05",
     "kind": "espi",
