@@ -5,17 +5,17 @@
   "wyniki": 5,
   "rekomendacje": 0,
   "korporacyjne": 8,
-  "makro_pl": 5,
+  "makro_pl": 6,
   "swiat_rynki": 6,
   "energetyka_surowce": 3,
   "nieruchomosci": 2,
   "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 28
  },
  "duplicatesRemoved": 10,
- "total": 74,
+ "total": 78,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -206,6 +206,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 239/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/tabela-kursow-srednich-nbp-nr-239anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:21",
     "kind": "news",
@@ -412,6 +421,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sąd UE potwierdził zakaz wykorzystywania przez Metę danych użytkowników do reklam bez ich zgody",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/sad-ue-potwierdzil-zakaz-wykorzystywania-przez-mete-danych-uzytkownikow-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "URTESTE S.A.: Dopuszczenie i wprowadzenie do obrotu na Głównym Rynku GPW akcji zwykłych na okaziciela serii I",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272525",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pepco Group z optymizmem patrzy na kolejne miesiące, chce dalej zwiększać LFL (wywiad)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/pepco-group-z-optymizmem-patrzy-na-kolejne-miesiace-chce-dalej-zwiekszac-lfl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:30",
     "kind": "news",
