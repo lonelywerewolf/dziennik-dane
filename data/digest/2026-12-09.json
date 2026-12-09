@@ -4,7 +4,7 @@
   "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 22,
+  "korporacyjne": 25,
   "makro_pl": 9,
   "swiat_rynki": 9,
   "energetyka_surowce": 8,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 6,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 56
+  "pozostale": 59
  },
- "duplicatesRemoved": 43,
- "total": 173,
+ "duplicatesRemoved": 45,
+ "total": 181,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,37 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OT LOGISTICS: Zawarcie umowy finansowania z Erste Bank Polska S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272565",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HELIO S.A.: Treść uchwał podjętych przez Zwyczajne Walne Zgromadzenie Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272563",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CM INTERNATIONAL S.A.: Otrzymanie zamówienia o istotnej wartości na dostawę produktów Emitenta na rynek hiszpański",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272562",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:39",
     "kind": "espi",
@@ -746,6 +777,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Bezpieczeństwo i niezależność technologiczna – COI i Polska Chmura podejmują współpracę (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446063",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Nowe perspektywy dla polsko-chińskiej współpracy biznesowej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446066",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "XBS PRO-LOG SA (15/2026) Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446067",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:35",
     "kind": "news",
