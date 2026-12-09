@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 1,
   "makro_pl": 2,
-  "swiat_rynki": 3,
+  "swiat_rynki": 5,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 9
+  "pozostale": 10
  },
  "duplicatesRemoved": 0,
- "total": 28,
+ "total": 32,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "09:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "JRH nabywa Prosperia Capital ASI przygotowując współpracę z Mission Defense Partners Mychajło Fedorowa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/jrh-nabywa-prosperia-capital-asi-przygotowujac-wspolprace-z-mission-defense",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy odbiły po wcześniejszych spadkach – WTI po 82,70 USD, Brent po 91,14 USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/ceny-ropy-odbily-po-wczesniejszych-spadkach-wti-po-8270-usd-brent-po-9114-usd",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:02",
     "kind": "news",
     "ticker": null,
@@ -201,6 +219,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "09:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUES AKCJI SEKTORA PRYWATNEGO FIZ: PC-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272502",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:51",
     "kind": "espi",
     "ticker": null,
@@ -213,6 +240,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "Produkty Medicalgorithmics zostaną przetestowane w badaniu MAI TAI, finansowanym przez Szwedzką Radę ds. Badań Naukowych i realizowanym na Uniwersytecie w Lund",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/produkty-medicalgorithmics-zostana-przetestowane-w-badaniu-mai-tai-finansowanym",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:42",
     "kind": "news",
