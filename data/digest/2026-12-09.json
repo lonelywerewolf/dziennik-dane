@@ -8,14 +8,14 @@
   "makro_pl": 8,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
-  "nieruchomosci": 3,
+  "nieruchomosci": 4,
   "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 49
  },
- "duplicatesRemoved": 28,
- "total": 137,
+ "duplicatesRemoved": 32,
+ "total": 142,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -504,6 +504,15 @@
    }
   ],
   "nieruchomosci": [
+   {
+    "time": "12:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia kupiła nieruchomość w Poznaniu za 24,4 mln zł pod inwestycję na ok. 140 mieszkań",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/develia-kupila-nieruchomosc-w-poznaniu-za-244-mln-zl-pod-inwestycje-na-ok-140",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:41",
     "kind": "pap",
