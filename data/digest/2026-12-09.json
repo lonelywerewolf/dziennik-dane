@@ -2,12 +2,12 @@
  "date": "2026-12-09",
  "counts": {
   "podsumowania": 2,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 1,
-  "makro_pl": 1,
+  "makro_pl": 2,
   "swiat_rynki": 0,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
@@ -15,7 +15,7 @@
   "pozostale": 5
  },
  "duplicatesRemoved": 0,
- "total": 13,
+ "total": 17,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -39,6 +39,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "07:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pepco Group: 973 mln euro bazowej EBITDA w roku obrotowym 2026, wzrost o 16%; w 2027 cel wzrostu EBITDA o ponad 10%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/pepco-group-973-mln-euro-bazowej-ebitda-w-roku-obrotowym-2026-wzrost-o-16-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:12",
     "kind": "news",
@@ -74,6 +83,15 @@
   ],
   "makro_pl": [
    {
+    "time": "07:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Globalny dług wzrósł do 372 bln USD; w Polsce dług sektora rządowego sięgnął w III kw. 64% PKB – IIF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/globalny-dlug-wzrosl-do-372-bln-usd-w-polsce-dlug-sektora-rzadowego-siegnal-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:38",
     "kind": "news",
     "ticker": null,
@@ -85,6 +103,24 @@
   ],
   "swiat_rynki": [],
   "energetyka_surowce": [
+   {
+    "time": "07:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Resolution Proposals for the General Meeting - supplement",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272499",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-STAR ALTERNATIV ENERGIASZOLGALTATO NYRT.: Shareholder’s request to add an item to the agenda of the General Meeting convened for 30 December 2026 and submission of a draft resolution",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272498",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:26",
     "kind": "espi",
