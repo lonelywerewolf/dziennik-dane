@@ -1,21 +1,21 @@
 {
  "date": "2026-12-08",
  "counts": {
-  "podsumowania": 15,
-  "wyniki": 7,
+  "podsumowania": 18,
+  "wyniki": 10,
   "rekomendacje": 0,
-  "korporacyjne": 62,
-  "makro_pl": 36,
-  "swiat_rynki": 9,
+  "korporacyjne": 71,
+  "makro_pl": 45,
+  "swiat_rynki": 16,
   "energetyka_surowce": 6,
   "nieruchomosci": 2,
-  "fundusze_drobne": 3,
-  "twoje_spolki": 1,
+  "fundusze_drobne": 12,
+  "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 82
+  "pozostale": 104
  },
- "duplicatesRemoved": 65,
- "total": 288,
+ "duplicatesRemoved": 90,
+ "total": 376,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -38,12 +38,41 @@
     "flags": []
    },
    {
+    "time": "17:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445804",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4138,85 pkt (-1,64%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445806",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:58",
     "kind": "skrot",
     "ticker": null,
     "title": "Skrót wiadomości - wtorek, 8 grudnia 17.00",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/skrot-wiadomosci-wtorek-8-grudnia-1700",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Złoty wyraźnie osłabia się; EUR/PLN powraca do 4,455",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445818",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -159,6 +188,26 @@
   ],
   "wyniki": [
    {
+    "time": "22:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "HM INWEST SA (8/2026) Emisja obligacji, obligacji zamiennych na akcje, obligacji z prawem pierwszeństwa oraz obligacji przychodowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445759",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "20:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Grupa Inter Cars miała w listopadzie 2.318,6 mln zł przychodów, wzrost rdr o 21,5 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445765",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "20:05",
     "kind": "espi",
     "ticker": null,
@@ -173,6 +222,15 @@
     "ticker": null,
     "title": "ESOTIQ & HENDERSON: Wstępna informacja o skonsolidowanych przychodach Grupy Kapitałowej Esotiq & Henderson w listopadzie 2026 r.",
     "url": "https://bossa.pl/analizy/komunikaty#message-272477",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ponar liczy na szybkie osiągnięcie kilku miliardów złotych przychodów dzięki obronności",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445803",
     "src": "bossa",
     "flags": []
    },
@@ -303,6 +361,24 @@
     "flags": []
    },
    {
+    "time": "19:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia obrotu na Catalyst obligacjami na okaziciela serii C4 spółki BANK POCZTOWY S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445772",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów inwestycyjnych serii AAT emitowanych przez IPOPEMA BENEFIT 3 FUNDUSZ INWESTYCYJNY ZAMKNIĘTY AKTYWÓW NIEPUBLICZNYCH",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445776",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:49",
     "kind": "espi",
     "ticker": null,
@@ -312,6 +388,17 @@
     "flags": [
      "zarząd",
      "insider"
+    ]
+   },
+   {
+    "time": "18:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cognor rozpoczyna proces budowy księgi popytu w ramach oferty nowych akcji emisji nr 16",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445781",
+    "src": "bossa",
+    "flags": [
+     "emisja"
     ]
    },
    {
@@ -334,6 +421,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "18:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "SEVENET SA (10/2026) Decyzja o wypłacie dywidendy oraz informacje dotyczące dywidendy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445786",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
     ]
    },
    {
@@ -369,6 +467,15 @@
     "flags": [
      "dywidenda"
     ]
+   },
+   {
+    "time": "18:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445792",
+    "src": "bossa",
+    "flags": []
    },
    {
     "time": "17:57",
@@ -423,6 +530,28 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "16:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "EUVIC SA (30/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445821",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "16:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KBJ SA (12/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445822",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
     ]
    },
    {
@@ -594,6 +723,18 @@
    },
    {
     "time": "13:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Akcjonariusz DGA chce, aby spółka wypłaciła zaliczkę na poczet dywidendy w wysokości 5 zł na akcję",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445881",
+    "src": "bossa",
+    "flags": [
+     "dywidenda",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:45",
     "kind": "espi",
     "ticker": null,
     "title": "CREEPY JAR S.A.: Zawiadomienie akcjonariusza o zmianie udziału w ogólnej liczbie głosów",
@@ -667,6 +808,17 @@
     "src": "bossa",
     "flags": [
      "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rząd chce przyjąć projekt ustawy, który ma zapewnić bardziej efektywne zarządzanie długiem SP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445903",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
     ]
    },
    {
@@ -903,12 +1055,30 @@
   ],
   "makro_pl": [
    {
+    "time": "20:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Izba Reprezentantów USA zagłosuje w środę nad prowizorium budżetowym próbując uniknąć shutdownu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445763",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "19:57",
     "kind": "news",
     "ticker": null,
     "title": "GPM Vindexus wprowadza obligacje serii A3 na Catalyst",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/gpm-vindexus-wprowadza-obligacje-serii-a3-na-catalyst",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "19:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji na okaziciela serii A3 spółki GIEŁDA PRAW MAJĄTKOWYCH VINDEXUS S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445773",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -921,12 +1091,48 @@
     "flags": []
    },
    {
+    "time": "17:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "E-XIM IT SA (11/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445799",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Senat bez poprawek do ustawy zamrażającej ceny gazu w 2027 r. m.in. dla gospodarstw domowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445801",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Rząd przyjął projekt ustawy wprowadzający ochronę osób eksmitowanych w trybie egzekucji administracyjnej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445817",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:51",
     "kind": "news",
     "ticker": null,
     "title": "Złoty wyraźnie osłabia się; EUR/PLN powraca do 4,455",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/zloty-wyraznie-oslabia-sie-eurpln-powraca-do-4455",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "We wrześniu deficyt rachunku bieżącego w ujęciu płynnego roku zmniejszył się do 1,3 proc. PKB - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445855",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -957,6 +1163,24 @@
     "flags": []
    },
    {
+    "time": "14:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W grudniu nie występują wypływy środków budżetu z tytułu SPW - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445862",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Play zdecydował o przedterminowym wykupie wszystkich wyemitowanych obligacji serii B",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445864",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:26",
     "kind": "news",
     "ticker": null,
@@ -971,6 +1195,15 @@
     "ticker": null,
     "title": "P4 SP. Z O.O.: Informacja o przedterminowym wykupie na żądanie Emitenta wszystkich wyemitowanych obligacji Serii B",
     "url": "https://bossa.pl/analizy/komunikaty#message-272448",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Dobra wiadomość dla rolników i gospodarstw rybackich: wprowadzamy odszkodowania za szkody wyrządzone przez ptaki (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445895",
     "src": "bossa",
     "flags": []
    },
@@ -1231,6 +1464,51 @@
   ],
   "swiat_rynki": [
    {
+    "time": "19:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia i wprowadzenia do obrotu giełdowego na Głównym Rynku GPW akcji zwykłych na okaziciela serii I spółki URTESTE S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445775",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ME: Chronimy odbiorców gazu przed podwyżkami w 2027 r. Nowe rozwiązania przyjęte przez Senat (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445777",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445779",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Senat nie zaproponował poprawek do nowelizacji uszczelniającej system zapasów ropy i gazu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445798",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Uprawnienia GUGiK – kolejna grupa zawodowa z cyfrowym dokumentem w mObywatelu (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445827",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:08",
     "kind": "news",
     "ticker": null,
@@ -1246,6 +1524,24 @@
     "title": "Po otwarciu sesji DJI rośnie o 0,23%, a S&P500 zyskuje 0,3%",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/po-otwarciu-sesji-dji-rosnie-o-023-sp500-zyskuje-03",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bilans handlowy USA w X: -120,3 mld USD. Konsensus: -119,5 mld USD. Poprzednio: -104,5 mld USD",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445853",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W USA indeks optymizmu małych firm w XI: 95,2 pkt. Konsensus: 98,2 pkt. Poprzednio: 97,8 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445873",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -1390,6 +1686,42 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "16:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445816",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445833",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445835",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445836",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:43",
     "kind": "news",
     "ticker": null,
@@ -1408,6 +1740,33 @@
     "flags": []
    },
    {
+    "time": "15:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445837",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445854",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445875",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:30",
     "kind": "espi",
     "ticker": null,
@@ -1415,9 +1774,36 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-272434",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "13:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cognor zdecyduje w ciągu kilku dni o ofercie akcji serii nr 16 - CFO",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445894",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445901",
+    "src": "bossa",
+    "flags": []
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "18:00",
+    "kind": "pap",
+    "ticker": "NVDA",
+    "title": "Chiński CEO oskarżony przez USA o pomoc w przemycaniu sprzętu Nvidii do Chin",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445794",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:35",
     "kind": "news",
@@ -1467,6 +1853,15 @@
     "flags": []
    },
    {
+    "time": "19:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445770",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "19:53",
     "kind": "espi",
     "ticker": null,
@@ -1482,6 +1877,15 @@
     "title": "Urteste: 106 700 akcji serii I dopuszczonych do obrotu na rynku równoległym GPW",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/urteste-106-700-akcji-serii-i-dopuszczonych-do-obrotu-na-rynku-rownoleglym-gpw",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "19:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sanok Rubber Company skupił 1,83 mln akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445778",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -1512,12 +1916,39 @@
     "flags": []
    },
    {
+    "time": "17:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "SEVENET SA (9/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445795",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:57",
     "kind": "news",
     "ticker": null,
     "title": "Zamknięcia na giełdach w Europie (tabela)",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/zamkniecia-na-gieldach-w-europie-tabela",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Synthaverse ma pożyczkę od ARP w wys. 45 mln zł na refinansowanie zadłużenia wobec ACP Credit",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445800",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła we wtorek do 3,6 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445802",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -1530,11 +1961,29 @@
     "flags": []
    },
    {
+    "time": "17:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Bartosz Romowicz wiceministrem funduszy i polityki regionalnej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445812",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:00",
     "kind": "espi",
     "ticker": null,
     "title": "ARTIFEX MUNDI S.A.: Void Hunters - aktualizacja harmonogramu projektu",
     "url": "https://bossa.pl/analizy/komunikaty#message-272468",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Otwieramy nowy rozdział współpracy polsko-chińskiej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445815",
     "src": "bossa",
     "flags": []
    },
@@ -1553,6 +2002,42 @@
     "ticker": null,
     "title": "IZOBLOK S.A.: Doręczenie Spółce decyzji Komisji Nadzoru Finansowego w sprawie udzielenia zezwolenia na wycofanie akcji IZOBLOK S.A. z obrotu na rynku regulowanym prowadzonym przez Giełdę Papierów Wartościowych w Warszawie S.A.",
     "url": "https://bossa.pl/analizy/komunikaty#message-272466",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kolejna aukcja dla offshore'u na ok. 4,6 GW w III lub IV kwartale 2027 r. - MKiŚ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445823",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Komunikat po posiedzeniu Rady Ministrów (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445828",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Kolejne polskie produkty z dostępem do rynku chińskiego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445839",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Rafał Kasprzyk powołany na stanowisko wiceministra w MFiPR (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445841",
     "src": "bossa",
     "flags": []
    },
@@ -1604,6 +2089,24 @@
     ]
    },
    {
+    "time": "14:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Średnia zapadalność długu krajowego na koniec listopada wyniosła 4,10 roku - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445858",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Konsolidacja płynności sektora publicznego na koniec listopada przyniosła 201,0 mld zł - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445859",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:31",
     "kind": "news",
     "ticker": null,
@@ -1631,12 +2134,30 @@
     "flags": []
    },
    {
+    "time": "14:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KO - 26,9 proc., PiS - 18,1 proc. - CBOS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445867",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:19",
     "kind": "news",
     "ticker": null,
     "title": "Przedsiębiorcy przed zmianami. Jak przygotować firmę na nowe obowiązki cyfrowe i podatkowe?",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/przedsiebiorcy-przed-zmianami-jak-przygotowac-firme-na-nowe-obowiazki-cyfrowe-i",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Znak ekologiczny w gastronomii: nowe możliwości dla polskich rolników (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445869",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -1685,6 +2206,24 @@
     "flags": []
    },
    {
+    "time": "13:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wielton w okresie I-XI zarejestrował 2.905 przyczep i naczep, o 6,6 proc. więcej rdr - PZPM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445880",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Microsoft apeluje o przyjęcie regulacji dot. bezpieczeństwa zaawansowanych modeli AI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445888",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:26",
     "kind": "news",
     "ticker": null,
@@ -1703,6 +2242,15 @@
     "flags": []
    },
    {
+    "time": "13:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Otoczenie e-commerce korzystne dla Oponeo.pl; spółka spodziewa się wzrostu cen opon europejskich producentów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445898",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:18",
     "kind": "espi",
     "ticker": null,
@@ -1718,6 +2266,24 @@
     "title": "Oponeo.pl: COO spodziewa się wzrostu cen opon europejskich producentów w 2027 roku o ok. 5%",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/oponeopl-coo-spodziewa-sie-wzrostu-cen-opon-europejskich-producentow-w-2027",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445905",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445906",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -1748,12 +2314,30 @@
     "flags": []
    },
    {
+    "time": "12:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sonel liczy na dobry IV kw; zakłada wzrost sprzedaży w segmencie mierników",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445914",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:16",
     "kind": "news",
     "ticker": null,
     "title": "Cena maksymalna dla benzyny Pb95 w środę wyniesie 5,97 zł/l, dla ON 7,16 zł/l",
     "url": "https://strefainwestorow.pl/wiadomosci/20261208/cena-maksymalna-dla-benzyny-pb95-w-srode-wyniesie-597-zll-dla-716-zll",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polska otrzyma w nowym budżecie UE najwyższą pulę ponad 120 mld euro - Bartol, MFiPR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445920",
+    "src": "bossa",
     "flags": []
    },
    {

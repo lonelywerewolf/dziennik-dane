@@ -1,21 +1,21 @@
 {
  "date": "2026-12-09",
  "counts": {
-  "podsumowania": 5,
+  "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 8,
-  "makro_pl": 6,
+  "korporacyjne": 10,
+  "makro_pl": 8,
   "swiat_rynki": 6,
-  "energetyka_surowce": 3,
-  "nieruchomosci": 2,
+  "energetyka_surowce": 4,
+  "nieruchomosci": 3,
   "fundusze_drobne": 3,
-  "twoje_spolki": 2,
+  "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 44
  },
- "duplicatesRemoved": 10,
- "total": 78,
+ "duplicatesRemoved": 22,
+ "total": 116,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -26,6 +26,33 @@
     "title": "Dzień na GPW: WIG20 na neutralnym poziomie; rynkowi ciąży spadek Orlenu o 4,4%, ale równoważą go banki",
     "url": "https://strefainwestorow.pl/wiadomosci/20261209/dzien-na-gpw-wig20-na-neutralnym-poziomie-rynkowi-ciazy-spadek-orlenu-o-44-ale",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Europie na giełdach indeksy rosną",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445958",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4142,44 pkt (0,09%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445965",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: W środę dla SPW i PLN kluczowe posiedzenie Fed",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445971",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -140,6 +167,17 @@
     ]
    },
    {
+    "time": "11:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ART GAMES STUDIO SA (17/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445929",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "10:51",
     "kind": "espi",
     "ticker": null,
@@ -169,6 +207,17 @@
     "title": "beeIN S.A. z umową ramową na pompy ciepła o szacowanej wartości ok. 6 mln zł brutto. Portfel umów ramowych Spółki przekracza 15 mln zł",
     "url": "https://strefainwestorow.pl/wiadomosci/20261209/beein-sa-z-umowa-ramowa-na-pompy-ciepla-o-szacowanej-wartosci-ok-6-mln-zl",
     "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GREEN LANES SA (37/2026) Zawarcie, zmiana treści, wypowiedzenie, rozwiązanie lub wygaśnięcie umowy o wykonywanie zadań Autoryzowanego Doradcy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445961",
+    "src": "bossa",
     "flags": [
      "umowa"
     ]
@@ -216,6 +265,15 @@
     "flags": []
    },
    {
+    "time": "11:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wzrost PKB Polski spowolni do 3,2 proc. w 2027 r. i 2,5 proc. w 2028 r. - EY (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445925",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:21",
     "kind": "news",
     "ticker": null,
@@ -225,6 +283,15 @@
     "flags": [
      "prognoza"
     ]
+   },
+   {
+    "time": "10:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polska gospodarka w 2027 roku spowolni do 2,9 proc.; RPP nie podniesie stóp - mBank (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445947",
+    "src": "bossa",
+    "flags": []
    },
    {
     "time": "09:29",
@@ -321,6 +388,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "POPiHN chce wyłączenia stacji paliw na MOP-ach i paliw premium z mechanizmu cen maksymalnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445934",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "07:38",
     "kind": "espi",
     "ticker": null,
@@ -349,6 +425,15 @@
    }
   ],
   "nieruchomosci": [
+   {
+    "time": "10:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "70,4 proc. nowych kredytów mieszkaniowych w III kw. miało okresowo stałe oprocentowanie - Wachnicka, ZBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445940",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:24",
     "kind": "news",
@@ -410,6 +495,15 @@
     ]
    },
    {
+    "time": "09:32",
+    "kind": "pap",
+    "ticker": "XTB",
+    "title": "XTB do końca listopada pozyskało 640,677 tys. rachunków maklerskich - KDPW",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445957",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:17",
     "kind": "news",
     "ticker": "XTB",
@@ -422,12 +516,48 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "12:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "XTPL S.A.: Komunikat KDPW w sprawie rejestracji akcji serii Z Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272527",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "mBank S.A.: Uzyskanie zgody Komisji Nadzoru Finansowego na powołanie Przewodniczącej Rady",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272526",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "DL Invest Group na czele konsorcjum budującego polską gigafabrykę AI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/dl-invest-group-na-czele-konsorcjum-budujacego-polska-gigafabryke-ai",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:49",
     "kind": "news",
     "ticker": null,
     "title": "Sąd UE potwierdził zakaz wykorzystywania przez Metę danych użytkowników do reklam bez ich zgody",
     "url": "https://strefainwestorow.pl/wiadomosci/20261209/sad-ue-potwierdzil-zakaz-wykorzystywania-przez-mete-danych-uzytkownikow-do",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Instytut Łączności– PIB oraz PL AI podpisały list intencyjny dot. współpracy przy projekcie PL AI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445924",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -449,6 +579,15 @@
     "flags": []
    },
    {
+    "time": "11:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W grudniu jedynie w branży TSL przewaga nastrojów pozytywnych nad negatywnymi - PIE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445928",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:30",
     "kind": "news",
     "ticker": null,
@@ -456,6 +595,26 @@
     "url": "https://strefainwestorow.pl/wiadomosci/20261209/w-grudniu-2026-tylko-branza-tsl-z-przewaga-nastrojow-pozytywnych-mik-pie",
     "src": "strefainwestorow",
     "flags": []
+   },
+   {
+    "time": "11:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445933",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Odwołano zagrożenie atakiem z powietrza; brak zagrożenia na terenie Polski (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445937",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
    },
    {
     "time": "10:53",
@@ -485,12 +644,48 @@
     "flags": []
    },
    {
+    "time": "10:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Główną barierą działalności firm w grudniu były nadal koszty pracownicze - PIE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445939",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:37",
     "kind": "news",
     "ticker": null,
     "title": "65% firm wskazuje koszty pracownicze jako główną barierę działalności – badanie PIE",
     "url": "https://strefainwestorow.pl/wiadomosci/20261209/65-firm-wskazuje-koszty-pracownicze-jako-glowna-bariere-dzialalnosci-badanie",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Zagrożenie atakiem z powietrza; znajdź bezpieczne miejsce (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445941",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Miesięczny Indeks Koniunktury wzrósł w grudniu do 99,9 pkt - PIE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445942",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445943",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -530,6 +725,15 @@
     "flags": []
    },
    {
+    "time": "10:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Asseco i TSG będą współpracować w obszarze obrony powietrznej i bezpieczeństwa granic",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445948",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:12",
     "kind": "news",
     "ticker": null,
@@ -566,6 +770,15 @@
     "flags": []
    },
    {
+    "time": "09:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba rachunków maklerskich na koniec XI wzrosła do 3,234 mln - KDPW",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445955",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:32",
     "kind": "espi",
     "ticker": null,
@@ -593,12 +806,39 @@
     "flags": []
    },
    {
+    "time": "08:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny ropy spadały, ale teraz już rosną (aktl.)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445972",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:42",
     "kind": "news",
     "ticker": null,
     "title": "Kaucja na tzw. małpki ma wynieść 1 zł – MKiŚ",
     "url": "https://strefainwestorow.pl/wiadomosci/20261209/kaucja-na-tzw-malpki-ma-wyniesc-1-zl-mkis",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Realne światowe ceny surowców rolnych pozostaną stabilne, ale będą narażone na wahania - KE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445975",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Eksport z Polski do Niemiec w październiku spadł o 3,0 proc. mdm - Destatis",
+    "url": "https://bossa.pl/analizy/komunikaty#message-445977",
+    "src": "bossa",
     "flags": []
    },
    {
