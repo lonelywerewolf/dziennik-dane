@@ -1,24 +1,44 @@
 {
  "date": "2026-12-09",
  "counts": {
-  "podsumowania": 13,
+  "podsumowania": 15,
   "wyniki": 7,
   "rekomendacje": 6,
-  "korporacyjne": 60,
-  "makro_pl": 16,
-  "swiat_rynki": 18,
+  "korporacyjne": 65,
+  "makro_pl": 19,
+  "swiat_rynki": 19,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 79
+  "pozostale": 81
  },
  "duplicatesRemoved": 64,
- "total": 294,
+ "total": 307,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446156",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4154,46 pkt (0,38%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446157",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "skrot",
@@ -272,6 +292,53 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "B-Act S.A.: Otrzymanie zawiadomień o transakcjach na akcjach Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272609",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MPL VERBUM S.A.: Nabycie kolejnego lokalu użytkowego w ramach inwestycji w nową siedzibę Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272608",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLIMEX-MOSTOSTAL: Zawarcie aneksu do istotnej umowy.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272607",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót obligacjami Miasto Zamość serii A22 na Catalyst – częściowy wykup",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/gpw-zawiesza-obrot-obligacjami-miasto-zamosc-serii-a22-na-catalyst-czesciowy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pekao Bank Hipoteczny wprowadza 500 tys. listów zastawnych serii HLZ-IV-05 na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/pekao-bank-hipoteczny-wprowadza-500-tys-listow-zastawnych-serii-hlz-iv-05-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:27",
     "kind": "espi",
@@ -896,6 +963,33 @@
   ],
   "makro_pl": [
    {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Budlex Finance sp. z o.o. wprowadza obligacje serii O na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/budlex-finance-sp-z-oo-wprowadza-obligacje-serii-o-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nickel Financing wprowadza 21 000 obligacji serii A na Catalyst o wartości 21 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/nickel-financing-wprowadza-21-000-obligacji-serii-na-catalyst-o-wartosci-21-mln",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BLACK PEARL SA (16/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446158",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:20",
     "kind": "pap",
     "ticker": null,
@@ -1043,6 +1137,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Remak-Energomontaż wykreślony z indeksów WIG, WIG-Poland i WIG-budownictwo po sesji 11 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/remak-energomontaz-wykreslony-z-indeksow-wig-wig-poland-i-wig-budownictwo-po",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:09",
     "kind": "pap",
@@ -1497,6 +1600,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Remak zostanie wykreślony z indeksów WIG i WIG-Poland po sesji 11 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/remak-zostanie-wykreslony-z-indeksow-wig-i-wig-poland-po-sesji-11-grudnia-2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - REMAK",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446160",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:25",
     "kind": "pap",
