@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 1,
   "makro_pl": 2,
-  "swiat_rynki": 1,
+  "swiat_rynki": 3,
   "energetyka_surowce": 3,
-  "nieruchomosci": 0,
+  "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 6
+  "pozostale": 7
  },
  "duplicatesRemoved": 0,
- "total": 20,
+ "total": 24,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -114,6 +114,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "08:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi na LME rosną o 0,5% przed decyzją Fed – 12 223,50 USD za tonę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/ceny-miedzi-na-lme-rosna-o-05-przed-decyzja-fed-12-22350-usd-za-tone",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:48",
     "kind": "news",
     "ticker": null,
@@ -152,7 +170,17 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "08:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polski rynek mieszkaniowy nie potrzebuje kolejnego programu dopłat do kredytów - AMRON",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/polski-rynek-mieszkaniowy-nie-potrzebuje-kolejnego-programu-doplat-do-kredytow",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
    {
     "time": "06:51",
@@ -167,6 +195,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DRAGO ENTERTAINMENT S.A.: Zmiana daty premiery pełnej wersji gry Road Diner Simulator na 4 lutego 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272501",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:40",
     "kind": "espi",
