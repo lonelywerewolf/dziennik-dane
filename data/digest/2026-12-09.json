@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 6,
-  "korporacyjne": 56,
-  "makro_pl": 13,
+  "korporacyjne": 60,
+  "makro_pl": 16,
   "swiat_rynki": 18,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 77
+  "pozostale": 79
  },
  "duplicatesRemoved": 64,
- "total": 285,
+ "total": 294,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -273,12 +273,50 @@
   ],
   "korporacyjne": [
    {
+    "time": "17:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sigma Defence S.A.: Zawiadomienia akcjonariuszy w trybie art. 69 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272606",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "17:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia obrotu giełdowego na Catalyst obligacjami na okaziciela serii A22 wyemitowanymi przez MIASTO ZAMOŚĆ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446152",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst hipotecznych listów zastawnych na okaziciela serii HLZ-IV-05 wyemitowanych przez PEKAO BANK HIPOTECZNY S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446151",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:16",
     "kind": "pap",
     "ticker": null,
     "title": "GPW: w sprawie zawieszenia obrotu na Catalyst obligacjami na okaziciela serii B spółki P4 sp. z o.o.",
     "url": "https://bossa.pl/analizy/komunikaty#message-446148",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót obligacjami P4 sp. z o.o. serii B na Catalyst – przedterminowy wykup",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/gpw-zawiesza-obrot-obligacjami-p4-sp-z-oo-serii-b-na-catalyst-przedterminowy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -858,6 +896,33 @@
   ],
   "makro_pl": [
    {
+    "time": "17:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji na okaziciela serii A spółki NICKEL FINANCING sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446150",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: 3 grudnia 2029 r. ostatni dzień notowania obligacji serii O BUDLEX FINANCE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/gpw-3-grudnia-2029-r-ostatni-dzien-notowania-obligacji-serii-o-budlex-finance",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na Catalyst obligacji na okaziciela serii O spółki BUDLEX FINANCE sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446149",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:50",
     "kind": "news",
     "ticker": null,
@@ -1432,6 +1497,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Po sesji 11 XII z listy uczestników WIG i WIG-Poland zostaną wykreślone akcje spółki Remak - GPW Benchmark",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446154",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat - BUDLEX FINANCE sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446153",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:10",
     "kind": "news",
