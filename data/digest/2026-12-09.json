@@ -3,8 +3,8 @@
  "counts": {
   "podsumowania": 10,
   "wyniki": 6,
-  "rekomendacje": 3,
-  "korporacyjne": 46,
+  "rekomendacje": 4,
+  "korporacyjne": 47,
   "makro_pl": 12,
   "swiat_rynki": 11,
   "energetyka_surowce": 9,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 65
+  "pozostale": 66
  },
- "duplicatesRemoved": 55,
- "total": 235,
+ "duplicatesRemoved": 57,
+ "total": 240,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -179,6 +179,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "15:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BDM obniżył cenę docelową akcji Torpol do 69,3 zł, podwyższył rekomendację do „kupuj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/dm-bdm-obnizyl-cene-docelowa-akcji-torpol-do-693-zl-podwyzszyl-rekomendacje-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:27",
     "kind": "pap",
     "ticker": null,
@@ -208,6 +217,15 @@
   ],
   "korporacyjne": [
    {
+    "time": "15:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HELIO S.A.: Zgłoszenie sprzeciwu do uchwał Zwyczajnego Walnego Zgromadzenia HELIO S.A. w dniu 9 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272590",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:27",
     "kind": "espi",
     "ticker": null,
@@ -219,12 +237,12 @@
     ]
    },
    {
-    "time": "15:20",
-    "kind": "pap",
+    "time": "15:04",
+    "kind": "news",
     "ticker": null,
     "title": "GTC zawiadomiło prokuraturę o podejrzeniu popełnienia przestępstw dot. nabycia niemieckich aktywów",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446109",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/gtc-zawiadomilo-prokurature-o-podejrzeniu-popelnienia-przestepstw-dot-nabycia",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1155,6 +1173,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "European Defence Group S.A.: Zawiadomienie o zwiększeniu udziału w ogólnej liczbie głosów na walnym zgromadzeniu Emitenta.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272591",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:20",
     "kind": "espi",
