@@ -4,7 +4,7 @@
   "podsumowania": 8,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 13,
+  "korporacyjne": 15,
   "makro_pl": 8,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 46
+  "pozostale": 47
  },
- "duplicatesRemoved": 23,
- "total": 124,
+ "duplicatesRemoved": 25,
+ "total": 129,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,24 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:33",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Nabycie nieruchomości przez spółkę zależną od Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272537",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MBANK HIPOTECZNY: Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272535",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:16",
     "kind": "espi",
@@ -599,6 +617,15 @@
     "title": "mBank S.A.: Uzyskanie zgody Komisji Nadzoru Finansowego na powołanie Przewodniczącej Rady",
     "url": "https://bossa.pl/analizy/komunikaty#message-272526",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Brak udziału w systemie kaucyjnym może obniżyć obroty sklepu nawet o 30%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261209/brak-udzialu-w-systemie-kaucyjnym-moze-obnizyc-obroty-sklepu-nawet-o-30",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
