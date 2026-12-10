@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 37,
+  "korporacyjne": 38,
   "makro_pl": 40,
   "swiat_rynki": 19,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 56
  },
- "duplicatesRemoved": 48,
- "total": 236,
+ "duplicatesRemoved": 49,
+ "total": 240,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATLANTAPL: Odwołanie Zwyczajnego Walnego Zgromadzenia Spółki zwołanego na dzień 16 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272675",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "14:30",
     "kind": "espi",
@@ -1175,6 +1186,24 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "14:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wdrożenia AI w energetyce mogą obniżyć koszty operacyjne o 25 proc. - raport",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446358",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "AI w energetyce może obniżyć koszty operacyjne o 10–25% – raport EY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/ai-w-energetyce-moze-obnizyc-koszty-operacyjne-o-10-25-raport-ey",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:40",
     "kind": "pap",
