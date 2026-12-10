@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 9,
-  "makro_pl": 9,
+  "korporacyjne": 11,
+  "makro_pl": 10,
   "swiat_rynki": 8,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 15
  },
- "duplicatesRemoved": 9,
- "total": 62,
+ "duplicatesRemoved": 10,
+ "total": 67,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -123,6 +123,26 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "10:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MBANK HIPOTECZNY: Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272627",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Konieczne jest zapewnienie odpowiedniej puli bezpłatnych uprawnień do emisji - sektory przemysłu energochłonnego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446238",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
     "time": "08:45",
     "kind": "espi",
     "ticker": null,
@@ -220,6 +240,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP opublikował półroczny raport o stabilności systemu finansowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-opublikowal-polroczny-raport-o-stabilnosci-systemu-finansowego",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:39",
     "kind": "pap",
@@ -377,6 +406,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "09:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polski przemysł energochłonny apeluje do KE o zwiększenie puli bezpłatnych uprawnień EU ETS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/polski-przemysl-energochlonny-apeluje-do-ke-o-zwiekszenie-puli-bezplatnych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:35",
     "kind": "pap",
