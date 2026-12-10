@@ -5,17 +5,17 @@
   "wyniki": 7,
   "rekomendacje": 4,
   "korporacyjne": 39,
-  "makro_pl": 40,
+  "makro_pl": 42,
   "swiat_rynki": 19,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 6,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 56
+  "pozostale": 57
  },
- "duplicatesRemoved": 50,
- "total": 244,
+ "duplicatesRemoved": 51,
+ "total": 249,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -671,6 +671,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Posiadanie gotówki to ważny element poczucia bezpieczeństwa w społeczeństwie - Litwiniuk, NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446367",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Państwowy Dług Publiczny na koniec III kw. '26 r. wyniósł 2.220,9 mld zł, wzrost o 3,4 proc. kdk - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446365",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:35",
     "kind": "pap",
@@ -1345,9 +1363,28 @@
     "flags": []
    }
   ],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "14:50",
+    "kind": "news",
+    "ticker": "NVDA",
+    "title": "Dzień na rynkach: futures w USA na minusach po odczycie CPI, Nvidia pod lupą",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/dzien-na-rynkach-futures-w-usa-na-minusach-po-odczycie-cpi-nvidia-pod-lupa",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "URTESTE S.A.: Komunikat KDPW w sprawie daty rejestracji akcji zwykłych na okaziciela serii I",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272680",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:39",
     "kind": "espi",
