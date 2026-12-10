@@ -2,20 +2,20 @@
  "date": "2026-12-10",
  "counts": {
   "podsumowania": 13,
-  "wyniki": 3,
+  "wyniki": 5,
   "rekomendacje": 2,
-  "korporacyjne": 21,
+  "korporacyjne": 22,
   "makro_pl": 29,
   "swiat_rynki": 12,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 26
  },
  "duplicatesRemoved": 19,
- "total": 129,
+ "total": 134,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -139,6 +139,29 @@
   ],
   "wyniki": [
    {
+    "time": "11:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP: wysokie wyniki banków tworzą korzystne perspektywy dla dywidend i kredytowania gospodarki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-wysokie-wyniki-bankow-tworza-korzystne-perspektywy-dla-dywidend-i",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda",
+     "wyniki"
+    ]
+   },
+   {
+    "time": "11:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Warszawa liderem rankingu walorów turystycznych powiatów z wynikiem 64,2 pkt – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/warszawa-liderem-rankingu-walorow-turystycznych-powiatow-z-wynikiem-642-pkt-gus",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "10:32",
     "kind": "news",
     "ticker": null,
@@ -191,6 +214,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sytuacja banków daje korzystne perspektywy do wypłaty dywidendy i kredytowania gospodarki - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446281",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
    {
     "time": "11:19",
     "kind": "pap",
@@ -787,6 +821,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orlen: PSG planuje 29 mld zł nakładów inwestycyjnych w strategii na 2026-2035",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/orlen-psg-planuje-29-mld-zl-nakladow-inwestycyjnych-w-strategii-na-2026-2035",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:15",
     "kind": "pap",
     "ticker": null,
@@ -838,6 +881,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "29 mld zł nakładów inwestycyjnych do 2035 r. - strategia PSG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446282",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:14",
     "kind": "news",
