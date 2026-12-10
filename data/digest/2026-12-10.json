@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 26,
+  "korporacyjne": 27,
   "makro_pl": 37,
-  "swiat_rynki": 12,
-  "energetyka_surowce": 5,
+  "swiat_rynki": 13,
+  "energetyka_surowce": 6,
   "nieruchomosci": 0,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 32
  },
- "duplicatesRemoved": 27,
- "total": 157,
+ "duplicatesRemoved": 29,
+ "total": 167,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -223,6 +223,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NOVINA S.A.: Nawiązanie współpracy z Expander Advisors sp. z o.o. w zakresie dystrybucji pożyczek hipotecznych NOVINA POZYCZKIHIPOTECZNE.EU S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272647",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:03",
     "kind": "espi",
@@ -832,6 +841,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF NASDAQ-100 PLN-HEDGED PORTFELOWY FIZ: Raport bieżący nr 248 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272649",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:17",
     "kind": "news",
     "ticker": null,
@@ -942,6 +960,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "12:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny maksymalne paliw na 11 grudnia: Pb95 po 5,94 zł/l, ON po 6,99 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/ceny-maksymalne-paliw-na-11-grudnia-pb95-po-594-zll-po-699-zll",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:25",
     "kind": "news",
     "ticker": null,
@@ -990,6 +1017,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "12:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446305",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:09",
     "kind": "news",
     "ticker": null,
@@ -1002,6 +1038,42 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bank centralny Turcji utrzymał stopy proc. bez zmian na poziomie 36 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446304",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Industrial Holding - Doverie\" EAD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 09.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272650",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KGL S.A.: Powołanie osób nadzorujących na nową kadencję",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272648",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w piątek wyniesie 5,94 zł/l, dla ON 6,99 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446299",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:55",
     "kind": "pap",
