@@ -6,8 +6,8 @@
   "rekomendacje": 4,
   "korporacyjne": 78,
   "makro_pl": 50,
-  "swiat_rynki": 27,
-  "energetyka_surowce": 14,
+  "swiat_rynki": 28,
+  "energetyka_surowce": 15,
   "nieruchomosci": 0,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
@@ -15,7 +15,7 @@
   "pozostale": 83
  },
  "duplicatesRemoved": 78,
- "total": 374,
+ "total": 376,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1620,6 +1620,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "19:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRP: Polska w G20 - Polityka międzynarodowa Prezydenta RP Karola Nawrockiego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446456",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:50",
     "kind": "pap",
     "ticker": null,
@@ -1864,6 +1873,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "19:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Frozen Way S.A.: Ustalenie daty premiery gry „Farmbotic” w formule wczesnego dostępu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272720",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:36",
     "kind": "news",
