@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 27,
+  "korporacyjne": 28,
   "makro_pl": 37,
   "swiat_rynki": 13,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 32
+  "pozostale": 33
  },
  "duplicatesRemoved": 29,
- "total": 167,
+ "total": 170,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -223,6 +223,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Qemetica stawia na transformację energetyczną biznesu sodowego i globalizację agro – prezes Majczak",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/qemetica-stawia-na-transformacje-energetyczna-biznesu-sodowego-i-globalizacje",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "12:08",
     "kind": "espi",
@@ -1017,6 +1028,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "12:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446308",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:12",
     "kind": "pap",
     "ticker": null,
@@ -1038,6 +1058,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polska wciąż nie spełniła wszystkich zaleceń grupy Rady Europy ds. walki z korupcją - Rada Europy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446309",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:12",
     "kind": "pap",
