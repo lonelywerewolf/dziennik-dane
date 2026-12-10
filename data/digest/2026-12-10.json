@@ -4,18 +4,18 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 1,
+  "korporacyjne": 2,
   "makro_pl": 3,
-  "swiat_rynki": 0,
+  "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 5
  },
  "duplicatesRemoved": 5,
- "total": 18,
+ "total": 21,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -60,6 +60,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "08:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDICALGORITHMICS S.A.: Medicalgorithmics S.A. otrzymuje od partnera z Danii zamówienie na urządzenia PocketECG P4 o wartości 433 tys. PLN",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272622",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "07:48",
     "kind": "espi",
     "ticker": null,
@@ -98,7 +109,17 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy lekko rosną po wcześniejszych spadkach – WTI po 82,09 USD, Brent po 90,02 USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/ceny-ropy-lekko-rosna-po-wczesniejszych-spadkach-wti-po-8209-usd-brent-po-9002",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:35",
@@ -115,6 +136,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny ropy lekko rosną po zniżkach w środę",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446211",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:12",
     "kind": "pap",
