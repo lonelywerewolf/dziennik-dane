@@ -1,24 +1,42 @@
 {
  "date": "2026-12-10",
  "counts": {
-  "podsumowania": 19,
+  "podsumowania": 21,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 73,
-  "makro_pl": 47,
+  "korporacyjne": 75,
+  "makro_pl": 48,
   "swiat_rynki": 26,
   "energetyka_surowce": 11,
   "nieruchomosci": 0,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 75
+  "pozostale": 80
  },
- "duplicatesRemoved": 74,
- "total": 347,
+ "duplicatesRemoved": 75,
+ "total": 358,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: indeksy w Europie na minusach, inflacja w USA zgodna z oczekiwaniami",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/dzien-na-rynkach-indeksy-w-europie-na-minusach-inflacja-w-usa-zgodna-z",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Indeksy w Europie na minusach; inflacja w USA w centrum uwagi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446443",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:37",
     "kind": "pap",
@@ -309,12 +327,30 @@
   ],
   "korporacyjne": [
    {
+    "time": "18:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446444",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:00",
     "kind": "espi",
     "ticker": null,
     "title": "ECHO: Zawiadomienie dotyczące zmiany akcji i głosów na WZA Emitenta",
     "url": "https://bossa.pl/analizy/komunikaty#message-272717",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW oznacza akcje The Farm 51 Group na NewConnect – spółka złożyła wniosek o restrukturyzację",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/gpw-oznacza-akcje-farm-51-group-na-newconnect-spolka-zlozyla-wniosek-o",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1086,6 +1122,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Echo Investment: przedterminowy wykup obligacji serii 1I/2022, zakończenie obrotu na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/echo-investment-przedterminowy-wykup-obligacji-serii-1i2022-zakonczenie-obrotu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:29",
     "kind": "news",
@@ -1953,6 +1998,51 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS chce dać firmom wprowadzającym swoje akcje do obrotu prawo posiadania akcji uprzywilejowanych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446445",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW aktualizuje listy spółek w programie SuperAnimator od 1 stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/gpw-aktualizuje-listy-spolek-w-programie-superanimator-od-1-stycznia-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/zamkniecia-na-gieldach-w-europie-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446442",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat - ECHO INVESTMENT",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446441",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:00",
     "kind": "pap",
