@@ -2,20 +2,20 @@
  "date": "2026-12-10",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 14,
-  "makro_pl": 22,
+  "korporacyjne": 18,
+  "makro_pl": 24,
   "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 17
+  "pozostale": 19
  },
- "duplicatesRemoved": 13,
- "total": 90,
+ "duplicatesRemoved": 14,
+ "total": 100,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -121,6 +121,15 @@
   ],
   "wyniki": [
    {
+    "time": "10:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP: niepewność prawna ws. rekompensat za wcześniejszą spłatę kredytów hipotecznych o stałym oprocentowaniu zawyża marże",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-niepewnosc-prawna-ws-rekompensat-za-wczesniejsza-splate-kredytow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:27",
     "kind": "pap",
     "ticker": null,
@@ -145,6 +154,42 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "10:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Hipotetyczne koszty wadliwych umów SKD przy konserwatywnym założeniu wyniosłyby ok. 14 mld zł - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446259",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskazane jest doprecyzowanie przepisów dot. rekompensat za wcześniejszą spłatę kredytów hipotecznych o okresowo stałym oprocentowaniu - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446258",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nadpłaty i refinansowanie kredytów hipotecznych utrzymują się na podwyższonym poziomie - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446255",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "W I połowie 2026 r. nadpłacono 26% kredytów hipotecznych – raport NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/w-i-polowie-2026-r-nadplacono-26-kredytow-hipotecznych-raport-nbp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:25",
     "kind": "espi",
@@ -298,6 +343,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP: sektor bankowy odporny na scenariusz szokowy, niedobory kapitału CET1 to 3 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-sektor-bankowy-odporny-na-scenariusz-szokowy-niedobory-kapitalu-cet1-3-mld",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nie wydaje się, by OKI w zasadniczy sposób wpłynęły na podaż depozytów w bankach - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446257",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:24",
     "kind": "pap",
@@ -606,6 +669,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC finalizuje projekt polityki kwantowej, na początku '27 znajdzie się na ścieżce legislacyjnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446261",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446260",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:20",
     "kind": "espi",
