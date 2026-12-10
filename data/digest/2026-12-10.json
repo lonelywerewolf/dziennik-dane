@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 48,
+  "korporacyjne": 49,
   "makro_pl": 44,
   "swiat_rynki": 23,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 63
+  "pozostale": 64
  },
- "duplicatesRemoved": 60,
- "total": 281,
+ "duplicatesRemoved": 62,
+ "total": 287,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -261,6 +261,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank BNP Paribas kontynuuje realizację strategii Accelerate 2030. Rada Nadzorcza podjęła decyzję dotyczącą kolejnej kadencji Zarządu Banku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/bank-bnp-paribas-kontynuuje-realizacje-strategii-accelerate-2030-rada-nadzorcza",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "16:08",
     "kind": "espi",
@@ -1462,6 +1473,24 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "16:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.09",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/ofe-wartosci-jednostek-rozrachunkowych-z-20261209",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446396",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:40",
     "kind": "pap",
     "ticker": null,
@@ -1547,6 +1576,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "W listopadzie aktywa krajowych funduszy inwestycyjnych zmniejszyły się o 7 mld zł, do 485,1 mld zł – IZFiA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/w-listopadzie-aktywa-krajowych-funduszy-inwestycyjnych-zmniejszyly-sie-o-7-mld",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:10",
     "kind": "espi",
