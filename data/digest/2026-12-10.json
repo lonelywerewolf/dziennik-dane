@@ -4,7 +4,7 @@
   "podsumowania": 23,
   "wyniki": 8,
   "rekomendacje": 6,
-  "korporacyjne": 84,
+  "korporacyjne": 85,
   "makro_pl": 51,
   "swiat_rynki": 30,
   "energetyka_surowce": 16,
@@ -15,7 +15,7 @@
   "pozostale": 85
  },
  "duplicatesRemoved": 83,
- "total": 397,
+ "total": 398,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -374,6 +374,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "23:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TARCZYŃSKI S.A.: Powiadomienia o transakcjach osób pełniących obowiązki zarządcze oraz osoby blisko związanej z osobami pełniącymi obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272732",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "22:48",
     "kind": "espi",
