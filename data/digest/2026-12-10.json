@@ -1,24 +1,33 @@
 {
  "date": "2026-12-10",
  "counts": {
-  "podsumowania": 15,
+  "podsumowania": 16,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 51,
-  "makro_pl": 44,
+  "korporacyjne": 59,
+  "makro_pl": 45,
   "swiat_rynki": 24,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 64
+  "pozostale": 65
  },
- "duplicatesRemoved": 63,
- "total": 292,
+ "duplicatesRemoved": 65,
+ "total": 305,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: WIG20 spada o 1,7%, pozytywnie wyróżnia się CD Projekt RED po rekomendacji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/dzien-na-gpw-wig20-spada-o-17-pozytywnie-wyroznia-sie-cd-projekt-red-po",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:29",
     "kind": "pap",
@@ -270,6 +279,94 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PUŁAWY: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu spółki Grupa Azoty Zakłady Azotowe „Puławy” S.A. w dniu 10 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272706",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "16:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CDRL S.A.: Informacja o transakcjach osoby pełniącej obowiązki zarządcze, otrzymana w trybie art. 19 ust. 1 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272705",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "16:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PUŁAWY: Uchwały podjęte podczas obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty Zakłady Azotowe „Puławy” S.A. w dniu 10 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272704",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Zabka: Zmiany osobowe w składzie Rady Dyrektorów i Komitetu Zarządzającego Emitenta oraz Zarządu Żabka Polska sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272701",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "16:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Zabka: Zawiadomienie o nabyciu znacznego pakietu akcji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272700",
+    "src": "bossa",
+    "flags": [
+     "insider",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "16:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ARCHICOM S.A.: Zawarcie z podmiotami powiązanymi (Echo Investment spółka akcyjna oraz Projekt Echo – 108 spółka z ograniczoną odpowiedzialnością) umowy sprzedaży udziałów w kapitale zakładowym spółki Fianar Investments spółka z ograniczoną odpowiedzialnością z siedzibą w Warszawie („Fianar”).",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272699",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ECHO: Zawarcie z podmiotem powiązanym (Archicom spółka akcyjna) umowy sprzedaży udziałów w kapitale zakładowym spółki Fianar Investments spółka z ograniczoną odpowiedzialnością z siedzibą w Warszawie („Fianar”).",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272698",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezes BNP Paribas Bank Polska Przemek Gdański odchodzi, RN szuka następcy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/prezes-bnp-paribas-bank-polska-przemek-gdanski-odchodzi-rn-szuka-nastepcy",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "16:26",
     "kind": "pap",
@@ -812,6 +909,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "16:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przez 29,6 dnia w I poł. '26 produkcja energii ze źródeł PV nie przekraczała 5 proc. ich mocy - MKiŚ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446412",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:54",
     "kind": "pap",
@@ -1616,6 +1722,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANK MILLENNIUM S.A.: Harmonogram przekazywania raportów okresowych przez Bank Millennium S.A. w 2027 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272703",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:20",
     "kind": "news",
