@@ -5,17 +5,17 @@
   "wyniki": 7,
   "rekomendacje": 4,
   "korporacyjne": 42,
-  "makro_pl": 42,
+  "makro_pl": 43,
   "swiat_rynki": 19,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 7,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 60
  },
- "duplicatesRemoved": 53,
- "total": 255,
+ "duplicatesRemoved": 54,
+ "total": 260,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -704,6 +704,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MSWiA: Rząd włącza strażaków OSP w system ochrony ludności i obrony cywilnej. Do druhów trafi 541 milionów złotych w 2027 roku (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446374",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:12",
     "kind": "pap",
@@ -1418,6 +1427,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PHR nabędzie do końca 2027 r. 49 proc. udziałów w Sonovero, spółce z obszaru technologii kwantowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446376",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Wspólne działania przynoszą efekty – polska żywność zdobywa kolejne rynki Azji (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446375",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "EBOR zainwestuje w 2026 r. w Polsce 1,2-1,3 mld euro, całość w sektorze prywatnym",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/ebor-zainwestuje-w-2026-r-w-polsce-12-13-mld-euro-calosc-w-sektorze-prywatnym",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:13",
     "kind": "espi",
