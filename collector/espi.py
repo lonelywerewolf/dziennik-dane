@@ -199,7 +199,7 @@ def espi_text():
 def _attachments(page):
     """Linki do załączników PDF. GPW podaje je jako /attachment/<plik>.pdf,<znacznik>,<data> – adres NIE kończy się na .pdf."""
     atts = []
-    for a in re.finditer(r'href="([^"]*?\.pdf[^"]*)"', page, re.I):
+    for a in re.finditer(r'href="([^"]*?/attachment/[^"]*?\.pdf[^"]*)"', page, re.I):
         href = urllib.parse.urljoin(BASE, html_unescape(a.group(1)))
         if href not in atts:
             atts.append(href)
@@ -227,7 +227,7 @@ def _retry_attachments(seen, st):
     for gid, rec in list(seen["ids"].items()):
         if n >= 4:
             break
-        if not rec or rec.get("skip") or not rec.get("info") or rec.get("attOk") or rec.get("attTries", 0) >= 6:
+        if not rec or rec.get("skip") or not rec.get("info") or rec.get("attOk") or rec.get("attTries", 0) >= 3:
             continue
         info = rec["info"]
         try:
