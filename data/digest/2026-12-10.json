@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "counts": {
-  "podsumowania": 9,
+  "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 9,
@@ -15,10 +15,19 @@
   "pozostale": 10
  },
  "duplicatesRemoved": 9,
- "total": 52,
+ "total": 54,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Europie na giełdach indeksy spadają",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446232",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:16",
     "kind": "pap",
@@ -26,6 +35,15 @@
     "title": "WIG20 na otwarciu wyniósł 4142,72 pkt (-0,28%)",
     "url": "https://bossa.pl/analizy/komunikaty#message-446231",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Europie indeksy spadają po decyzji Fed, Carl Zeiss traci 12%, Ubisoft zyskuje 10%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/dzien-na-rynkach-w-europie-indeksy-spadaja-po-decyzji-fed-carl-zeiss-traci-12",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
