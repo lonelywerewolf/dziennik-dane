@@ -1,24 +1,33 @@
 {
  "date": "2026-12-10",
  "counts": {
-  "podsumowania": 17,
+  "podsumowania": 18,
   "wyniki": 7,
   "rekomendacje": 4,
   "korporacyjne": 66,
-  "makro_pl": 46,
+  "makro_pl": 47,
   "swiat_rynki": 26,
-  "energetyka_surowce": 10,
+  "energetyka_surowce": 11,
   "nieruchomosci": 0,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 68
+  "pozostale": 69
  },
- "duplicatesRemoved": 67,
- "total": 322,
+ "duplicatesRemoved": 69,
+ "total": 328,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4070,00 pkt (-2,03%)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/wig20-na-zamknieciu-wyniosl-407000-pkt-203",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "skrot",
@@ -996,6 +1005,15 @@
   ],
   "makro_pl": [
    {
+    "time": "17:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Złoty z kolejnym wyraźnym osłabieniem; EUR/PLN powraca do szczytów na ok. 4,478",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/zloty-z-kolejnym-wyraznym-oslabieniem-eurpln-powraca-do-szczytow-na-ok-4478",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:45",
     "kind": "pap",
     "ticker": null,
@@ -1648,6 +1666,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "17:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORLEN S.A.: Terminy przekazywania raportów okresowych ORLEN S.A. w 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272712",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:50",
     "kind": "news",
     "ticker": null,
@@ -1844,6 +1871,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SELVITA S.A.: Otrzymanie istotnego zlecenia / Receipt of a significant order",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272711",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:09",
     "kind": "espi",
