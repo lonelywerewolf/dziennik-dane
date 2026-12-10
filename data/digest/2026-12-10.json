@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 36,
-  "makro_pl": 38,
-  "swiat_rynki": 18,
+  "korporacyjne": 37,
+  "makro_pl": 40,
+  "swiat_rynki": 19,
   "energetyka_surowce": 7,
   "nieruchomosci": 0,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 54
+  "pozostale": 56
  },
- "duplicatesRemoved": 45,
- "total": 227,
+ "duplicatesRemoved": 48,
+ "total": 236,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DGA: Zgłoszenie przez akcjonariusza projektu uchwały do punktu 7 porządku obrad Nadzwyczajnego Walnego Zgromadzenia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272670",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "14:28",
     "kind": "espi",
@@ -630,6 +641,24 @@
   ],
   "makro_pl": [
    {
+    "time": "14:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CPI w USA w listopadzie: -0,1 proc. mdm. Konsensus: -0,1 proc. Poprzednio +0,4 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446355",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK sprzedał obligacje FPC na aukcji dodatkowej za 247 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/bgk-sprzedal-obligacje-fpc-na-aukcji-dodatkowej-za-247-mln-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:55",
     "kind": "pap",
     "ticker": null,
@@ -974,6 +1003,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba nowych bezrobotnych w USA w ub. tyg.: 193 tys. Konsensus: 194 tys. Poprzednio: 181 tys.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446356",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:57",
     "kind": "espi",
     "ticker": null,
@@ -1252,6 +1290,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: General Meetings of Warrant Holders of Sopharma AD to Be Held on December 11, 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272674",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Rejestracja akcji serii L w Krajowym Depozycie Papierów Wartościowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272672",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:18",
     "kind": "pap",
