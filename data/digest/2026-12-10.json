@@ -2,10 +2,10 @@
  "date": "2026-12-10",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 13,
-  "makro_pl": 21,
+  "korporacyjne": 14,
+  "makro_pl": 22,
   "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
@@ -15,7 +15,7 @@
   "pozostale": 17
  },
  "duplicatesRemoved": 13,
- "total": 87,
+ "total": 90,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -121,6 +121,17 @@
   ],
   "wyniki": [
    {
+    "time": "10:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BUDLEX FINANCE Spółka z ograniczoną odpowiedzialnością (17/2026) Emisja obligacji, obligacji zamiennych na akcje, obligacji z prawem pierwszeństwa oraz obligacji przychodowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446254",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
     "time": "10:09",
     "kind": "pap",
     "ticker": null,
@@ -134,6 +145,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "10:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RELPOL: Informacja o transakcji nabycia akcji Spółki przez Członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272632",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "10:09",
     "kind": "espi",
@@ -283,6 +305,15 @@
     "title": "Przepisy dot. SKD powinny zapewniać, aby sankcja miała charakter proporcjonalny do skali naruszeń - raport NBP",
     "url": "https://bossa.pl/analizy/komunikaty#message-446252",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP: przepisy o sankcji kredytu darmowego powinny być proporcjonalne do skali naruszeń",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-przepisy-o-sankcji-kredytu-darmowego-powinny-byc-proporcjonalne-do-skali",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
