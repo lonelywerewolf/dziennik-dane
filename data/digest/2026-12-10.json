@@ -4,10 +4,10 @@
   "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 29,
+  "korporacyjne": 30,
   "makro_pl": 37,
   "swiat_rynki": 13,
-  "energetyka_surowce": 6,
+  "energetyka_surowce": 7,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
@@ -15,7 +15,7 @@
   "pozostale": 33
  },
  "duplicatesRemoved": 29,
- "total": 174,
+ "total": 176,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "THE DUST S.A.: Pierwsze zawiadomienie akcjonariuszy The Dust S.A. o zamiarze połączenia The Dust S.A. z Savicon S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272653",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "12:28",
     "kind": "espi",
@@ -1010,6 +1021,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "12:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Grupa Wyszehradzka i Bułgaria przedstawiły propozycję w sprawie obniżenia cen energii",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446313",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:07",
     "kind": "news",
