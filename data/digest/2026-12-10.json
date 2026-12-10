@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 39,
+  "korporacyjne": 42,
   "makro_pl": 42,
   "swiat_rynki": 19,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 7,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 57
  },
- "duplicatesRemoved": 51,
- "total": 249,
+ "duplicatesRemoved": 53,
+ "total": 255,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -261,6 +261,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPEES: Otrzymanie powiadomienia z art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272682",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wiceprezes NBP: gotówka to ważny element poczucia bezpieczeństwa, zwłaszcza wobec zagrożeń cyberatakami",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/wiceprezes-nbp-gotowka-wazny-element-poczucia-bezpieczenstwa-zwlaszcza-wobec",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLSKI HOLDING ROZWOJU S.A.: Zawarcie umowy inwestycyjnej ze spółką Sonovero R&D sp. z o.o. i jej wspólnikami.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272681",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:00",
     "kind": "espi",
@@ -681,12 +714,12 @@
     "flags": []
    },
    {
-    "time": "15:07",
-    "kind": "pap",
+    "time": "15:04",
+    "kind": "news",
     "ticker": null,
-    "title": "Państwowy Dług Publiczny na koniec III kw. '26 r. wyniósł 2.220,9 mld zł, wzrost o 3,4 proc. kdk - MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446365",
-    "src": "bossa",
+    "title": "Państwowy Dług Publiczny na koniec III kw. 2026 r. wyniósł 2 220,9 mld zł, wzrost o 3,4% kdk – MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/panstwowy-dlug-publiczny-na-koniec-iii-kw-2026-r-wyniosl-2-2209-mld-zl-wzrost-o",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1308,6 +1341,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "15:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446371",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:00",
     "kind": "pap",
