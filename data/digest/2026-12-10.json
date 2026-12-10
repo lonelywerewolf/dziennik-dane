@@ -4,7 +4,7 @@
   "podsumowania": 19,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 70,
+  "korporacyjne": 73,
   "makro_pl": 47,
   "swiat_rynki": 26,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 71
+  "pozostale": 75
  },
  "duplicatesRemoved": 74,
- "total": 340,
+ "total": 347,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -309,12 +309,41 @@
   ],
   "korporacyjne": [
    {
+    "time": "18:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ECHO: Zawiadomienie dotyczące zmiany akcji i głosów na WZA Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272717",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU SA: Podjęcie decyzji o emisji podporządkowanych obligacji kapitałowych serii B oraz odkupie w celu umorzenia obligacji serii A",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272716",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
     "time": "17:48",
     "kind": "pap",
     "ticker": null,
     "title": "GPW: w sprawie wycofania z obrotu na rynku NewConnect akcji spółki ROBS GROUP LOGISTIC S.A. W UPADŁOŚCI",
     "url": "https://bossa.pl/analizy/komunikaty#message-446434",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wycofuje akcje Robs Group Logistic z NewConnect od 17 grudnia 2026 r. – spółka w upadłości",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/gpw-wycofuje-akcje-robs-group-logistic-z-newconnect-od-17-grudnia-2026-r-spolka",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1924,6 +1953,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie szczególnego oznaczania instrumentów finansowych spółki THE FARM 51 GROUP S.A. notowanych na rynku NewConnect",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446438",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Signius: 538 029 akcji serii A1, B, C, D i F wprowadzonych do obrotu na NewConnect",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/signius-538-029-akcji-serii-a1-b-c-d-i-f-wprowadzonych-do-obrotu-na-newconnect",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia nie zmieniła się w czwartek i wyniosła 3,46 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446436",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na rynku NewConnect akcji zwykłych na okaziciela serii A1, B, C, D i F spółki SIGNIUS S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446435",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:48",
     "kind": "pap",
