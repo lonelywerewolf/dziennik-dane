@@ -1,10 +1,10 @@
 {
  "date": "2026-12-10",
  "counts": {
-  "podsumowania": 18,
+  "podsumowania": 19,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 66,
+  "korporacyjne": 70,
   "makro_pl": 47,
   "swiat_rynki": 26,
   "energetyka_surowce": 11,
@@ -12,13 +12,24 @@
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 69
+  "pozostale": 71
  },
- "duplicatesRemoved": 69,
- "total": 328,
+ "duplicatesRemoved": 74,
+ "total": 340,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446427",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:06",
     "kind": "news",
@@ -298,6 +309,57 @@
   ],
   "korporacyjne": [
    {
+    "time": "17:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wycofania z obrotu na rynku NewConnect akcji spółki ROBS GROUP LOGISTIC S.A. W UPADŁOŚCI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446434",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "EBOR udzielił 50,5 mln euro gwarancji w ramach transakcji sekurytyzacji syntetycznej z Erste Leasing",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/ebor-udzielil-505-mln-euro-gwarancji-w-ramach-transakcji-sekurytyzacji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ML SYSTEM S.A.: Zawarcie przez spółkę zależną ML System S.A. umowy na dostawę komponentów systemu magazynowania energii dla BESS Bytom",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272714",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "SZAR SA (20/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446428",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Circle K Polska nabyła akcje stanowiące 95,58% kapitału Żabka Group w ramach wezwania",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/circle-k-polska-nabyla-akcje-stanowiace-9558-kapitalu-zabka-group-w-ramach",
+    "src": "strefainwestorow",
+    "flags": [
+     "wezwanie"
+    ]
+   },
+   {
     "time": "17:14",
     "kind": "espi",
     "ticker": null,
@@ -307,15 +369,6 @@
     "flags": [
      "insider"
     ]
-   },
-   {
-    "time": "17:05",
-    "kind": "pap",
-    "ticker": null,
-    "title": "EBOR udzielił 50,5 mln euro gwarancji w ramach transakcji sekurytyzacji syntetycznej z Erste Leasing",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446418",
-    "src": "bossa",
-    "flags": []
    },
    {
     "time": "17:04",
@@ -1666,12 +1719,12 @@
   ],
   "energetyka_surowce": [
    {
-    "time": "17:22",
-    "kind": "espi",
+    "time": "17:44",
+    "kind": "news",
     "ticker": null,
-    "title": "ORLEN S.A.: Terminy przekazywania raportów okresowych ORLEN S.A. w 2027 roku",
-    "url": "https://bossa.pl/analizy/komunikaty#message-272712",
-    "src": "bossa",
+    "title": "Terminy przekazywania raportów okresowych ORLEN S.A. w 2027 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/terminy-przekazywania-raportow-okresowych-orlen-sa-w-2027-roku",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1871,6 +1924,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Za nami konferencja The future is data. Przyszłość to dane (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446433",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW podjęła uchwałę o wprowadzeniu akcji SIGNIUS do obrotu na NewConnect",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/gpw-podjela-uchwale-o-wprowadzeniu-akcji-signius-do-obrotu-na-newconnect",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:20",
     "kind": "espi",
