@@ -6,16 +6,16 @@
   "rekomendacje": 4,
   "korporacyjne": 30,
   "makro_pl": 37,
-  "swiat_rynki": 13,
+  "swiat_rynki": 14,
   "energetyka_surowce": 7,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 33
+  "pozostale": 40
  },
- "duplicatesRemoved": 29,
- "total": 176,
+ "duplicatesRemoved": 31,
+ "total": 186,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -903,6 +903,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych emitowanych przez ING BANK N.V.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446317",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:12",
     "kind": "espi",
     "ticker": null,
@@ -1119,6 +1128,78 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "13:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grodno wśród 7% najbardziej etycznych firm w branży",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/grodno-wsrod-7-najbardziej-etycznych-firm-w-branzy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446320",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446319",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu 22 serie certyfikatów strukturyzowanych ING Bank N.V.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/gpw-wprowadza-do-obrotu-22-serie-certyfikatow-strukturyzowanych-ing-bank-nv",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza 22 serie certyfikatów strukturyzowanych ING Bank N.V. do obrotu na rynku równoległym",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/gpw-dopuszcza-22-serie-certyfikatow-strukturyzowanych-ing-bank-nv-do-obrotu-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TECH ROBOTICS SA (30/2026) Zmiana adresu emitenta lub adresu jego strony internetowej lub ostatniego wskazanego Organizatorowi Alternatywnego Systemu adresu e-mail emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446316",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TECH ROBOTICS SA (29/2026) Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446315",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Qemetica apeluje o zmiany w regulacjach UE; stawia na poprawę rentowności (wywiad)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/qemetica-apeluje-o-zmiany-w-regulacjach-ue-stawia-na-poprawe-rentownosci-wywiad",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:21",
     "kind": "pap",
     "ticker": null,
@@ -1331,15 +1412,6 @@
     "ticker": null,
     "title": "UODO nałożył blisko 30 mln zł kary na spółkę ALAB laboratoria",
     "url": "https://bossa.pl/analizy/komunikaty#message-446229",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "08:43",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Qemetica apeluje o zmiany w regulacjach UE; stawia na poprawę rentowności (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446223",
     "src": "bossa",
     "flags": []
    },
