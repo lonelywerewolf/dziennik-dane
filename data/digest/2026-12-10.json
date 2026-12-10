@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 23,
-  "makro_pl": 33,
+  "korporacyjne": 26,
+  "makro_pl": 37,
   "swiat_rynki": 12,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 27
+  "pozostale": 28
  },
- "duplicatesRemoved": 26,
- "total": 148,
+ "duplicatesRemoved": 27,
+ "total": 157,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -223,6 +223,35 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CM INTERNATIONAL S.A.: Otrzymanie zamówienia o istotnej wartości na dostawę produktów Emitenta na rynek hiszpański",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272646",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KGL S.A.: Przerwa w obradach Nadzwyczajnego Walnego Zgromadzenia KGL S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272645",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK na przetargu sprzedał obligacje FPC za 1,1 mld zł przy popycie 3,1 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/bgk-na-przetargu-sprzedal-obligacje-fpc-za-11-mld-zl-przy-popycie-31-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:48",
     "kind": "espi",
@@ -467,6 +496,42 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Podwyżka stóp o 25 pb. w I kw. 2027 r. bardzo prawdopodobna, nawet w styczniu – RPP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/podwyzka-stop-o-25-pb-w-i-kw-2027-r-bardzo-prawdopodobna-nawet-w-styczniu-rpp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polityka energetyczna Polski do 2050 r. zostanie przyjęta przez rząd w II kwartale '27 - Wojnarowski",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446298",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polityka energetyczna Polski do 2050 r. zostanie przyjęta przez rząd w II kwartale 2027 r. – Ministerstwo Energii",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/polityka-energetyczna-polski-do-2050-r-zostanie-przyjeta-przez-rzad-w-ii",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MICHAEL/STRÖM OBLIGACJI KORPORACYJNYCH FIZ: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272644",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:52",
     "kind": "news",
@@ -937,6 +1002,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Eksport chińskich samochodów po raz pierwszy przekroczył 10 mln sztuk w skali roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446293",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:47",
     "kind": "news",
