@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 35,
+  "korporacyjne": 36,
   "makro_pl": 38,
   "swiat_rynki": 18,
   "energetyka_surowce": 7,
   "nieruchomosci": 0,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 54
  },
- "duplicatesRemoved": 42,
- "total": 221,
+ "duplicatesRemoved": 45,
+ "total": 227,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HYDROTOR: Lista akcjonariuszy posiadający 5% listy głosów na Nadzwyczajnym Walnym Zgromadzeniu Akcjonariuszy w dniu 10 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272669",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "13:58",
     "kind": "espi",
@@ -1193,6 +1204,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "14:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446349",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:02",
     "kind": "pap",
     "ticker": null,
@@ -1283,6 +1303,15 @@
     "ticker": null,
     "title": "Captor Therapeutics: 8 934 akcje serii Z dopuszczone do obrotu na Głównym Rynku GPW",
     "url": "https://strefainwestorow.pl/wiadomosci/20261210/captor-therapeutics-8-934-akcje-serii-z-dopuszczone-do-obrotu-na-glownym-rynku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny benzyny w Polsce wzrosły o 5,22 eurocenta/l, diesla o 2,82 eurocenta/l – KE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/ceny-benzyny-w-polsce-wzrosly-o-522-eurocental-diesla-o-282-eurocental-ke",
     "src": "strefainwestorow",
     "flags": []
    },
