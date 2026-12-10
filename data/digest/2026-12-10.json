@@ -6,16 +6,16 @@
   "rekomendacje": 6,
   "korporacyjne": 81,
   "makro_pl": 51,
-  "swiat_rynki": 29,
+  "swiat_rynki": 30,
   "energetyka_surowce": 16,
   "nieruchomosci": 0,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 84
+  "pozostale": 85
  },
  "duplicatesRemoved": 81,
- "total": 390,
+ "total": 392,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1700,6 +1700,17 @@
   ],
   "swiat_rynki": [
    {
+    "time": "22:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLICE: Uchylenie zabezpieczenia majątku spółki stowarzyszonej - odwołanie tymczasowego nadzorcy sądowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272726",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "22:22",
     "kind": "pap",
     "ticker": null,
@@ -2213,6 +2224,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "22:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COGNOR HOLDING S.A.: Zawiadomienia o zmianie stanu posiadania akcji Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272725",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:41",
     "kind": "espi",
