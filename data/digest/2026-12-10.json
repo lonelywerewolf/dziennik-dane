@@ -1,24 +1,33 @@
 {
  "date": "2026-12-10",
  "counts": {
-  "podsumowania": 13,
+  "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 38,
+  "korporacyjne": 39,
   "makro_pl": 40,
   "swiat_rynki": 19,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 56
  },
- "duplicatesRemoved": 49,
- "total": 240,
+ "duplicatesRemoved": 50,
+ "total": 244,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "14:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Futures w USA na minusach; CPI w USA w centrum uwagi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446362",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:09",
     "kind": "news",
@@ -252,6 +261,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HYDRAPRES S.A.: Zawarcie umowy pożyczki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272678",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:51",
     "kind": "espi",
@@ -1270,6 +1290,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "15:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446363",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:29",
     "kind": "pap",
