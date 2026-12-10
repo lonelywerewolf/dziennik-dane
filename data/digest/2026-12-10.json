@@ -2,20 +2,20 @@
  "date": "2026-12-10",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 11,
-  "makro_pl": 10,
+  "korporacyjne": 13,
+  "makro_pl": 18,
   "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 15
  },
- "duplicatesRemoved": 10,
- "total": 67,
+ "duplicatesRemoved": 12,
+ "total": 81,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -119,9 +119,45 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "10:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zdecydowana większość banków wypracowałaby dodatnie wyniki finansowe nawet w przypadku scenariusza szokowego - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446245",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "10:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TELGAM S.A.: Transakcje zrealizowane przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272630",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "10:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "COGNOR HOLDING S.A.: Notyfikacja osoby zarządzającej zgodnie z art. 19 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272629",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "10:02",
     "kind": "espi",
@@ -240,6 +276,78 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ryzyko prawne z tytułu kredytów walutowych wygasa, dodatkowe odpisy mogą sięgnąć ok. 18 mld zł - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446249",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Powinno być możliwe zastosowanie spreadu korygującego w ofercie dot. zmiany sposobu liczenia oprocentowania - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446248",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP: banki zachowują wysoką zdolność do generowania zysków mimo wyższego opodatkowania",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-banki-zachowuja-wysoka-zdolnosc-do-generowania-zyskow-mimo-wyzszego",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP: sektor bankowy odporny na scenariusz szokowy, niedobór kapitału wyniósłby 3 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-sektor-bankowy-odporny-na-scenariusz-szokowy-niedobor-kapitalu-wynioslby-3",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Banki zachowują wysoką zdolność do generowania zysków, nawet przy wyższym opodatkowaniu - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446247",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "NBP: system finansowy stabilny, ale rośnie ryzyko ICT związane z rozwojem AI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/nbp-system-finansowy-stabilny-ale-rosnie-ryzyko-ict-zwiazane-z-rozwojem-ai",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "System finansowy stabilny i odporny, ale uwarunkowania zewn. i ryzyka ICT pogarszają ogólną ocenę ryzyka - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446243",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Banki skutecznie ograniczają ryzyko zmian cen rynkowych SPW - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/banki-skutecznie-ograniczaja-ryzyko-zmian-cen-rynkowych-spw-nbp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:57",
     "kind": "news",
@@ -426,7 +534,17 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "10:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "VeloBank gotowy na OKI. W styczniu jako jeden z pierwszych zaoferuje trzy rozwiązania",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/velobank-gotowy-na-oki-w-styczniu-jako-jeden-z-pierwszych-zaoferuje-trzy",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
