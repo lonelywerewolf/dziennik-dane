@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 43,
-  "makro_pl": 43,
+  "korporacyjne": 44,
+  "makro_pl": 44,
   "swiat_rynki": 20,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 8,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 61
+  "pozostale": 62
  },
  "duplicatesRemoved": 59,
- "total": 269,
+ "total": 272,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -261,6 +261,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CANNABIS POLAND SA (16/2026) Zawarcie, zmiana treści, wypowiedzenie, rozwiązanie lub wygaśnięcie umowy o wykonywanie zadań Autoryzowanego Doradcy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446384",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:43",
     "kind": "espi",
@@ -715,6 +726,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Chiński resort handlu sprzeciwia się zapisom w projekcie ustawy obronnej USA i zapowiada odwet",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446386",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:30",
     "kind": "pap",
@@ -1456,6 +1476,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erste Group Bank zwiększył udział w ogólnej liczbie głosów na WZ Erste Bank Polska do ok. 52,55 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446385",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:43",
     "kind": "news",
