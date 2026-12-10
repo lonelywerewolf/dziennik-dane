@@ -4,18 +4,18 @@
   "podsumowania": 16,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 59,
-  "makro_pl": 45,
-  "swiat_rynki": 24,
-  "energetyka_surowce": 9,
+  "korporacyjne": 61,
+  "makro_pl": 46,
+  "swiat_rynki": 26,
+  "energetyka_surowce": 10,
   "nieruchomosci": 0,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 65
  },
- "duplicatesRemoved": 65,
- "total": 305,
+ "duplicatesRemoved": 66,
+ "total": 312,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -279,6 +279,30 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W ramach wezwania na akcje Zabka Group zawarto transakcje nabycia akcji stanowiących 95,58 proc. kapitału zakładowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446415",
+    "src": "bossa",
+    "flags": [
+     "wezwanie",
+     "insider"
+    ]
+   },
+   {
+    "time": "16:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Komunikat w sprawie nabycia akcji w ramach wezwania do zapisywania się na sprzedaż akcji Zabka Group S.A. ogłoszonego przez Alimentation Couche-Tard Inc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446414",
+    "src": "bossa",
+    "flags": [
+     "wezwanie",
+     "insider"
+    ]
+   },
    {
     "time": "16:40",
     "kind": "espi",
@@ -910,6 +934,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ministerstwo Sprawiedliwości analizuje zasadność przygotowania ustawy regulującej franczyzę",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446413",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:41",
     "kind": "pap",
     "ticker": null,
@@ -1317,6 +1350,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Circle K Polska nabyła akcje Żabki stanowiące 95,58% kapitału zakładowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/circle-k-polska-nabyla-akcje-zabki-stanowiace-9558-kapitalu-zakladowego",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Forum Energy Outlook 2027 – baryłka ropy poniżej 90 dolarów i łagodniejsza polityka Unii Europejskiej wobec paliw kopalnych?",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/forum-energy-outlook-2027-barylka-ropy-ponizej-90-dolarow-i-lagodniejsza",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:24",
     "kind": "pap",
     "ticker": null,
@@ -1534,6 +1585,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "16:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Energia z PV przez 29,6 dnia w I poł. 2026 r. nie przekraczała 5% mocy zainstalowanej – MKiŚ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/energia-z-pv-przez-296-dnia-w-i-pol-2026-r-nie-przekraczala-5-mocy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:41",
     "kind": "pap",
