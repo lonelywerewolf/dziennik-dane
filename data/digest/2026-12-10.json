@@ -2,10 +2,10 @@
  "date": "2026-12-10",
  "counts": {
   "podsumowania": 21,
-  "wyniki": 7,
+  "wyniki": 8,
   "rekomendacje": 4,
-  "korporacyjne": 75,
-  "makro_pl": 48,
+  "korporacyjne": 78,
+  "makro_pl": 50,
   "swiat_rynki": 26,
   "energetyka_surowce": 11,
   "nieruchomosci": 0,
@@ -15,7 +15,7 @@
   "pozostale": 80
  },
  "duplicatesRemoved": 75,
- "total": 358,
+ "total": 364,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -213,6 +213,18 @@
   ],
   "wyniki": [
    {
+    "time": "18:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AMREST: Decyzja Rady Dyrektorów o wypłacie dywidendy pieniężnej z tytułu wyników finansowych za rok obrotowy 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272718",
+    "src": "bossa",
+    "flags": [
+     "dywidenda",
+     "wyniki"
+    ]
+   },
+   {
     "time": "12:38",
     "kind": "pap",
     "ticker": null,
@@ -326,6 +338,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "AmRest Holdings wypłaci 0,07 euro dywidendy na akcję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/amrest-holdings-wyplaci-007-euro-dywidendy-na-akcje",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "18:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rada dyrektorów Amrest Holdings zdecydowała o wypłacie 0,07 euro dywidendy na akcję za 2026 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446448",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "18:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "PZU przeprowadziło rekordową emisję obligacji o wartości 3 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/pzu-przeprowadzilo-rekordowa-emisje-obligacji-o-wartosci-3-mld-zl",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "18:11",
     "kind": "pap",
@@ -1122,6 +1167,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PZU wyemituje podporządkowane obligacje kapitałowe o maks. łącznej wartości nominalnej do 3 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446447",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "PZU wyemituje podporządkowane obligacje serii B o wartości 3 mld zł na Catalyst, oprocentowanie WIBOR 6M + 1,8%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/pzu-wyemituje-podporzadkowane-obligacje-serii-b-o-wartosci-3-mld-zl-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:08",
     "kind": "news",
