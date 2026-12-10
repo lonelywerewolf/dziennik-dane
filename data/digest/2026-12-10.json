@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 64,
+  "korporacyjne": 66,
   "makro_pl": 46,
   "swiat_rynki": 26,
   "energetyka_surowce": 10,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 65
+  "pozostale": 68
  },
  "duplicatesRemoved": 67,
- "total": 317,
+ "total": 322,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -288,6 +288,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Zabka: Powiadomienia o transakcjach otrzymane zgodnie z art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272710",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "17:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "EBOR udzielił 50,5 mln euro gwarancji w ramach transakcji sekurytyzacji syntetycznej z Erste Leasing",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446418",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "news",
@@ -1824,6 +1844,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA FORTE S.A.: PSr",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272709",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPEES: Przyjęcie tekstu jednolitego Statutu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272708",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TENDERHUT S.A.: Rozpoczęcie przeglądu opcji strategicznych Grupy Kapitałowej TenderHut",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272707",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:35",
     "kind": "espi",
