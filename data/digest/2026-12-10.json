@@ -1,24 +1,42 @@
 {
  "date": "2026-12-10",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 13,
   "wyniki": 3,
-  "rekomendacje": 0,
-  "korporacyjne": 19,
+  "rekomendacje": 2,
+  "korporacyjne": 20,
   "makro_pl": 28,
-  "swiat_rynki": 9,
+  "swiat_rynki": 11,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 22
  },
- "duplicatesRemoved": 15,
- "total": 109,
+ "duplicatesRemoved": 17,
+ "total": 120,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: WIG20 spada o 1,6% poniżej 4.100 pkt., zniżkują wszystkie spółki indeksu; PGE traci 3,6%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/dzien-na-gpw-wig20-spada-o-16-ponizej-4100-pkt-znizkuja-wszystkie-spolki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: WIG20 spada do poniżej 4.100 pkt.; zniżkują wszystkie spółki z indeksu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446274",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:25",
     "kind": "pap",
@@ -152,8 +170,38 @@
     ]
    }
   ],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "11:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DM BDM obniżył rekomendację dla Agory do \"akumuluj\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446268",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BDM obniżył rekomendację dla Agory do „akumuluj” i podwyższył cenę docelową do 13,52 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/dm-bdm-obnizyl-rekomendacje-dla-agory-do-akumuluj-i-podwyzszyl-cene-docelowa-do",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
+   {
+    "time": "11:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HYDRAPRES S.A.: Informacja o transakcjach na akcjach Emitenta otrzymana w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272637",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "10:57",
     "kind": "espi",
@@ -609,6 +657,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "11:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "PSG (Orlen) ogłosiło strategię na 2026-2035: 170 tys. nowych przyłączeń do sieci gazowej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/psg-orlen-oglosilo-strategie-na-2026-2035-170-tys-nowych-przylaczen-do-sieci",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "170 tys. nowych przyłączeń do sieci gazowej do 2035 r. - strategia PSG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446269",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:58",
     "kind": "pap",
     "ticker": null,
@@ -734,6 +800,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446273",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MOVIE GAMES S.A.: Dane dotyczące sprzedaży gry Drug Dealer Simulator 2 na platformach konsolowych.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272636",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:40",
     "kind": "espi",
