@@ -123,16 +123,8 @@ def espi_text():
             subject = _section(body, "Temat", ["Podstawa prawna", "Treść raportu"])[:300]
             content = _section(body, "Treść raportu", ["MESSAGE", "Załączniki", "PODPISY", "Podpisy"])[:8000]
             atts = []
-            for a in re.finditer(r'href="([^"]+\.pdf)"', page, re.I):
-                href = urllib.parse.urljoin(BASE, html_unescape(a.group(1)))
-                if href not in atts:
-                    atts.append(href)
-            att_text = ""
-            for href in atts[:2]:
-                try:
-                    att_text += "\n\n[Załącznik] " + href + "\n" + _pdf_text(href)[:12000]
-                except Exception as ex:
-                    st["errors"].append(f"PDF {href[-40:]}: {ex!r}"[:140])
+            atts = _attachments(page)
+            att_text = _att_text(atts, st)
             full = f"{subject}\n{url}\n\n{content}{att_text}"
             day = when.date().isoformat()
             path = D("espi", day, f"{e['gid']}.txt")
@@ -195,12 +187,86 @@ def espi_text():
                     pass
         if not rec.get("own"):
             rec["done"] = True      # od razu dopięte do pozycji z bossa
+    _retry_attachments(seen, st)
     # porządek: pamiętaj ostatnie 3000 identyfikatorów
     if len(seen["ids"]) > 3000:
         seen["ids"] = dict(list(seen["ids"].items())[-3000:])
     jsave(SEEN, seen)
     st["ok"] = st["list"] > 0
     return st
+
+
+def _attachments(page):
+    """Linki do załączników PDF. GPW podaje je jako /attachment/<plik>.pdf,<znacznik>,<data> – adres NIE kończy się na .pdf."""
+    atts = []
+    for a in re.finditer(r'href="([^"]*?\.pdf[^"]*)"', page, re.I):
+        href = urllib.parse.urljoin(BASE, html_unescape(a.group(1)))
+        if href not in atts:
+            atts.append(href)
+    return atts
+
+
+def _att_text(atts, st):
+    out = ""
+    for href in atts[:2]:
+        try:
+            out += "\n\n[Załącznik] " + href + "\n" + _pdf_text(href)[:12000]
+        except Exception as ex:
+            st["errors"].append(f"PDF {href[-60:]}: {ex!r}"[:160])
+    return out
+
+
+RETRY_DAYS = 5
+
+
+def _retry_attachments(seen, st):
+    """Komunikaty śledzonych spółek z ostatnich dni, w których nie odczytano załącznika (np. formularz MAR) –
+    ponowne pobranie strony, odczyt PDF, podsumowanie MAR i podmiana treści w pliku i w feedzie. Maks. 4 na przebieg."""
+    n = 0
+    st.setdefault("retried", 0)
+    for gid, rec in list(seen["ids"].items()):
+        if n >= 4:
+            break
+        if not rec or rec.get("skip") or not rec.get("info") or rec.get("attOk") or rec.get("attTries", 0) >= 6:
+            continue
+        info = rec["info"]
+        try:
+            when = dt.datetime.fromisoformat(rec["ts"])
+        except Exception:
+            continue
+        if (NOW - when).days > RETRY_DAYS:
+            continue
+        path = os.path.join(ROOT, info.get("file", ""))
+        old = open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+        if "[Załącznik]" in old and len(old.split("[Załącznik]", 1)[1].strip()) > 200:
+            rec["attOk"] = True
+            continue
+        n += 1
+        rec["attTries"] = rec.get("attTries", 0) + 1
+        try:
+            page = get(info["url"])
+            atts = _attachments(page)
+            if not atts:
+                rec["attOk"] = True          # komunikat bez załączników
+                continue
+            att_text = _att_text(atts, st)
+            if len(att_text) < 200:
+                continue
+            open(path, "w", encoding="utf-8").write(old.split("\n\n[Załącznik]", 1)[0] + att_text)
+            if re.search(r"art\.? ?19|MAR|transakcj", info.get("subject", ""), re.I):
+                mar = mar_summary(old + "\n" + att_text)
+                if mar:
+                    info["mar"] = mar
+            rec["attOk"] = True
+            st["retried"] += 1
+            f = feed_day(when.date().isoformat())
+            for it in f["items"]:
+                e = it.get("espi")
+                if e and e.get("url") == info["url"]:
+                    it["espi"] = info
+            time.sleep(1)
+        except Exception as ex:
+            st["errors"].append(f"retry {gid}: {ex!r}"[:140])
 
 
 def html_unescape(s):
