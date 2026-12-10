@@ -3,7 +3,7 @@
  "counts": {
   "podsumowania": 21,
   "wyniki": 8,
-  "rekomendacje": 4,
+  "rekomendacje": 6,
   "korporacyjne": 81,
   "makro_pl": 51,
   "swiat_rynki": 28,
@@ -15,7 +15,7 @@
   "pozostale": 84
  },
  "duplicatesRemoved": 79,
- "total": 383,
+ "total": 385,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -300,6 +300,24 @@
    }
   ],
   "rekomendacje": [
+   {
+    "time": "20:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erste BM obniżyło cenę docelową dla akcji spółki Makarony Polskie do 28,3 zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446465",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Erste BM obniżyło cenę docelową akcji Makarony Polskie do 28,3 zł, podtrzymuje rekomendację „przeważaj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/erste-bm-obnizylo-cene-docelowa-akcji-makarony-polskie-do-283-zl-podtrzymuje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:31",
     "kind": "pap",
