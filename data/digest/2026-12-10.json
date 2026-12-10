@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 30,
+  "korporacyjne": 31,
   "makro_pl": 37,
-  "swiat_rynki": 14,
+  "swiat_rynki": 17,
   "energetyka_surowce": 7,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 40
+  "pozostale": 43
  },
- "duplicatesRemoved": 31,
- "total": 186,
+ "duplicatesRemoved": 35,
+ "total": 197,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów inwestycyjnych serii AAT emitowanych przez IPOPEMA BENEFIT 3 FIZ AKTYWÓW NIEPUBLICZNYCH",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446327",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:46",
     "kind": "espi",
@@ -903,6 +912,33 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia i wprowadzenia do obrotu giełdowego na Głównym Rynku GPW akcji zwykłych na okaziciela serii F spółki SUNEX S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446325",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW warrantów opcyjnych wyemitowanych przez RAIFFEISEN BANK INTERNATIONAL AG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446323",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Boom w budownictwie: nie taki jak przed EURO 2012, ale czy tym razem wykonawcy na nim zarobią?",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/boom-w-budownictwie-nie-taki-jak-przed-euro-2012-ale-czy-tym-razem-wykonawcy-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:55",
     "kind": "pap",
     "ticker": null,
@@ -1127,6 +1163,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Polpharma, mBank i Poczta Polska wyróżnione przez Microsoft jako Pionierzy Transformacji AI 2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/grupa-polpharma-mbank-i-poczta-polska-wyroznione-przez-microsoft-jako-pionierzy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Od eksportu do trwałej obecności za granicą. Raport Fundacji Citi Handlowy i Centrum Myśli Strategicznych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/od-eksportu-do-trwalej-obecnosci-za-granica-raport-fundacji-citi-handlowy-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "GTC ogłasza strategię na lata 2027–2029 – silniejszy bilans, koncentracja na kluczowych rynkach i zdyscyplinowana alokacja kapitału",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261210/gtc-oglasza-strategie-na-lata-2027-2029-silniejszy-bilans-koncentracja-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:00",
     "kind": "news",
