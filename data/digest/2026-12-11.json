@@ -3,10 +3,10 @@
  "counts": {
   "podsumowania": 22,
   "wyniki": 2,
-  "rekomendacje": 1,
-  "korporacyjne": 46,
+  "rekomendacje": 2,
+  "korporacyjne": 49,
   "makro_pl": 30,
-  "swiat_rynki": 13,
+  "swiat_rynki": 14,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 11,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 86
  },
- "duplicatesRemoved": 64,
- "total": 288,
+ "duplicatesRemoved": 65,
+ "total": 294,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -246,6 +246,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "18:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon DM obniżył cenę docelową akcji Enter Air do 65 zł, podtrzymuje „kupuj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/trigon-dm-obnizyl-cene-docelowa-akcji-enter-air-do-65-zl-podtrzymuje-kupuj",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:47",
     "kind": "pap",
     "ticker": null,
@@ -256,6 +265,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KBJ S.A.: Otrzymanie powiadomienia w trybie art. 19 ust. 1 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272832",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "19:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "P4 SP. Z O.O.: Zawarcie Umowy Zmieniającej do Umowy Kredytowej o pierwotnej wartości 5,5 miliarda złotych, zawartej dnia 10 grudnia 2021 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272831",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "P4 SP. Z O.O.: Zawarcie Umowy Zmieniającej do Umowy Kredytowej o wartości 5,5 miliarda złotych, zawartej dnia 26 marca 2021 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272830",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:53",
     "kind": "espi",
@@ -1017,6 +1059,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "19:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446689",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:31",
     "kind": "pap",
