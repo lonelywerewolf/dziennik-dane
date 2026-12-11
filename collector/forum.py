@@ -225,10 +225,19 @@ def forum():
         jsave(P("state.json"), state)
         st.update(ok=True, skipped="sesja wygasła – czekam na nowy PA_COOKIE")
         return st
-    full = not state.get("lastFull") or (NOW - dt.datetime.fromisoformat(state["lastFull"])).total_seconds() > FULL_LIST_EVERY_H * 3600
+    lf = state.setdefault("lastFullSec", {})
+    if state.get("lastFull") and "3" not in lf:
+        lf["3"] = state["lastFull"]
+    # wątki zapamiętane bez spółki – ponowne dopasowanie (np. po dodaniu obserwowanych/kandydatów), bez dodatkowych żądań
+    for rec in state["topics"].values():
+        if not rec.get("ticker"):
+            tk = topic_ticker(rec.get("title"))
+            if tk:
+                rec.update(ticker=tk, dirty=True)
     new_posts, seen_topics, pages = [], 0, 0
     try:
         for f in SECTIONS:
+            full = not lf.get(str(f)) or (NOW - dt.datetime.fromisoformat(lf[str(f)])).total_seconds() > FULL_LIST_EVERY_H * 3600
             start, last_first = 0, None
             while True:
                 s = fetch(f"{BASE}viewforum.php?f={f}" + (f"&start={start}" if start else ""))
@@ -252,15 +261,16 @@ def forum():
                     tk = old.get("ticker") or topic_ticker(tp["title"])
                     rec = {**old, "title": tp["title"], "ticker": tk, "replies": tp["replies"], "last": tp["last"]}
                     changed = (tp["last"] and tp["last"] != old.get("last")) or (tp["replies"] is not None and tp["replies"] != old.get("replies"))
-                    rec["dirty"] = bool(tk) and (changed or not old.get("lastPost"))
+                    rec["dirty"] = bool(tk) and (changed or not old.get("lastPost") or old.get("dirty", False))
                     state["topics"][tp["t"]] = rec
                 start += len(tops)
                 if not full and start >= LIST_PAGES * len(tops):
                     break
                 if start > 3000:
                     break
-        if full:
-            state["lastFull"] = NOW.isoformat(timespec="minutes")
+            if full:
+                lf[str(f)] = NOW.isoformat(timespec="minutes")
+                state["lastFull"] = lf[str(f)]
         # wątki śledzonych spółek z nową aktywnością: najnowsze wpisy (sd=d → od najnowszego)
         for tid, rec in state["topics"].items():
             if not rec.get("dirty"):
