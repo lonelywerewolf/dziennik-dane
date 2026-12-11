@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "counts": {
-  "podsumowania": 20,
+  "podsumowania": 21,
   "wyniki": 2,
   "rekomendacje": 1,
   "korporacyjne": 44,
@@ -9,16 +9,25 @@
   "swiat_rynki": 12,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
-  "fundusze_drobne": 10,
+  "fundusze_drobne": 11,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 80
+  "pozostale": 82
  },
- "duplicatesRemoved": 58,
- "total": 267,
+ "duplicatesRemoved": 59,
+ "total": 272,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Indeksy w Europie na minusach pod wpływem globalnych obaw",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446674",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:35",
     "kind": "pap",
@@ -1166,6 +1175,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "18:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PTE Allianz Polska ma poniżej 5 proc. Erste BP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446675",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:06",
     "kind": "pap",
     "ticker": null,
@@ -1278,6 +1296,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LUNA GLOBAL S.A.: Zmiany w składzie Rady Nadzorczej Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272824",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/zamkniecia-na-gieldach-w-europie-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:50",
     "kind": "news",
