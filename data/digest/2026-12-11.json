@@ -3,8 +3,8 @@
  "counts": {
   "podsumowania": 22,
   "wyniki": 2,
-  "rekomendacje": 2,
-  "korporacyjne": 49,
+  "rekomendacje": 4,
+  "korporacyjne": 50,
   "makro_pl": 30,
   "swiat_rynki": 14,
   "energetyka_surowce": 9,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 86
  },
- "duplicatesRemoved": 65,
- "total": 294,
+ "duplicatesRemoved": 67,
+ "total": 299,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -246,6 +246,24 @@
   ],
   "rekomendacje": [
    {
+    "time": "19:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Trigon DM wznowił wydawanie rekomendacji dla Mirbudu od zalecenia \"trzymaj\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446692",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon DM podwyższył cenę docelową akcji Mirbud do 15,5 zł, podtrzymuje rekomendację „kupuj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/trigon-dm-podwyzszyl-cene-docelowa-akcji-mirbud-do-155-zl-podtrzymuje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "18:50",
     "kind": "news",
     "ticker": null,
@@ -265,6 +283,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PASSUS S.A.: Zawarcie umowy znaczącej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272833",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "19:05",
     "kind": "espi",
