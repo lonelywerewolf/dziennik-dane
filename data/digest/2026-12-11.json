@@ -1,24 +1,33 @@
 {
  "date": "2026-12-11",
  "counts": {
-  "podsumowania": 14,
+  "podsumowania": 15,
   "wyniki": 1,
   "rekomendacje": 1,
-  "korporacyjne": 15,
-  "makro_pl": 14,
+  "korporacyjne": 17,
+  "makro_pl": 15,
   "swiat_rynki": 7,
   "energetyka_surowce": 7,
-  "nieruchomosci": 0,
+  "nieruchomosci": 1,
   "fundusze_drobne": 3,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 45
+  "pozostale": 47
  },
- "duplicatesRemoved": 36,
- "total": 144,
+ "duplicatesRemoved": 39,
+ "total": 154,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "13:40",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: futures w USA lekko rosną, ceny ropy mocno zniżkują",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/dzien-na-rynkach-futures-w-usa-lekko-rosna-ceny-ropy-mocno-znizkuja",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:37",
     "kind": "pap",
@@ -171,6 +180,24 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MCI CAPITAL ASI S.A.: Zmiana projektu uchwały Nadzwyczajnego Walnego Zgromadzenia MCI Capital ASI S.A. zwołanego na dzień 18 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272785",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Nabycie nieruchomości przez spółkę zależną od Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272784",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:49",
     "kind": "espi",
@@ -330,6 +357,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SIMFABRIC S.A.: Podpisanie listu intencyjnego z turecką firmą Veilward Studios dotyczącego wdrożenia technologii automatyzacji i optymalizacji procesów produkcji gier komputerowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272783",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:39",
     "kind": "espi",
@@ -589,7 +625,17 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "13:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia kupiła nieruchomość w Warszawie za 19 mln zł netto pod inwestycję na ok. 122 mieszkania",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/develia-kupila-nieruchomosc-w-warszawie-za-19-mln-zl-netto-pod-inwestycje-na-ok",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
    {
     "time": "13:29",
@@ -632,6 +678,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MOL: MOL Petrochemicals’ Olefin-1 plant may restart in the second quarter of 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272786",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF obniżyła Erste Bank Polska bufor innej instytucji o znaczeniu systemowym do 1%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/knf-obnizyla-erste-bank-polska-bufor-innej-instytucji-o-znaczeniu-systemowym-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:44",
     "kind": "espi",
