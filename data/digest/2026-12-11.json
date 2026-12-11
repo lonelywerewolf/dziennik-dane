@@ -1,24 +1,42 @@
 {
  "date": "2026-12-11",
  "counts": {
-  "podsumowania": 18,
+  "podsumowania": 20,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 39,
-  "makro_pl": 25,
+  "korporacyjne": 40,
+  "makro_pl": 27,
   "swiat_rynki": 12,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 68
+  "pozostale": 73
  },
- "duplicatesRemoved": 54,
- "total": 240,
+ "duplicatesRemoved": 55,
+ "total": 251,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: EUR/PLN odbił się od 4,49, ale wciąż możliwy atak na jeszcze wyższe poziomy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446660",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4007,53 pkt (-1,53%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446659",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:50",
     "kind": "skrot",
@@ -226,6 +244,17 @@
     "url": "https://strefainwestorow.pl/wiadomosci/20261211/signius-akcje-serii-a1-b-c-d-i-f-zadebiutuja-na-newconnect-18-grudnia-2026-r",
     "src": "strefainwestorow",
     "flags": []
+   },
+   {
+    "time": "17:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Zawarcie Umowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272817",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
    },
    {
     "time": "17:03",
@@ -631,6 +660,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPM Vindexus: zakończenie obrotu obligacjami serii Y2 na Catalyst – przedterminowy wykup",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/gpm-vindexus-zakonczenie-obrotu-obligacjami-serii-y2-na-catalyst-przedterminowy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPM Vindexus wprowadza obligacje serii A3 na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/gpm-vindexus-wprowadza-obligacje-serii-a3-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:22",
     "kind": "pap",
@@ -1168,6 +1215,51 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Zawarcie Porozumienia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272818",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - rewizja kwartalna portfeli indeksów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446658",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Benchmark przeprowadzi rewizję kwartalną portfeli indeksów po sesji 18 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/gpw-benchmark-przeprowadzi-rewizje-kwartalna-portfeli-indeksow-po-sesji-18",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: komunikat - GMINA MIEJSKA PRZEMYŚL",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/gpw-komunikat-gmina-miejska-przemysl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat - GIEŁDA PRAW MAJĄTKOWYCH VINDEXUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446656",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:20",
     "kind": "pap",
