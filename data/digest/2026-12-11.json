@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "counts": {
-  "podsumowania": 22,
+  "podsumowania": 24,
   "wyniki": 2,
   "rekomendacje": 6,
   "korporacyjne": 54,
@@ -12,13 +12,31 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 88
+  "pozostale": 90
  },
  "duplicatesRemoved": 73,
- "total": 313,
+ "total": 317,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "22:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Na Wall Street wzrosty głównych indeksów; mocno zniżkuje ropa",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446707",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "21:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: S&P 500 i Nasdaq z odbiciem po wcześniejszej wyprzedaży, mocno zniżkuje ropa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/dzien-na-rynkach-sp-500-i-nasdaq-z-odbiciem-po-wczesniejszej-wyprzedazy-mocno",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:09",
     "kind": "pap",
@@ -1505,6 +1523,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "22:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKP Cargo otrzymało decyzję UTK ws. przepustowości na rozkład jazdy 2026/2027 – zobowiązania wobec PLK wyniosą 381,92 mln zł netto",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/pkp-cargo-otrzymalo-decyzje-utk-ws-przepustowosci-na-rozklad-jazdy-20262027",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "22:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKP Cargo ma decyzję UTK ws. wykorzystania zdolności przepustowej w rozkładzie jazdy 2026/2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446708",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "21:06",
     "kind": "espi",
