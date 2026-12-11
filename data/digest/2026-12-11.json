@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 22
+  "pozostale": 24
  },
  "duplicatesRemoved": 14,
- "total": 66,
+ "total": 68,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -314,6 +314,26 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prognozowane opady mogą poprawić wilgotność gleby w Polsce - IMiGW",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446522",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "09:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "CD Projekt RED wygrywa dwie nagrody na The Game Awards 2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/cd-projekt-red-wygrywa-dwie-nagrody-na-game-awards-2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:49",
     "kind": "news",
