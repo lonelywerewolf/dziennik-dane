@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 2,
-  "makro_pl": 0,
+  "makro_pl": 1,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 5
+  "pozostale": 6
  },
  "duplicatesRemoved": 4,
- "total": 16,
+ "total": 18,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -82,7 +82,17 @@
     ]
    }
   ],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "07:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446491",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
   "energetyka_surowce": [],
   "nieruchomosci": [],
@@ -100,6 +110,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Lady Gaga, Matthew Lewis i Travis Fimmel w nowym zwiastunie gry Wiedźmin 4 na The Game Awards",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/lady-gaga-matthew-lewis-i-travis-fimmel-w-nowym-zwiastunie-gry-wiedzmin-4-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
