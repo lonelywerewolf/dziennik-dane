@@ -18,10 +18,11 @@ KNOWN = {c["ticker"].upper() for c in COMP + EXTRA_COMP}
 
 
 def topic_ticker(title):
-    """Wątki spółek mają tytuł „(TICKER) NAZWA” – najpierw ticker z nawiasu, potem dopasowanie nazwy."""
-    m = re.match(r"\s*\(([A-Z0-9.]{2,6})\)", title or "")
-    if m and m.group(1).upper() in KNOWN:
-        return m.group(1).upper()
+    """Wątki spółek mają tytuł „(TICKER) NAZWA” (GPW) albo „[TICKER.US] NAZWA” (zagranica). Ticker z nawiasu decyduje:
+    znany → ta spółka, nieznany → wątek innej spółki (bez zgadywania po nazwie, np. „[IGG.UK] … brytyjski XTB”)."""
+    m = re.match(r"\s*[\(\[]([A-Z0-9]{1,6})(?:\.[A-Z]{2,3})?[\)\]]", title or "")
+    if m:
+        return m.group(1).upper() if m.group(1).upper() in KNOWN else None
     return match_ticker(title)
 
 BASE = "https://portalanaliz.pl/forum/"
@@ -230,6 +231,8 @@ def forum():
         lf["3"] = state["lastFull"]
     # wątki zapamiętane bez spółki – ponowne dopasowanie (np. po dodaniu obserwowanych/kandydatów), bez dodatkowych żądań
     for rec in state["topics"].values():
+        if rec.get("ticker") and re.match(r"\s*[\(\[]", rec.get("title") or "") and topic_ticker(rec.get("title")) != rec["ticker"]:
+            rec["ticker"] = topic_ticker(rec.get("title"))     # poprawka błędnego dopasowania
         if not rec.get("ticker"):
             tk = topic_ticker(rec.get("title"))
             if tk:
