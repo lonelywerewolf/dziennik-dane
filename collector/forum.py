@@ -6,15 +6,28 @@ Zasady (uzgodnione z Szymonem 30.11.2026):
   trenujące AI – tu nic nie trenujemy).
 - TREŚCI WPISÓW TRAFIAJĄ WYŁĄCZNIE DO PRYWATNEGO repozytorium lonelywerewolf/dziennik-forum (katalog FORUM_DIR).
   W publicznym repozytorium zbieracza zapisujemy tylko liczniki (status), bez treści.
-- Łagodne tempo: najwyżej raz na godzinę (7–23), lista działu + tylko wątki śledzonych spółek z nową aktywnością,
+- Łagodne tempo: najwyżej raz na godzinę (7–23), listy działów (spółki GPW i zagraniczne, portfele/transakcje, edukacja)
+  + tylko wątki śledzonych spółek (portfel, obserwowane, kandydaci) i maks. 6 wątków ogólnych z nową aktywnością,
   pauza między żądaniami. Odmowa 403/429 albo strona zabezpieczająca → zatrzymanie i zgłoszenie, bez obchodzenia.
 - Wygasła sesja → jedno powiadomienie Telegram „sesja PA wygasła” i przerwa do czasu nowego PA_COOKIE.
 """
 import datetime as dt, hashlib, html, json, os, re, time, urllib.request, urllib.error
-from collect import jload, jsave, NOW, WAW, match_ticker, text
+from collect import jload, jsave, NOW, WAW, match_ticker, text, COMP, EXTRA_COMP
+
+KNOWN = {c["ticker"].upper() for c in COMP + EXTRA_COMP}
+
+
+def topic_ticker(title):
+    """Wątki spółek mają tytuł „(TICKER) NAZWA” – najpierw ticker z nawiasu, potem dopasowanie nazwy."""
+    m = re.match(r"\s*\(([A-Z0-9.]{2,6})\)", title or "")
+    if m and m.group(1).upper() in KNOWN:
+        return m.group(1).upper()
+    return match_ticker(title)
 
 BASE = "https://portalanaliz.pl/forum/"
-SECTIONS = [3]                 # 3 = SPÓŁKI NOTOWANE NA GPW W WARSZAWIE
+SECTIONS = [3, 26]             # 3 = SPÓŁKI NOTOWANE NA GPW, 26 = SPÓŁKI Z GIEŁD ZAGRANICZNYCH (wątki spółek)
+GENERAL = {7: "_PORTFELE", 2: "_EDUKACJA"}   # działy ogólne z analizami: 7 = O NAS, NASZE PORTFELE I TRANSAKCJE; 2 = EDUKACJA
+GENERAL_MAX_TOPICS = 6         # na przebieg: tylko wątki z nową aktywnością, łagodnie
 LIST_PAGES = 2                 # co godzinę: 2 pierwsze strony działu (wątki z nową aktywnością są na górze)
 FULL_LIST_EVERY_H = 24         # pełna lista działu raz na dobę (mapa wątek → spółka)
 MIN_GAP_MIN = 55
@@ -236,7 +249,7 @@ def forum():
                 for tp in tops:
                     seen_topics += 1
                     old = state["topics"].get(tp["t"], {})
-                    tk = old.get("ticker") or match_ticker(tp["title"])
+                    tk = old.get("ticker") or topic_ticker(tp["title"])
                     rec = {**old, "title": tp["title"], "ticker": tk, "replies": tp["replies"], "last": tp["last"]}
                     changed = (tp["last"] and tp["last"] != old.get("last")) or (tp["replies"] is not None and tp["replies"] != old.get("replies"))
                     rec["dirty"] = bool(tk) and (changed or not old.get("lastPost"))
@@ -270,6 +283,37 @@ def forum():
                              fetchedAt=NOW.isoformat(timespec="minutes"))
                     new_posts.append(p)
             rec["dirty"] = False
+        # działy ogólne (portfele i transakcje autorów, edukacja): 1. strona, wątki z nową aktywnością, najnowsze wpisy
+        gen = state.setdefault("general", {})
+        done = 0
+        for f, tag in GENERAL.items():
+            s = fetch(f"{BASE}viewforum.php?f={f}")
+            pages += 1
+            for tp in parse_topics(s):
+                old = gen.get(tp["t"], {})
+                rec = {**old, "title": tp["title"], "section": f, "replies": tp["replies"], "last": tp["last"]}
+                gen[tp["t"]] = rec
+                changed = (tp["last"] and tp["last"] != old.get("last")) or (tp["replies"] is not None and tp["replies"] != old.get("replies"))
+                if not changed or done >= GENERAL_MAX_TOPICS:
+                    continue
+                done += 1
+                posts = parse_posts(fetch(f"{BASE}viewtopic.php?t={tp['t']}&sd=d"))
+                first_time = not old.get("lastPost")
+                fresh = [p for p in posts if p["id"] > (old.get("lastPost") or 0)]
+                if fresh:
+                    rec["lastPost"] = max(p["id"] for p in fresh)
+                for p in fresh:
+                    recent_enough = (p.get("time") or "") >= (NOW - dt.timedelta(days=7)).isoformat()[:10]
+                    if first_time and not recent_enough:
+                        continue
+                    if p.get("images") or p.get("files"):
+                        p["media"] = save_media(p, tag)
+                    p.pop("images", None); p.pop("files", None)
+                    ments = sorted({t for t in (match_ticker(seg) for seg in re.split(r"[.\n]", p["text"])) if t})
+                    p.update(ticker=tag, mentions=ments, topic=tp["t"], topicTitle=tp["title"], section=f,
+                             url=f"{BASE}viewtopic.php?p={p['id']}#p{p['id']}", baseline=first_time and not recent_enough,
+                             fetchedAt=NOW.isoformat(timespec="minutes"))
+                    new_posts.append(p)
         # jednorazowo: obrazki z zastanych wpisów z ostatnich 7 dni (pierwszy odczyt był bez obrazków)
         if not state.get("mediaV"):
             midx = jload(P("media.json"), {})
@@ -302,7 +346,7 @@ def forum():
                 midx[str(p["id"])] = {"ticker": p["ticker"], "author": p["author"], "time": p["time"], "url": p["url"], "media": p["media"]}
         jsave(P("media.json"), midx)
     inbox = jload(P("inbox.json"), {"items": []})
-    inbox["items"] = (inbox["items"] + [{k: p[k] for k in ("id", "ticker", "author", "time", "url", "topicTitle")} | {"chars": len(p["text"]), "media": len(p.get("media") or [])}
+    inbox["items"] = (inbox["items"] + [{k: p[k] for k in ("id", "ticker", "author", "time", "url", "topicTitle")} | {"chars": len(p["text"]), "media": len(p.get("media") or []), "mentions": p.get("mentions") or []}
                                          for p in recent])[-500:]
     inbox["updated"] = NOW.isoformat(timespec="minutes")
     jsave(P("inbox.json"), inbox)
@@ -321,6 +365,8 @@ def _tg_digest(posts, st):
         msgs.append("⚠️ <b>Portal Analiz: sesja wygasła</b>\nZaloguj się na portalanaliz.pl (z „Zapamiętaj mnie”), skopiuj ciasteczko (F12 → Network → Request Headers → cookie) i zaktualizuj sekret PA_COOKIE w repozytorium dziennik-dane.")
     by = {}
     for p in posts:
+        if p["ticker"].startswith("_") and len(p["text"]) < 600 and not p.get("media"):
+            continue          # działy ogólne: na Telegram tylko dłuższe wpisy lub z grafikami
         by.setdefault(p["ticker"], []).append(p)
     for tk, ps in by.items():
         best = max(ps, key=lambda p: len(p["text"]))
