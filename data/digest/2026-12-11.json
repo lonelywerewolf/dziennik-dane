@@ -4,18 +4,18 @@
   "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 25,
+  "korporacyjne": 26,
   "makro_pl": 18,
   "swiat_rynki": 7,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 7,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 54
  },
- "duplicatesRemoved": 44,
- "total": 182,
+ "duplicatesRemoved": 48,
+ "total": 189,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -191,6 +191,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IPOPEMA BENEFIT 3 FIZ AN: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272800",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:09",
     "kind": "pap",
@@ -457,12 +466,12 @@
   ],
   "makro_pl": [
    {
-    "time": "14:36",
-    "kind": "pap",
+    "time": "15:12",
+    "kind": "news",
     "ticker": null,
     "title": "Prezydent podpisał ustawę usprawniającą realizację kluczowych inwestycji infrastrukturalnych",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446606",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/prezydent-podpisal-ustawe-usprawniajaca-realizacje-kluczowych-inwestycji",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -782,6 +791,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446615",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:12",
     "kind": "pap",
     "ticker": null,
@@ -856,6 +874,15 @@
     "title": "UniCredit: UniCredit’s reinforced pan-European profile after Commerzbank offer settlement drives stand-alone and junior debt rating upgrades by Moody’s",
     "url": "https://bossa.pl/analizy/komunikaty#message-272799",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ryvu Therapeutics pozyskało 22,2 mln zł dofinansowania z PARP na projekt DUALIS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/ryvu-therapeutics-pozyskalo-222-mln-zl-dofinansowania-z-parp-na-projekt-dualis",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
