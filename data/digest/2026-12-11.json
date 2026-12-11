@@ -4,18 +4,18 @@
   "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 27,
-  "makro_pl": 18,
-  "swiat_rynki": 7,
+  "korporacyjne": 30,
+  "makro_pl": 20,
+  "swiat_rynki": 8,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 7,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 55
+  "pozostale": 57
  },
- "duplicatesRemoved": 48,
- "total": 191,
+ "duplicatesRemoved": 49,
+ "total": 200,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -191,6 +191,42 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zarząd KGHM zgodził się na zawarcie z BGK umowy kredytu obrotowego do kwoty 450 mln USD",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446623",
+    "src": "bossa",
+    "flags": [
+     "umowa",
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Akcjonariusze Kruka zdecydują ws. upoważnienia zarządu do skupu akcji własnych za nie więcej niż 1 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446622",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "15:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Akcjonariusze Kruk zdecydują o upoważnieniu zarządu do skupu akcji własnych za max 1 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/akcjonariusze-kruk-zdecyduja-o-upowaznieniu-zarzadu-do-skupu-akcji-wlasnych-za",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd",
+     "akcjonariat"
+    ]
+   },
    {
     "time": "15:27",
     "kind": "espi",
@@ -478,6 +514,24 @@
   ],
   "makro_pl": [
    {
+    "time": "15:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przecena na giełdzie wsparła obligacje - Michael/Ström DM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446620",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przecena akcji wspiera obligacje – rentowność polskich 10-latek spadła do 6,03% – Michael/Ström DM",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/przecena-akcji-wspiera-obligacje-rentownosc-polskich-10-latek-spadla-do-603",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:12",
     "kind": "news",
     "ticker": null,
@@ -641,6 +695,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "15:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI spada o 0,07%, a S&P500 zyskuje 0,04%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/po-otwarciu-sesji-dji-spada-o-007-sp500-zyskuje-004",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:15",
     "kind": "espi",
@@ -879,6 +942,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Ujednolicenie przepisów i cyfryzacja rybołówstwa – nowe przepisy (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446624",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kongres Brazylii zatwierdził 5-procentowy podatek dla gigantów technologicznych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/kongres-brazylii-zatwierdzil-5-procentowy-podatek-dla-gigantow-technologicznych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:26",
     "kind": "pap",
