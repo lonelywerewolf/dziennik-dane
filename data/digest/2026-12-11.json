@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 10,
+  "korporacyjne": 13,
   "makro_pl": 14,
   "swiat_rynki": 7,
-  "energetyka_surowce": 6,
+  "energetyka_surowce": 7,
   "nieruchomosci": 0,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 36
+  "pozostale": 38
  },
- "duplicatesRemoved": 25,
- "total": 115,
+ "duplicatesRemoved": 28,
+ "total": 125,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -161,6 +161,35 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CREEPY JAR S.A.: Zawiadomienie akcjonariusza o zmianie udziału w ogólnej liczbie głosów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272769",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "JRH ASI S.A.: Skup akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272767",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATAL S.A.: Zwołanie Nadzwyczajnego Walnego Zgromadzenia ATAL S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272765",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:42",
     "kind": "pap",
@@ -463,6 +492,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "12:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny maksymalne paliw na 12–14 grudnia: Pb95 po 5,92 zł/l, ON po 6,92 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/ceny-maksymalne-paliw-na-12-14-grudnia-pb95-po-592-zll-po-692-zll",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:10",
     "kind": "pap",
     "ticker": null,
@@ -522,6 +560,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "12:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KERNEL HOLDING S.A.: RESOLUTIONS ADOPTED AT THE ANNUAL AND EXTRAORDINARY GENERAL MEETINGS OF SHAREHOLDERS OF KERNEL HOLDING S.A. HELD ON 10 DECEMBER 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272764",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:29",
     "kind": "pap",
     "ticker": null,
@@ -544,6 +591,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w weekend i poniedziałek wyniesie 5,92 zł/l, dla ON 6,92 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446565",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with rights of \"Sopharma\" AD on 10.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272763",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:23",
     "kind": "pap",
