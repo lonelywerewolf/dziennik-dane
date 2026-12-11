@@ -4,18 +4,18 @@
   "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 20,
-  "makro_pl": 15,
+  "korporacyjne": 22,
+  "makro_pl": 18,
   "swiat_rynki": 7,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 51
  },
- "duplicatesRemoved": 42,
- "total": 166,
+ "duplicatesRemoved": 43,
+ "total": 174,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -191,6 +191,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Remak-Energomontaż S.A. wraz z projektami uchwał.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272796",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEKPOL S.A.: Uzgodnienie kluczowych warunków kontraktu na rozbudowę centrum dystrybucyjnego na północy kraju",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272795",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:25",
     "kind": "pap",
@@ -403,6 +423,33 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę usprawniającą realizację kluczowych inwestycji infrastrukturalnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446606",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Amica wyemituje obligacje serii 012026 do 40 mln zł, oprocentowanie WIBOR 6M + 1,58%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/amica-wyemituje-obligacje-serii-012026-do-40-mln-zl-oprocentowanie-wibor-6m-158",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę regulującą najem krótkoterminowy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/prezydent-podpisal-ustawe-regulujaca-najem-krotkoterminowy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:53",
     "kind": "espi",
@@ -751,6 +798,26 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W listopadzie koniunktura w przemyśle przetwórczym znacznie pogorszyła się - IRG SGH",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446605",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "14:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "Koniunktura w przemyśle przetwórczym w listopadzie spadła o 8,3 pkt – IRG SGH",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/koniunktura-w-przemysle-przetworczym-w-listopadzie-spadla-o-83-pkt-irg-sgh",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:13",
     "kind": "espi",
