@@ -1,24 +1,42 @@
 {
  "date": "2026-12-11",
  "counts": {
-  "podsumowania": 15,
+  "podsumowania": 17,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 31,
-  "makro_pl": 20,
+  "korporacyjne": 33,
+  "makro_pl": 22,
   "swiat_rynki": 10,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 64
+  "pozostale": 65
  },
- "duplicatesRemoved": 51,
- "total": 215,
+ "duplicatesRemoved": 52,
+ "total": 223,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Spadki na GPW wyhamowały; w przyszłym tygodniu EBC i szereg danych makro",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446639",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: spadki wyhamowały; WIG20 traci 1,6%, w przyszłym tygodniu EBC i dane makro",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/dzien-na-gpw-spadki-wyhamowaly-wig20-traci-16-w-przyszlym-tygodniu-ebc-i-dane",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:40",
     "kind": "news",
@@ -191,6 +209,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEKABEX: Zawarcie transakcji zabezpieczających przed ryzykiem kursowym przy realizacji kontraktu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272812",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZENERIS PROJEKTY S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Spółki na dzień 12 stycznia 2027 r. wraz z projektami uchwał",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272811",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:45",
     "kind": "news",
@@ -524,6 +562,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "16:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRPiPS pracuje nad zmianami w wynagrodzeniach pracowników samorządowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446641",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Prezydent zawetował ustawę zmieniającą zasady pełnienia służby przez sędziego po 65 roku życia (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446637",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:34",
     "kind": "pap",
@@ -998,6 +1054,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Fitch umieścił rating GTC na liście obserwacyjnej z perspektywą negatywną",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/fitch-umiescil-rating-gtc-na-liscie-obserwacyjnej-z-perspektywa-negatywna",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:21",
     "kind": "espi",
