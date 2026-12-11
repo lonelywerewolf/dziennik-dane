@@ -12,10 +12,10 @@
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 62
  },
- "duplicatesRemoved": 50,
- "total": 209,
+ "duplicatesRemoved": 51,
+ "total": 213,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -708,11 +708,11 @@
   "swiat_rynki": [
    {
     "time": "16:06",
-    "kind": "pap",
+    "kind": "news",
     "ticker": null,
     "title": "Euro w EBC: 1,0820 USD i 174,42 JPY",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446630",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/euro-w-ebc-10820-usd-i-17442-jpy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -998,6 +998,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NOCTILUCA S.A.: Zawarcie aneksu do Term Sheet z NCBR Investment Fund ASI S.A. oraz ASI IGS Investment sp. z o.o. sp.k. – aktualizacja harmonogramu inwestycji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272808",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Informacja nt. realizacji Programu Motywacyjnego.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272807",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MI: Propozycje przebiegu S7 na południe od Krakowa (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446632",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:55",
     "kind": "espi",
