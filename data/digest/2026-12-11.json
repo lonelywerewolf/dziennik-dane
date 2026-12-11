@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 6,
-  "makro_pl": 8,
-  "swiat_rynki": 2,
+  "makro_pl": 10,
+  "swiat_rynki": 3,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 24
+  "pozostale": 26
  },
  "duplicatesRemoved": 14,
- "total": 68,
+ "total": 73,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -178,6 +178,24 @@
   ],
   "makro_pl": [
    {
+    "time": "10:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sprzedaż obligacji detalicznych w listopadzie 2026 wyniosła 6,97 mld zł, o 14,7% więcej rdr - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/sprzedaz-obligacji-detalicznych-w-listopadzie-2026-wyniosla-697-mld-zl-o-147",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż obligacji detalicznych w listopadzie wyniosła ok. 7 mld zł - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446524",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:27",
     "kind": "pap",
     "ticker": null,
@@ -252,6 +270,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "10:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny gazu w Europie spadają czwarty tydzień z rzędu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446525",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:57",
     "kind": "pap",
     "ticker": null,
@@ -315,6 +342,15 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "10:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Software Mansion został partnerem Bielik.AI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446523",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:04",
     "kind": "pap",
     "ticker": null,
@@ -324,6 +360,15 @@
     "flags": [
      "prognoza"
     ]
+   },
+   {
+    "time": "10:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Software Mansion dołącza do projektu Bielik.AI rozwijającego polskie modele językowe",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/software-mansion-dolacza-do-projektu-bielikai-rozwijajacego-polskie-modele",
+    "src": "strefainwestorow",
+    "flags": []
    },
    {
     "time": "09:54",
