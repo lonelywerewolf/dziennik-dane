@@ -3,8 +3,8 @@
  "counts": {
   "podsumowania": 14,
   "wyniki": 1,
-  "rekomendacje": 0,
-  "korporacyjne": 14,
+  "rekomendacje": 1,
+  "korporacyjne": 15,
   "makro_pl": 14,
   "swiat_rynki": 7,
   "energetyka_surowce": 7,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 44
+  "pozostale": 45
  },
- "duplicatesRemoved": 34,
- "total": 139,
+ "duplicatesRemoved": 36,
+ "total": 144,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -159,8 +159,29 @@
     ]
    }
   ],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "13:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Rekomendacja Pełnomocnika Rządu ds. Cyberbezpieczeństwa dot. podatności w opr. Net Framework (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446581",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
+   {
+    "time": "13:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOGENERA: Zgłoszenie przez akcjonariusza PGE Energia Ciepła S.A. projektu uchwały nr 3/2026 Nadzwyczajnego Walnego Zgromadzenia zwołanego na dzień 16 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272781",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "13:09",
     "kind": "espi",
@@ -611,6 +632,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ERSTE BANK POLSKA S.A.: Decyzja Komisji Nadzoru Finansowego w sprawie zmiany wysokości bufora innej instytucji o znaczeniu systemowym nałożonego na Erste Bank Polska S.A",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272780",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:25",
     "kind": "espi",
