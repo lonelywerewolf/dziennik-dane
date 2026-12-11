@@ -1,0 +1,81 @@
+{
+ "ticker": "APT",
+ "unit": "tys. PLN",
+ "src": "https://strefainwestorow.pl/notowania/spolki/PLAPATR00018/wyniki-finansowe",
+ "years": [
+  "2025",
+  "2024",
+  "2023",
+  "2022",
+  "2021"
+ ],
+ "B1_revenueCagr": {
+  "years": 3,
+  "nominal": 3.6,
+  "real": 0.1,
+  "cpiAvg": 3.5,
+  "pass": false
+ },
+ "B2_ebitMargin": {
+  "byYear": [
+   7.3,
+   6.9,
+   3.5,
+   2.9,
+   10.1
+  ],
+  "stdev_pp": 2.6,
+  "trend": "spada"
+ },
+ "B3_operatingLeverage": {
+  "revenueGrowth": -2.1,
+  "ebitGrowth": 3.7,
+  "pass": null
+ },
+ "B4_roicApprox": {
+  "value": 10.4,
+  "method": "EBIT×(1−19%) / (aktywa − zobowiązania krótkoterminowe − gotówka); przybliżenie",
+  "pass": false
+ },
+ "B5_cashConversion": {
+  "cfo3y": 388090.0,
+  "netIncome3y": 160283.0,
+  "ratio": 242.1,
+  "pass": true
+ },
+ "B6_debt": {
+  "liabilitiesToEquity": 0.59,
+  "cash": 20425.0,
+  "note": "Dług netto/EBITDA wymaga zadłużenia odsetkowego – sprawdź w raporcie (strefa nie podaje); tu tylko zobowiązania/kapitał własny."
+ },
+ "B7_dilution": {
+  "value": null,
+  "note": "brak liczby akcji w źródle – sprawdź (stockanalysis: Buyback Yield / Dilution)"
+ },
+ "ytd": {
+  "period": "2026 (Q3*)",
+  "revenue": 1313764.0,
+  "ebit": 95449.0,
+  "netIncome": 78257.0
+ },
+ "ratios": {
+  "C/Z": "10.22",
+  "C/WK": "1.19",
+  "C/WK Grahama": "6.03",
+  "C/P": "0.60",
+  "C/S": "0.61",
+  "C/ZO": "8.38",
+  "EV/P": "0.89",
+  "EV/EBIT": "12.49",
+  "EV/EBITDA": "6.98",
+  "ROA": "7.22%",
+  "ROE": "11.69%"
+ },
+ "liquidity": {
+  "avg60k": 390.8,
+  "sessions": 59,
+  "unit": "tys. zł/dzień",
+  "filterA": "OK"
+ },
+ "price": null
+}

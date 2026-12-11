@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 5,
+  "korporacyjne": 6,
   "makro_pl": 7,
   "swiat_rynki": 2,
   "energetyka_surowce": 3,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 14
+  "pozostale": 16
  },
- "duplicatesRemoved": 10,
- "total": 52,
+ "duplicatesRemoved": 11,
+ "total": 56,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -113,6 +113,15 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "09:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Znana jest już data debiutu Lords of the Fallen II",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/znana-jest-juz-data-debiutu-lords-fallen-ii",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:06",
     "kind": "espi",
@@ -296,6 +305,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PK Mil z grupy Ponaru ma porozumienie z holenderskim Van Halteren dot. armatohaubic",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446514",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi na LME spadają – pesymistyczny sentyment na rynkach metali; 12 030 USD za tonę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/ceny-miedzi-na-lme-spadaja-pesymistyczny-sentyment-na-rynkach-metali-12-030-usd",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:14",
     "kind": "pap",

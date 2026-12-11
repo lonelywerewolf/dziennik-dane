@@ -4,14 +4,14 @@
   "podsumowania": 23,
   "wyniki": 8,
   "rekomendacje": 6,
-  "korporacyjne": 85,
+  "korporacyjne": 84,
   "makro_pl": 51,
   "swiat_rynki": 30,
   "energetyka_surowce": 16,
   "nieruchomosci": 0,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
-  "obserwowane": 0,
+  "obserwowane": 1,
   "pozostale": 86
  },
  "duplicatesRemoved": 84,
@@ -406,17 +406,6 @@
     "src": "bossa",
     "flags": [
      "akcjonariat"
-    ]
-   },
-   {
-    "time": "22:40",
-    "kind": "espi",
-    "ticker": null,
-    "title": "APATOR: Zawarcie umowy z PGE Dystrybucja S.A. na dostawy liczników energii elektrycznej",
-    "url": "https://bossa.pl/analizy/komunikaty#message-272728",
-    "src": "bossa",
-    "flags": [
-     "umowa"
     ]
    },
    {
@@ -2267,7 +2256,19 @@
     "flags": []
    }
   ],
-  "obserwowane": [],
+  "obserwowane": [
+   {
+    "time": "22:40",
+    "kind": "espi",
+    "ticker": "APT",
+    "title": "APATOR: Zawarcie umowy z PGE Dystrybucja S.A. na dostawy liczników energii elektrycznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272728",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "pozostale": [
    {
     "time": "23:49",

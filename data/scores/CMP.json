@@ -1,0 +1,81 @@
+{
+ "ticker": "CMP",
+ "unit": "tys. PLN",
+ "src": "https://strefainwestorow.pl/notowania/spolki/PLCMP0000017/wyniki-finansowe",
+ "years": [
+  "2025",
+  "2024",
+  "2023",
+  "2022",
+  "2021"
+ ],
+ "B1_revenueCagr": {
+  "years": 3,
+  "nominal": 4.1,
+  "real": 0.6,
+  "cpiAvg": 3.5,
+  "pass": false
+ },
+ "B2_ebitMargin": {
+  "byYear": [
+   10.2,
+   7.9,
+   6.6,
+   4.2,
+   9.2
+  ],
+  "stdev_pp": 2.1,
+  "trend": "rośnie"
+ },
+ "B3_operatingLeverage": {
+  "revenueGrowth": -6.3,
+  "ebitGrowth": 21.2,
+  "pass": null
+ },
+ "B4_roicApprox": {
+  "value": 13.9,
+  "method": "EBIT×(1−19%) / (aktywa − zobowiązania krótkoterminowe − gotówka); przybliżenie",
+  "pass": true
+ },
+ "B5_cashConversion": {
+  "cfo3y": 457462.0,
+  "netIncome3y": 66984.0,
+  "ratio": 682.9,
+  "pass": true
+ },
+ "B6_debt": {
+  "liabilitiesToEquity": 0.85,
+  "cash": 74626.0,
+  "note": "Dług netto/EBITDA wymaga zadłużenia odsetkowego – sprawdź w raporcie (strefa nie podaje); tu tylko zobowiązania/kapitał własny."
+ },
+ "B7_dilution": {
+  "value": null,
+  "note": "brak liczby akcji w źródle – sprawdź (stockanalysis: Buyback Yield / Dilution)"
+ },
+ "ytd": {
+  "period": "2026 (Q3*)",
+  "revenue": 965375.0,
+  "ebit": 106238.0,
+  "netIncome": 82188.0
+ },
+ "ratios": {
+  "C/Z": "26.09",
+  "C/WK": "4.36",
+  "C/WK Grahama": "-",
+  "C/P": "2.20",
+  "C/S": "2.22",
+  "C/ZO": "20.18",
+  "EV/P": "2.51",
+  "EV/EBIT": "23.01",
+  "EV/EBITDA": "15.52",
+  "ROA": "9.95%",
+  "ROE": "16.70%"
+ },
+ "liquidity": {
+  "avg60k": 1127.3,
+  "sessions": 59,
+  "unit": "tys. zł/dzień",
+  "filterA": "OK"
+ },
+ "price": null
+}
