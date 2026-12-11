@@ -4,18 +4,18 @@
   "podsumowania": 15,
   "wyniki": 1,
   "rekomendacje": 1,
-  "korporacyjne": 17,
+  "korporacyjne": 18,
   "makro_pl": 15,
   "swiat_rynki": 7,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 47
+  "pozostale": 49
  },
- "duplicatesRemoved": 39,
- "total": 154,
+ "duplicatesRemoved": 40,
+ "total": 161,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -180,6 +180,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TELGAM S.A.: Transakcje zrealizowane przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272789",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "13:54",
     "kind": "espi",
@@ -638,6 +650,33 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446595",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446594",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446593",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:29",
     "kind": "pap",
     "ticker": null,
@@ -678,6 +717,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from Ognian Donev in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 10.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272790",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CAPTOR THERAPEUTICS S.A.: Komunikat Krajowego Depozytu Papierów Wartościowych S.A. w sprawie rejestracji w depozycie papierów wartościowych akcji zwykłych na okaziciela serii Z",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272787",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:01",
     "kind": "espi",
