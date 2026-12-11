@@ -4,18 +4,18 @@
   "podsumowania": 18,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 37,
-  "makro_pl": 24,
-  "swiat_rynki": 11,
+  "korporacyjne": 39,
+  "makro_pl": 25,
+  "swiat_rynki": 12,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 66
+  "pozostale": 68
  },
- "duplicatesRemoved": 53,
- "total": 233,
+ "duplicatesRemoved": 54,
+ "total": 240,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -218,6 +218,24 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Signius: akcje serii A1, B, C, D i F zadebiutują na NewConnect 18 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/signius-akcje-serii-a1-b-c-d-i-f-zadebiutuja-na-newconnect-18-grudnia-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Signius zadebiutuje na NewConnect 18 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/signius-zadebiutuje-na-newconnect-18-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:00",
     "kind": "espi",
@@ -614,6 +632,15 @@
   ],
   "makro_pl": [
    {
+    "time": "17:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na Catalyst obligacji na okaziciela serii A3 spółki GIEŁDA PRAW MAJĄTKOWYCH VINDEXUS S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446654",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:42",
     "kind": "pap",
     "ticker": null,
@@ -831,6 +858,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "LOKATY BUDOWLANE SA (17/2026) Zmiana harmonogramu publikacji raportów okresowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446650",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:52",
     "kind": "espi",
@@ -1132,6 +1168,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na rynku NewConnect akcji zwykłych na okaziciela serii A1, B, C, D i F spółki SIGNIUS S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446653",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia wzrosła w piątek do 3,8 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446652",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:12",
     "kind": "pap",
