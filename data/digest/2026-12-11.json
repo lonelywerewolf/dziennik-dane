@@ -6,16 +6,16 @@
   "rekomendacje": 1,
   "korporacyjne": 44,
   "makro_pl": 28,
-  "swiat_rynki": 12,
+  "swiat_rynki": 13,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 11,
-  "twoje_spolki": 2,
+  "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 82
+  "pozostale": 86
  },
- "duplicatesRemoved": 59,
- "total": 273,
+ "duplicatesRemoved": 60,
+ "total": 280,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -978,6 +978,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W USA Senat uczynił kluczowy krok w kierunku uniknięcia shutdownu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446679",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:18",
     "kind": "pap",
     "ticker": null,
@@ -1285,6 +1294,15 @@
   ],
   "twoje_spolki": [
    {
+    "time": "18:15",
+    "kind": "news",
+    "ticker": "ASB",
+    "title": "GPW Benchmark: Żabka wypada z indeksów WIG20 i WIG30 po sesji 15 grudnia, zastępuje ją Benefit i Asbis",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/gpw-benchmark-zabka-wypada-z-indeksow-wig20-i-wig30-po-sesji-15-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:50",
     "kind": "news",
     "ticker": "ASB",
@@ -1305,6 +1323,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Benchmark usuwa Żabkę z indeksu CEEplus po sesji 15 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/gpw-benchmark-usuwa-zabke-z-indeksu-ceeplus-po-sesji-15-grudnia-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Żabka wykreślona z indeksu GPWB-CENTR po sesji 15 grudnia – free float poniżej 10%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/zabka-wykreslona-z-indeksu-gpwb-centr-po-sesji-15-grudnia-free-float-ponizej-10",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique - ŻABKA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446677",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446676",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:04",
     "kind": "espi",
