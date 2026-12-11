@@ -4,18 +4,18 @@
   "podsumowania": 20,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 41,
+  "korporacyjne": 44,
   "makro_pl": 28,
   "swiat_rynki": 12,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 10,
-  "twoje_spolki": 1,
+  "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 78
+  "pozostale": 80
  },
- "duplicatesRemoved": 57,
- "total": 260,
+ "duplicatesRemoved": 58,
+ "total": 267,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -238,6 +238,38 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SANOK RC SA: Zawiadomienie w trybie art. 69 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272823",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "17:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SANOK RC SA: Akcjonariusze posiadający co najmniej 5% głosów na NWZA w dn. 9 grudnia 2026 roku - Korekta raportu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272822",
+    "src": "bossa",
+    "flags": [
+     "prognoza",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "17:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446669",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:35",
     "kind": "espi",
@@ -1226,6 +1258,15 @@
   ],
   "twoje_spolki": [
    {
+    "time": "17:50",
+    "kind": "news",
+    "ticker": "ASB",
+    "title": "Zmiany w indeksach GPW. Żabka znika z WIG20 i WIG, awans Benefit Systems i Asbis, XTB bez zmian",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/zmiany-w-indeksach-gpw-zabka-znika-z-wig20-i-wig-awans-benefit-systems-i-asbis",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:27",
     "kind": "pap",
     "ticker": "NVDA",
@@ -1237,6 +1278,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Żabka opuszcza WIG20 po sesji 15 grudnia – w indeksie zastąpi ją Benefit Systems",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/zabka-opuszcza-wig20-po-sesji-15-grudnia-w-indeksie-zastapi-ja-benefit-systems",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:50",
     "kind": "news",
@@ -1256,6 +1306,15 @@
     "flags": [
      "prognoza"
     ]
+   },
+   {
+    "time": "17:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ERSTE BANK POLSKA S.A.: Zawiadomienie Powszechnego Towarzystwa Emerytalnego Allianz Polska Spółka Akcyjna",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272820",
+    "src": "bossa",
+    "flags": []
    },
    {
     "time": "17:42",
