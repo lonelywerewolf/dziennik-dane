@@ -6,16 +6,16 @@
   "rekomendacje": 1,
   "korporacyjne": 31,
   "makro_pl": 20,
-  "swiat_rynki": 8,
+  "swiat_rynki": 10,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 58
+  "pozostale": 59
  },
- "duplicatesRemoved": 49,
- "total": 202,
+ "duplicatesRemoved": 50,
+ "total": 209,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -707,6 +707,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0820 USD i 174,42 JPY",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446630",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NEUCA: Podwyższenie kapitału zakładowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272806",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:37",
     "kind": "news",
     "ticker": null,
@@ -877,6 +895,33 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "16:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446631",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446628",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.10",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/ofe-wartosci-jednostek-rozrachunkowych-z-20261210",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:12",
     "kind": "pap",
     "ticker": null,
@@ -953,6 +998,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Arlen S.A.: Zawarcie aneksów do umów na dostawy ubrań ochronnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272805",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:52",
     "kind": "espi",
