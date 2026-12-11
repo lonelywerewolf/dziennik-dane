@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 4,
   "makro_pl": 6,
-  "swiat_rynki": 0,
-  "energetyka_surowce": 2,
+  "swiat_rynki": 2,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 12
+  "pozostale": 13
  },
- "duplicatesRemoved": 8,
- "total": 41,
+ "duplicatesRemoved": 9,
+ "total": 46,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -194,8 +194,36 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "08:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny ropy w USA zniżkują; na rynkach słabe nastroje i obawa o nadpodaż",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446507",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy zniżkują z powodu obaw o nadpodaż – WTI po 78,75 USD, Brent po 86,80 USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/ceny-ropy-znizkuja-z-powodu-obaw-o-nadpodaz-wti-po-7875-usd-brent-po-8680-usd",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
+   {
+    "time": "08:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Frozen Way ustalił datę premiery gry \"Farmbotic\"",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/frozen-way-ustalil-date-premiery-gry-farmbotic",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:24",
     "kind": "pap",
@@ -230,6 +258,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "CI Games zapowiada premierę gry Lords of the Fallen II na 29 kwietnia 2027 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/ci-games-zapowiada-premiere-gry-lords-fallen-ii-na-29-kwietnia-2027-roku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:47",
     "kind": "pap",
