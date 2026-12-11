@@ -3,8 +3,8 @@
  "counts": {
   "podsumowania": 22,
   "wyniki": 2,
-  "rekomendacje": 4,
-  "korporacyjne": 50,
+  "rekomendacje": 5,
+  "korporacyjne": 51,
   "makro_pl": 30,
   "swiat_rynki": 14,
   "energetyka_surowce": 9,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 86
  },
- "duplicatesRemoved": 67,
- "total": 299,
+ "duplicatesRemoved": 69,
+ "total": 303,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -246,6 +246,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "19:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Trigon DM podwyższył cenę docelową akcji Mirbudu do 15,5 zł (popr.)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446696",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "19:07",
     "kind": "pap",
     "ticker": null,
@@ -283,6 +292,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KBJ S.A.: Otrzymanie zawiadomienia w trybie art. 69 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272834",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "19:13",
     "kind": "espi",
