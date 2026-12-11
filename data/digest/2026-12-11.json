@@ -4,8 +4,8 @@
   "podsumowania": 20,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 40,
-  "makro_pl": 27,
+  "korporacyjne": 41,
+  "makro_pl": 28,
   "swiat_rynki": 12,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
@@ -14,19 +14,21 @@
   "obserwowane": 0,
   "pozostale": 73
  },
- "duplicatesRemoved": 55,
- "total": 251,
+ "duplicatesRemoved": 56,
+ "total": 254,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "17:33",
+    "time": "17:35",
     "kind": "pap",
     "ticker": null,
-    "title": "DZIEŃ NA FX/FI: EUR/PLN odbił się od 4,49, ale wciąż możliwy atak na jeszcze wyższe poziomy",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446660",
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446662",
     "src": "bossa",
-    "flags": []
+    "flags": [
+     "umowa"
+    ]
    },
    {
     "time": "17:31",
@@ -236,6 +238,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DITIX S.A.: Nabycie akcji własnych.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272819",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "17:23",
     "kind": "news",
@@ -660,6 +673,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "EUR/PLN odbił się od 4,49, ale wciąż możliwy atak na jeszcze wyższe poziomy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/eurpln-odbil-sie-od-449-ale-wciaz-mozliwy-atak-na-jeszcze-wyzsze-poziomy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:25",
     "kind": "news",
