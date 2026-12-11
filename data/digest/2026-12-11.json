@@ -4,18 +4,18 @@
   "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 22,
+  "korporacyjne": 23,
   "makro_pl": 18,
   "swiat_rynki": 7,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 51
+  "pozostale": 52
  },
- "duplicatesRemoved": 43,
- "total": 174,
+ "duplicatesRemoved": 44,
+ "total": 179,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -191,6 +191,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Powiadomienie od Venture Fundusz Inwestycyjny Zamknięty o transakcji na akcjach Spółki otrzymane w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272797",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "14:32",
     "kind": "espi",
@@ -653,6 +664,24 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kolejne obniżki cen paliw w tygodniu 14-18 grudnia 2026 r. – ON po 6,84 zł/l, Pb95 po 5,90 zł/l",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/kolejne-obnizki-cen-paliw-w-tygodniu-14-18-grudnia-2026-r-po-684-zll-pb95-po",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kolejne obniżki cen paliw na stacjach w przyszłym tygodniu - BM Reflex",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446609",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:24",
     "kind": "news",
     "ticker": null,
@@ -798,6 +827,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "MOL planuje ponowne uruchomienie instalacji w zakładzie Olefin-1 w II kw. 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/mol-planuje-ponowne-uruchomienie-instalacji-w-zakladzie-olefin-1-w-ii-kw-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:33",
     "kind": "pap",
