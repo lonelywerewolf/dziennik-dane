@@ -5,17 +5,17 @@
   "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 9,
-  "makro_pl": 12,
+  "makro_pl": 13,
   "swiat_rynki": 6,
-  "energetyka_surowce": 4,
+  "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 34
+  "pozostale": 35
  },
- "duplicatesRemoved": 16,
- "total": 97,
+ "duplicatesRemoved": 17,
+ "total": 101,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -261,6 +261,15 @@
   ],
   "makro_pl": [
    {
+    "time": "12:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIASTO STOŁECZNE WARSZAWA: uchwała budżetowa na 2027 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272751",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:43",
     "kind": "news",
     "ticker": null,
@@ -427,6 +436,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "12:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W kolejnym tygodniu trend spadku cen paliw na stacjach powinien się utrzymać - e-petrol",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446545",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:40",
     "kind": "news",
     "ticker": null,
@@ -478,6 +496,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Donev Investments Holding\" AD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 10.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272750",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:58",
     "kind": "pap",
