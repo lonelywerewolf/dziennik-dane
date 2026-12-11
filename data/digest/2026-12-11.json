@@ -4,8 +4,8 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 2,
-  "makro_pl": 2,
+  "korporacyjne": 3,
+  "makro_pl": 4,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
@@ -15,7 +15,7 @@
   "pozostale": 9
  },
  "duplicatesRemoved": 8,
- "total": 27,
+ "total": 30,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -60,6 +60,15 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "08:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ADIUVO INVESTMENTS S.A. W RESTRUKTURYZACJI: Oświadczenie Krajowego Depozytu Papierów Wartościowych S. A. w sprawie konwersji części akcji imiennych uprzywilejowanych na akcje zwykłe na okaziciela.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272737",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:44",
     "kind": "pap",
     "ticker": null,
@@ -83,6 +92,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "08:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKB Wielkiej Brytanii w X: 0,0 proc. mdm. Konsensus: +0,1 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446497",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Produkcja przemysłu w Wielkiej Brytanii w X: +0,3 proc. mdm. Konsensus: 0,0 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446496",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:46",
     "kind": "news",
