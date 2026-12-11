@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 13,
+  "korporacyjne": 14,
   "makro_pl": 14,
   "swiat_rynki": 7,
   "energetyka_surowce": 7,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 39
+  "pozostale": 42
  },
- "duplicatesRemoved": 29,
- "total": 127,
+ "duplicatesRemoved": 32,
+ "total": 134,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -161,6 +161,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HYDRAPRES S.A.: Zawiadomienie w trybie art. 69 ustawy o ofercie – zmiana udziałów w ogólnej liczbie głosów w Spółce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272772",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "12:57",
     "kind": "espi",
@@ -592,12 +603,39 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "13:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Spadły obawy Polaków o wzrost cen i zmniejszenie dochodów - CBOS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446573",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Ponad 1000 uczniów uczy się już cyberbezpieczeństwa. Polska kształci przyszłych cyberobrońców (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446570",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:59",
     "kind": "espi",
     "ticker": null,
     "title": "KERNEL HOLDING S.A.: LIST OF SHAREHOLDERS HOLDING AT LEAST 5% OF TOTAL VOTES AT THE ANNUAL AND EXTRAORDINARY GENERAL MEETINGS HELD ON 10 DECEMBER 2026",
     "url": "https://bossa.pl/analizy/komunikaty#message-272770",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Odsetek Polaków spodziewających się przyspieszenia cen spadł do 32% – badanie CBOS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/odsetek-polakow-spodziewajacych-sie-przyspieszenia-cen-spadl-do-32-badanie-cbos",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
