@@ -2,9 +2,9 @@
  "date": "2026-12-11",
  "counts": {
   "podsumowania": 15,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 18,
+  "korporacyjne": 20,
   "makro_pl": 15,
   "swiat_rynki": 7,
   "energetyka_surowce": 7,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 49
  },
- "duplicatesRemoved": 40,
- "total": 161,
+ "duplicatesRemoved": 42,
+ "total": 166,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -157,6 +157,17 @@
   ],
   "wyniki": [
    {
+    "time": "14:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Webinarium w ramach XVI Forum Cenotwórczości \"Nadzór nad wykonywaniem obowiązków wynikających z MAR\"",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/webinarium-w-ramach-xvi-forum-cenotworczosci-nadzor-nad-wykonywaniem-obowiazkow",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "11:16",
     "kind": "pap",
     "ticker": null,
@@ -180,6 +191,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Amica planuje emisję obligacji o maksymalnej łącznej wartości nominalnej do 40 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446601",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "14:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AMICA: Uchwała Zarządu „Amica S.A.” w sprawie emisji obligacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272792",
+    "src": "bossa",
+    "flags": [
+     "emisja",
+     "zarząd"
+    ]
+   },
    {
     "time": "14:12",
     "kind": "espi",
