@@ -4,7 +4,7 @@
   "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 30,
+  "korporacyjne": 31,
   "makro_pl": 20,
   "swiat_rynki": 8,
   "energetyka_surowce": 9,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 7,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 58
  },
  "duplicatesRemoved": 49,
- "total": 200,
+ "total": 202,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -191,6 +191,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "KGHM zawarł z BGK umowę kredytu obrotowego do 450 mln USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261211/kghm-zawarl-z-bgk-umowe-kredytu-obrotowego-do-450-mln-usd",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:43",
     "kind": "pap",
@@ -942,6 +953,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "STARWARD INDUSTRIES S.A.: Potwierdzenie daty premiery i warunków cenowych gry „The Invincible” na platformie Nintendo Switch",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272804",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:44",
     "kind": "pap",
