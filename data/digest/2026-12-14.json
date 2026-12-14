@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 16,
   "korporacyjne": 43,
-  "makro_pl": 24,
-  "swiat_rynki": 15,
+  "makro_pl": 25,
+  "swiat_rynki": 16,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
   "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 51
+  "pozostale": 53
  },
- "duplicatesRemoved": 54,
- "total": 242,
+ "duplicatesRemoved": 55,
+ "total": 247,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -818,6 +818,15 @@
   ],
   "makro_pl": [
    {
+    "time": "15:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "KE zatwierdziła ostatnią wypłatę z KPO dla Polski w wysokości ponad 55 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/ke-zatwierdzila-ostatnia-wyplate-z-kpo-dla-polski-w-wysokosci-ponad-55-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:42",
     "kind": "espi",
     "ticker": null,
@@ -1039,6 +1048,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "15:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0754 USD i 174,07 JPY",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446904",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:37",
     "kind": "news",
@@ -1358,6 +1376,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 11.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272922",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Thorium Space S.A.: Przedłużenie realizacji projektu T-XPDR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272921",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:37",
     "kind": "news",
