@@ -4,7 +4,7 @@
   "podsumowania": 18,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 45,
+  "korporacyjne": 47,
   "makro_pl": 27,
   "swiat_rynki": 18,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 58
+  "pozostale": 59
  },
- "duplicatesRemoved": 62,
- "total": 274,
+ "duplicatesRemoved": 63,
+ "total": 278,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -373,6 +373,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DANKS S.A.: Złożenie kolejnego (szóstego) zlecenia nabycia akcji w ramach skupu akcji własnych Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272934",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "17:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WAWEL SA: Informacja o transakcjach na akcjach Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272933",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:38",
     "kind": "espi",
@@ -1404,11 +1424,11 @@
   "fundusze_drobne": [
    {
     "time": "17:05",
-    "kind": "pap",
+    "kind": "news",
     "ticker": null,
     "title": "Tygodniowa zmiana wartości jednostek OFE",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446924",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/tygodniowa-zmiana-wartosci-jednostek-ofe",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1515,6 +1535,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TARCZYŃSKI S.A.: Realizacja nowej inwestycji przez spółkę zależną WD Foods sp. z o.o. oraz otrzymanie decyzji o wsparciu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272932",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "news",
