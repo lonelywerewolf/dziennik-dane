@@ -4,7 +4,7 @@
   "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 16,
-  "korporacyjne": 24,
+  "korporacyjne": 25,
   "makro_pl": 17,
   "swiat_rynki": 10,
   "energetyka_surowce": 7,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 43
  },
- "duplicatesRemoved": 38,
- "total": 177,
+ "duplicatesRemoved": 41,
+ "total": 181,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -326,6 +326,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Diagnostyka S.A.: Pierwsze zawiadomienie akcjonariuszy Diagnostyka S.A. o zamiarze połączenia ze spółką zależną Longevity Plus sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272891",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "13:18",
     "kind": "espi",
@@ -748,12 +759,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "13:24",
-    "kind": "pap",
+    "time": "13:25",
+    "kind": "news",
     "ticker": null,
-    "title": "Polskie firmy budowlane mają potencjał do ekspansji zagranicznej; Ukraina obiecującym rynkiem",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446849",
-    "src": "bossa",
+    "title": "Polskie firmy budowlane mają potencjał do ekspansji zagranicznej – Ukraina obiecującym rynkiem",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/polskie-firmy-budowlane-maja-potencjal-do-ekspansji-zagranicznej-ukraina",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
