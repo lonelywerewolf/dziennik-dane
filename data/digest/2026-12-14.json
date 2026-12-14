@@ -3,11 +3,11 @@
  "counts": {
   "podsumowania": 9,
   "wyniki": 0,
-  "rekomendacje": 2,
-  "korporacyjne": 1,
+  "rekomendacje": 3,
+  "korporacyjne": 2,
   "makro_pl": 6,
   "swiat_rynki": 4,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
@@ -15,7 +15,7 @@
   "pozostale": 15
  },
  "duplicatesRemoved": 11,
- "total": 49,
+ "total": 53,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -104,6 +104,15 @@
   "wyniki": [],
   "rekomendacje": [
    {
+    "time": "08:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erste obniżyło rekomendację dla JSW do \"poniżej rynku\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446762",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "07:43",
     "kind": "pap",
     "ticker": null,
@@ -123,6 +132,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "08:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INDOS S.A.: Zawiadomienie o osiągnięciu 100% ogólnej liczby głosów na walnym zgromadzeniu Spółki przez strony porozumienia akcjonariuszy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272847",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "08:18",
     "kind": "news",
@@ -230,6 +250,24 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "08:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Orlen Lietuva zgodził się uiścić co najmniej 150 mln euro tzw. windfall tax w 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446763",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:40",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orlen Lietuva zapłaci co najmniej 150 mln euro podatku windfall tax na Litwie w 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/orlen-lietuva-zaplaci-co-najmniej-150-mln-euro-podatku-windfall-tax-na-litwie-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:40",
     "kind": "pap",
