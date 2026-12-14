@@ -2,20 +2,20 @@
  "date": "2026-12-14",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 16,
-  "korporacyjne": 21,
-  "makro_pl": 15,
+  "korporacyjne": 22,
+  "makro_pl": 16,
   "swiat_rynki": 9,
-  "energetyka_surowce": 6,
+  "energetyka_surowce": 7,
   "nieruchomosci": 3,
   "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 36
+  "pozostale": 38
  },
- "duplicatesRemoved": 29,
- "total": 153,
+ "duplicatesRemoved": 31,
+ "total": 161,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -147,6 +147,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "12:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Megaron chce przeznaczyć cały zysk netto za 2026 r. (0,25–1 mln zł) na premie pracownicze",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/megaron-chce-przeznaczyc-caly-zysk-netto-za-2026-r-025-1-mln-zl-na-premie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:32",
     "kind": "espi",
@@ -317,6 +326,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CAPTOR THERAPEUTICS S.A.: Decyzja ABM w sprawie zaakceptowania nowego harmonogramu i planu w ramach projektu \"Opracowanie i kliniczny rozwój pierwszego w klasie małocząsteczkowego kandydata na lek w terapii raka jelita grubego, opartego o stymulację komórek układu immunologicznego do zwiększonej aktywności anty-nowotworowej poprzez indukowaną degradację białka\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272884",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:38",
     "kind": "pap",
@@ -549,6 +567,15 @@
   ],
   "makro_pl": [
    {
+    "time": "12:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TRAKCJA S.A.: Otrzymanie oświadczenia ARP o zamianie obligacji serii F na akcje serii D",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272883",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:29",
     "kind": "pap",
     "ticker": null,
@@ -773,6 +800,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "12:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TAURON POLSKA ENERGIA S.A.: Wyrok Sądu Okręgowego w Warszawie dotyczący spółki Polska Energia - Pierwsza Kompania Handlowa sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272881",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:08",
     "kind": "espi",
     "ticker": null,
@@ -881,6 +917,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Rada AGRIFISH: Polska zabiega o bezpieczeństwo rolników, wsparcie producentów świń i ochronę interesów rybaków (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446834",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Megaron chce przeznaczyć cały zysk za 2026 r. na premie pracownicze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446832",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:17",
     "kind": "pap",
