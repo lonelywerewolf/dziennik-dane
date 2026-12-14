@@ -1,10 +1,10 @@
 {
  "date": "2026-12-14",
  "counts": {
-  "podsumowania": 18,
+  "podsumowania": 19,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 48,
+  "korporacyjne": 49,
   "makro_pl": 28,
   "swiat_rynki": 18,
   "energetyka_surowce": 11,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 62
+  "pozostale": 63
  },
  "duplicatesRemoved": 63,
- "total": 283,
+ "total": 286,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4045,23 pkt (0,94%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446935",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "skrot",
@@ -373,6 +382,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUDIMEX: Budowa odcinka autostrady D35 w Republice Czeskiej – podpisanie umowy koncesyjnej‎",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272937",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:18",
     "kind": "espi",
@@ -1553,6 +1573,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MKiŚ: Odznaki Honorowe za akcję ratowania żubrów w okolicach Mirosławca (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446933",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:20",
     "kind": "pap",
