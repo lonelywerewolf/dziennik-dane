@@ -4,18 +4,18 @@
   "podsumowania": 18,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 47,
-  "makro_pl": 27,
+  "korporacyjne": 48,
+  "makro_pl": 28,
   "swiat_rynki": 18,
   "energetyka_surowce": 11,
   "nieruchomosci": 3,
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 62
  },
  "duplicatesRemoved": 63,
- "total": 278,
+ "total": 283,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -373,6 +373,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MONNARI TRADE S.A.: Skup akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272936",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:16",
     "kind": "espi",
@@ -875,6 +884,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Weto do ustawy spoczynkowej, fakty i konsekwencje dla obywateli (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446928",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:52",
     "kind": "espi",
@@ -1535,6 +1553,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła w poniedziałek do 3,67 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446932",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Japonia otwiera rynek dla polskiego mięsa drobiowego i jaj (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446929",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MILTON ESSEX S.A.: Realizacja kolejnego etapu projektu VET-ATMP – rozpoczęcie procesu tworzenia banków komórek macierzystych na potrzeby badań przedklinicznych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272935",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:07",
     "kind": "espi",
