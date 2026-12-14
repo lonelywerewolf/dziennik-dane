@@ -1,24 +1,33 @@
 {
  "date": "2026-12-14",
  "counts": {
-  "podsumowania": 17,
+  "podsumowania": 18,
   "wyniki": 4,
   "rekomendacje": 16,
   "korporacyjne": 45,
-  "makro_pl": 26,
+  "makro_pl": 27,
   "swiat_rynki": 18,
   "energetyka_surowce": 11,
   "nieruchomosci": 3,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 58
  },
- "duplicatesRemoved": 59,
- "total": 265,
+ "duplicatesRemoved": 62,
+ "total": 274,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:04",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - poniedziałek, 14 grudnia, 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/skrot-wiadomosci-poniedzialek-14-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:01",
     "kind": "news",
@@ -856,6 +865,15 @@
     "flags": []
    },
    {
+    "time": "16:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Notowania złotego stabilne, ale prawdopodobny powrót do deprecjacji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/notowania-zlotego-stabilne-ale-prawdopodobny-powrot-do-deprecjacji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:41",
     "kind": "news",
     "ticker": null,
@@ -1385,6 +1403,33 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "17:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Tygodniowa zmiana wartości jednostek OFE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446924",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.11",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/ofe-wartosci-jednostek-rozrachunkowych-z-20261211",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446922",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:18",
     "kind": "pap",
     "ticker": null,
@@ -1470,6 +1515,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ryvu Therapeutics spodziewa się danych o odpowiedzi na leczenie z kohorty B2 w badaniu RIVER-81 w I kw. 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/ryvu-therapeutics-spodziewa-sie-danych-o-odpowiedzi-na-leczenie-z-kohorty-b2-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:38",
     "kind": "espi",
