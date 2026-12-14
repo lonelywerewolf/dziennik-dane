@@ -4,18 +4,18 @@
   "podsumowania": 17,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 43,
+  "korporacyjne": 45,
   "makro_pl": 25,
-  "swiat_rynki": 17,
+  "swiat_rynki": 18,
   "energetyka_surowce": 10,
   "nieruchomosci": 3,
   "fundusze_drobne": 8,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 55
+  "pozostale": 57
  },
  "duplicatesRemoved": 58,
- "total": 257,
+ "total": 262,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -364,6 +364,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie PGE Polska Grupa Energetyczna S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272928",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sigma Defence S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 14 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272927",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "15:42",
     "kind": "espi",
@@ -1058,6 +1078,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FOOTHILLS SA: Rejestracja podwyższenia kapitału zakładowego Spółki oraz zmiany Statutu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272930",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:07",
     "kind": "espi",
     "ticker": null,
@@ -1423,6 +1452,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BeLeaf S.A.: Podpisanie listu intencyjnego dotyczącego potencjalnego finansowania projektu realizowanego przez Emitenta o wartości 40 mln EUR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272929",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Jest zgoda polityczna na 22. pakiet sankcji na Rosję; uderzą w Moskwę - Kallas",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446913",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:15",
     "kind": "pap",
