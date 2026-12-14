@@ -4,7 +4,7 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 68,
+  "korporacyjne": 69,
   "makro_pl": 38,
   "swiat_rynki": 25,
   "energetyka_surowce": 13,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 79
+  "pozostale": 81
  },
- "duplicatesRemoved": 103,
- "total": 382,
+ "duplicatesRemoved": 105,
+ "total": 387,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -402,6 +402,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "21:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Creotech Quantum S.A.: Podpisanie umowy do projektu pn. \"Zaawansowane systemy bezpiecznej komunikacji kwantowej\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272960",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "20:37",
     "kind": "espi",
@@ -1966,6 +1977,26 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "21:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MADKOM SA (26/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446998",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "21:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MADKOM SA (25/2026) Korekta raportu okresowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446996",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "19:56",
     "kind": "news",
