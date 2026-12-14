@@ -4,10 +4,10 @@
   "podsumowania": 14,
   "wyniki": 0,
   "rekomendacje": 15,
-  "korporacyjne": 15,
+  "korporacyjne": 17,
   "makro_pl": 14,
   "swiat_rynki": 5,
-  "energetyka_surowce": 5,
+  "energetyka_surowce": 6,
   "nieruchomosci": 3,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
@@ -15,7 +15,7 @@
   "pozostale": 33
  },
  "duplicatesRemoved": 25,
- "total": 130,
+ "total": 133,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -285,6 +285,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NEWAG S.A.: Zawarcie umowy konsorcjum dotyczącej badań i prac rozwojowych w domenie technologii kwantowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272867",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATAL S.A.: Drugie zawiadomienie akcjonariuszy o zamiarze połączenia ATAL S.A. ze spółkami zależnymi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272866",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "11:53",
     "kind": "espi",
@@ -633,6 +655,17 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "12:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENERGOINSTAL S.A.: Rezygnacja Członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272868",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "11:35",
     "kind": "pap",
