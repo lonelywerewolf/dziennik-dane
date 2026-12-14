@@ -2,11 +2,11 @@
  "date": "2026-12-14",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 15,
   "korporacyjne": 20,
-  "makro_pl": 14,
-  "swiat_rynki": 6,
+  "makro_pl": 15,
+  "swiat_rynki": 9,
   "energetyka_surowce": 6,
   "nieruchomosci": 3,
   "fundusze_drobne": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 36
  },
- "duplicatesRemoved": 26,
- "total": 143,
+ "duplicatesRemoved": 27,
+ "total": 149,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -147,6 +147,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "12:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEGARON S.A.: Informacja poufna - szacunkowa wysokość zysku netto za rok obrotowy 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272876",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "12:20",
     "kind": "espi",
@@ -518,6 +529,15 @@
   ],
   "makro_pl": [
    {
+    "time": "12:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KE zatwierdziła ostatnią wypłatę z KPO dla Polski w wys. 12,7 mld euro - media",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446826",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:50",
     "kind": "news",
     "ticker": null,
@@ -649,6 +669,33 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "12:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bank Pekao spodziewa się boomu w budownictwie, ale rozłożonego w czasie i w pewnych segmentach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446824",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 253 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272875",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "Boom w budownictwie będzie rozproszony i rozłożony w czasie – analitycy Banku Pekao",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/boom-w-budownictwie-bedzie-rozproszony-i-rozlozony-w-czasie-analitycy-banku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:17",
     "kind": "espi",
