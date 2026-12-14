@@ -4,9 +4,9 @@
   "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 16,
-  "korporacyjne": 22,
+  "korporacyjne": 24,
   "makro_pl": 17,
-  "swiat_rynki": 9,
+  "swiat_rynki": 10,
   "energetyka_surowce": 7,
   "nieruchomosci": 3,
   "fundusze_drobne": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 43
  },
- "duplicatesRemoved": 35,
- "total": 171,
+ "duplicatesRemoved": 38,
+ "total": 177,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -326,6 +326,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLENERGIA: ZGŁOSZENIE PRZEZ AKCJONARIUSZA PROJEKTU ZMIAN DO PROJEKTÓW UCHWAŁ NADZWYCZAJNEGO WALNEGO ZGROMADZENIA ZWOŁANEGO NA DZIEŃ 30 GRUDNIA 2026 R.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272889",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLSKA GRUPA HUTNICZA S.A.: Zawarcie aneksu do umowy pożyczki z Huta Małapanew sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272888",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "12:52",
     "kind": "espi",
@@ -726,6 +748,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polskie firmy budowlane mają potencjał do ekspansji zagranicznej; Ukraina obiecującym rynkiem",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446849",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:28",
     "kind": "pap",
     "ticker": null,
@@ -927,12 +958,30 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "13:14",
-    "kind": "pap",
+    "time": "13:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tygodniowy przegląd z regionu: polityka i gospodarka, 7-13 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/tygodniowy-przeglad-z-regionu-polityka-i-gospodarka-7-13-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Biznes i Rynki, 7-13 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/tygodniowy-przeglad-z-regionu-biznes-i-rynki-7-13-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:11",
+    "kind": "news",
     "ticker": null,
     "title": "ABM zaakceptowała nowy harmonogram Captor Therapeutics ws. projektu leku na raka jelita grubego",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446846",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/abm-zaakceptowala-nowy-harmonogram-captor-therapeutics-ws-projektu-leku-na-raka",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1293,24 +1342,6 @@
     "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
     "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "06:35",
-    "kind": "pap",
-    "ticker": null,
-    "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Biznes i Rynki, 7-13 grudnia",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446738",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "06:35",
-    "kind": "pap",
-    "ticker": null,
-    "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Polityka i gospodarka, 7-13 grudnia",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446737",
-    "src": "bossa",
     "flags": []
    }
   ]
