@@ -4,7 +4,7 @@
   "podsumowania": 16,
   "wyniki": 3,
   "rekomendacje": 16,
-  "korporacyjne": 30,
+  "korporacyjne": 34,
   "makro_pl": 24,
   "swiat_rynki": 10,
   "energetyka_surowce": 9,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 45
+  "pozostale": 46
  },
- "duplicatesRemoved": 47,
- "total": 206,
+ "duplicatesRemoved": 50,
+ "total": 214,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -345,6 +345,40 @@
   ],
   "korporacyjne": [
    {
+    "time": "14:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Kino Polska TV S.A.: Odpowiedź na pytanie akcjonariusza oraz korekta informacji zawartych w sprawozdaniach finansowych Spółki.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272909",
+    "src": "bossa",
+    "flags": [
+     "prognoza",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "14:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ERBUD S.A.: Podpisanie aneksu do znaczącej umowy finansowej z Credit Agricole Bank Polska S.A. z siedzibą we Wrocławiu.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272908",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DARK POINT GAMES SA (15/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446874",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "14:53",
     "kind": "pap",
     "ticker": null,
@@ -354,6 +388,15 @@
     "flags": [
      "umowa"
     ]
+   },
+   {
+    "time": "14:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF na przetargu zamiany 16 grudnia sprzeda sześć serii obligacji, odkupi cztery",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/mf-na-przetargu-zamiany-16-grudnia-sprzeda-szesc-serii-obligacji-odkupi-cztery",
+    "src": "strefainwestorow",
+    "flags": []
    },
    {
     "time": "14:22",
@@ -1129,6 +1172,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RYVU THERAPEUTICS S.A.: Prezentacja wstępnych danych dotyczących skuteczności z kohorty ekspansyjnej badania fazy II RIVER-81 romacyklibu (RVU120) w skojarzeniu z wenetoklaksem oraz pierwszych danych klinicznych z badania fazy II JASPIS-01 dapolsertibu (MEN1703, SEL24), a także danych przedklinicznych romacyklibu w DLBCL podczas konferencji ASH 2026 / Presentation of initial efficacy data from the expansion cohort of the Phase II RIVER-81 study of romaciclib (RVU120) in combination with venetoclax, first clinical data from the Pha",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272907",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:34",
     "kind": "pap",
