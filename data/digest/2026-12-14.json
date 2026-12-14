@@ -4,18 +4,18 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 62,
+  "korporacyjne": 64,
   "makro_pl": 36,
-  "swiat_rynki": 23,
+  "swiat_rynki": 24,
   "energetyka_surowce": 13,
   "nieruchomosci": 3,
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 75
+  "pozostale": 76
  },
  "duplicatesRemoved": 99,
- "total": 364,
+ "total": 368,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -403,12 +403,34 @@
   ],
   "korporacyjne": [
    {
+    "time": "19:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "LEGIMI SA (18/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446984",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "18:58",
     "kind": "pap",
     "ticker": null,
     "title": "Konsorcjum z Budimeksem ma umowę na realizację odcinka autostrady D35 (opis)",
     "url": "https://bossa.pl/analizy/komunikaty#message-446981",
     "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Konsorcjum z Budimeksem podpisało umowę na budowę autostrady D35 w Czechach za ok. 12,7 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/konsorcjum-z-budimeksem-podpisalo-umowe-na-budowe-autostrady-d35-w-czechach-za",
+    "src": "strefainwestorow",
     "flags": [
      "umowa"
     ]
@@ -1390,6 +1412,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446982",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:15",
     "kind": "pap",
     "ticker": null,
@@ -1863,6 +1894,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "LEGIMI SA (17/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446983",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:25",
     "kind": "news",
