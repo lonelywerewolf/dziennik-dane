@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 13,
   "korporacyjne": 11,
-  "makro_pl": 12,
+  "makro_pl": 13,
   "swiat_rynki": 4,
   "energetyka_surowce": 3,
   "nieruchomosci": 3,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 30
  },
- "duplicatesRemoved": 22,
- "total": 109,
+ "duplicatesRemoved": 24,
+ "total": 114,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -374,6 +374,15 @@
   ],
   "makro_pl": [
    {
+    "time": "11:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska miała nadwyżkę transferów osobistych w wysokości 0,2% PKB w 2025 r. - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/polska-miala-nadwyzke-transferow-osobistych-w-wysokosci-02-pkb-w-2025-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:47",
     "kind": "news",
     "ticker": null,
@@ -596,6 +605,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Ferie z Klubem Cyfrowych Możliwości! Ruszają zapisy na bezpłatne zajęcia (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446800",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Genomtec ma list intencyjny z firmą z Azji ws. platformy Genomtec ID",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/genomtec-ma-list-intencyjny-z-firma-z-azji-ws-platformy-genomtec-id",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:05",
     "kind": "pap",
