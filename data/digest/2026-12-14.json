@@ -6,16 +6,16 @@
   "rekomendacje": 16,
   "korporacyjne": 43,
   "makro_pl": 25,
-  "swiat_rynki": 16,
+  "swiat_rynki": 17,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 7,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 54
  },
- "duplicatesRemoved": 55,
- "total": 247,
+ "duplicatesRemoved": 56,
+ "total": 251,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1049,12 +1049,23 @@
   ],
   "swiat_rynki": [
    {
-    "time": "15:58",
-    "kind": "pap",
+    "time": "16:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BNP PARIBAS BANK POLSKA SA: Korekta metadanych ESAP. Porozumienie ze związkami zawodowymi w sprawie zasad zwolnień grupowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272924",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "15:57",
+    "kind": "news",
     "ticker": null,
     "title": "Euro w EBC: 1,0754 USD i 174,07 JPY",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446904",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/euro-w-ebc-10754-usd-i-17407-jpy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1309,6 +1320,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "16:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446905",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:48",
     "kind": "pap",
     "ticker": null,
@@ -1376,6 +1396,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GALVO SA (23/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446906",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:55",
     "kind": "espi",
