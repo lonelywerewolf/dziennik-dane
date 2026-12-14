@@ -1,11 +1,11 @@
 {
  "date": "2026-12-14",
  "counts": {
-  "podsumowania": 20,
+  "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 53,
-  "makro_pl": 35,
+  "korporacyjne": 56,
+  "makro_pl": 36,
   "swiat_rynki": 22,
   "energetyka_surowce": 11,
   "nieruchomosci": 3,
@@ -14,11 +14,20 @@
   "obserwowane": 0,
   "pozostale": 73
  },
- "duplicatesRemoved": 74,
- "total": 323,
+ "duplicatesRemoved": 78,
+ "total": 332,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Przewaga spadków indeksów w Europie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446962",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:39",
     "kind": "pap",
@@ -393,6 +402,35 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót obligacjami Gminy Miasto Świnoujście serii C20 na Catalyst – przedterminowy wykup",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-zawiesza-obrot-obligacjami-gminy-miasto-swinoujscie-serii-c20-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia obrotu giełdowego na Catalyst obligacjami na okaziciela serii C20 wyemitowanymi przez GMINĘ MIASTO ŚWINOUJŚCIE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446959",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ALIOR BANK S.A.: Powołanie Członków Zarządu Alior Bank S.A. na nową kadencję oraz zmiany w składzie Zarządu Alior Bank S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272942",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "18:00",
     "kind": "pap",
@@ -957,6 +995,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Vehis Finanse wprowadza obligacje serii N na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/vehis-finanse-wprowadza-obligacje-serii-n-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:02",
     "kind": "pap",
