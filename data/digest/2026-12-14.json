@@ -3,8 +3,8 @@
  "counts": {
   "podsumowania": 14,
   "wyniki": 2,
-  "rekomendacje": 15,
-  "korporacyjne": 20,
+  "rekomendacje": 16,
+  "korporacyjne": 21,
   "makro_pl": 15,
   "swiat_rynki": 9,
   "energetyka_surowce": 6,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 36
  },
- "duplicatesRemoved": 27,
- "total": 149,
+ "duplicatesRemoved": 29,
+ "total": 153,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -172,6 +172,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "12:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "WP Holding sprzedaje 100% udziałów w WP Telewizja spółce MWE Networks Europe",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/wp-holding-sprzedaje-100-udzialow-w-wp-telewizja-spolce-mwe-networks-europe",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:01",
     "kind": "pap",
     "ticker": null,
@@ -308,6 +317,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WP Holding ma umowę sprzedaży 100 proc. udziałów w spółce WP Telewizja",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446830",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "12:24",
     "kind": "espi",
