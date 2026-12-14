@@ -4,18 +4,18 @@
   "podsumowania": 20,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 51,
-  "makro_pl": 29,
-  "swiat_rynki": 20,
+  "korporacyjne": 53,
+  "makro_pl": 34,
+  "swiat_rynki": 21,
   "energetyka_surowce": 11,
   "nieruchomosci": 3,
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 65
+  "pozostale": 73
  },
- "duplicatesRemoved": 67,
- "total": 298,
+ "duplicatesRemoved": 73,
+ "total": 320,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -393,6 +393,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446955",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Budimex: spółka celowa D35 Highway Concession podpisała umowę koncesyjną na autostradę za ok. 13 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/budimex-spolka-celowa-d35-highway-concession-podpisala-umowe-koncesyjna-na",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:48",
     "kind": "pap",
@@ -938,12 +958,57 @@
   ],
   "makro_pl": [
    {
+    "time": "17:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza 3 serie obligacji strukturyzowanych Goldman Sachs International do obrotu na rynku równoległym",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-dopuszcza-3-serie-obligacji-strukturyzowanych-goldman-sachs-international",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "Goldman Sachs International wprowadza 3 serie obligacji strukturyzowanych na GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/goldman-sachs-international-wprowadza-3-serie-obligacji-strukturyzowanych-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu tytuły uczestnictwa PZU ETF Polskie Akcje i Obligacje 60/40",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-wprowadza-do-obrotu-tytuly-uczestnictwa-pzu-etf-polskie-akcje-i-obligacje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW obligacji strukturyzowanych wyemitowanych przez GOLDMAN SACHS INTERNATIONAL",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446952",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:49",
     "kind": "pap",
     "ticker": null,
     "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW tytułów uczestnictwa emitowanych przez PZU ETF POLSKIE AKCJE I OBLIGACJE 60/40 PORTFELOWY FIZ",
     "url": "https://bossa.pl/analizy/komunikaty#message-446945",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza certyfikaty inwestycyjne PZU ETF Polskie Akcje i Obligacje 60/40 do obrotu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-dopuszcza-certyfikaty-inwestycyjne-pzu-etf-polskie-akcje-i-obligacje-6040",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1204,6 +1269,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia i wprowadzenia do obrotu giełdowego na Głównym Rynku GPW akcji zwykłych na okaziciela serii E, F, G, H oraz I spółki PROTEKTOR S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446949",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:46",
     "kind": "pap",
@@ -1633,6 +1707,78 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446954",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Protektor: 31 899 868 akcji serii E–I dopuszczonych do obrotu na rynku podstawowym GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/protektor-31-899-868-akcji-serii-e-i-dopuszczonych-do-obrotu-na-rynku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza certyfikaty inwestycyjne PZU ETF Akcje Polska i Świat 75/25 do obrotu na Głównym Rynku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-dopuszcza-certyfikaty-inwestycyjne-pzu-etf-akcje-polska-i-swiat-7525-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Izoblok: akcje zostaną wycofane z obrotu na Głównym Rynku GPW 17 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/izoblok-akcje-zostana-wycofane-z-obrotu-na-glownym-rynku-gpw-17-grudnia-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu tytuły uczestnictwa HANETF Defiance Memory UCITS ETF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-wprowadza-do-obrotu-tytuly-uczestnictwa-hanetf-defiance-memory-ucits-etf",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu tytuły uczestnictwa funduszu ETF DEFIANCE AI & POWER INFRASTRUCTURE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-wprowadza-do-obrotu-tytuly-uczestnictwa-funduszu-etf-defiance-ai-power",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu certyfikaty inwestycyjne PZU ETF Akcje Polska i Świat 75/25",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-wprowadza-do-obrotu-certyfikaty-inwestycyjne-pzu-etf-akcje-polska-i-swiat",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wycofania z obrotu na Głównym Rynku GPW akcji spółki IZOBLOK S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446950",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:46",
     "kind": "news",
