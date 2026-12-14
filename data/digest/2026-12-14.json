@@ -4,18 +4,18 @@
   "podsumowania": 16,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 38,
+  "korporacyjne": 40,
   "makro_pl": 24,
-  "swiat_rynki": 14,
+  "swiat_rynki": 15,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
-  "fundusze_drobne": 3,
-  "twoje_spolki": 0,
+  "fundusze_drobne": 5,
+  "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 48
+  "pozostale": 51
  },
- "duplicatesRemoved": 53,
- "total": 228,
+ "duplicatesRemoved": 54,
+ "total": 238,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -355,6 +355,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DIGITREE GROUP S.A.: Zawiadomienie w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272918",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TRAKCJA S.A.: Nadzwyczajne Walne Zgromadzenie Spółki – Znaczący akcjonariusze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272917",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "15:26",
     "kind": "espi",
@@ -985,6 +1007,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI rośnie o 0,03%, a S&P500 zyskuje 0,23%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/po-otwarciu-sesji-dji-rosnie-o-003-sp500-zyskuje-023",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:15",
     "kind": "news",
     "ticker": null,
@@ -1227,6 +1258,24 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446897",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446896",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:23",
     "kind": "pap",
     "ticker": null,
@@ -1254,9 +1303,46 @@
     "flags": []
    }
   ],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "15:26",
+    "kind": "news",
+    "ticker": "CBF",
+    "title": "cyber_Folks: sprzedaż w sklepach na platformie Shoper wzrosła w listopadzie 2026 r. o 10,5% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/cyberfolks-sprzedaz-w-sklepach-na-platformie-shoper-wzrosla-w-listopadzie-2026",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ryvu Therapeutics spodziewa się danych z kohorty B2 badania RIVER-81 w I kwartale 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/ryvu-therapeutics-spodziewa-sie-danych-z-kohorty-b2-badania-river-81-w-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MOL: MOL transferred Treasury shares to MOL Plc. ESOP Organization",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272919",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ryvu Therapeutics w I kw. '27 spodziewa się danych dot. odpowiedzi na leczenie z kohorty B2 w badaniu RIVER-81",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446893",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:19",
     "kind": "pap",
