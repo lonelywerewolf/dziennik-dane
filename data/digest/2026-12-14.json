@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 0,
   "rekomendacje": 13,
-  "korporacyjne": 12,
-  "makro_pl": 13,
+  "korporacyjne": 14,
+  "makro_pl": 14,
   "swiat_rynki": 4,
   "energetyka_surowce": 5,
   "nieruchomosci": 3,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 31
+  "pozostale": 33
  },
- "duplicatesRemoved": 24,
- "total": 120,
+ "duplicatesRemoved": 25,
+ "total": 126,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -268,6 +268,29 @@
   ],
   "korporacyjne": [
    {
+    "time": "11:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CDRL S.A.: Informacja o transakcjach osoby pełniącej obowiązki zarządcze, otrzymana w trybie art. 19 ust. 1 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272862",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "11:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROHOLD BULGARIA AD: Notification under Art. 19 (3) of Regulation (EU) № 596/2014 of the European Parliament and of the Council of 16 April 2014",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272861",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
     "time": "11:34",
     "kind": "espi",
     "ticker": null,
@@ -402,6 +425,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 242/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/tabela-kursow-srednich-nbp-nr-242anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:14",
     "kind": "news",
@@ -652,6 +684,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EURO-TAX S.A.: Liczba podpisanych umów – dane o działalności usługowej.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272863",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kody QR na opakowaniach i agenci AI na zakupach. Zebra Technologies o trendach w handlu w 2027 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/kody-qr-na-opakowaniach-i-agenci-ai-na-zakupach-zebra-technologies-o-trendach-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:22",
     "kind": "pap",
