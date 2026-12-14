@@ -4,18 +4,18 @@
   "podsumowania": 16,
   "wyniki": 3,
   "rekomendacje": 16,
-  "korporacyjne": 34,
+  "korporacyjne": 36,
   "makro_pl": 24,
-  "swiat_rynki": 10,
+  "swiat_rynki": 14,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 46
+  "pozostale": 47
  },
- "duplicatesRemoved": 50,
- "total": 214,
+ "duplicatesRemoved": 51,
+ "total": 222,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -344,6 +344,24 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BondSpot przejmie obrót obligacjami skarbowymi w ramach rynku Catalyst",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446881",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "BondSpot przejmie obrót obligacjami skarbowymi z Catalyst od 1 kwietnia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/bondspot-przejmie-obrot-obligacjami-skarbowymi-z-catalyst-od-1-kwietnia-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:58",
     "kind": "espi",
@@ -936,6 +954,42 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Gaz-System zbuduje 4 regionalne punkty zatłaczania biometanu w Krobi, Międzyrzecu Podlaskim, Mławie i Wałczu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gaz-system-zbuduje-4-regionalne-punkty-zatlaczania-biometanu-w-krobi",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "STALEXPORT AUTOSTRADY: Rejestracja zmian Statutu Stalexport Autostrady S.A. (obniżenie kapitału zakładowego)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272912",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MKiDN: Ogłaszamy Programy Ministra Kultury i Dziedzictwa Narodowego 2027 (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446883",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Gaz-System zbuduje regionalne punkty zatłaczania, które pozwolą na odbiór biometanu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446880",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:25",
     "kind": "news",
     "ticker": null,
@@ -1172,6 +1226,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Minutes of the General Meeting of Warrant Holders of Sopharma AD held on 11 December 2026 at 11:00 with ISIN BG9200001253 (3-YEAR ISSUE)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272911",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:56",
     "kind": "espi",
