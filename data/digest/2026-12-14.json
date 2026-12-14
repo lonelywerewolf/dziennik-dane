@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 1,
   "korporacyjne": 0,
-  "makro_pl": 2,
+  "makro_pl": 5,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 6
+  "pozostale": 7
  },
- "duplicatesRemoved": 6,
- "total": 22,
+ "duplicatesRemoved": 7,
+ "total": 27,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -89,6 +89,33 @@
   "korporacyjne": [],
   "makro_pl": [
    {
+    "time": "07:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wydatki dotacji KPO wyniosły w październiku ok. 2,51 mld zł - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446749",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W listopadzie zarejestrowano w REGON 24,1 tys. nowych firm, o 16,7 mniej mdm - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446748",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wydatki majątkowe budżetu państwa po X wyniosły 38,49 mld zł - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446747",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "07:17",
     "kind": "pap",
     "ticker": null,
@@ -131,6 +158,15 @@
     "title": "Mabion planuje aktualizację strategii na początku '27; stawia na rozwój nieorganiczny (wywiad)",
     "url": "https://bossa.pl/analizy/komunikaty#message-446744",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wpływy z podatku od kopalin po X przekroczyły całoroczny plan o 120,4% i wyniosły 7,05 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/wplywy-z-podatku-od-kopalin-po-x-przekroczyly-caloroczny-plan-o-1204-i-wyniosly",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
