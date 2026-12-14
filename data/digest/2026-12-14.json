@@ -4,9 +4,9 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 65,
-  "makro_pl": 37,
-  "swiat_rynki": 24,
+  "korporacyjne": 66,
+  "makro_pl": 38,
+  "swiat_rynki": 25,
   "energetyka_surowce": 13,
   "nieruchomosci": 3,
   "fundusze_drobne": 11,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 79
  },
- "duplicatesRemoved": 101,
- "total": 375,
+ "duplicatesRemoved": 102,
+ "total": 379,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -402,6 +402,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TARCZYŃSKI S.A.: Powiadomienie o transakcji osoby blisko związanej z osobami pełniącymi obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272956",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "19:36",
     "kind": "espi",
@@ -1091,6 +1103,15 @@
   ],
   "makro_pl": [
    {
+    "time": "19:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GHELAMCO INVEST SP. Z O.O.: Decyzja o przeprowadzeniu przedterminowego przez Kemberton sp. z o.o. wykupu obligacji serii K1",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272955",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "19:46",
     "kind": "espi",
     "ticker": null,
@@ -1429,6 +1450,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "19:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trump ogłosił nowy świąteczny rozejm w Ukrainie (opis)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/trump-oglosil-nowy-swiateczny-rozejm-w-ukrainie-opis",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:59",
     "kind": "pap",
@@ -1913,20 +1943,20 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "19:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pyramid Games rozpoczął przegląd opcji strategicznych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/pyramid-games-rozpoczal-przeglad-opcji-strategicznych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "19:43",
     "kind": "pap",
     "ticker": null,
     "title": "RESI CAPITAL Spółka Akcyjna (10/2026) Zwołanie zgromadzenia obligatariuszy instrumentów finansowych wprowadzonych do obrotu w alternatywnym systemie obrotu",
     "url": "https://bossa.pl/analizy/komunikaty#message-446990",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "19:24",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Pyramid Games rozpoczął przegląd opcji strategicznych",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446987",
     "src": "bossa",
     "flags": []
    },
