@@ -1,30 +1,39 @@
 {
  "date": "2026-12-14",
  "counts": {
-  "podsumowania": 5,
+  "podsumowania": 6,
   "wyniki": 0,
-  "rekomendacje": 0,
+  "rekomendacje": 1,
   "korporacyjne": 0,
-  "makro_pl": 0,
+  "makro_pl": 1,
   "swiat_rynki": 0,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 1
+  "pozostale": 5
  },
- "duplicatesRemoved": 0,
- "total": 6,
+ "duplicatesRemoved": 2,
+ "total": 16,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "06:30",
+    "time": "06:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tydzień na rynkach: posiedzenia EBC, BoE, BoJ i in., wstępne PMI za XII, szczyt G20",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/tydzien-na-rynkach-posiedzenia-ebc-boe-boj-i-wstepne-pmi-za-xii-szczyt-g20",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:31",
     "kind": "pap",
     "ticker": null,
-    "title": "TYDZIEŃ W KRAJU: Szczegóły CPI za XI, powołania Senatu do RPP, saldo C/A, aukcja zamiany MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446735",
+    "title": "Przegląd prasy gospodarczej w poniedziałek, 14 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446736",
     "src": "bossa",
     "flags": []
    },
@@ -32,8 +41,8 @@
     "time": "06:30",
     "kind": "pap",
     "ticker": null,
-    "title": "TYDZIEŃ NA RYNKACH: Posiedzenia EBC, BoE, BoJ i in., wstępne PMI za XII, szczyt G20",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446734",
+    "title": "TYDZIEŃ W KRAJU: Szczegóły CPI za XI, powołania Senatu do RPP, saldo C/A, aukcja zamiany MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446735",
     "src": "bossa",
     "flags": []
    },
@@ -66,16 +75,82 @@
    }
   ],
   "wyniki": [],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "06:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Citi obniżył rekomendację dla Erste Bank Polska do \"sprzedaj\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446739",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "korporacyjne": [],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rentowności obligacji wybranych państw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446742",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "06:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446741",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "06:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446743",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Biznes i Rynki, 7-13 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446738",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Polityka i gospodarka, 7-13 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446737",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:00",
     "kind": "pap",
