@@ -3,10 +3,10 @@
  "counts": {
   "podsumowania": 6,
   "wyniki": 0,
-  "rekomendacje": 1,
+  "rekomendacje": 2,
   "korporacyjne": 0,
   "makro_pl": 6,
-  "swiat_rynki": 0,
+  "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 7
  },
  "duplicatesRemoved": 7,
- "total": 28,
+ "total": 30,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -76,6 +76,15 @@
   ],
   "wyniki": [],
   "rekomendacje": [
+   {
+    "time": "07:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Citi obniżył rekomendacje dla Alior Banku, ING Banku Śląskiego, mBanku, BNP Paribas Bank Polska",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446751",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:38",
     "kind": "pap",
@@ -143,7 +152,17 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ograniczanie ryzyka w relacjach Chin z UE nie powinno odbywać się kosztem współpracy - Xi Jinping",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446752",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:40",
