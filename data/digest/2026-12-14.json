@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 16,
   "korporacyjne": 22,
-  "makro_pl": 16,
+  "makro_pl": 17,
   "swiat_rynki": 9,
   "energetyka_surowce": 7,
   "nieruchomosci": 3,
   "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 42
+  "pozostale": 43
  },
- "duplicatesRemoved": 34,
- "total": 168,
+ "duplicatesRemoved": 35,
+ "total": 171,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -567,6 +567,15 @@
   ],
   "makro_pl": [
    {
+    "time": "13:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "ARP zamieni obligacje serii F Trakcji na 11,76 mln akcji spółki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/arp-zamieni-obligacje-serii-f-trakcji-na-1176-mln-akcji-spolki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:50",
     "kind": "espi",
     "ticker": null,
@@ -917,6 +926,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ABM zaakceptowała nowy harmonogram Captor Therapeutics ws. projektu leku na raka jelita grubego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446846",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:03",
     "kind": "pap",
