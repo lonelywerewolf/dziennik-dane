@@ -3,10 +3,10 @@
  "counts": {
   "podsumowania": 14,
   "wyniki": 0,
-  "rekomendacje": 13,
-  "korporacyjne": 14,
+  "rekomendacje": 15,
+  "korporacyjne": 15,
   "makro_pl": 14,
-  "swiat_rynki": 4,
+  "swiat_rynki": 5,
   "energetyka_surowce": 5,
   "nieruchomosci": 3,
   "fundusze_drobne": 1,
@@ -15,7 +15,7 @@
   "pozostale": 33
  },
  "duplicatesRemoved": 25,
- "total": 126,
+ "total": 130,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -149,6 +149,24 @@
   "wyniki": [],
   "rekomendacje": [
    {
+    "time": "12:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DM BDM podwyższył cenę docelową akcji spółki BioMaxima do 10,18 zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446810",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BDM podwyższył cenę docelową akcji BioMaxima do 10,18 zł, podtrzymuje rekomendację „trzymaj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/dm-bdm-podwyzszyl-cene-docelowa-akcji-biomaxima-do-1018-zl-podtrzymuje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:44",
     "kind": "pap",
     "ticker": null,
@@ -267,6 +285,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HORTICO S.A.: Lista akcjonariuszy, którzy wzięli udział w Nadzwyczajnym Walnym Zgromadzeniu oraz mieli co najmniej 5 % głosów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272864",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "11:48",
     "kind": "espi",
@@ -557,6 +586,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "12:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BNP PARIBAS BANK POLSKA SA: Porozumienie ze związkami zawodowymi w sprawie zasad zwolnień grupowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272865",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:38",
     "kind": "news",
