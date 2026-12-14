@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 9,
   "wyniki": 0,
-  "rekomendacje": 3,
+  "rekomendacje": 6,
   "korporacyjne": 2,
-  "makro_pl": 6,
+  "makro_pl": 8,
   "swiat_rynki": 4,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 15
+  "pozostale": 16
  },
  "duplicatesRemoved": 11,
- "total": 53,
+ "total": 60,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -104,6 +104,33 @@
   "wyniki": [],
   "rekomendacje": [
    {
+    "time": "09:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon DM podwyższył cenę docelową Fabrity Holding do 32 zł, podtrzymuje rekomendację „trzymaj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/trigon-dm-podwyzszyl-cene-docelowa-fabrity-holding-do-32-zl-podtrzymuje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Trigon DM podwyższył cenę docelową dla Fabrity Holding do 32 zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446766",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trigon DM obniżył cenę docelową akcji Bioceltix do 105,5 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/trigon-dm-obnizyl-cene-docelowa-akcji-bioceltix-do-1055-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:50",
     "kind": "pap",
     "ticker": null,
@@ -156,6 +183,28 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźnik Przyszłej Inflacji nieznacznie spadł w grudniu 2026 r., ale presja inflacyjna utrzymuje się – PPI na poziomie 8,3% rdr – BIEC",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/wskaznik-przyszlej-inflacji-nieznacznie-spadl-w-grudniu-2026-r-ale-presja",
+    "src": "strefainwestorow",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "09:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźnik Przyszłej Inflacji nieznacznie spadł w grudniu, ale presja na wzrost cen utrzymuje się - BIEC",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446765",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "07:36",
     "kind": "pap",
@@ -279,10 +328,29 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "08:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "PTE Allianz Polska ma poniżej 5 proc. Erste BP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/pte-allianz-polska-ma-ponizej-5-proc-erste-bp",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SUNEX S.A.: Komunikat operacyjny KDPW w sprawie rejestracji akcji serii F Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272848",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:30",
     "kind": "news",
