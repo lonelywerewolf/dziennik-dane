@@ -1,24 +1,35 @@
 {
  "date": "2026-12-14",
  "counts": {
-  "podsumowania": 19,
+  "podsumowania": 20,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 49,
-  "makro_pl": 28,
-  "swiat_rynki": 18,
+  "korporacyjne": 51,
+  "makro_pl": 29,
+  "swiat_rynki": 20,
   "energetyka_surowce": 11,
   "nieruchomosci": 3,
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 63
+  "pozostale": 65
  },
- "duplicatesRemoved": 63,
- "total": 286,
+ "duplicatesRemoved": 67,
+ "total": 298,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446936",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:31",
     "kind": "pap",
@@ -382,6 +393,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Spółka, której udziałowcem jest Budimex, podpisała umowę koncesyjną dot. odcinka autostrady D35",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446943",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZE PAK S.A.: Zawiadomienie akcjonariusza w trybie art. 69 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272938",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "17:30",
     "kind": "espi",
@@ -905,6 +938,15 @@
   ],
   "makro_pl": [
    {
+    "time": "17:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW tytułów uczestnictwa emitowanych przez PZU ETF POLSKIE AKCJE I OBLIGACJE 60/40 PORTFELOWY FIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446945",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:17",
     "kind": "pap",
     "ticker": null,
@@ -1162,6 +1204,24 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Głównym Rynku GPW tytułów uczestnictwa HANETF II ICAV - DEFIANCE AI & POWER INFRASTRUCTURE UCITS ETF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446940",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW tytułów uczestnictwa emitowanych przez HANETF II ICAV - DEFIANCE AI & POWER INFRASTRUCTURE UCITS ETF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446937",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:38",
     "kind": "espi",
@@ -1574,6 +1634,15 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "17:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza tytuły uczestnictwa HANETF II ICAV - Defiance Memory UCITS ETF do obrotu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-dopuszcza-tytuly-uczestnictwa-hanetf-ii-icav-defiance-memory-ucits-etf-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:29",
     "kind": "pap",
     "ticker": null,
@@ -1607,6 +1676,15 @@
     "title": "MILTON ESSEX S.A.: Realizacja kolejnego etapu projektu VET-ATMP – rozpoczęcie procesu tworzenia banków komórek macierzystych na potrzeby badań przedklinicznych",
     "url": "https://bossa.pl/analizy/komunikaty#message-272935",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza do obrotu tytuły uczestnictwa funduszu ETF HANETF DEFIANCE AI & Power Infrastructure UCITS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-dopuszcza-do-obrotu-tytuly-uczestnictwa-funduszu-etf-hanetf-defiance-ai",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
