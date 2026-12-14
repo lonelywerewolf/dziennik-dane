@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 8,
   "korporacyjne": 2,
-  "makro_pl": 10,
+  "makro_pl": 11,
   "swiat_rynki": 4,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 16
+  "pozostale": 18
  },
- "duplicatesRemoved": 11,
- "total": 65,
+ "duplicatesRemoved": 12,
+ "total": 69,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -211,6 +211,15 @@
   ],
   "makro_pl": [
    {
+    "time": "09:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "W przedświątecznym tygodniu EUR/PLN w przedziale 4,43–4,49, możliwe dalsze spadki rentowności",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/w-przedswiatecznym-tygodniu-eurpln-w-przedziale-443-449-mozliwe-dalsze-spadki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:09",
     "kind": "pap",
     "ticker": null,
@@ -387,6 +396,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INDOS S.A.: Zakończenie i rozliczenie przymusowego wykupu akcji Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272849",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "COO Scanway pierwszym przedstawicielem polskiego sektora kosmicznego na prestiżowej liście SSPI „20 Under 35” – obok reprezentantów Rocket Lab, Planet Labs i Boeinga",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/coo-scanway-pierwszym-przedstawicielem-polskiego-sektora-kosmicznego-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:03",
     "kind": "espi",
