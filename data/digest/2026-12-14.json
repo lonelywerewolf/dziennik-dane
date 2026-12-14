@@ -12,10 +12,10 @@
   "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 38
+  "pozostale": 42
  },
- "duplicatesRemoved": 31,
- "total": 161,
+ "duplicatesRemoved": 34,
+ "total": 168,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -918,12 +918,48 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "13:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446844",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446843",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polski eksport wzrósł ponad 6-krotnie od przystąpienia do UE - PIE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446841",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:46",
     "kind": "pap",
     "ticker": null,
     "title": "MRiRW: Rada AGRIFISH: Polska zabiega o bezpieczeństwo rolników, wsparcie producentów świń i ochronę interesów rybaków (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-446834",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polski eksport wzrósł ponad 6-krotnie od wejścia do UE – z 60,3 mld EUR do 366,5 mld EUR – raport PIE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/polski-eksport-wzrosl-ponad-6-krotnie-od-wejscia-do-ue-z-603-mld-eur-do-3665",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
