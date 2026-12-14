@@ -6,16 +6,16 @@
   "rekomendacje": 2,
   "korporacyjne": 0,
   "makro_pl": 6,
-  "swiat_rynki": 1,
+  "swiat_rynki": 3,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 7
+  "pozostale": 9
  },
- "duplicatesRemoved": 7,
- "total": 30,
+ "duplicatesRemoved": 8,
+ "total": 35,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -154,12 +154,30 @@
   ],
   "swiat_rynki": [
    {
+    "time": "07:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:50",
     "kind": "pap",
     "ticker": null,
     "title": "Ograniczanie ryzyka w relacjach Chin z UE nie powinno odbywać się kosztem współpracy - Xi Jinping",
     "url": "https://bossa.pl/analizy/komunikaty#message-446752",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy rosną po piątkowych spadkach – WTI po 78,06 USD, Brent po 85,81 USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/ceny-ropy-rosna-po-piatkowych-spadkach-wti-po-7806-usd-brent-po-8581-usd",
+    "src": "strefainwestorow",
     "flags": []
    }
   ],
@@ -179,6 +197,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KNF wyznaczyła bankom bufory OSII",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446755",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny ropy rosną, ale są blisko minimów z sierpnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446753",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:06",
     "kind": "pap",
