@@ -1,24 +1,42 @@
 {
  "date": "2026-12-14",
  "counts": {
-  "podsumowania": 14,
+  "podsumowania": 16,
   "wyniki": 3,
   "rekomendacje": 16,
-  "korporacyjne": 28,
-  "makro_pl": 21,
+  "korporacyjne": 29,
+  "makro_pl": 22,
   "swiat_rynki": 10,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 44
  },
  "duplicatesRemoved": 41,
- "total": 191,
+ "total": 196,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "14:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Futures w USA rosną; dolar umacnia się",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446862",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: futures w USA rosną, inwestorzy oceniają perspektywy sektora technologicznego i politykę Fed",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/dzien-na-rynkach-futures-w-usa-rosna-inwestorzy-oceniaja-perspektywy-sektora",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:28",
     "kind": "pap",
@@ -326,6 +344,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IMS S.A.: Przedłużenie istotnej umowy na świadczenie usług audiomarketingu i Digital Signage",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272896",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:03",
     "kind": "espi",
@@ -637,6 +666,15 @@
     "title": "Wysokie dynamiki eksportu i importu głównie za sprawą rosnących cen i popytu na AI - NBP",
     "url": "https://bossa.pl/analizy/komunikaty#message-446859",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Eksport i import Polski w październiku 2026 r. na historycznie najwyższych poziomach – NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/eksport-i-import-polski-w-pazdzierniku-2026-r-na-historycznie-najwyzszych",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1031,6 +1069,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "14:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446861",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:16",
     "kind": "pap",
