@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 11
+  "pozostale": 13
  },
  "duplicatesRemoved": 8,
- "total": 37,
+ "total": 39,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -197,6 +197,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie w dół",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446757",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi na LME spadają na początku tygodnia – 11 857,50 USD za tonę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/ceny-miedzi-na-lme-spadaja-na-poczatku-tygodnia-11-85750-usd-za-tone",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:07",
     "kind": "pap",
