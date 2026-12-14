@@ -4,18 +4,18 @@
   "podsumowania": 16,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 40,
+  "korporacyjne": 43,
   "makro_pl": 24,
   "swiat_rynki": 15,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 51
  },
  "duplicatesRemoved": 54,
- "total": 238,
+ "total": 242,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -355,6 +355,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DIGITREE GROUP S.A.: Zawiadomienie w trybie art. 69 ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272920",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "15:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Boryszew ma warunkową umowę zbycia aktywów projektu ITPOE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446898",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Boryszew zawarł warunkową umowę zbycia aktywów projektu ITPOE w Toruniu za 35 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/boryszew-zawarl-warunkowa-umowe-zbycia-aktywow-projektu-itpoe-w-toruniu-za-35",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:29",
     "kind": "espi",
@@ -1257,6 +1290,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "15:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446900",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:36",
     "kind": "pap",
