@@ -1,10 +1,10 @@
 {
  "date": "2026-12-14",
  "counts": {
-  "podsumowania": 6,
+  "podsumowania": 8,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 6,
   "swiat_rynki": 3,
   "energetyka_surowce": 1,
@@ -12,13 +12,31 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 15
  },
- "duplicatesRemoved": 8,
- "total": 39,
+ "duplicatesRemoved": 9,
+ "total": 45,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Azji na giełdach przewaga wzrostów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446759",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Azji przewaga wzrostów, odbicie spółek tech; Nikkei 225 w górę o 1,94%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/dzien-na-rynkach-w-azji-przewaga-wzrostow-odbicie-spolek-tech-nikkei-225-w-gore",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
@@ -47,20 +65,20 @@
     "flags": []
    },
    {
+    "time": "06:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tydzień w kraju: szczegóły CPI za XI, powołania Senatu do RPP, saldo C/A, aukcja zamiany MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/tydzien-w-kraju-szczegoly-cpi-za-xi-powolania-senatu-do-rpp-saldo-ca-aukcja",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:31",
     "kind": "pap",
     "ticker": null,
     "title": "Przegląd prasy gospodarczej w poniedziałek, 14 grudnia",
     "url": "https://bossa.pl/analizy/komunikaty#message-446736",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "06:30",
-    "kind": "pap",
-    "ticker": null,
-    "title": "TYDZIEŃ W KRAJU: Szczegóły CPI za XI, powołania Senatu do RPP, saldo C/A, aukcja zamiany MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-446735",
     "src": "bossa",
     "flags": []
    },
@@ -95,7 +113,19 @@
     "flags": []
    }
   ],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "08:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska i Foxconn podpiszą w środę umowę JV ws. fabryki samochodów elektrycznych – MAP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/polska-i-foxconn-podpisza-w-srode-umowe-jv-ws-fabryki-samochodow-elektrycznych",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "makro_pl": [
    {
     "time": "07:36",
@@ -197,6 +227,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF wyznaczyła bufory O-SII dla 10 banków – PKO BP z najwyższym wskaźnikiem 2%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/knf-wyznaczyla-bufory-o-sii-dla-10-bankow-pko-bp-z-najwyzszym-wskaznikiem-2",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W środę podpisanie joint venture z Foxconn ws. fabryki samochodów elektrycznych - szef MAP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446758",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:15",
     "kind": "pap",
