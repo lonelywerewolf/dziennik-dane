@@ -4,8 +4,8 @@
   "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 16,
-  "korporacyjne": 27,
-  "makro_pl": 18,
+  "korporacyjne": 28,
+  "makro_pl": 20,
   "swiat_rynki": 10,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
@@ -15,7 +15,7 @@
   "pozostale": 44
  },
  "duplicatesRemoved": 41,
- "total": 187,
+ "total": 190,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -327,6 +327,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "14:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SEVENET S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% głosów na ZWZA z dnia 2026.12.07",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272895",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "13:48",
     "kind": "espi",
     "ticker": null,
@@ -620,12 +631,30 @@
   ],
   "makro_pl": [
    {
+    "time": "14:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Deficyt C/A w październiku '26 wyniósł 1.585 mln euro vs konsensus deficytu 955,0 mln euro - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446857",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:52",
     "kind": "pap",
     "ticker": null,
     "title": "FROZEN WAY SA (16/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
     "url": "https://bossa.pl/analizy/komunikaty#message-446856",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Deficyt na rachunku bieżącym Polski w październiku 2026 r. wyniósł 1 585 mln euro vs konsensus 955 mln euro – NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/deficyt-na-rachunku-biezacym-polski-w-pazdzierniku-2026-r-wyniosl-1-585-mln",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
