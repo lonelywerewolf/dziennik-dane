@@ -4,7 +4,7 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 16,
-  "korporacyjne": 58,
+  "korporacyjne": 60,
   "makro_pl": 36,
   "swiat_rynki": 23,
   "energetyka_surowce": 13,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 73
+  "pozostale": 75
  },
- "duplicatesRemoved": 97,
- "total": 356,
+ "duplicatesRemoved": 98,
+ "total": 361,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -402,6 +402,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wojciech Rybak nowym wiceprezesem Alior Banku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/wojciech-rybak-nowym-wiceprezesem-alior-banku",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "18:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUDIMEX: Budowa odcinków autostrady D35 w Republice Czeskiej – zawarcie umowy na ‎projektowanie i budowę przez konsorcjum z udziałem spółki zależnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272947",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:22",
     "kind": "pap",
@@ -1819,6 +1841,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW aktualizuje listę spółek w programie SuperAnimator od 1 stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261214/gpw-aktualizuje-liste-spolek-w-programie-superanimator-od-1-stycznia-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat",
+    "url": "https://bossa.pl/analizy/komunikaty#message-446977",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:00",
     "kind": "news",
