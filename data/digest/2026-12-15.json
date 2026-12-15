@@ -4,8 +4,8 @@
   "podsumowania": 16,
   "wyniki": 5,
   "rekomendacje": 3,
-  "korporacyjne": 54,
-  "makro_pl": 56,
+  "korporacyjne": 56,
+  "makro_pl": 57,
   "swiat_rynki": 17,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 78
  },
- "duplicatesRemoved": 89,
- "total": 343,
+ "duplicatesRemoved": 90,
+ "total": 347,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -249,6 +249,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MERCATOR MEDICAL S.A.: Uchwała Zarządu w sprawie warunkowej wypłaty zaliczki na poczet przewidywanej dywidendy za rok obrotowy 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273083",
+    "src": "bossa",
+    "flags": [
+     "dywidenda",
+     "zarząd"
+    ]
+   },
+   {
+    "time": "18:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PE za dodatkowymi bezpłatnymi uprawnieniami do emisji CO2 dla przemysłu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447264",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "18:32",
     "kind": "espi",
@@ -822,6 +845,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kruk przydzielił obligacje o wartości 450 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447265",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:32",
     "kind": "pap",
