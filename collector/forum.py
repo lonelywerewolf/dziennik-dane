@@ -373,12 +373,40 @@ def forum():
     inbox["updated"] = NOW.isoformat(timespec="minutes")
     jsave(P("inbox.json"), inbox)
     jsave(P("state.json"), state)
+    try:
+        _radar(state)
+    except Exception as e:
+        st["radarError"] = repr(e)[:120]
     jar_save(seed_hash)
     # do publicznego statusu tylko liczniki; do Telegrama krótki skrót (prywatny kanał Szymona)
     st.update(pages=pages, topics=seen_topics, tracked=sum(1 for r in state["topics"].values() if r.get("ticker")),
               new=len(recent), baseline=len(new_posts) - len(recent))
     st["_telegram"] = _tg_digest(recent, st)
     return st
+
+
+def _radar(state):
+    """Radar PA (prywatne repo): dzienne migawki liczby odpowiedzi we wszystkich wątkach spółek → gdzie dyskusja rośnie najszybciej (7 dni). Bez dodatkowych zapytań."""
+    r = jload(P("radar.json"), {"snap": {}})
+    today = NOW.date().isoformat()
+    r["snap"][today] = {tid: rec.get("replies") or 0 for tid, rec in state["topics"].items()}
+    r["snap"] = {d: r["snap"][d] for d in sorted(r["snap"])[-15:]}
+    week_ago = (NOW.date() - dt.timedelta(days=7)).isoformat()
+    olds = [d for d in sorted(r["snap"]) if d <= week_ago] or sorted(r["snap"])
+    base_date = olds[-1] if olds[-1] <= week_ago else olds[0]
+    base = r["snap"][base_date]
+    rows = []
+    for tid, rec in state["topics"].items():
+        if (rec.get("ticker") or "").startswith("_"):
+            continue
+        delta = (rec.get("replies") or 0) - base.get(tid, 0 if base_date != today else rec.get("replies") or 0)
+        if delta > 0:
+            rows.append({"t": tid, "title": rec.get("title"), "ticker": rec.get("ticker") or topic_ticker(rec.get("title") or ""),
+                         "tracked": bool(rec.get("ticker")), "delta": delta, "replies": rec.get("replies"), "last": rec.get("last"),
+                         "url": f"{BASE}viewtopic.php?t={tid}&sd=d"})
+    rows.sort(key=lambda x: -x["delta"])
+    r.update(top=rows[:20], baseDate=base_date, updated=NOW.isoformat(timespec="minutes"))
+    jsave(P("radar.json"), r)
 
 
 def _tg_digest(posts, st):
