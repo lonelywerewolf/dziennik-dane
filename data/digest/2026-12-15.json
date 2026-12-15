@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 1,
   "korporacyjne": 2,
-  "makro_pl": 7,
-  "swiat_rynki": 1,
-  "energetyka_surowce": 2,
+  "makro_pl": 8,
+  "swiat_rynki": 2,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 11
+  "pozostale": 12
  },
- "duplicatesRemoved": 10,
- "total": 40,
+ "duplicatesRemoved": 11,
+ "total": 45,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -113,6 +113,15 @@
   ],
   "makro_pl": [
    {
+    "time": "08:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447034",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:04",
     "kind": "pap",
     "ticker": null,
@@ -178,6 +187,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "08:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi na LME spadają do najniższego poziomu od roku – obawy o AI i podwyżki stóp w USA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/ceny-miedzi-na-lme-spadaja-do-najnizszego-poziomu-od-roku-obawy-o-ai-i-podwyzki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:03",
     "kind": "news",
     "ticker": null,
@@ -188,6 +206,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "08:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W kolejnych dniach niższe ceny paliw na stacjach - minister energii",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447036",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:35",
     "kind": "pap",
@@ -212,6 +239,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:40",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska wśród krajów UE o najwyższym poziomie satysfakcji z życia w 2025 r. - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/polska-wsrod-krajow-ue-o-najwyzszym-poziomie-satysfakcji-z-zycia-w-2025-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:37",
     "kind": "pap",
