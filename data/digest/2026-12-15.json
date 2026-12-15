@@ -4,7 +4,7 @@
   "podsumowania": 16,
   "wyniki": 5,
   "rekomendacje": 3,
-  "korporacyjne": 64,
+  "korporacyjne": 65,
   "makro_pl": 63,
   "swiat_rynki": 19,
   "energetyka_surowce": 10,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 15,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 82
+  "pozostale": 84
  },
  "duplicatesRemoved": 93,
- "total": 372,
+ "total": 375,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -249,6 +249,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Marvipol Development: do 50 000 obligacji serii P2026A dopuszczonych do obrotu na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/marvipol-development-do-50-000-obligacji-serii-p2026a-dopuszczonych-do-obrotu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "20:04",
     "kind": "pap",
@@ -1919,12 +1928,30 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "20:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Milisystem: 74 817 892 akcji serii D wprowadzonych do obrotu na NewConnect",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/milisystem-74-817-892-akcji-serii-d-wprowadzonych-do-obrotu-na-newconnect",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "20:02",
     "kind": "pap",
     "ticker": null,
     "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki MILISYSTEM S.A.",
     "url": "https://bossa.pl/analizy/komunikaty#message-447285",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "20:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "Soho Development: 193,86 mln akcji serii G dopuszczonych do obrotu na Głównym Rynku GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/soho-development-19386-mln-akcji-serii-g-dopuszczonych-do-obrotu-na-glownym",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
