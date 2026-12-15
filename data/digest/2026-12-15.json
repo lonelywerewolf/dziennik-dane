@@ -1,24 +1,42 @@
 {
  "date": "2026-12-15",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 14,
   "wyniki": 2,
   "rekomendacje": 3,
   "korporacyjne": 47,
   "makro_pl": 53,
   "swiat_rynki": 17,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 8,
   "nieruchomosci": 1,
   "fundusze_drobne": 12,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 69
+  "pozostale": 70
  },
- "duplicatesRemoved": 77,
- "total": 300,
+ "duplicatesRemoved": 78,
+ "total": 305,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: EUR/PLN kolejny dzień oddala się od szczytów; rentowności SPW w górę",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447234",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:50",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - wtorek, 15 grudnia 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/skrot-wiadomosci-wtorek-15-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:29",
     "kind": "news",
@@ -1313,6 +1331,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny energii na TGE trzykrotnie wyższe niż rok temu – Instrat i HIPH apelują o interwencję ministra",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/ceny-energii-na-tge-trzykrotnie-wyzsze-niz-rok-temu-instrat-i-hiph-apeluja-o",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:55",
     "kind": "pap",
     "ticker": null,
@@ -1500,6 +1527,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Komunikat po posiedzeniu Rady Ministrów (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447233",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:50",
     "kind": "news",
