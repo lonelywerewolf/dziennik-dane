@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 43,
-  "makro_pl": 48,
+  "korporacyjne": 44,
+  "makro_pl": 49,
   "swiat_rynki": 16,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 9,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 62
+  "pozostale": 63
  },
- "duplicatesRemoved": 61,
- "total": 262,
+ "duplicatesRemoved": 71,
+ "total": 275,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -171,6 +171,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BENEFIT SYSTEMS S.A.: Korekta raportu bieżącego nr 56/2026: Uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie Benefit Systems S.A. w dniu 15 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273054",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "15:55",
     "kind": "news",
@@ -626,6 +637,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "16:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Deficyt budżetu po listopadzie 2026 r. wyniósł ok. 208,7 mld zł – MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/deficyt-budzetu-po-listopadzie-2026-r-wyniosl-ok-2087-mld-zl-mf",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:02",
     "kind": "espi",
@@ -1359,12 +1379,30 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "16:01",
-    "kind": "pap",
+    "time": "16:11",
+    "kind": "news",
     "ticker": null,
-    "title": "Liczba nowych rejestracji osobowych aut elektrycznych w XI spadła o 36,0 proc. rdr - PZPM",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447200",
-    "src": "bossa",
+    "title": "Stan środków walutowych na koniec listopada wyniósł ok. 8,1 mld euro - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/stan-srodkow-walutowych-na-koniec-listopada-wyniosl-ok-81-mld-euro-mf",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Liczba nowych rejestracji osobowych aut elektrycznych w XI spadła o 36% rdr - PZPM",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/liczba-nowych-rejestracji-osobowych-aut-elektrycznych-w-xi-spadla-o-36-rdr-pzpm",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "PARP przeznaczy 58 mln euro na wsparcie zielonych innowacji w przedsiębiorstwach",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/parp-przeznaczy-58-mln-euro-na-wsparcie-zielonych-innowacji-w",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1409,15 +1447,6 @@
     "ticker": null,
     "title": "KPRM: Premier o szczycie G20: Imponujący pokaz jedności europejskiego stanowiska wobec Rosji (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-447177",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "15:20",
-    "kind": "pap",
-    "ticker": null,
-    "title": "PARP przeznaczy 58 mln euro na wsparcie zielonych innowacji w przedsiębiorstwach",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447172",
     "src": "bossa",
     "flags": []
    },
