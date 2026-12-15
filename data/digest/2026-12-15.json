@@ -1,24 +1,33 @@
 {
  "date": "2026-12-15",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 44,
-  "makro_pl": 51,
+  "korporacyjne": 45,
+  "makro_pl": 53,
   "swiat_rynki": 17,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 10,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 63
+  "pozostale": 64
  },
- "duplicatesRemoved": 74,
- "total": 282,
+ "duplicatesRemoved": 76,
+ "total": 289,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: WIG20 spada do ok. 3975 pkt.; motorem zniżek banki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/dzien-na-gpw-wig20-spada-do-ok-3975-pkt-motorem-znizek-banki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:23",
     "kind": "news",
@@ -171,6 +180,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CDRL S.A.: Informacja o transakcjach osoby pełniącej obowiązki zarządcze, otrzymana w trybie art. 19 ust. 1 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273065",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "16:03",
     "kind": "espi",
@@ -638,6 +659,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przy dużej niepewności strategia wait and see w polityce pieniężnej jest najlepsza – kandydatka do RPP Leszczyna",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/przy-duzej-niepewnosci-strategia-wait-and-see-w-polityce-pienieznej-jest",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:20",
     "kind": "pap",
     "ticker": null,
@@ -653,6 +683,15 @@
     "title": "Przy niepewności strategia wait and see najlepsza, nie warto reagować nerwowo na CPI - Leszczyna, kandydatka do RPP",
     "url": "https://bossa.pl/analizy/komunikaty#message-447217",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "RPP pilnuje siły nabywczej złotego, nie kursu – złoty powinien się umocnić – Leszczyna, kandydatka do RPP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/rpp-pilnuje-sily-nabywczej-zlotego-nie-kursu-zloty-powinien-sie-umocnic",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1099,12 +1138,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "16:21",
-    "kind": "pap",
+    "time": "16:29",
+    "kind": "news",
     "ticker": null,
     "title": "Euro w EBC: 1,0733 USD i 173,92 JPY",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447219",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/euro-w-ebc-10733-usd-i-17392-jpy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1414,6 +1453,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BENEFIT SYSTEMS S.A.: Powołanie Członków Rady Nadzorczej Benefit Systems S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273064",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:11",
     "kind": "news",
