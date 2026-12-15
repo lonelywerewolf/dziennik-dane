@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 30,
+  "korporacyjne": 31,
   "makro_pl": 32,
   "swiat_rynki": 14,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 7,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 51
+  "pozostale": 52
  },
- "duplicatesRemoved": 55,
- "total": 208,
+ "duplicatesRemoved": 56,
+ "total": 212,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -162,6 +162,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ALIOR BANK S.A.: Zwołanie Nadzwyczajnego Walnego Zgromadzenia Alior Banku S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273039",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:00",
     "kind": "espi",
@@ -946,6 +955,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447165",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:13",
     "kind": "news",
     "ticker": null,
@@ -1003,6 +1021,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TELESTRADA S.A.: Zawiadomienie o wpisaniu obniżenia kapitału Telestrada S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273038",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:02",
     "kind": "pap",
