@@ -4,9 +4,9 @@
   "podsumowania": 7,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 2,
+  "korporacyjne": 3,
   "makro_pl": 10,
-  "swiat_rynki": 2,
+  "swiat_rynki": 3,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 16
  },
  "duplicatesRemoved": 16,
- "total": 57,
+ "total": 59,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -96,6 +96,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "09:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grodno podsumowuje połowę roku finansowego 2026/2027",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/grodno-podsumowuje-polowe-roku-finansowego-20262027",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "08:34",
     "kind": "espi",
@@ -213,6 +224,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "08:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Creotech Quantum pozyskała blisko 1,2 mln zł dofinansowania na realizację międzynarodowego projektu ACCURACY z Merqury Cybersecurity",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/creotech-quantum-pozyskala-blisko-12-mln-zl-dofinansowania-na-realizacje",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:36",
     "kind": "news",
