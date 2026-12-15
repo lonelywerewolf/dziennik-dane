@@ -4,18 +4,18 @@
   "podsumowania": 16,
   "wyniki": 5,
   "rekomendacje": 3,
-  "korporacyjne": 56,
-  "makro_pl": 57,
-  "swiat_rynki": 17,
-  "energetyka_surowce": 8,
+  "korporacyjne": 59,
+  "makro_pl": 58,
+  "swiat_rynki": 18,
+  "energetyka_surowce": 9,
   "nieruchomosci": 2,
   "fundusze_drobne": 15,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 78
  },
- "duplicatesRemoved": 90,
- "total": 347,
+ "duplicatesRemoved": 91,
+ "total": 354,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -249,6 +249,35 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLIMEX-MOSTOSTAL: Informacja o transakcji na akcjach Spółki uzyskana w trybie art. 19 MAR.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273087",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "18:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MULTIQURE S.A.: Informacja o zwołaniu Nadzwyczajnego Walnego Zgromadzenia MultiQure S.A. wraz z treścią projektów uchwał",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273086",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MERCATOR MEDICAL S.A.: Zwołanie Nadzwyczajnego Walnego Zgromadzenia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273085",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:42",
     "kind": "espi",
@@ -846,11 +875,20 @@
   ],
   "makro_pl": [
    {
-    "time": "18:40",
-    "kind": "pap",
+    "time": "18:50",
+    "kind": "news",
     "ticker": null,
     "title": "Kruk przydzielił obligacje o wartości 450 mln zł",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447265",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/kruk-przydzielil-obligacje-o-wartosci-450-mln-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLIMEX-MOSTOSTAL: Zamiana obligacji zamiennych na akcje Spółki.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273084",
     "src": "bossa",
     "flags": []
    },
@@ -1361,6 +1399,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447268",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:29",
     "kind": "news",
     "ticker": null,
@@ -1515,6 +1562,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "18:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "PE przyjął przepisy zwiększające pulę bezpłatnych uprawnień CO2 dla energochłonnego przemysłu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/pe-przyjal-przepisy-zwiekszajace-pule-bezplatnych-uprawnien-co2-dla",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "news",
