@@ -1,10 +1,10 @@
 {
  "date": "2026-12-15",
  "counts": {
-  "podsumowania": 10,
+  "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 23,
+  "korporacyjne": 27,
   "makro_pl": 32,
   "swiat_rynki": 14,
   "energetyka_surowce": 4,
@@ -12,13 +12,24 @@
   "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 48
+  "pozostale": 49
  },
- "duplicatesRemoved": 53,
- "total": 195,
+ "duplicatesRemoved": 55,
+ "total": 203,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "14:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: futures w USA zwyżkują; dane o PPI i wyniki Oracle w centrum uwagi",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/dzien-na-rynkach-futures-w-usa-zwyzkuja-dane-o-ppi-i-wyniki-oracle-w-centrum",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "11:07",
     "kind": "news",
@@ -151,6 +162,48 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Lepsze połączenia kolejowe między Podkarpaciem a Lubelszczyzną (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447156",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PE poparł kandydaturę Pablo Hernandeza de Cosa na prezesa EBC",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447154",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VIVID GAMES S.A.: Wykaz Akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 15. grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273032",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "14:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Parlament Europejski poparł kandydaturę Hernandeza de Cosa na prezesa EBC",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/parlament-europejski-poparl-kandydature-hernandeza-de-cosa-na-prezesa-ebc",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "14:42",
     "kind": "espi",
@@ -921,6 +974,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 14.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273033",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:41",
     "kind": "pap",
