@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 2,
   "korporacyjne": 6,
-  "makro_pl": 17,
+  "makro_pl": 18,
   "swiat_rynki": 6,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 23
  },
  "duplicatesRemoved": 20,
- "total": 83,
+ "total": 87,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -192,6 +192,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rok 2027 dobry dla obligacji; rentowności SPW mogą spaść o ok. 100 pb - PKO BP (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447062",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:47",
     "kind": "news",
@@ -436,6 +445,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TALEX: Uzyskanie kUzyskanie kolejnych zamówień od jednego podmiotu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272976",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Holcim Polska inwestuje 188 mln zł w rozwój Cementowni Małogoszcz",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447061",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447060",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:57",
     "kind": "news",
