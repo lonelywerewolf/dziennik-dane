@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 9,
+  "korporacyjne": 10,
   "makro_pl": 23,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
@@ -15,7 +15,7 @@
   "pozostale": 27
  },
  "duplicatesRemoved": 25,
- "total": 108,
+ "total": 109,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEEIN S.A.: Powiadomienie o transakcji na akcjach beeIN S.A. dokonanej przez Członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272984",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "11:14",
     "kind": "espi",
