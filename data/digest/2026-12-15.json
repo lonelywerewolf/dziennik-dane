@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 21,
+  "korporacyjne": 23,
   "makro_pl": 32,
-  "swiat_rynki": 13,
+  "swiat_rynki": 14,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 46
+  "pozostale": 48
  },
  "duplicatesRemoved": 53,
- "total": 190,
+ "total": 195,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -151,6 +151,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Powiadomienie od Venture Fundusz Inwestycyjny Zamknięty o transakcjach na akcjach Spółki otrzymane w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273031",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "14:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Inside Park S. A.: Zawarcie przez spółkę zależną Emitenta warunkowej umowy dzierżawy oraz ustanowienie zabezpieczeń",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273030",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:26",
     "kind": "espi",
@@ -665,6 +687,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PPI w USA w XI: +5,7 proc. rdr. Konsensus: +5,9 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447147",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:04",
     "kind": "pap",
     "ticker": null,
@@ -890,6 +921,26 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MADKOM SA (27/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447149",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:41",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Zabka: Zawiadomienie dotyczące znacznego pakietu akcji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273028",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "14:26",
     "kind": "pap",
