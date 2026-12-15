@@ -5,17 +5,17 @@
   "wyniki": 5,
   "rekomendacje": 3,
   "korporacyjne": 62,
-  "makro_pl": 58,
+  "makro_pl": 60,
   "swiat_rynki": 18,
   "energetyka_surowce": 9,
   "nieruchomosci": 2,
   "fundusze_drobne": 15,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 80
+  "pozostale": 81
  },
- "duplicatesRemoved": 91,
- "total": 359,
+ "duplicatesRemoved": 92,
+ "total": 363,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -905,6 +905,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "19:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF POLSKIE AKCJE I OBLIGACJE 60/40 PORTFELOWY FIZ: ZFP-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273091",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "ANWIM: przedterminowy wykup obligacji serii D – zakończenie obrotu na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/anwim-przedterminowy-wykup-obligacji-serii-d-zakonczenie-obrotu-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:50",
     "kind": "news",
@@ -1835,6 +1853,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat - ANWIM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447279",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:17",
     "kind": "espi",
