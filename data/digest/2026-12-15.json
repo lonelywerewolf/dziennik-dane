@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 20,
-  "makro_pl": 31,
+  "korporacyjne": 21,
+  "makro_pl": 32,
   "swiat_rynki": 13,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 44
+  "pozostale": 46
  },
- "duplicatesRemoved": 52,
- "total": 185,
+ "duplicatesRemoved": 53,
+ "total": 190,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -151,6 +151,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BENEFIT SYSTEMS S.A.: Uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie Benefit Systems S.A. w dniu 15 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273027",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:07",
     "kind": "pap",
@@ -365,6 +374,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKP PLK wykorzystała rekordowe 11,5 mld zł z KPO",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/pkp-plk-wykorzystala-rekordowe-115-mld-zl-z-kpo",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:10",
     "kind": "news",
@@ -872,6 +890,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Senat: Jak naprawić internet? Ruszają lokalne narady obywatelskie w całej Polsce (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447145",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:24",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Resolutions of the Board of Directors of Sopharma AD on capital increases through the exercise of warrants",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273026",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:11",
     "kind": "espi",
