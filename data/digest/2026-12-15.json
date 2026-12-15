@@ -1,12 +1,12 @@
 {
  "date": "2026-12-15",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 4,
-  "makro_pl": 15,
-  "swiat_rynki": 3,
+  "korporacyjne": 5,
+  "makro_pl": 17,
+  "swiat_rynki": 4,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -14,11 +14,20 @@
   "obserwowane": 0,
   "pozostale": 18
  },
- "duplicatesRemoved": 18,
- "total": 70,
+ "duplicatesRemoved": 19,
+ "total": 76,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Europie na giełdach 4. sesja ze spadkami indeksów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/dzien-na-rynkach-w-europie-na-gieldach-4-sesja-ze-spadkami-indeksow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:40",
     "kind": "pap",
@@ -106,6 +115,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "09:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Finalizacja negocjacji umowy na budowę I elektrowni jądrowej w kolejnych tygodniach - Motyka",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447056",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "09:34",
     "kind": "espi",
     "ticker": null,
@@ -152,6 +172,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Import z Chin do Polski po 10 miesiącach wzrósł o 15,5% rdr do 55,5 mld euro – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/import-z-chin-do-polski-po-10-miesiacach-wzrosl-o-155-rdr-do-555-mld-euro-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Import z Chin do Polski po 10 m-cach wzrósł o 15,5 proc. rdr w euro i o 19,8 proc. w USD - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447054",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:43",
     "kind": "news",
@@ -289,6 +327,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny gazu w Europie rosną po ataku na katarski statek z LNG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447055",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:53",
     "kind": "news",
