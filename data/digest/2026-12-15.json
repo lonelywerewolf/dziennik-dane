@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 45,
+  "korporacyjne": 47,
   "makro_pl": 53,
   "swiat_rynki": 17,
-  "energetyka_surowce": 6,
+  "energetyka_surowce": 7,
   "nieruchomosci": 1,
-  "fundusze_drobne": 11,
+  "fundusze_drobne": 12,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 66
+  "pozostale": 69
  },
- "duplicatesRemoved": 76,
- "total": 292,
+ "duplicatesRemoved": 77,
+ "total": 300,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -180,6 +180,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BNP PARIBAS BANK POLSKA SA: Uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie BNP Paribas Bank Polska S.A. w dniu 15 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273071",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Zabka: Zwiększenie kwoty kredytu odnawialnego udzielonego na podstawie umowy kredytów senioralnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273068",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "16:31",
     "kind": "espi",
@@ -1293,6 +1313,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "16:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Instrat i HIPH apelują do ministra energii o interwencję w związku z rosnącymi cenami prądu dla przemysłu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447231",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:37",
     "kind": "news",
     "ticker": null,
@@ -1359,6 +1388,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "16:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANCO SANTANDER S.A.: Resolutions adopted by the Extraordinary General Shareholders’ Meeting of Banco Santander, S.A., held on 15 December 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273069",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:45",
     "kind": "pap",
@@ -1463,6 +1501,24 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "16:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "KE chce przyspieszyć gospodarkę o obiegu zamkniętym – oszczędności 3,8 mld EUR rocznie i odzysk surowców krytycznych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/ke-chce-przyspieszyc-gospodarke-o-obiegu-zamknietym-oszczednosci-38-mld-eur",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "UNIBEP S.A.: Doręczenie nakazu zapłaty, pozwu oraz wniesienie sprzeciwu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273067",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:44",
     "kind": "espi",
     "ticker": null,
@@ -1478,6 +1534,15 @@
     "title": "KE chce przyspieszyć rozwój gospodarki o obiegu zamkniętym",
     "url": "https://bossa.pl/analizy/komunikaty#message-447223",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Parlament Europejski za złagodzeniem zakazu silników spalinowych po 2035 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/parlament-europejski-za-zlagodzeniem-zakazu-silnikow-spalinowych-po-2035-r",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
