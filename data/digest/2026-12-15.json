@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 27,
+  "korporacyjne": 30,
   "makro_pl": 32,
   "swiat_rynki": 14,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 51
  },
  "duplicatesRemoved": 55,
- "total": 203,
+ "total": 208,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -162,6 +162,35 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PEPEES: Otrzymanie powiadomienia z art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273036",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "14:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VIVID GAMES S.A.: Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273035",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZENERIS PROJEKTY S.A.: Uzupełnienie porządku obrad Nadzwyczajnego Walnego Zgromadzenia Spółki zwołanego na dzień 12 stycznia 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273034",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:50",
     "kind": "pap",
@@ -974,6 +1003,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TELESTRADA SA (52/2026) Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447162",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "INPRO SA (3/2026) Informacja o stanie stosowania Dobrych Praktyk 2021",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447160",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:52",
     "kind": "espi",
