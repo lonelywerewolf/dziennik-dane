@@ -6,16 +6,16 @@
   "rekomendacje": 2,
   "korporacyjne": 15,
   "makro_pl": 29,
-  "swiat_rynki": 10,
+  "swiat_rynki": 11,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 38
+  "pozostale": 41
  },
- "duplicatesRemoved": 51,
- "total": 165,
+ "duplicatesRemoved": 52,
+ "total": 172,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -569,6 +569,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW tytułów uczestnictwa emitowanych przez OK ETF mWIG40TR+ PORTFELOWY FIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447132",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:58",
     "kind": "pap",
     "ticker": null,
@@ -710,6 +719,24 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "13:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu certyfikaty inwestycyjne OK ETF mWIG40TR+ Portfelowy FIZ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/gpw-wprowadza-do-obrotu-certyfikaty-inwestycyjne-ok-etf-mwig40tr-portfelowy-fiz",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza certyfikaty inwestycyjne OK ETF mWIG40TR+ Portfelowy FIZ do obrotu na rynku podstawowym",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/gpw-dopuszcza-certyfikaty-inwestycyjne-ok-etf-mwig40tr-portfelowy-fiz-do-obrotu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:57",
     "kind": "espi",
     "ticker": null,
@@ -749,6 +776,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w środę wyniesie 5,88 zł/l, dla ON 6,84 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447135",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BNP PARIBAS BANK POLSKA SA: Powołanie członka Rady Nadzorczej BNP Paribas Bank Polska S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273021",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DRAW DISTANCE SA: Rozszerzenie współpracy z So It Goes Entertainment",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273020",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:00",
     "kind": "pap",
