@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 42,
-  "makro_pl": 43,
+  "korporacyjne": 43,
+  "makro_pl": 48,
   "swiat_rynki": 16,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 9,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 62
  },
- "duplicatesRemoved": 59,
- "total": 250,
+ "duplicatesRemoved": 61,
+ "total": 262,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -171,6 +171,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rząd przyjął projekt: zakaz podwyższania ceny mieszkania po umowie i wyższy zwrot opłaty rezerwacyjnej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/rzad-przyjal-projekt-zakaz-podwyzszania-ceny-mieszkania-po-umowie-i-wyzszy",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:48",
     "kind": "espi",
@@ -616,12 +627,57 @@
   ],
   "makro_pl": [
    {
+    "time": "16:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF OBLIGACJI SKARBOWYCH DŁUGOTERMINOWYCH PORTFELOWY FIZ: Informacja o pokrywaniu kosztów Funduszu przez Towarzystwo",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273053",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Osłabienie waluty ważnym wentylem bezpieczeństwa dla gospodarki - Piątkowski, kandydat do RPP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447202",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF POLSKIE AKCJE I OBLIGACJE 60/40 PORTFELOWY FIZ: Informacja o niepobieraniu wynagrodzenia przez Towarzystwo",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273049",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wejście Polski do strefy euro w przyszłości, nie należy się spieszyć - Piątkowski, kandydat do RPP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447194",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:51",
     "kind": "pap",
     "ticker": null,
     "title": "Komisja Senatu pozytywnie rekomenduje Leszczynę i Piątkowskiego do RPP",
     "url": "https://bossa.pl/analizy/komunikaty#message-447193",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Senacka komisja rekomenduje Leszczynę i Piątkowskiego do RPP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/senacka-komisja-rekomenduje-leszczyne-i-piatkowskiego-do-rpp",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1218,6 +1274,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447199",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:36",
     "kind": "pap",
     "ticker": null,
@@ -1293,6 +1358,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba nowych rejestracji osobowych aut elektrycznych w XI spadła o 36,0 proc. rdr - PZPM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447200",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Senat: Debata poświęcona sytuacji na Białorusi (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447198",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANCO SANTANDER S.A.: Santander expects to exceed €15 billion in underlying profit for 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273050",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:31",
     "kind": "news",
