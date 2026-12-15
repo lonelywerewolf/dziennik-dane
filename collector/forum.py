@@ -28,6 +28,8 @@ def topic_ticker(title):
 BASE = "https://portalanaliz.pl/forum/"
 SECTIONS = [3, 26]             # 3 = SPÓŁKI NOTOWANE NA GPW, 26 = SPÓŁKI Z GIEŁD ZAGRANICZNYCH (wątki spółek)
 GENERAL = {7: "_PORTFELE", 2: "_EDUKACJA"}   # działy ogólne z analizami: 7 = O NAS, NASZE PORTFELE I TRANSAKCJE; 2 = EDUKACJA
+# wątki ogólne w działach spółek śledzone na stałe (pomysły, makro): id wątku → znacznik
+PINNED = {"3": "_POMYSLY", "216": "_KACIK", "208": "_MAKRO", "791": "_MAKRO"}
 GENERAL_MAX_TOPICS = 6         # na przebieg: tylko wątki z nową aktywnością, łagodnie
 LIST_PAGES = 2                 # co godzinę: 2 pierwsze strony działu (wątki z nową aktywnością są na górze)
 FULL_LIST_EVERY_H = 24         # pełna lista działu raz na dobę (mapa wątek → spółka)
@@ -237,6 +239,9 @@ def forum():
             tk = topic_ticker(rec.get("title"))
             if tk:
                 rec.update(ticker=tk, dirty=True)
+    for tid, tag in PINNED.items():
+        if tid in state["topics"] and state["topics"][tid].get("ticker") != tag:
+            state["topics"][tid].update(ticker=tag, dirty=True)
     new_posts, seen_topics, pages = [], 0, 0
     try:
         for f in SECTIONS:
@@ -261,7 +266,7 @@ def forum():
                 for tp in tops:
                     seen_topics += 1
                     old = state["topics"].get(tp["t"], {})
-                    tk = old.get("ticker") or topic_ticker(tp["title"])
+                    tk = PINNED.get(str(tp["t"])) or old.get("ticker") or topic_ticker(tp["title"])
                     rec = {**old, "title": tp["title"], "ticker": tk, "replies": tp["replies"], "last": tp["last"]}
                     changed = (tp["last"] and tp["last"] != old.get("last")) or (tp["replies"] is not None and tp["replies"] != old.get("replies"))
                     rec["dirty"] = bool(tk) and (changed or not old.get("lastPost") or old.get("dirty", False))
@@ -291,8 +296,12 @@ def forum():
                     if (p.get("images") or p.get("files")) and (not first_time or recent_enough):
                         p["media"] = save_media(p, rec["ticker"])
                     p.pop("images", None); p.pop("files", None)
+                    pinned = rec["ticker"].startswith("_")
+                    if pinned:
+                        p["mentions"] = sorted({t for t in (match_ticker(seg) for seg in re.split(r"[.\n]", p["text"])) if t})
+                    fresh_2d = (p.get("time") or "") >= (NOW - dt.timedelta(days=2)).isoformat()[:10]
                     p.update(ticker=rec["ticker"], topic=tid, topicTitle=rec["title"],
-                             url=f"{BASE}viewtopic.php?p={p['id']}#p{p['id']}", baseline=first_time,
+                             url=f"{BASE}viewtopic.php?p={p['id']}#p{p['id']}", baseline=first_time and not (pinned and fresh_2d),
                              fetchedAt=NOW.isoformat(timespec="minutes"))
                     new_posts.append(p)
             rec["dirty"] = False
