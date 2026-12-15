@@ -4,9 +4,9 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 6,
-  "makro_pl": 18,
-  "swiat_rynki": 6,
+  "korporacyjne": 7,
+  "makro_pl": 20,
+  "swiat_rynki": 7,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 24
  },
- "duplicatesRemoved": 20,
- "total": 88,
+ "duplicatesRemoved": 21,
+ "total": 93,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -124,6 +124,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "11:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEST NFIZW: Spełnienie warunków zawieszających dotyczących zawartego przez Emitenta aneksu do Umowy o Kredyt Rewolwingowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272977",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "09:54",
     "kind": "pap",
     "ticker": null,
@@ -193,12 +204,30 @@
   ],
   "makro_pl": [
    {
+    "time": "10:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Struktura CPI w listopadzie potwierdza brak szerokiego rozlewania się szoku energii na ceny (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447065",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:39",
     "kind": "pap",
     "ticker": null,
     "title": "Rok 2027 dobry dla obligacji; rentowności SPW mogą spaść o ok. 100 pb - PKO BP (wywiad)",
     "url": "https://bossa.pl/analizy/komunikaty#message-447062",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wydatki na ochronę środowiska w Polsce w 2025 roku spadły o 6,2% rdr - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/wydatki-na-ochrone-srodowiska-w-polsce-w-2025-roku-spadly-o-62-rdr-gus",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -356,6 +385,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "11:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks ZEW w Niemczech w XII: +24 pkt. Konsensus: +28,8 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447068",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:23",
     "kind": "pap",
