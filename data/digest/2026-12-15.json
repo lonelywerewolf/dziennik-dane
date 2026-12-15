@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 12,
+  "korporacyjne": 13,
   "makro_pl": 28,
   "swiat_rynki": 8,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 31
+  "pozostale": 35
  },
- "duplicatesRemoved": 45,
- "total": 144,
+ "duplicatesRemoved": 50,
+ "total": 154,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Powiadomienie od osoby pełniącej obowiązki zarządcze o transakcji na akcjach Spółki otrzymane w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273012",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "12:33",
     "kind": "pap",
@@ -671,6 +683,42 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PATENTUS S.A.: Otrzymanie decyzji o wsparciu z Katowickiej Specjalnej Strefy Ekonomicznej S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273015",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zestawienie publikowanych w ostatnim czasie cen wybranych towarów (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/zestawienie-publikowanych-w-ostatnim-czasie-cen-wybranych-towarow-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rozwój sztucznej inteligencji skłoni w '27 banki do ponownego zdefiniowania strategii technologicznych - SAS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447113",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rozwój AI skłoni w 2027 r. banki do ponownego zdefiniowania strategii technologicznych – SAS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/rozwoj-ai-skloni-w-2027-r-banki-do-ponownego-zdefiniowania-strategii",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:21",
     "kind": "pap",
