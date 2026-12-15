@@ -1,33 +1,24 @@
 {
  "date": "2026-12-15",
  "counts": {
-  "podsumowania": 14,
-  "wyniki": 2,
+  "podsumowania": 13,
+  "wyniki": 3,
   "rekomendacje": 3,
   "korporacyjne": 47,
-  "makro_pl": 53,
+  "makro_pl": 54,
   "swiat_rynki": 17,
   "energetyka_surowce": 8,
-  "nieruchomosci": 1,
-  "fundusze_drobne": 12,
+  "nieruchomosci": 2,
+  "fundusze_drobne": 13,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 70
+  "pozostale": 74
  },
- "duplicatesRemoved": 78,
- "total": 305,
+ "duplicatesRemoved": 84,
+ "total": 318,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
-   {
-    "time": "17:08",
-    "kind": "pap",
-    "ticker": null,
-    "title": "DZIEŃ NA FX/FI: EUR/PLN kolejny dzień oddala się od szczytów; rentowności SPW w górę",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447234",
-    "src": "bossa",
-    "flags": []
-   },
    {
     "time": "16:50",
     "kind": "skrot",
@@ -149,6 +140,15 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "17:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Kolejkowo S.A.: Informacja o przychodach netto ze sprzedaży Emitenta za 11.2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273075",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:47",
     "kind": "news",
@@ -696,6 +696,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "EUR/PLN kolejny dzień oddala się od szczytów; rentowności SPW w górę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/eurpln-kolejny-dzien-oddala-sie-od-szczytow-rentownosci-spw-w-gore",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:29",
     "kind": "news",
@@ -1405,6 +1414,15 @@
   ],
   "nieruchomosci": [
    {
+    "time": "17:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MSWiA: W Malborku otwarto schron w ramach Programu Ochrony Ludności i Obrony Cywilnej. OLiOC wzmacnia bezpieczeństwo mieszkańców Polski (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447243",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:02",
     "kind": "espi",
     "ticker": null,
@@ -1415,6 +1433,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "17:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.11",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/ofe-wartosci-jednostek-rozrachunkowych-z-20261211",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:50",
     "kind": "espi",
@@ -1527,6 +1554,42 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Unibep zaskarżył nakaz zapłaty 215,1 mln zł na rzecz JB Investment",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/unibep-zaskarzyl-nakaz-zaplaty-2151-mln-zl-na-rzecz-jb-investment",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: 10 sądów podpisało Deklarację prostego języka (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447238",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WITTCHEN S.A.: Zakończenie skupu akcji własnych WITTCHEN S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273074",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOFTBLUE S.A.: Podpisanie protokołu odbioru wdrożenia systemu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273072",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:02",
     "kind": "pap",
