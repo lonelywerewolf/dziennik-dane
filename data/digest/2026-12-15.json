@@ -2,20 +2,20 @@
  "date": "2026-12-15",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 13,
-  "makro_pl": 28,
-  "swiat_rynki": 8,
+  "korporacyjne": 15,
+  "makro_pl": 29,
+  "swiat_rynki": 10,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 35
+  "pozostale": 38
  },
- "duplicatesRemoved": 50,
- "total": 154,
+ "duplicatesRemoved": 51,
+ "total": 165,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -110,7 +110,17 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "12:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przychody z ETS i narodowa koperta priorytetami Polski w dalszych negocjacjach budżetu UE - Bartol",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447121",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "rekomendacje": [
    {
     "time": "09:58",
@@ -132,6 +142,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TRUSTBTC S.A.: Ogłoszenie o zwołaniu Zwyczajnego Walnego Zgromadzenia na dzień 11.01.2027 r. wraz z projektami uchwał",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273019",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rada UE zatwierdziła przedłużenie umowy transportowej z Ukrainą",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447123",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "12:45",
     "kind": "espi",
@@ -275,6 +305,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TRUSTBTC SA (30/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447125",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:26",
     "kind": "espi",
@@ -530,6 +569,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NFOŚiGW rozpoczął nabór na wnioski o dofinansowania na systemowe magazyny ciepła",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447126",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "NFOŚiGW ruszył z naborem wniosków na magazyny ciepła w ciepłownictwie – program za 1 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/nfosigw-ruszyl-z-naborem-wnioskow-na-magazyny-ciepla-w-cieplownictwie-program",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:36",
     "kind": "espi",
     "ticker": null,
@@ -653,6 +710,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "12:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BIOMAXIMA S.A.: Otrzymanie informacji o zakończeniu Etapu 1 w procesie nabywania akcji w drodze zaproszenia do składania ofert sprzedaży spółki BioMaxima S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273018",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:05",
     "kind": "espi",
     "ticker": null,
@@ -683,6 +749,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Rusza StopDezinfo.pl. Nowa strona pomoże w walce z dezinformacją (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447129",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447128",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447127",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:51",
     "kind": "espi",
