@@ -1,10 +1,10 @@
 {
  "date": "2026-12-15",
  "counts": {
-  "podsumowania": 15,
+  "podsumowania": 16,
   "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 48,
+  "korporacyjne": 49,
   "makro_pl": 56,
   "swiat_rynki": 17,
   "energetyka_surowce": 8,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 15,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 76
+  "pozostale": 77
  },
- "duplicatesRemoved": 86,
- "total": 330,
+ "duplicatesRemoved": 88,
+ "total": 335,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: indeksy w Europie spadły; na rynkach awersja do ryzyka",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/dzien-na-rynkach-indeksy-w-europie-spadly-na-rynkach-awersja-do-ryzyka",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:36",
     "kind": "pap",
@@ -229,6 +238,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447256",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:38",
     "kind": "espi",
@@ -1633,12 +1651,21 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "18:00",
+    "time": "18:09",
     "kind": "pap",
     "ticker": null,
-    "title": "Zamknięcia na giełdach w Europie (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447253",
+    "title": "Stawka Polonia spadła we wtorek do 3,63 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447255",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/zamkniecia-na-gieldach-w-europie-tabela",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
