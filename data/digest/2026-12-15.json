@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 8,
-  "makro_pl": 22,
+  "korporacyjne": 9,
+  "makro_pl": 23,
   "swiat_rynki": 7,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 26
+  "pozostale": 27
  },
- "duplicatesRemoved": 24,
- "total": 102,
+ "duplicatesRemoved": 25,
+ "total": 107,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -133,6 +133,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "11:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu PGE Polska Grupa Energetyczna S.A. w dniu 14 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272981",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "11:10",
     "kind": "espi",
     "ticker": null,
@@ -221,6 +232,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Rejestracja w Krajowym Depozycie Papierów Wartościowych obligacji na okaziciela Develia S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272982",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:03",
     "kind": "pap",
@@ -515,7 +535,17 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "11:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447079",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
@@ -526,6 +556,15 @@
     "title": "Wskaźniki referencyjne - EURIBOR",
     "url": "https://bossa.pl/analizy/komunikaty#message-447073",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska wśród krajów UE z najniższym odsetkiem firm korzystających z AI - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/polska-wsrod-krajow-ue-z-najnizszym-odsetkiem-firm-korzystajacych-z-ai-eurostat",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
