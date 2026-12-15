@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 10,
-  "makro_pl": 25,
+  "korporacyjne": 11,
+  "makro_pl": 26,
   "swiat_rynki": 7,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 30
  },
- "duplicatesRemoved": 29,
- "total": 119,
+ "duplicatesRemoved": 36,
+ "total": 130,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -133,6 +133,15 @@
   ],
   "korporacyjne": [
    {
+    "time": "12:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Qair Polska z udanym debiutem na rynku zielonych obligacji: 226 mln zł na realizacje inwestycji, które pozwolą osiągnąć cel 1 GW mocy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/qair-polska-z-udanym-debiutem-na-rynku-zielonych-obligacji-226-mln-zl-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:40",
     "kind": "espi",
     "ticker": null,
@@ -243,6 +252,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LOKUM DEWELOPER S.A.: Raport Emitenta na podstawie Art. 70 pkt 1 Ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272992",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:04",
     "kind": "pap",
@@ -615,6 +633,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC nie łączy podatku cyfrowego z rozmowami o stałej bazie wojsk amerykańskich w Polsce - Gawkowski",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447096",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "Na GPW silne spadki sektora bankowego; mBank zniżkuje o 5,4%, a PKO BP o 4,3%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/na-gpw-silne-spadki-sektora-bankowego-mbank-znizkuje-o-54-pko-bp-o-43",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:54",
     "kind": "espi",
