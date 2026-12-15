@@ -4,9 +4,9 @@
   "podsumowania": 10,
   "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 15,
-  "makro_pl": 29,
-  "swiat_rynki": 11,
+  "korporacyjne": 18,
+  "makro_pl": 30,
+  "swiat_rynki": 12,
   "energetyka_surowce": 4,
   "nieruchomosci": 1,
   "fundusze_drobne": 6,
@@ -15,7 +15,7 @@
   "pozostale": 41
  },
  "duplicatesRemoved": 52,
- "total": 172,
+ "total": 177,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -142,6 +142,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KPPD: Aneks do umowy kredytowej z mBank S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273024",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEKPOL S.A.: Zawarcie umowy generalnego wykonawstwa centrum dystrybucyjnego na północy kraju",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273023",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273022",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "13:01",
     "kind": "espi",
@@ -305,6 +338,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ministerstwo Cyfryzacji nie łączy prac nad podatkiem cyfrowym z rozmowami o bazie wojsk USA w Polsce",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/ministerstwo-cyfryzacji-nie-laczy-prac-nad-podatkiem-cyfrowym-z-rozmowami-o",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:56",
     "kind": "pap",
@@ -568,6 +610,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "13:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowe ceny maksymalne paliw od środy – obniżka benzyny Pb95 i oleju napędowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/nowe-ceny-maksymalne-paliw-od-srody-obnizka-benzyny-pb95-i-oleju-napedowego",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:09",
     "kind": "pap",
