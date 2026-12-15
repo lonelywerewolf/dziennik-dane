@@ -4,7 +4,7 @@
   "podsumowania": 16,
   "wyniki": 5,
   "rekomendacje": 3,
-  "korporacyjne": 51,
+  "korporacyjne": 54,
   "makro_pl": 56,
   "swiat_rynki": 17,
   "energetyka_surowce": 8,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 78
  },
- "duplicatesRemoved": 88,
- "total": 339,
+ "duplicatesRemoved": 89,
+ "total": 343,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -250,6 +250,28 @@
   ],
   "korporacyjne": [
    {
+    "time": "18:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ABS INVESTMENT ASI S.A.: Zawiadomienie w trybie art. 69 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273082",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "18:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "UNIDEVELOPMENT S.A.: Zawarcie umowy dotyczącej nabycia przez spółki zależne nieruchomości położonych w dzielnicy Chylonia w Gdyni",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273081",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "18:25",
     "kind": "espi",
     "ticker": null,
@@ -279,6 +301,17 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-447256",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Jarosław Bełdowski będzie pełnił obowiązki prezesa KredoBanku (PKO BP) od 1 stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/jaroslaw-beldowski-bedzie-pelnil-obowiazki-prezesa-kredobanku-pko-bp-od-1",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
    },
    {
     "time": "17:38",
