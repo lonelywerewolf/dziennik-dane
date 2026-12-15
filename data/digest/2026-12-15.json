@@ -1,10 +1,10 @@
 {
  "date": "2026-12-15",
  "counts": {
-  "podsumowania": 4,
+  "podsumowania": 5,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 7,
   "swiat_rynki": 1,
   "energetyka_surowce": 2,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 9
+  "pozostale": 10
  },
- "duplicatesRemoved": 7,
- "total": 31,
+ "duplicatesRemoved": 9,
+ "total": 36,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Azji na giełdach dominacja spadków",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/dzien-na-rynkach-w-azji-na-gieldach-dominacja-spadkow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
@@ -68,7 +77,20 @@
     "flags": []
    }
   ],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "08:24",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ECC GAMES S.A.: Informacja o transakcjach wykonywanych przez osoby pełniące obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-272965",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   }
+  ],
   "makro_pl": [
    {
     "time": "08:04",
@@ -170,6 +192,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po trzech kwartałach udział przewozów intermodalnych w rynku wyniósł 15,1 proc. wg. masy towarów - UTK",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/po-trzech-kwartalach-udzial-przewozow-intermodalnych-w-rynku-wyniosl-151-proc",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:00",
     "kind": "pap",
