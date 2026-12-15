@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 3,
+  "makro_pl": 6,
   "swiat_rynki": 0,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 7
  },
- "duplicatesRemoved": 5,
- "total": 20,
+ "duplicatesRemoved": 6,
+ "total": 25,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -61,12 +61,39 @@
   "korporacyjne": [],
   "makro_pl": [
    {
+    "time": "07:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rząd planuje przyjąć nową Polską Strategię Kosmiczną w III kwartale 2027 r. – MRiT",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/rzad-planuje-przyjac-nowa-polska-strategie-kosmiczna-w-iii-kwartale-2027-r-mrit",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Produkcja przemysłowa w Chinach rdr w XI: +4,6 proc. Konsensus: +5,0 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447021",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "07:32",
     "kind": "pap",
     "ticker": null,
     "title": "Sprzedaż detaliczna Chin w XI: +0,5 proc. rdr. Konsensus: +0,8 proc.",
     "url": "https://bossa.pl/analizy/komunikaty#message-447020",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "W najbliższym czasie spodziewane obniżki cen autogazu na stacjach paliw – Ministerstwo Energii",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/w-najblizszym-czasie-spodziewane-obnizki-cen-autogazu-na-stacjach-paliw",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -90,6 +117,15 @@
   ],
   "swiat_rynki": [],
   "energetyka_surowce": [
+   {
+    "time": "07:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W najbliższym czasie spodziewane obniżki cen LPG na stacjach paliw - ME, Orlen Paliwa",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447022",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:51",
     "kind": "pap",
