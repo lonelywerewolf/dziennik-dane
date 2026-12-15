@@ -4,8 +4,8 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 39,
-  "makro_pl": 41,
+  "korporacyjne": 42,
+  "makro_pl": 43,
   "swiat_rynki": 16,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
@@ -15,7 +15,7 @@
   "pozostale": 59
  },
  "duplicatesRemoved": 59,
- "total": 245,
+ "total": 250,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -171,6 +171,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FOTO VOLT EKO ENERGIA S.A.: Złożenie wniosku o restrukturyzację",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273048",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RN PKP Cargo oddelegowała Monikę Starecką do czasowego wykonywania czynności prezesa zarządu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447191",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Monika Starecka oddelegowana przez RN PKP Cargo do pełnienia obowiązków prezesa od 1 stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/monika-starecka-oddelegowana-przez-rn-pkp-cargo-do-pelnienia-obowiazkow-prezesa",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "15:37",
     "kind": "espi",
@@ -584,6 +615,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Komisja Senatu pozytywnie rekomenduje Leszczynę i Piątkowskiego do RPP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447193",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Stabilne ceny to klucz do szybkiego wzrostu gospodarczego – kandydat do RPP Piątkowski",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261215/stabilne-ceny-klucz-do-szybkiego-wzrostu-gospodarczego-kandydat-do-rpp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:38",
     "kind": "pap",
