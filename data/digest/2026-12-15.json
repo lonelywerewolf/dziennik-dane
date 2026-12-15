@@ -2,9 +2,9 @@
  "date": "2026-12-15",
  "counts": {
   "podsumowania": 16,
-  "wyniki": 4,
+  "wyniki": 5,
   "rekomendacje": 3,
-  "korporacyjne": 49,
+  "korporacyjne": 51,
   "makro_pl": 56,
   "swiat_rynki": 17,
   "energetyka_surowce": 8,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 15,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 77
+  "pozostale": 78
  },
  "duplicatesRemoved": 88,
- "total": 335,
+ "total": 339,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -170,6 +170,17 @@
   ],
   "wyniki": [
    {
+    "time": "18:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TENDERHUT S.A.: Informacja o szacunkowych skonsolidowanych przychodach ze sprzedaży w listopadzie 2026 roku oraz szacunkowych skonsolidowanych przychodach ze sprzedaży w okresie styczeń – listopad 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273077",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "17:54",
     "kind": "pap",
     "ticker": null,
@@ -238,6 +249,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRUK S.A.: Przydział obligacji w ramach Pierwszego Programu Bezprospektowych Emisji Obligacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273080",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "18:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Space Fox Games SA: Ustalenie ceny emisyjnej i warunków emisji Akcji Serii F",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273079",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "18:13",
     "kind": "pap",
@@ -1650,6 +1683,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "UNIDEVELOPMENT S.A.: Powzięcie informacji o wydaniu nakazu zapłaty, wniesieniu pozwu oraz wniesieniu sprzeciwu od nakazu zapłaty",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273078",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:09",
     "kind": "pap",
