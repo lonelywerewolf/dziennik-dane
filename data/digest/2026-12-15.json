@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "counts": {
   "podsumowania": 15,
-  "wyniki": 3,
+  "wyniki": 4,
   "rekomendacje": 3,
   "korporacyjne": 48,
   "makro_pl": 56,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 15,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 75
+  "pozostale": 76
  },
  "duplicatesRemoved": 86,
- "total": 328,
+ "total": 330,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -160,6 +160,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "17:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Szacunkowe wykonanie budżetu państwa w okresie styczeń-listopad 2026 r. (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447252",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "17:17",
     "kind": "espi",
@@ -1621,6 +1632,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Europie (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447253",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:32",
     "kind": "news",
