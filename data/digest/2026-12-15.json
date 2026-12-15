@@ -4,7 +4,7 @@
   "podsumowania": 16,
   "wyniki": 5,
   "rekomendacje": 3,
-  "korporacyjne": 61,
+  "korporacyjne": 62,
   "makro_pl": 58,
   "swiat_rynki": 18,
   "energetyka_surowce": 9,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 15,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 78
+  "pozostale": 80
  },
  "duplicatesRemoved": 91,
- "total": 356,
+ "total": 359,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -249,6 +249,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MONNARI TRADE S.A.: Skup akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273090",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:59",
     "kind": "pap",
@@ -1826,6 +1835,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZE PAK S.A.: Zmiany w składzie Rady Nadzorczej ZE PAK SA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273089",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUMECH DEFENSE PARTNERS S.A.: Informacja o zapisach złożonych na akcje serii E w wykonaniu prawa poboru",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273088",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:19",
     "kind": "espi",
