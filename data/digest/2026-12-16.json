@@ -5,17 +5,17 @@
   "wyniki": 7,
   "rekomendacje": 2,
   "korporacyjne": 41,
-  "makro_pl": 38,
+  "makro_pl": 39,
   "swiat_rynki": 13,
   "energetyka_surowce": 3,
   "nieruchomosci": 4,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 10,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 60
  },
  "duplicatesRemoved": 59,
- "total": 246,
+ "total": 249,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -635,6 +635,15 @@
   ],
   "makro_pl": [
    {
+    "time": "15:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KGHM POLSKA MIEDŹ SA: Główne założenia Budżetu na rok 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273162",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:17",
     "kind": "pap",
     "ticker": null,
@@ -1164,6 +1173,24 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "15:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FUNDUSZ DŁUGU KORPORACYJNEGO RENTIER FIZ: PC-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273163",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447470",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:19",
     "kind": "pap",
