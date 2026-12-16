@@ -5,17 +5,17 @@
   "wyniki": 7,
   "rekomendacje": 2,
   "korporacyjne": 41,
-  "makro_pl": 39,
-  "swiat_rynki": 15,
-  "energetyka_surowce": 4,
+  "makro_pl": 43,
+  "swiat_rynki": 16,
+  "energetyka_surowce": 6,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 61
+  "pozostale": 64
  },
- "duplicatesRemoved": 61,
- "total": 256,
+ "duplicatesRemoved": 62,
+ "total": 267,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -635,6 +635,42 @@
   ],
   "makro_pl": [
    {
+    "time": "15:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF planuje coroczne raporty o preferencjach podatkowych – pierwszy za lata 2022-2024 do końca 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/mf-planuje-coroczne-raporty-o-preferencjach-podatkowych-pierwszy-za-lata-2022",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI composite w USA w grudniu: 51,3 pkt. Konsensus: 54,2 pkt. Poprzednio: 53,7 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447479",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w usługach USA w grudniu: 51,7 pkt. Konsensus: 54,4 pkt. Poprzednio: 53,8 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447478",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w przemyśle USA w grudniu: 52,2 pkt. Konsensus: 54 pkt. Poprzednio: 53,8 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447477",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:29",
     "kind": "espi",
     "ticker": null,
@@ -988,6 +1024,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0704 USD i 173,42 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/euro-w-ebc-10704-usd-i-17342-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:41",
     "kind": "news",
     "ticker": null,
@@ -1124,6 +1169,24 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "15:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "KGHM planuje na 2027 r. sprzedaż 608,3 tys. ton miedzi płatnej i 4,1 mld zł nakładów inwestycyjnych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/kghm-planuje-na-2027-r-sprzedaz-6083-tys-ton-miedzi-platnej-i-41-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "KGHM planuje na 2027 r. sprzedaż 608,3 tys. ton miedzi płatnej i nakłady inwestycyjne 4,1 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/kghm-planuje-na-2027-r-sprzedaz-6083-tys-ton-miedzi-platnej-i-naklady",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:45",
     "kind": "pap",
@@ -1304,12 +1367,39 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "15:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Tło inwestycyjne powinno się poprawić w 2027 r., choć zmienność utrzyma się – BNP Paribas (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447482",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Lokalny rolnik, szkolny talerz – partnerstwo, które się opłaca (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447480",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:47",
     "kind": "pap",
     "ticker": null,
     "title": "\"Wiedźmin 4\" posiada już ponad 2 mln zapisów na listach życzeń",
     "url": "https://bossa.pl/analizy/komunikaty#message-447476",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "CD Projekt RED: „Wiedźmin 4” ma już ponad 2 mln zapisów na listach życzeń",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/cd-projekt-red-wiedzmin-4-ma-juz-ponad-2-mln-zapisow-na-listach-zyczen",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
