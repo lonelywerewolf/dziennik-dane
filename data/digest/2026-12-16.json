@@ -4,9 +4,9 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 16,
-  "makro_pl": 24,
-  "swiat_rynki": 6,
+  "korporacyjne": 17,
+  "makro_pl": 25,
+  "swiat_rynki": 7,
   "energetyka_surowce": 3,
   "nieruchomosci": 2,
   "fundusze_drobne": 4,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 30
  },
- "duplicatesRemoved": 27,
- "total": 124,
+ "duplicatesRemoved": 29,
+ "total": 129,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ART GAMES STUDIO S.A.: Lista akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 11 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273119",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "11:34",
     "kind": "news",
@@ -302,6 +313,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 244/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/tabela-kursow-srednich-nbp-nr-244anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:14",
     "kind": "pap",
@@ -520,6 +540,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "11:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 255 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273120",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:07",
     "kind": "pap",
