@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 7,
-  "makro_pl": 20,
+  "korporacyjne": 9,
+  "makro_pl": 23,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 22
+  "pozostale": 23
  },
  "duplicatesRemoved": 23,
- "total": 95,
+ "total": 101,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -124,6 +124,24 @@
   ],
   "korporacyjne": [
    {
+    "time": "10:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "TFI PZU wprowadza dwa nowe ETF-y na GPW – zadebiutują 16 grudnia jako 51. i 52. instrument tego typu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/tfi-pzu-wprowadza-dwa-nowe-etf-y-na-gpw-zadebiutuja-16-grudnia-jako-51-i-52",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "EY-Parthenon: rynek fuzji i przejęć w Polsce może przyspieszyć w 2027 r., jeśli nie będzie nowych wstrząsów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/ey-parthenon-rynek-fuzji-i-przejec-w-polsce-moze-przyspieszyc-w-2027-r-jesli",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:59",
     "kind": "espi",
     "ticker": null,
@@ -198,6 +216,33 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w usługach w Wielkiej Brytanii w XII: 50,5 pkt. Konsensus: 53,0 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447362",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Wielkiej Brytanii w przemyśle w XII: 51,5 pkt. Konsensus: 52,9 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447360",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "Citi: zagrożenia fiskalne Polski największe od 20 lat, deficyt może sięgnąć średnio 6,8% PKB rocznie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/citi-zagrozenia-fiskalne-polski-najwieksze-od-20-lat-deficyt-moze-siegnac",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:18",
     "kind": "pap",
@@ -497,6 +542,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447361",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:13",
     "kind": "espi",
