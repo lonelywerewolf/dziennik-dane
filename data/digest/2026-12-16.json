@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 8,
   "rekomendacje": 4,
-  "korporacyjne": 74,
+  "korporacyjne": 75,
   "makro_pl": 58,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
   "obserwowane": 2,
-  "pozostale": 89
+  "pozostale": 90
  },
  "duplicatesRemoved": 84,
- "total": 385,
+ "total": 387,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -300,6 +300,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ARCTIC PAPER S.A.: Zawarcie umowy sprzedaży gazu ziemnego przez spółkę zależną Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273195",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "20:04",
     "kind": "espi",
@@ -2067,6 +2078,17 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-273193",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "19:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Banki z prognozą wzrostu zysku netto o 26% w 2027 r., ochrona zdrowia i przemysł pod lupą – BM mBanku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/banki-z-prognoza-wzrostu-zysku-netto-o-26-w-2027-r-ochrona-zdrowia-i-przemysl",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
    },
    {
     "time": "19:35",
