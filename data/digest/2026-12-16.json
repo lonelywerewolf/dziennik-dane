@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "counts": {
   "podsumowania": 17,
-  "wyniki": 8,
+  "wyniki": 10,
   "rekomendacje": 4,
   "korporacyjne": 79,
   "makro_pl": 58,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
   "obserwowane": 2,
-  "pozostale": 96
+  "pozostale": 97
  },
- "duplicatesRemoved": 85,
- "total": 398,
+ "duplicatesRemoved": 88,
+ "total": 404,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -178,6 +178,29 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "21:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KETY: Prognoza wybranych, skonsolidowanych wyników finansowych i operacyjnych na rok 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273198",
+    "src": "bossa",
+    "flags": [
+     "wyniki",
+     "prognoza"
+    ]
+   },
+   {
+    "time": "21:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Kęty prognozuje na 2027 r. 700 mln zł zysku netto i 1,176 mld zł EBITDA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/grupa-kety-prognozuje-na-2027-r-700-mln-zl-zysku-netto-i-1176-mld-zl-ebitda",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "20:09",
     "kind": "pap",
@@ -2112,6 +2135,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "21:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TARCZYŃSKI S.A.: Otrzymanie zawiadomień o zmianie udziału w ogólnej liczbie głosów w Spółce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273199",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "20:55",
     "kind": "pap",
