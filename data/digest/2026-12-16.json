@@ -4,7 +4,7 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 69,
+  "korporacyjne": 70,
   "makro_pl": 56,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
   "obserwowane": 2,
-  "pozostale": 86
+  "pozostale": 87
  },
  "duplicatesRemoved": 84,
- "total": 374,
+ "total": 376,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -289,6 +289,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ING BSK zawarł z ING Bank umowę nieuprzywilejowanej pożyczki senioralnej na 1,2 mld euro",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447562",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "19:22",
     "kind": "espi",
@@ -1976,6 +1987,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "19:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Grupa Azoty wystąpiła do RN o zgodę na głosowanie przeciwko podwyższeniu kapitału spółki zależnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447563",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:43",
     "kind": "pap",
