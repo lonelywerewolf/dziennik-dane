@@ -1,24 +1,44 @@
 {
  "date": "2026-12-16",
  "counts": {
-  "podsumowania": 14,
+  "podsumowania": 16,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 54,
-  "makro_pl": 49,
+  "korporacyjne": 61,
+  "makro_pl": 51,
   "swiat_rynki": 22,
   "energetyka_surowce": 6,
   "nieruchomosci": 4,
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
   "obserwowane": 1,
-  "pozostale": 76
+  "pozostale": 81
  },
- "duplicatesRemoved": 71,
- "total": 324,
+ "duplicatesRemoved": 75,
+ "total": 344,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447535",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 3920,38 pkt (-1,27%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447534",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "skrot",
@@ -260,6 +280,77 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dom Development zwiększa maks. kwotę emisji obligacji w ramach programu do 800 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/dom-development-zwieksza-maks-kwote-emisji-obligacji-w-ramach-programu-do-800",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF dopuściła ubezpieczycieli do wypłaty 100% zysku za 2025 i 2026 r. na dywidendę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/knf-dopuscila-ubezpieczycieli-do-wyplaty-100-zysku-za-2025-i-2026-r-na",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF wydała wytyczne ws. polityki dywidendowej banków i instytucji finansowych w 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/knf-wydala-wytyczne-ws-polityki-dywidendowej-bankow-i-instytucji-finansowych-w",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW określa wskaźniki niewykonanych zleceń do liczby transakcji w ASO na 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-okresla-wskazniki-niewykonanych-zlecen-do-liczby-transakcji-w-aso-na-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW ustala maksymalne wskaźniki niewykonanych zleceń do liczby transakcji na 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-ustala-maksymalne-wskazniki-niewykonanych-zlecen-do-liczby-transakcji-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie określenia maksymalnych wielkości wskaźników niewykonanych zleceń do liczby transakcji w alternatywnym systemie obrotu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447531",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UE i Indie podpisały w Brukseli umowę o wolnym handlu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447530",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:26",
     "kind": "pap",
@@ -815,6 +906,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza 1477 certyfikatów inwestycyjnych serii 2611 Michael/Ström Obligacji Korporacyjnych FIZ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-dopuszcza-1477-certyfikatow-inwestycyjnych-serii-2611-michaelstrom",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao wprowadza obligacje kapitałowe serii ATP1 na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/bank-pekao-wprowadza-obligacje-kapitalowe-serii-atp1-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:21",
     "kind": "pap",
@@ -1700,16 +1809,63 @@
   "twoje_spolki": [],
   "obserwowane": [
    {
-    "time": "17:26",
-    "kind": "pap",
+    "time": "17:31",
+    "kind": "news",
     "ticker": "WAS",
     "title": "Wasko zastąpi ZE PAK w sWIG80",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447529",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/wasko-zastapi-ze-pak-w-swig80",
+    "src": "strefainwestorow",
     "flags": []
    }
   ],
   "pozostale": [
+   {
+    "time": "17:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - korekta nadzwyczajna portfeli indeksów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447537",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Celon Pharma: 15 000 akcji serii C dopuszczonych do obrotu na Głównym Rynku GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/celon-pharma-15-000-akcji-serii-c-dopuszczonych-do-obrotu-na-glownym-rynku-gpw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF dopuściła wypłatę przez banki maksymalnie do 90% z zysku za 2026 rok",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/knf-dopuscila-wyplate-przez-banki-maksymalnie-do-90-z-zysku-za-2026-rok",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: zlecenia maklerskie nierozliczone do 30 grudnia 2026 r. tracą ważność po sesji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-zlecenia-maklerskie-nierozliczone-do-30-grudnia-2026-r-traca-waznosc-po",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła w środę do 3,57 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447533",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:22",
     "kind": "pap",
@@ -1720,12 +1876,12 @@
     "flags": []
    },
    {
-    "time": "17:22",
-    "kind": "pap",
+    "time": "17:19",
+    "kind": "news",
     "ticker": null,
-    "title": "KNF dopuściła wypłatę przez banki maksymalnie do 90 proc. z zysku za '26",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447523",
-    "src": "bossa",
+    "title": "GPW zmienia system notowań akcjami GameDust na NewConnect na jednolity",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-zmienia-system-notowan-akcjami-gamedust-na-newconnect-na-jednolity",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
