@@ -4,18 +4,18 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 70,
-  "makro_pl": 56,
+  "korporacyjne": 72,
+  "makro_pl": 58,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
   "nieruchomosci": 4,
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
   "obserwowane": 2,
-  "pozostale": 87
+  "pozostale": 88
  },
  "duplicatesRemoved": 84,
- "total": 376,
+ "total": 381,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -289,6 +289,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "19:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MONNARI TRADE S.A.: Skup akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273191",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "ING Bank Śląski zawarł umowę pożyczki nieuprzywilejowanej senioralnej na 1,2 mld euro dla spełnienia wymogu MREL",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/ing-bank-slaski-zawarl-umowe-pozyczki-nieuprzywilejowanej-senioralnej-na-12-mld",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "19:34",
     "kind": "pap",
@@ -1009,6 +1029,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "19:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRP: Dwanaście ustaw z podpisem Prezydenta RP (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447566",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę okołobudżetową na 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447564",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:26",
     "kind": "pap",
@@ -2012,6 +2050,15 @@
     "title": "GPW Benchmark: Communique",
     "url": "https://bossa.pl/analizy/komunikaty#message-447550",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Azoty chce głosować przeciwko podwyższeniu kapitału Grupy Azoty Police",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/grupa-azoty-chce-glosowac-przeciwko-podwyzszeniu-kapitalu-grupy-azoty-police",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
