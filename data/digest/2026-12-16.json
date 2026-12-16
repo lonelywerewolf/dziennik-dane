@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 2,
   "korporacyjne": 20,
   "makro_pl": 25,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 31
  },
- "duplicatesRemoved": 34,
- "total": 139,
+ "duplicatesRemoved": 36,
+ "total": 142,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -110,7 +110,19 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "12:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KETY: Szacunkowe, skonsolidowane wyniki finansowe za IV kwartał 2026 i 12 miesięcy 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273129",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   }
+  ],
   "rekomendacje": [
    {
     "time": "08:21",
