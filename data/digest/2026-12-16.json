@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 5,
   "wyniki": 0,
-  "rekomendacje": 0,
+  "rekomendacje": 1,
   "korporacyjne": 1,
-  "makro_pl": 4,
-  "swiat_rynki": 1,
+  "makro_pl": 5,
+  "swiat_rynki": 2,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 7
  },
- "duplicatesRemoved": 5,
- "total": 22,
+ "duplicatesRemoved": 7,
+ "total": 30,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -66,7 +66,17 @@
    }
   ],
   "wyniki": [],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "08:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "BM Banku Millennium podwyższył cenę docelową IMS do 4,98 zł, podtrzymuje „kupuj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/bm-banku-millennium-podwyzszyl-cene-docelowa-ims-do-498-zl-podtrzymuje-kupuj",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
    {
     "time": "07:52",
@@ -81,6 +91,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "07:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "RPP powinna podnieść stopy niezależnie od programu CPN – Tyrowicz",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/rpp-powinna-podniesc-stopy-niezaleznie-od-programu-cpn-tyrowicz",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:33",
     "kind": "pap",
@@ -120,6 +139,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "08:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:03",
     "kind": "news",
     "ticker": null,
@@ -155,6 +183,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny ropy rosną, ale 4-miesięczne minima są blisko",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447313",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Obecne zagrożenia fiskalne największe od dwóch dekad; wybory źródłem niepewności - Citi (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447312",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy rosną, ale blisko 4-miesięcznych minimów – dostawy z Zatoki Perskiej stabilne mimo ataków na tankowce",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/ceny-ropy-rosna-ale-blisko-4-miesiecznych-minimow-dostawy-z-zatoki-perskiej",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:15",
     "kind": "pap",
