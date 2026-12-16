@@ -1,24 +1,42 @@
 {
  "date": "2026-12-16",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 44,
+  "korporacyjne": 46,
   "makro_pl": 43,
-  "swiat_rynki": 19,
+  "swiat_rynki": 20,
   "energetyka_surowce": 6,
   "nieruchomosci": 4,
-  "fundusze_drobne": 14,
+  "fundusze_drobne": 16,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 68
+  "pozostale": 72
  },
- "duplicatesRemoved": 67,
- "total": 288,
+ "duplicatesRemoved": 69,
+ "total": 301,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:04",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - środa, 16 grudnia 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Złoty powrócił do osłabienia; USD/PLN najwyżej od 3 lat",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447509",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:22",
     "kind": "news",
@@ -242,6 +260,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATLANTAPL: Ogłoszenie o zwołaniu Zwyczajnego Walnego Zgromadzenia ATLANTA POLAND S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273171",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BNP PARIBAS BANK POLSKA SA: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu BNP Paribas Bank Polska S.A. w dniu 15 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273170",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "16:36",
     "kind": "news",
@@ -1082,6 +1120,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zapasy ropy w USA w ubiegłym tygodniu spadły o 2,67 mln baryłek - DoE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447503",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:44",
     "kind": "espi",
     "ticker": null,
@@ -1349,6 +1396,24 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "16:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447504",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.15",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/ofe-wartosci-jednostek-rozrachunkowych-z-20261215",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:33",
     "kind": "pap",
     "ticker": null,
@@ -1478,6 +1543,42 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Centrum ESA powstanie w Warszawie – Rada Europejskiej Agencji Kosmicznej jednogłośnie zatwierdziła decyzję",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/centrum-esa-powstanie-w-warszawie-rada-europejskiej-agencji-kosmicznej",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VOTUM S.A.: Powołanie Członka Rady Nadzorczej VOTUM S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273172",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MKiŚ: Wielki krok dla polskiej elektromobilności. W Jaworznie powstanie fabryka samochodów elektrycznych (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447507",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Siedziba Centrum ESA w Warszawie zatwierdzona - Domański",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447501",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:25",
     "kind": "pap",
