@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 28,
-  "makro_pl": 27,
-  "swiat_rynki": 10,
+  "korporacyjne": 29,
+  "makro_pl": 28,
+  "swiat_rynki": 11,
   "energetyka_surowce": 3,
   "nieruchomosci": 4,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 43
+  "pozostale": 48
  },
- "duplicatesRemoved": 50,
- "total": 188,
+ "duplicatesRemoved": 53,
+ "total": 199,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -193,6 +193,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zmiany Uchwały Nr 1736/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 15 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447430",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:32",
     "kind": "espi",
@@ -486,6 +497,15 @@
   ],
   "makro_pl": [
    {
+    "time": "13:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji na okaziciela serii DVL1230OZ15 spółki DEVELIA S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447432",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:57",
     "kind": "espi",
     "ticker": null,
@@ -731,6 +751,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych emitowanych przez ING BANK N.V.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447428",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:14",
     "kind": "news",
     "ticker": null,
@@ -938,6 +967,51 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Soho Development: akcje serii G wejdą do obrotu na GPW 22 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/soho-development-akcje-serii-g-wejda-do-obrotu-na-gpw-22-grudnia-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Testowa wersja nowej Aplikacji Podatnika KSeF już dostępna (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447431",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu certyfikaty strukturyzowane ING Bank N.V.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-wprowadza-do-obrotu-certyfikaty-strukturyzowane-ing-bank-nv",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:40",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza certyfikaty strukturyzowane ING Bank N.V. do obrotu na Głównym Rynku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-dopuszcza-certyfikaty-strukturyzowane-ing-bank-nv-do-obrotu-na-glownym",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "EMP pozostanie większościowym udziałowcem hubu w Jaworznie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447427",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:33",
     "kind": "espi",
