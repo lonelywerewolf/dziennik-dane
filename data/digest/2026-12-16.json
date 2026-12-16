@@ -8,14 +8,14 @@
   "makro_pl": 23,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
-  "nieruchomosci": 0,
+  "nieruchomosci": 1,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 23
+  "pozostale": 24
  },
- "duplicatesRemoved": 23,
- "total": 101,
+ "duplicatesRemoved": 24,
+ "total": 104,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -500,7 +500,17 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "10:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość inwestycji na polskim rynku nieruchomości w 2026 r. może sięgnąć ok. 6 mld euro – Colliers",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/wartosc-inwestycji-na-polskim-rynku-nieruchomosci-w-2026-r-moze-siegnac-ok-6",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
    {
     "time": "10:26",
@@ -542,6 +552,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Rada AGRIFISH – zabiegamy o wsparcie rolników i rybaków (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447364",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:32",
     "kind": "pap",
