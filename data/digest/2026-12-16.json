@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 7,
   "rekomendacje": 2,
-  "korporacyjne": 34,
-  "makro_pl": 35,
-  "swiat_rynki": 11,
+  "korporacyjne": 38,
+  "makro_pl": 36,
+  "swiat_rynki": 12,
   "energetyka_surowce": 3,
   "nieruchomosci": 4,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 7,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 55
  },
- "duplicatesRemoved": 57,
- "total": 223,
+ "duplicatesRemoved": 58,
+ "total": 233,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -215,6 +215,44 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Allegro odnotowało rekordową sprzedaż pod względem GMV i liczby transakcji 14 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/allegro-odnotowalo-rekordowa-sprzedaz-pod-wzgledem-gmv-i-liczby-transakcji-14",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Allegro 14 XII odnotowało rekordową sprzedaż pod względem GMV i liczby transakcji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447454",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOGENERA: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu zwołanym na dzień 16 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273156",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "14:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOGENERA: Uchwały Nadzwyczajnego Walnego Zgromadzenia Spółki Zespół Elektrociepłowni Wrocławskich KOGENERACJA S.A. zwołanego na dzień 16 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273155",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:14",
     "kind": "espi",
@@ -570,11 +608,20 @@
   ],
   "makro_pl": [
    {
-    "time": "14:19",
-    "kind": "pap",
+    "time": "14:33",
+    "kind": "news",
     "ticker": null,
     "title": "Polska rozmawia z Tajwanem m.in. o wspólnej produkcji baterii - Balczun",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447451",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/polska-rozmawia-z-tajwanem-min-o-wspolnej-produkcji-baterii-balczun",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż detaliczna w USA w XI: 0,0 proc. mdm. Konsensus: 0,0 proc. mdm",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447452",
     "src": "bossa",
     "flags": []
    },
@@ -887,6 +934,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Budimex rozpoczyna budowę obwodnicy Úlibic w Czechach. Kierowcy skorzystają z niej w 2029 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/budimex-rozpoczyna-budowe-obwodnicy-ulibic-w-czechach-kierowcy-skorzystaja-z",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:39",
     "kind": "pap",
     "ticker": null,
@@ -1055,6 +1111,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447457",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:02",
     "kind": "pap",
     "ticker": null,
@@ -1112,6 +1177,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nieumiejętna reakcja na wysoki dług publ. większym zagrożeniem niż jego poziom (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447458",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOGENERA: Zmiany w Radzie Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273157",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:12",
     "kind": "pap",
