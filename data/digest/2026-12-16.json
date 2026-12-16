@@ -2,20 +2,20 @@
  "date": "2026-12-16",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 5,
+  "wyniki": 6,
   "rekomendacje": 2,
   "korporacyjne": 20,
   "makro_pl": 26,
-  "swiat_rynki": 8,
+  "swiat_rynki": 9,
   "energetyka_surowce": 3,
   "nieruchomosci": 2,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 36
+  "pozostale": 37
  },
- "duplicatesRemoved": 39,
- "total": 156,
+ "duplicatesRemoved": 41,
+ "total": 161,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -111,6 +111,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "12:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Kęty szacuje EBITDA za IV kw. 2026 na 187 mln zł – poniżej konsensusu i wyniku sprzed roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/grupa-kety-szacuje-ebitda-za-iv-kw-2026-na-187-mln-zl-ponizej-konsensusu-i",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "12:31",
     "kind": "news",
@@ -631,6 +642,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "S&P potwierdził długoterminowy rating mBanku na poziomie \"BBB+\"",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/sp-potwierdzil-dlugoterminowy-rating-mbanku-na-poziomie-bbb",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:30",
     "kind": "news",
     "ticker": null,
@@ -818,6 +838,15 @@
     "title": "P.A. NOVA S.A.: Zawarcie ugody z Polskimi Kolejami Państwowymi S.A.",
     "url": "https://bossa.pl/analizy/komunikaty#message-273134",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźnik ROE sektora bankowego na koniec października wyniósł 14,16% – KNF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/wskaznik-roe-sektora-bankowego-na-koniec-pazdziernika-wyniosl-1416-knf",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
