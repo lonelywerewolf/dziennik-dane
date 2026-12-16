@@ -6,7 +6,7 @@
   "rekomendacje": 2,
   "korporacyjne": 41,
   "makro_pl": 43,
-  "swiat_rynki": 16,
+  "swiat_rynki": 18,
   "energetyka_surowce": 6,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 64
  },
- "duplicatesRemoved": 62,
- "total": 267,
+ "duplicatesRemoved": 64,
+ "total": 271,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1023,6 +1023,24 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "16:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOHO DEVELOPMENT: Dopuszczenie i wprowadzenie do obrotu giełdowego na Głównym Rynku GPW akcji serii G",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273165",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks NAHB nastrojów firm budowlanych w USA w XII: 24 pkt. Konsensus: 25 pkt. Poprzednio: 25 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447484",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:57",
     "kind": "news",
