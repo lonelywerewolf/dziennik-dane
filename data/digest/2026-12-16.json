@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 17,
+  "korporacyjne": 20,
   "makro_pl": 25,
   "swiat_rynki": 7,
   "energetyka_surowce": 3,
   "nieruchomosci": 2,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 30
+  "pozostale": 31
  },
- "duplicatesRemoved": 29,
- "total": 129,
+ "duplicatesRemoved": 33,
+ "total": 138,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "JRH ASI S.A.: Opłacenie i objęcie emisji nowych udziałów ONGENO",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273124",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "11:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HORTICO S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273123",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "11:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF na przetargu zamiany sprzedało obligacje za ok. 26,7 mld zł, a odkupiło za ok. 25,4 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/mf-na-przetargu-zamiany-sprzedalo-obligacje-za-ok-267-mld-zl-odkupilo-za-ok-254",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:44",
     "kind": "espi",
@@ -655,6 +686,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "12:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowe ETF-y TFI PZU. Dwie strategie, wiele możliwości",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/nowe-etf-y-tfi-pzu-dwie-strategie-wiele-mozliwosci",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:26",
     "kind": "pap",
     "ticker": null,
@@ -694,6 +734,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BEEIN SA (16/2026) Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447382",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:42",
     "kind": "pap",
