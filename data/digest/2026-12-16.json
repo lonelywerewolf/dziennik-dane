@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "counts": {
   "podsumowania": 10,
-  "wyniki": 1,
+  "wyniki": 3,
   "rekomendacje": 2,
   "korporacyjne": 20,
   "makro_pl": 25,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 31
+  "pozostale": 33
  },
- "duplicatesRemoved": 36,
- "total": 142,
+ "duplicatesRemoved": 37,
+ "total": 147,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -112,6 +112,17 @@
   ],
   "wyniki": [
    {
+    "time": "12:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Szacunkowe wyniki Grupy Kęty w IV kw. 2026 roku vs. konsensus PAP (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447393",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "12:22",
     "kind": "espi",
     "ticker": null,
@@ -121,6 +132,15 @@
     "flags": [
      "wyniki"
     ]
+   },
+   {
+    "time": "12:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa Kęty: przychody w IV kw. 2026 r. wyniosły 1 345 mln zł, poniżej konsensusu o 4,7%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/grupa-kety-przychody-w-iv-kw-2026-r-wyniosly-1-345-mln-zl-ponizej-konsensusu-o",
+    "src": "strefainwestorow",
+    "flags": []
    }
   ],
   "rekomendacje": [
@@ -746,6 +766,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK do końca listopada udzielił gwarancji de minimis na 297,981 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447396",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:28",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Więcej krajowych zbrojeń, inwestycje i luźny policy mix szansą dla gospodarki Polski w ’27 – debata EKF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447395",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:55",
     "kind": "pap",
