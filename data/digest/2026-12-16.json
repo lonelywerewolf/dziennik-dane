@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 29,
-  "makro_pl": 28,
+  "korporacyjne": 32,
+  "makro_pl": 30,
   "swiat_rynki": 11,
   "energetyka_surowce": 3,
   "nieruchomosci": 4,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 48
+  "pozostale": 49
  },
- "duplicatesRemoved": 53,
- "total": 199,
+ "duplicatesRemoved": 54,
+ "total": 206,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -194,12 +194,43 @@
   ],
   "korporacyjne": [
    {
-    "time": "13:43",
+    "time": "13:55",
     "kind": "pap",
     "ticker": null,
-    "title": "GPW: w sprawie zmiany Uchwały Nr 1736/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 15 grudnia 2026 r.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447430",
+    "title": "Indeks wniosków o kredyt hipoteczny MBA w USA: -0,9 proc. Poprzednio: -0,8 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447438",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MANGATA HOLDING SA: Rezygnacja Pani Jagny Staneckiej z członkostwa w Zarządzie MANGATA HOLDING S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273151",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "13:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENAP: Powiadomienie o transakcjach otrzymane w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273150",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "13:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie zmiany Uchwały Nr 1733/2026 Zarządu Giełdy Papierów Wartościowych w Warszawie S.A. z dnia 15 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-w-sprawie-zmiany-uchwaly-nr-17332026-zarzadu-gieldy-papierow-wartosciowych",
+    "src": "strefainwestorow",
     "flags": [
      "zarząd"
     ]
@@ -496,6 +527,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sejm: Prezentacja poradnika o korzystaniu z AI w wykonywaniu mandatu parlamentarnego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447434",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia wprowadza 160 tys. obligacji serii DVL1230OZ15 na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/develia-wprowadza-160-tys-obligacji-serii-dvl1230oz15-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:44",
     "kind": "pap",
@@ -967,6 +1016,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: CERT Polska publikuje poradnik o przygotowaniu organizacji na ataki ransomware (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447437",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:43",
     "kind": "news",
