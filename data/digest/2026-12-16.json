@@ -1,24 +1,33 @@
 {
  "date": "2026-12-16",
  "counts": {
-  "podsumowania": 9,
+  "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 11,
-  "makro_pl": 23,
+  "korporacyjne": 12,
+  "makro_pl": 24,
   "swiat_rynki": 6,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 26
+  "pozostale": 28
  },
- "duplicatesRemoved": 24,
- "total": 109,
+ "duplicatesRemoved": 26,
+ "total": 116,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: początek środowej sesji spadkowy; kolejny dzień zniżkują banki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/dzien-na-gpw-poczatek-srodowej-sesji-spadkowy-kolejny-dzien-znizkuja-banki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:32",
     "kind": "news",
@@ -123,6 +132,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ConsoleWay SA: Zawarcie umowy na wykonanie portu gry Steal and Sell Simulator",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273115",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:09",
     "kind": "espi",
@@ -238,6 +258,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Deficyt w handlu strefy euro (nsa) w X: 18,3 mld euro. Konsensus: -9,6 mld euro",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447370",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:32",
     "kind": "pap",
@@ -584,12 +613,21 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "11:08",
+    "time": "11:16",
     "kind": "pap",
     "ticker": null,
-    "title": "Wskaźnik wolnych miejsc pracy w III kw. '26 w Polsce wyniósł 0,8 proc. - Eurostat",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447367",
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447371",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "EY-Parthenon: rynek M&A w Polsce może przyspieszyć w 2027 r., jeśli nie pojawią się nowe wstrząsy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/ey-parthenon-rynek-ma-w-polsce-moze-przyspieszyc-w-2027-r-jesli-nie-pojawia-sie",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -599,6 +637,15 @@
     "title": "UE jest blisko porozumienia z Wielką Brytanią w sprawie stali",
     "url": "https://bossa.pl/analizy/komunikaty#message-447365",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźnik wolnych miejsc pracy w III kw. 2026 w Polsce wyniósł 0,8% - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/wskaznik-wolnych-miejsc-pracy-w-iii-kw-2026-w-polsce-wyniosl-08-eurostat",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
