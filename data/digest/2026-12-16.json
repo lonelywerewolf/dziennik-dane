@@ -4,18 +4,18 @@
   "podsumowania": 5,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 1,
+  "korporacyjne": 3,
   "makro_pl": 5,
-  "swiat_rynki": 2,
+  "swiat_rynki": 3,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 7
+  "pozostale": 10
  },
  "duplicatesRemoved": 7,
- "total": 30,
+ "total": 36,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -79,6 +79,28 @@
   ],
   "korporacyjne": [
    {
+    "time": "08:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Zabka: Zawarcie przez spółkę zależną Emitenta przyrzeczonej umowy sprzedaży nieruchomości – centrum logistycznego w Rzgowie k. Łodzi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273098",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "08:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Mercator Medical planuje wypłatę ponad 20 mln zł zaliczki na poczet dywidendy za 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/mercator-medical-planuje-wyplate-ponad-20-mln-zl-zaliczki-na-poczet-dywidendy",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
     "time": "07:52",
     "kind": "pap",
     "ticker": null,
@@ -139,6 +161,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "08:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi na LME rosną – zakłócenia dostaw z Konga i Chin",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/ceny-miedzi-na-lme-rosna-zaklocenia-dostaw-z-konga-i-chin",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:03",
     "kind": "news",
     "ticker": null,
@@ -183,6 +214,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie rosną, odbijając z rocznego minimum",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447318",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Benefit Systems dołącza do indeksu WIG20",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/benefit-systems-dolacza-do-indeksu-wig20",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny konsumpcyjne w Wielkiej Brytanii w XI: +3,6 proc. rdr. Konsensus:+3,7 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447316",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:00",
     "kind": "pap",
