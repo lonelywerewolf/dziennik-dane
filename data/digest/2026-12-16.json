@@ -1,24 +1,33 @@
 {
  "date": "2026-12-16",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 2,
   "korporacyjne": 6,
-  "makro_pl": 10,
+  "makro_pl": 12,
   "swiat_rynki": 6,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 16
+  "pozostale": 17
  },
- "duplicatesRemoved": 19,
- "total": 71,
+ "duplicatesRemoved": 21,
+ "total": 78,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Europie na giełdach kolejna słaba sesja",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/dzien-na-rynkach-w-europie-na-gieldach-kolejna-slaba-sesja",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:16",
     "kind": "pap",
@@ -181,6 +190,24 @@
   ],
   "makro_pl": [
    {
+    "time": "09:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Niemczech w usługach w XII: 52,3 pkt. Konsensus: 54,5 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447347",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Niemczech w przemyśle w XII: 52,1 pkt. Konsensus: 54,8 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447346",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:25",
     "kind": "espi",
     "ticker": null,
@@ -329,6 +356,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "09:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "ORLEN inwestuje w polską technologię AI dla dużych projektów infrastrukturalnych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/orlen-inwestuje-w-polska-technologie-ai-dla-duzych-projektow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:38",
     "kind": "pap",
     "ticker": null,
@@ -371,6 +407,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cztery starty z instrumentami optycznymi Scanway już na początku 2027 roku, w tym misja na Księżyc",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/cztery-starty-z-instrumentami-optycznymi-scanway-juz-na-poczatku-2027-roku-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:59",
     "kind": "pap",
@@ -500,20 +545,20 @@
     "flags": []
    },
    {
+    "time": "06:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:40",
     "kind": "pap",
     "ticker": null,
     "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
     "url": "https://bossa.pl/analizy/komunikaty#message-447303",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "06:36",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447300",
     "src": "bossa",
     "flags": []
    }
