@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 22,
+  "korporacyjne": 23,
   "makro_pl": 27,
-  "swiat_rynki": 9,
+  "swiat_rynki": 10,
   "energetyka_surowce": 3,
   "nieruchomosci": 2,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 40
+  "pozostale": 42
  },
- "duplicatesRemoved": 48,
- "total": 174,
+ "duplicatesRemoved": 50,
+ "total": 180,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -193,6 +193,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "ARES Shield AI pozyskał ponad 3 mln zł w ofercie publicznej i szykuje się do debiutu na NewConnect",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/ares-shield-ai-pozyskal-ponad-3-mln-zl-w-ofercie-publicznej-i-szykuje-sie-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:04",
     "kind": "pap",
@@ -671,6 +680,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowe maksymalne ceny paliw od czwartku – benzyna i olej napędowy tanieją",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/nowe-maksymalne-ceny-paliw-od-czwartku-benzyna-i-olej-napedowy-tanieja",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:46",
     "kind": "news",
     "ticker": null,
@@ -851,6 +869,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "IMAGE POWER SA (22/2026) Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447420",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w czwartek wyniesie 5,86 zł/l, dla ON 6,79 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447418",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:03",
     "kind": "pap",
