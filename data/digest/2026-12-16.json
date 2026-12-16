@@ -4,18 +4,18 @@
   "podsumowania": 17,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 63,
-  "makro_pl": 53,
+  "korporacyjne": 64,
+  "makro_pl": 54,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
   "nieruchomosci": 4,
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
   "obserwowane": 2,
-  "pozostale": 84
+  "pozostale": 86
  },
- "duplicatesRemoved": 81,
- "total": 360,
+ "duplicatesRemoved": 83,
+ "total": 366,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -289,6 +289,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MERCATOR MEDICAL S.A.: Drugie zawiadomienie akcjonariuszy Mercator Medical S.A. o zamiarze transgranicznego połączenia z Mercator Medical Kft.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273184",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "18:01",
     "kind": "pap",
@@ -935,6 +946,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent podpisał nowelizację dot. wskaźnika średniego wynagrodzenia nauczycieli początkujących",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447549",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:58",
     "kind": "espi",
@@ -1886,6 +1906,24 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "18:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent za zmianami w ulgach CIT dla portów morskich",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447553",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447550",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:08",
     "kind": "news",
