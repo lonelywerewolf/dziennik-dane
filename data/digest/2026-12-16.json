@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 2,
   "korporacyjne": 7,
-  "makro_pl": 18,
+  "makro_pl": 20,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 22
  },
  "duplicatesRemoved": 23,
- "total": 92,
+ "total": 95,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -199,12 +199,30 @@
   ],
   "makro_pl": [
    {
+    "time": "10:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Konsensus EKF zakłada wzrost PKB Polski w ’27 na 3,0 proc. i CPI 3,2 proc. na koniec roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447358",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:12",
     "kind": "pap",
     "ticker": null,
     "title": "W przyszłym tygodniu rząd prawdopodobnie rozpatrzy przegląd PPK - Przewalska, MF",
     "url": "https://bossa.pl/analizy/komunikaty#message-447356",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Konsensus EKF: PKB Polski w 2027 r. wzrośnie o 3,0%, a inflacja CPI wyniesie 3,2%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/konsensus-ekf-pkb-polski-w-2027-r-wzrosnie-o-30-inflacja-cpi-wyniesie-32",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -439,6 +457,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "10:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TFI PZU wprowadza na GPW dwa nowe produkty ETF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447359",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:02",
     "kind": "news",
