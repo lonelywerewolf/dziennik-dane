@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 32,
-  "makro_pl": 30,
+  "korporacyjne": 33,
+  "makro_pl": 33,
   "swiat_rynki": 11,
   "energetyka_surowce": 3,
   "nieruchomosci": 4,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 52
  },
- "duplicatesRemoved": 54,
- "total": 206,
+ "duplicatesRemoved": 55,
+ "total": 215,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -193,6 +193,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MANGATA HOLDING SA: Powołanie Pana Marka Felsztyńskiego do Zarządu MANGATA HOLDING S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273152",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:55",
     "kind": "pap",
@@ -527,6 +538,33 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Produkcja energii elektrycznej w Polsce w listopadzie wzrosła o 5,37 proc. rdr - PSE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447444",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF chce corocznie publikować raporty \"Preferencje podatkowe w Polsce\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447443",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Inflacja bazowa w listopadzie wyniosła 3,2% rdr i 0,2% mdm - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/inflacja-bazowa-w-listopadzie-wyniosla-32-rdr-i-02-mdm-nbp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:51",
     "kind": "pap",
@@ -968,6 +1006,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447440",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:03",
     "kind": "news",
     "ticker": null,
@@ -1016,6 +1063,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Powrót do 15 okręgów Służby Więziennej - powołanie nowych dyrektorów (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447442",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Koniunktura w polskim rolnictwie w listopadzie 2026 r. poprawiła się miesięcznie, ale SWKR na poziomie 99,9 pkt nadal poniżej normy – IERiGŻ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/koniunktura-w-polskim-rolnictwie-w-listopadzie-2026-r-poprawila-sie-miesiecznie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W listopadzie poprawiła się koniunktura w polskim rolnictwie, ale nadal pozostaje niekorzystna – IERiGŻ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447441",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:53",
     "kind": "pap",
