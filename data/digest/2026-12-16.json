@@ -4,7 +4,7 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 14,
+  "korporacyjne": 16,
   "makro_pl": 24,
   "swiat_rynki": 6,
   "energetyka_surowce": 3,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 29
+  "pozostale": 30
  },
- "duplicatesRemoved": 26,
- "total": 120,
+ "duplicatesRemoved": 27,
+ "total": 124,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -133,6 +133,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "11:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Na polskim rynku finansowym zachodzi zmiana: POLSTR – wskaźnik referencyjny, który może być stosowany w umowach i instrumentach finansowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/na-polskim-rynku-finansowym-zachodzi-zmiana-polstr-wskaznik-referencyjny-ktory",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "11:31",
     "kind": "espi",
     "ticker": null,
@@ -152,6 +163,17 @@
     "src": "bossa",
     "flags": [
      "insider"
+    ]
+   },
+   {
+    "time": "11:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Resi4Rent z umową kredytową na 930 mln zł. Cztery projekty objęte refinansowaniem",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/resi4rent-z-umowa-kredytowa-na-930-mln-zl-cztery-projekty-objete",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
     ]
    },
    {
@@ -644,12 +666,21 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "11:27",
+    "time": "11:42",
     "kind": "pap",
     "ticker": null,
-    "title": "Do końca listopada w ramach systemu kaucyjnego zebrano 6,2 mld opakowań - MKiŚ",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447374",
+    "title": "KPRM: Udział premiera Donalda Tuska w szczycie Rady Europejskiej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447377",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Do końca listopada w ramach systemu kaucyjnego zebrano 6,2 mld opakowań - MKiŚ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/do-konca-listopada-w-ramach-systemu-kaucyjnego-zebrano-62-mld-opakowan-mkis",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
