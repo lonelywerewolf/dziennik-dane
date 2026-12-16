@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 7,
   "rekomendacje": 4,
-  "korporacyjne": 49,
-  "makro_pl": 45,
-  "swiat_rynki": 20,
+  "korporacyjne": 54,
+  "makro_pl": 49,
+  "swiat_rynki": 22,
   "energetyka_surowce": 6,
   "nieruchomosci": 4,
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
-  "obserwowane": 0,
-  "pozostale": 73
+  "obserwowane": 1,
+  "pozostale": 76
  },
- "duplicatesRemoved": 70,
- "total": 308,
+ "duplicatesRemoved": 71,
+ "total": 324,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -260,6 +260,59 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie określenia maksymalnych wielkości wskaźników niewykonanych zleceń do liczby transakcji na rynku giełdowym",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447528",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wytyczne KNF w sprawie polityki dywidendowej instytucji finansowych w '27 (dokumentacja)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447527",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "17:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KNF dopuściła przeznaczenie przez ubezpieczycieli 100 proc. zysku za '26 na dywidendę",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447526",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "17:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DOM DEVELOPMENT S.A.: Zakończenie Programu Emisji Obligacji. Zwiększenie wartości Programu Emisji Obligacji.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273179",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "17:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IDM SA: Umowa o wartości istotnej dla IDM S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273178",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:10",
     "kind": "espi",
@@ -763,12 +816,48 @@
   ],
   "makro_pl": [
    {
+    "time": "17:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji kapitałowych na okaziciela serii ATP1 spółki BANK POLSKA KASA OPIEKI S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447522",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów inwestycyjnych serii 2611 emitowanych przez MICHAEL/STRÖM OBLIGACJI KORPORACYJNYCH FIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447520",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Goldman Sachs International wprowadza obligacje strukturyzowane na Główny Rynek GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/goldman-sachs-international-wprowadza-obligacje-strukturyzowane-na-glowny-rynek",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:15",
     "kind": "pap",
     "ticker": null,
     "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW obligacji strukturyzowanych emitowanych przez GOLDMAN SACHS INTERNATIONAL",
     "url": "https://bossa.pl/analizy/komunikaty#message-447515",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Goldman Sachs International: 1 seria obligacji strukturyzowanych dopuszczona do obrotu na rynku równoległym GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/goldman-sachs-international-1-seria-obligacji-strukturyzowanych-dopuszczona-do",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1169,6 +1258,24 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie unieważnienia zleceń maklerskich na rynku giełdowym oraz w alternatywnym systemie obrotu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447525",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia i wprowadzenia do obrotu giełdowego na Głównym Rynku GPW akcji zwykłych na okaziciela serii C spółki CELON PHARMA S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447518",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:55",
     "kind": "pap",
@@ -1591,8 +1698,45 @@
    }
   ],
   "twoje_spolki": [],
-  "obserwowane": [],
+  "obserwowane": [
+   {
+    "time": "17:26",
+    "kind": "pap",
+    "ticker": "WAS",
+    "title": "Wasko zastąpi ZE PAK w sWIG80",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447529",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "pozostale": [
+   {
+    "time": "17:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zmiany systemu notowań akcjami spółki GAMEDUST S.A. na rynku NewConnect",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447524",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KNF dopuściła wypłatę przez banki maksymalnie do 90 proc. z zysku za '26",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447523",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CENTRUM FINANSOWE S.A.: Uzyskanie decyzji kredytowej dotyczącej przyznania kredytu rewolwingowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273180",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:14",
     "kind": "espi",
