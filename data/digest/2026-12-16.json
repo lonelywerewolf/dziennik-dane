@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 11,
   "wyniki": 7,
-  "rekomendacje": 2,
+  "rekomendacje": 3,
   "korporacyjne": 41,
   "makro_pl": 43,
   "swiat_rynki": 18,
   "energetyka_surowce": 6,
   "nieruchomosci": 4,
-  "fundusze_drobne": 11,
+  "fundusze_drobne": 12,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 64
+  "pozostale": 67
  },
  "duplicatesRemoved": 64,
- "total": 271,
+ "total": 276,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -195,6 +195,15 @@
    }
   ],
   "rekomendacje": [
+   {
+    "time": "16:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Rekomendacja Pełnomocnika Rządu ds. Cyberbezpieczeństwa dotycząca sztucznej inteligencji (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447488",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:21",
     "kind": "pap",
@@ -1282,6 +1291,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "16:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Diagnostyka S.A.: Informacja o wyborze oferty Spółki jako najkorzystniejszej w konkursie ofert na świadczenie usług laboratoryjnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273166",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:37",
     "kind": "pap",
     "ticker": null,
@@ -1384,6 +1402,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "\"Wiedźmin 4\" ma już ponad 2 mln zapisów na listach życzeń (opis)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447490",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ANALIZY ONLINE SA (19/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447489",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Paszportyzacja Polskiej Żywności – zapraszamy do udziału w ankiecie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447487",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:56",
     "kind": "pap",
