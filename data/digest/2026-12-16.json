@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 12,
+  "korporacyjne": 14,
   "makro_pl": 24,
   "swiat_rynki": 6,
   "energetyka_surowce": 3,
-  "nieruchomosci": 1,
+  "nieruchomosci": 2,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 28
+  "pozostale": 29
  },
  "duplicatesRemoved": 26,
- "total": 116,
+ "total": 120,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PKP CARGO S.A. W RESTRUKTURYZACJI: Odpowiedzi na pytania akcjonariusza zadane w trybie art. 428 § 6 KSH",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273118",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "11:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Enea Elektrownia Połaniec Sp. z o.o.: POWIADOMIENIE O TRANSAKCJI W TRYBIE ART. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273116",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "11:12",
     "kind": "espi",
@@ -562,6 +584,15 @@
   ],
   "nieruchomosci": [
    {
+    "time": "11:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INTERNITY S.A.: Zawarcie istotnych umów dotyczących sprzedaży nieruchomości",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273117",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:33",
     "kind": "news",
     "ticker": null,
@@ -612,6 +643,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Do końca listopada w ramach systemu kaucyjnego zebrano 6,2 mld opakowań - MKiŚ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447374",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:16",
     "kind": "pap",
