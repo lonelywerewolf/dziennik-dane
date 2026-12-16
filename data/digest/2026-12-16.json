@@ -2,9 +2,9 @@
  "date": "2026-12-16",
  "counts": {
   "podsumowania": 17,
-  "wyniki": 7,
+  "wyniki": 8,
   "rekomendacje": 4,
-  "korporacyjne": 73,
+  "korporacyjne": 74,
   "makro_pl": 58,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
@@ -15,7 +15,7 @@
   "pozostale": 89
  },
  "duplicatesRemoved": 84,
- "total": 383,
+ "total": 385,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -179,6 +179,17 @@
   ],
   "wyniki": [
    {
+    "time": "20:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Dynamika wyników finansowych spółek w 2027 roku może być zróżnicowana - BM mBanku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447570",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "14:05",
     "kind": "news",
     "ticker": null,
@@ -289,6 +300,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PMPG POLSKIE MEDIA: Zawiadomienia akcjonariuszy o transakcjach dotyczących znacznych pakietów akcji Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273194",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "19:54",
     "kind": "espi",
