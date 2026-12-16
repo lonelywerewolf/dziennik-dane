@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 6,
   "rekomendacje": 2,
-  "korporacyjne": 23,
+  "korporacyjne": 28,
   "makro_pl": 27,
   "swiat_rynki": 10,
   "energetyka_surowce": 3,
-  "nieruchomosci": 2,
+  "nieruchomosci": 4,
   "fundusze_drobne": 5,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 42
+  "pozostale": 43
  },
  "duplicatesRemoved": 50,
- "total": 180,
+ "total": 188,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -193,6 +193,57 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TECH ROBOTICS SA: Zawarcie aneksów do przedwstępnych umów nabycia istotnej infrastruktury produkcyjnej, niezbędnej do utworzenia Centrum Uzbrajania Dronów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273148",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FASING: Transakcje z podmiotem dominującym.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273147",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IMAGE POWER S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Walnym Zgromadzeniu w dniu 16 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273146",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "EMP i Foxconn podpisały umowę JV ws. wspólnego rozwoju hubu elektromobilności w Jaworznie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447421",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "EMP i Foxconn podpisały umowę JV ws. hubu elektromobilności w Jaworznie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/emp-i-foxconn-podpisaly-umowe-jv-ws-hubu-elektromobilnosci-w-jaworznie",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:09",
     "kind": "news",
@@ -801,6 +852,24 @@
   ],
   "nieruchomosci": [
    {
+    "time": "13:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W IV kw. niższa kdk sprzedaż mieszkań; '27 będzie trudniejszy dla deweloperów - RynekPierwotny.pl",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447423",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sprzedaż mieszkań deweloperskich w IV kwartale 2026 r. niższa kdk o 3-5%, rok 2027 będzie trudniejszy - RynekPierwotny.pl",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/sprzedaz-mieszkan-deweloperskich-w-iv-kwartale-2026-r-nizsza-kdk-o-3-5-rok-2027",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:27",
     "kind": "espi",
     "ticker": null,
@@ -869,6 +938,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:33",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TRAKCJA S.A.: Rejestracja zmiany Statutu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273149",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:22",
     "kind": "pap",
