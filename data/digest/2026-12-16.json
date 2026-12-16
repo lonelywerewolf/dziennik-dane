@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 2,
-  "korporacyjne": 6,
-  "makro_pl": 13,
+  "korporacyjne": 7,
+  "makro_pl": 17,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 18
+  "pozostale": 20
  },
- "duplicatesRemoved": 21,
- "total": 80,
+ "duplicatesRemoved": 23,
+ "total": 89,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -124,6 +124,15 @@
   ],
   "korporacyjne": [
    {
+    "time": "09:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PKO BANK HIPOTECZNY S.A.: Daty przekazywania przez PKO Bank Hipoteczny S.A. raportów okresowych w 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273110",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:03",
     "kind": "news",
     "ticker": null,
@@ -189,6 +198,42 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w usługach strefy euro w XII: 50,9 pkt. Konsensus: 51,6 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447354",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w strefie euro w przemyśle w XII: 52,1 pkt. Konsensus: 52,9 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447353",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "XTPL osiąga poziom 50 sprzedanych urządzeń DPS, innowatorzy z 16 krajów pracują na technologii UPD Spółki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/xtpl-osiaga-poziom-50-sprzedanych-urzadzen-dps-innowatorzy-z-16-krajow-pracuja",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Złoty nadal oscyluje wokół 4,46/EUR, lekko osłabił się względem USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/zloty-nadal-oscyluje-wokol-446eur-lekko-oslabil-sie-wzgledem-usd",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:36",
     "kind": "news",
@@ -417,11 +462,29 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "09:44",
-    "kind": "pap",
+    "time": "10:01",
+    "kind": "news",
     "ticker": null,
     "title": "Konsorcjum kierowane przez Iceye zakończyło projekt w Finlandii 2 lata przed terminem",
-    "url": "https://bossa.pl/analizy/komunikaty#message-447348",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/konsorcjum-kierowane-przez-iceye-zakonczylo-projekt-w-finlandii-2-lata-przed",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MKiŚ: Do końca listopada 2026 r. w systemie kaucyjnym zebrano 6,2 mld opakowań (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447351",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CIS: Przekazanie Betlejemskiego Światła Pokoju w Senacie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447349",
     "src": "bossa",
     "flags": []
    },
