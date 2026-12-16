@@ -6,16 +6,16 @@
   "rekomendacje": 2,
   "korporacyjne": 41,
   "makro_pl": 39,
-  "swiat_rynki": 13,
-  "energetyka_surowce": 3,
+  "swiat_rynki": 15,
+  "energetyka_surowce": 4,
   "nieruchomosci": 4,
-  "fundusze_drobne": 10,
+  "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 60
+  "pozostale": 61
  },
- "duplicatesRemoved": 59,
- "total": 249,
+ "duplicatesRemoved": 61,
+ "total": 256,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -988,12 +988,30 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cztery stany USA domagają się w sądzie wstrzymania prac nad nowymi modelami AI przez OpenAI, Google i Meta",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/cztery-stany-usa-domagaja-sie-w-sadzie-wstrzymania-prac-nad-nowymi-modelami-ai",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:20",
     "kind": "pap",
     "ticker": null,
     "title": "MEDCAMP SA (33/2026) Podjęcie uchwały o podwyższeniu kapitału zakładowego z zachowaniem prawa poboru",
     "url": "https://bossa.pl/analizy/komunikaty#message-447466",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI spada o 0,14%, a S&P500 zyskuje 0,44%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/po-otwarciu-sesji-dji-spada-o-014-sp500-zyskuje-044",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1107,6 +1125,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "15:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KGHM planuje w '27 sprzedaż miedzi płatnej na poziomie 608,3 tys. ton; zakładane nakłady inwestycyjne to 4,1 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447475",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:44",
     "kind": "news",
     "ticker": null,
@@ -1173,6 +1200,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "15:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447472",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:36",
     "kind": "espi",
@@ -1267,6 +1303,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "\"Wiedźmin 4\" posiada już ponad 2 mln zapisów na listach życzeń",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447476",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:21",
     "kind": "pap",
