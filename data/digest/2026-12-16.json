@@ -11,11 +11,11 @@
   "nieruchomosci": 4,
   "fundusze_drobne": 16,
   "twoje_spolki": 0,
-  "obserwowane": 1,
-  "pozostale": 81
+  "obserwowane": 2,
+  "pozostale": 83
  },
- "duplicatesRemoved": 75,
- "total": 344,
+ "duplicatesRemoved": 76,
+ "total": 348,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1809,6 +1809,17 @@
   "twoje_spolki": [],
   "obserwowane": [
    {
+    "time": "17:43",
+    "kind": "news",
+    "ticker": "WAS",
+    "title": "GPW Benchmark przeprowadzi korektę nadzwyczajną indeksów – ZEPAK zastąpiony przez WASKO w sWIG80",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-benchmark-przeprowadzi-korekte-nadzwyczajna-indeksow-zepak-zastapiony-przez",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
     "time": "17:31",
     "kind": "news",
     "ticker": "WAS",
@@ -1819,6 +1830,24 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Benchmark przeprowadzi kwartalną rewizję portfela indeksu NCIndex po sesji 18 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261216/gpw-benchmark-przeprowadzi-kwartalna-rewizje-portfela-indeksu-ncindex-po-sesji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - kwartalna rewizja portfela indeksu NCIndex",
+    "url": "https://bossa.pl/analizy/komunikaty#message-447538",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:36",
     "kind": "pap",
