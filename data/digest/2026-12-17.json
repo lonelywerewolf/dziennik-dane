@@ -4,18 +4,18 @@
   "podsumowania": 6,
   "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 12,
-  "makro_pl": 14,
+  "korporacyjne": 13,
+  "makro_pl": 16,
   "swiat_rynki": 3,
   "energetyka_surowce": 6,
   "nieruchomosci": 2,
   "fundusze_drobne": 0,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 22
+  "pozostale": 23
  },
  "duplicatesRemoved": 1,
- "total": 69,
+ "total": 73,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -91,6 +91,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sektor bankowy akceptuje zasadę „Security First” i oczekuje wytycznych KNF ws. wdrożenia – Białek, prezes ZBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/sektor-bankowy-akceptuje-zasade-security-first-i-oczekuje-wytycznych-knf-ws",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:09",
     "kind": "news",
@@ -211,6 +222,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza cztery serie obligacji skarbowych na Catalyst: OM0129, OM1031, OM0332 i OM0436",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-dopuszcza-cztery-serie-obligacji-skarbowych-na-catalyst-om0129-om1031",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza 1 477 certyfikatów inwestycyjnych serii 2611 Michael/Ström Obligacji Korporacyjnych FIZ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-wprowadza-1-477-certyfikatow-inwestycyjnych-serii-2611-michaelstrom",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:38",
     "kind": "news",
@@ -466,6 +495,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKO Leasing i PLL LOT przecierają szlaki polskiego finansowania lotnictwa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/pko-leasing-i-pll-lot-przecieraja-szlaki-polskiego-finansowania-lotnictwa",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:40",
     "kind": "news",
