@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
  "counts": {
-  "podsumowania": 5,
-  "wyniki": 0,
+  "podsumowania": 6,
+  "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 6,
   "makro_pl": 10,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 12
+  "pozostale": 13
  },
  "duplicatesRemoved": 0,
- "total": 41,
+ "total": 44,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: WIG20 rośnie o 2% do niemal 4000 pkt.; Orlen, KGHM i banki motorami zwyżek",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/dzien-na-gpw-wig20-rosnie-o-2-do-niemal-4000-pkt-orlen-kghm-i-banki-motorami",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:25",
     "kind": "news",
@@ -67,7 +76,19 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "11:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polenergia Obrót zawarła kontrakt z Żabką na dostawę energii z OZE – 184 mln zł przychodów do 2033 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/polenergia-obrot-zawarla-kontrakt-z-zabka-na-dostawe-energii-z-oze-184-mln-zl",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [
    {
@@ -308,6 +329,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Koszty pracy w Polsce w III kw. 2026 wzrosły o 6,2% rdr - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/koszty-pracy-w-polsce-w-iii-kw-2026-wzrosly-o-62-rdr-eurostat",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:50",
     "kind": "news",
