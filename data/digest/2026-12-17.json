@@ -3,10 +3,10 @@
  "counts": {
   "podsumowania": 7,
   "wyniki": 1,
-  "rekomendacje": 0,
+  "rekomendacje": 1,
   "korporacyjne": 16,
-  "makro_pl": 21,
-  "swiat_rynki": 5,
+  "makro_pl": 22,
+  "swiat_rynki": 6,
   "energetyka_surowce": 6,
   "nieruchomosci": 2,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 27
  },
  "duplicatesRemoved": 1,
- "total": 88,
+ "total": 91,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -98,7 +98,17 @@
     ]
    }
   ],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "15:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ryzyka dla wzrostu PKB nadal przeważają, dla inflacji bardziej zrównoważone – Lagarde, EBC",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/ryzyka-dla-wzrostu-pkb-nadal-przewazaja-dla-inflacji-bardziej-zrownowazone",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
    {
     "time": "14:50",
@@ -264,6 +274,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia wyemitowała obligacje serii DVL1230OZ15 za 160 mln zł, oprocentowanie WIBOR 3M + 2%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/develia-wyemitowala-obligacje-serii-dvl1230oz15-za-160-mln-zl-oprocentowanie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:32",
     "kind": "news",
@@ -455,6 +474,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "15:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI rośnie o 0,58%, a S&P500 zyskuje 1,4%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/po-otwarciu-sesji-dji-rosnie-o-058-sp500-zyskuje-14",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:01",
     "kind": "news",
