@@ -4,18 +4,18 @@
   "podsumowania": 2,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 0,
-  "makro_pl": 3,
+  "korporacyjne": 1,
+  "makro_pl": 4,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 5
+  "pozostale": 6
  },
  "duplicatesRemoved": 0,
- "total": 10,
+ "total": 13,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -40,8 +40,27 @@
   ],
   "wyniki": [],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "07:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Quercus TFI wprowadza ETF OK ETF mWIG40TR+ na GPW – debiut 17 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/quercus-tfi-wprowadza-etf-ok-etf-mwig40tr-na-gpw-debiut-17-grudnia-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "makro_pl": [
+   {
+    "time": "07:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "72,9% osób kupowało przez internet w ciągu ostatnich 12 miesięcy – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/729-osob-kupowalo-przez-internet-w-ciagu-ostatnich-12-miesiecy-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:27",
     "kind": "news",
@@ -77,6 +96,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy mocno rosną – napięcia na Bliskim Wschodzie grożą zakłóceniem dostaw",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/ceny-ropy-mocno-rosna-napiecia-na-bliskim-wschodzie-groza-zakloceniem-dostaw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
