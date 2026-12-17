@@ -6,7 +6,7 @@
   "rekomendacje": 0,
   "korporacyjne": 7,
   "makro_pl": 11,
-  "swiat_rynki": 2,
+  "swiat_rynki": 3,
   "energetyka_surowce": 5,
   "nieruchomosci": 2,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 17
  },
  "duplicatesRemoved": 0,
- "total": 53,
+ "total": 54,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -265,6 +265,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "12:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "ING Bank Śląski zdecydował o wcześniejszej spłacie nieuprzywilejowanej pożyczki senioralnej o wartości 1,5 mld euro",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/ing-bank-slaski-zdecydowal-o-wczesniejszej-splacie-nieuprzywilejowanej-pozyczki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:06",
     "kind": "news",
