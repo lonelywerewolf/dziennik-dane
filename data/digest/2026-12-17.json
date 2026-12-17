@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 1,
   "rekomendacje": 3,
-  "korporacyjne": 19,
-  "makro_pl": 27,
-  "swiat_rynki": 8,
+  "korporacyjne": 21,
+  "makro_pl": 28,
+  "swiat_rynki": 9,
   "energetyka_surowce": 10,
   "nieruchomosci": 2,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 38
+  "pozostale": 40
  },
  "duplicatesRemoved": 3,
- "total": 124,
+ "total": 131,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -155,6 +155,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia wprowadzania do obrotu na Głównym Rynku GPW kolejnych serii kontraktów terminowych na akcje spółki ZABKA GROUP SA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-w-sprawie-zawieszenia-wprowadzania-do-obrotu-na-glownym-rynku-gpw-kolejnych",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót kontraktami terminowymi na akcje Zabka Group – brak otwartych pozycji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-zawiesza-obrot-kontraktami-terminowymi-na-akcje-zabka-group-brak-otwartych",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:00",
     "kind": "news",
@@ -346,6 +368,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW obniża opłaty od obrotu ETF-ami opartymi na indeksach obligacji skarbowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-obniza-oplaty-od-obrotu-etf-ami-opartymi-na-indeksach-obligacji-skarbowych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:10",
     "kind": "news",
@@ -594,6 +625,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW obniża opłaty giełdowe dla emitentów instrumentów strukturyzowanych – limit 660 000 zł rocznie od 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-obniza-oplaty-gieldowe-dla-emitentow-instrumentow-strukturyzowanych-limit",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:01",
     "kind": "news",
     "ticker": null,
@@ -780,6 +820,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "18:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKP Cargo: GPW odstępuje od czynności ws. praw poboru – oferta akcji serii N nie zostanie przeprowadzona",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/pkp-cargo-gpw-odstepuje-od-czynnosci-ws-praw-poboru-oferta-akcji-serii-n-nie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:28",
     "kind": "news",
     "ticker": null,
@@ -811,6 +860,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW obniża opłaty za wprowadzenie i notowanie ETF-ów, ETC i ETN na Głównym Rynku od 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-obniza-oplaty-za-wprowadzenie-i-notowanie-etf-ow-etc-i-etn-na-glownym-rynku",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza KEPLER CHEUVREUX do działania na giełdzie jako członka",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/gpw-dopuszcza-kepler-cheuvreux-do-dzialania-na-gieldzie-jako-czlonka",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:59",
     "kind": "news",
