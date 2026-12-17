@@ -4,18 +4,18 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 2,
+  "korporacyjne": 3,
   "makro_pl": 4,
   "swiat_rynki": 1,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 1,
   "fundusze_drobne": 0,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 7
  },
  "duplicatesRemoved": 0,
- "total": 19,
+ "total": 22,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -61,6 +61,17 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "08:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "Good For You Medical, spółka zależna MedTech Solutions, z umową na dostawę stołu operacyjnego RTG dla szpitala w Wyszkowie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/good-you-medical-spolka-zalezna-medtech-solutions-z-umowa-na-dostawe-stolu",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "08:45",
     "kind": "news",
@@ -131,7 +142,17 @@
     "flags": []
    }
   ],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "08:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "PGE sprzeda Ocean Winds 50% udziałów w projekcie morskiej farmy wiatrowej Baltica 9+ o mocy ok. 1,3 GW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/pge-sprzeda-ocean-winds-50-udzialow-w-projekcie-morskiej-farmy-wiatrowej",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [
    {
     "time": "08:36",
@@ -144,7 +165,17 @@
    }
   ],
   "fundusze_drobne": [],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "09:03",
+    "kind": "news",
+    "ticker": "CBF",
+    "title": "cyber_Folks wchodzi do europejskiej ekstraklasy technologicznej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/cyberfolks-wchodzi-do-europejskiej-ekstraklasy-technologicznej",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
    {
