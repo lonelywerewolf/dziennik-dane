@@ -4,8 +4,8 @@
   "podsumowania": 5,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 5,
-  "makro_pl": 9,
+  "korporacyjne": 6,
+  "makro_pl": 10,
   "swiat_rynki": 2,
   "energetyka_surowce": 2,
   "nieruchomosci": 2,
@@ -15,7 +15,7 @@
   "pozostale": 12
  },
  "duplicatesRemoved": 0,
- "total": 39,
+ "total": 41,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -71,6 +71,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "10:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polenergia zawarła kontrakt z Żabką na energię elektryczną o wartości ok. 184 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/polenergia-zawarla-kontrakt-z-zabka-na-energie-elektryczna-o-wartosci-ok-184",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "09:55",
     "kind": "news",
     "ticker": null,
@@ -123,6 +134,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Inflacja według HICP w Polsce w listopadzie wyniosła 3,7% rdr - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/inflacja-wedlug-hicp-w-polsce-w-listopadzie-wyniosla-37-rdr-eurostat",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:19",
     "kind": "news",
