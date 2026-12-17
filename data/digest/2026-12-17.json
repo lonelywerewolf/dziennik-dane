@@ -5,7 +5,7 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 0,
+  "makro_pl": 1,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
@@ -15,14 +15,24 @@
   "pozostale": 1
  },
  "duplicatesRemoved": 0,
- "total": 1,
+ "total": 2,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Senat USA przyjął ustawę zamykającą rynek dla chińskich aut do co najmniej 2042 roku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261217/senat-usa-przyjal-ustawe-zamykajaca-rynek-dla-chinskich-aut-do-co-najmniej-2042",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
   "energetyka_surowce": [],
   "nieruchomosci": [],
