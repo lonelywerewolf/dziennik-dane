@@ -4,7 +4,7 @@
   "podsumowania": 6,
   "wyniki": 1,
   "rekomendacje": 4,
-  "korporacyjne": 9,
+  "korporacyjne": 10,
   "makro_pl": 15,
   "swiat_rynki": 4,
   "energetyka_surowce": 7,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 10
+  "pozostale": 12
  },
  "duplicatesRemoved": 1,
- "total": 59,
+ "total": 62,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -133,6 +133,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK podpisał pierwsze umowy z Funduszu Bezpieczeństwa i Obronności na ponad 2,7 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/bgk-podpisal-pierwsze-umowy-z-funduszu-bezpieczenstwa-i-obronnosci-na-ponad-27",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:10",
     "kind": "news",
@@ -495,6 +506,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Thorium Space zakończył Fazę A projektu ESA HummingSAT",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/thorium-space-zakonczyl-faze-projektu-esa-hummingsat",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Erste Group: zyski spółek z WIG20 i mWIG40 wzrosną o 7% w 2027 r., mWIG40 z wyższą dynamiką",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/erste-group-zyski-spolek-z-wig20-i-mwig40-wzrosna-o-7-w-2027-r-mwig40-z-wyzsza",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:27",
     "kind": "news",
