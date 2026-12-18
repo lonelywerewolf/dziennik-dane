@@ -2,9 +2,9 @@
  "date": "2026-12-18",
  "counts": {
   "podsumowania": 3,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 4,
   "swiat_rynki": 1,
   "energetyka_surowce": 2,
@@ -15,7 +15,7 @@
   "pozostale": 3
  },
  "duplicatesRemoved": 0,
- "total": 15,
+ "total": 17,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -49,7 +49,20 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "09:02",
+    "kind": "news",
+    "ticker": null,
+    "title": "Syn2bio spodziewa się wyników analizy pośredniej badania kardioznacznika w Europie na przełomie '26 i '27",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/syn2bio-spodziewa-sie-wynikow-analizy-posredniej-badania-kardioznacznika-w",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki",
+     "akcjonariat"
+    ]
+   }
+  ],
   "rekomendacje": [
    {
     "time": "07:43",
@@ -70,7 +83,17 @@
     "flags": []
    }
   ],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "08:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "NWZ PGG podjęło decyzje o połączeniu ze spółką Węglokoks Kraj",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/nwz-pgg-podjelo-decyzje-o-polaczeniu-ze-spolka-weglokoks-kraj",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "makro_pl": [
    {
     "time": "07:42",
