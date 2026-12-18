@@ -1,9 +1,9 @@
 {
  "date": "2026-12-18",
  "counts": {
-  "podsumowania": 0,
+  "podsumowania": 1,
   "wyniki": 0,
-  "rekomendacje": 0,
+  "rekomendacje": 1,
   "korporacyjne": 0,
   "makro_pl": 3,
   "swiat_rynki": 0,
@@ -12,15 +12,35 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 1
+  "pozostale": 2
  },
  "duplicatesRemoved": 0,
- "total": 5,
+ "total": 8,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
-  "podsumowania": [],
+  "podsumowania": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kalendarium rynku NewConnect 2026-12-18",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/kalendarium-rynku-newconnect-2026-12-18",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "wyniki": [],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BDM obniżył cenę docelową akcji ATM Grupa do 4,75 zł, podtrzymuje rekomendację „kupuj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/dm-bdm-obnizyl-cene-docelowa-akcji-atm-grupa-do-475-zl-podtrzymuje-rekomendacje",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "korporacyjne": [],
   "makro_pl": [
    {
@@ -74,6 +94,15 @@
     "ticker": null,
     "title": "Główną słabością polskiej gospodarki jest rosnąca presja na finanse publiczne – MFW",
     "url": "https://strefainwestorow.pl/wiadomosci/20261218/glowna-slaboscia-polskiej-gospodarki-jest-rosnaca-presja-na-finanse-publiczne",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-18",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-18",
     "src": "strefainwestorow",
     "flags": []
    }
