@@ -5,17 +5,17 @@
   "wyniki": 1,
   "rekomendacje": 5,
   "korporacyjne": 14,
-  "makro_pl": 17,
+  "makro_pl": 18,
   "swiat_rynki": 7,
   "energetyka_surowce": 8,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
-  "obserwowane": 0,
+  "obserwowane": 1,
   "pozostale": 18
  },
  "duplicatesRemoved": 1,
- "total": 82,
+ "total": 84,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -306,6 +306,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sejm uchwalił: wyższy próg prospektowy (do 12 mln euro) i niższy limit akcji w obrocie publicznym (10%)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/sejm-uchwalil-wyzszy-prog-prospektowy-do-12-mln-euro-i-nizszy-limit-akcji-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:31",
     "kind": "news",
@@ -633,7 +642,17 @@
     "flags": []
    }
   ],
-  "obserwowane": [],
+  "obserwowane": [
+   {
+    "time": "17:05",
+    "kind": "news",
+    "ticker": "CMP",
+    "title": "Comp skupił 291 667 akcji własnych po 120 zł za akcję za ok. 35 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/comp-skupil-291-667-akcji-wlasnych-po-120-zl-za-akcje-za-ok-35-mln-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "pozostale": [
    {
     "time": "16:50",
