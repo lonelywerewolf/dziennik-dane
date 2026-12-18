@@ -5,30 +5,78 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 0,
+  "makro_pl": 3,
   "swiat_rynki": 0,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 0
+  "pozostale": 1
  },
  "duplicatesRemoved": 0,
- "total": 0,
+ "total": 5,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "MFW rekomenduje niewielkie zacieśnienie polityki pieniężnej w Polsce i ostrzega przed ryzykiem osłabienia złotego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/mfw-rekomenduje-niewielkie-zaciesnienie-polityki-pienieznej-w-polsce-i-ostrzega",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska powinna ograniczyć wzrost ekspozycji banków na obligacje skarbowe - MFW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/polska-powinna-ograniczyc-wzrost-ekspozycji-bankow-na-obligacje-skarbowe-mfw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "05:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "MFW: Polska powinna redukować deficyt o ok. 1% PKB rocznie dla stabilności finansów publicznych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/mfw-polska-powinna-redukowac-deficyt-o-ok-1-pkb-rocznie-dla-stabilnosci",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "06:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "MFW: Polska powinna zadbać o nowoczesny potencjał obronny, sektor energetyczny i emerytury",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/mfw-polska-powinna-zadbac-o-nowoczesny-potencjal-obronny-sektor-energetyczny-i",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
-  "pozostale": []
+  "pozostale": [
+   {
+    "time": "06:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Główną słabością polskiej gospodarki jest rosnąca presja na finanse publiczne – MFW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/glowna-slaboscia-polskiej-gospodarki-jest-rosnaca-presja-na-finanse-publiczne",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ]
  }
 }
