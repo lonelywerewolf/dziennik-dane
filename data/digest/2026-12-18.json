@@ -5,17 +5,17 @@
   "wyniki": 1,
   "rekomendacje": 5,
   "korporacyjne": 16,
-  "makro_pl": 20,
+  "makro_pl": 23,
   "swiat_rynki": 7,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
   "twoje_spolki": 2,
   "obserwowane": 1,
-  "pozostale": 22
+  "pozostale": 23
  },
  "duplicatesRemoved": 1,
- "total": 96,
+ "total": 100,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -337,6 +337,33 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "P4 wprowadza do 600 tys. obligacji serii F na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/p4-wprowadza-do-600-tys-obligacji-serii-f-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia: 5 grudnia 2030 r. ostatni dzień notowania obligacji serii DVL1230",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/develia-5-grudnia-2030-r-ostatni-dzien-notowania-obligacji-serii-dvl1230",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia wprowadza obligacje serii DVL1230OZ15 na Catalyst – pierwszy dzień notowań 23 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/develia-wprowadza-obligacje-serii-dvl1230oz15-na-catalyst-pierwszy-dzien",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:08",
     "kind": "news",
@@ -730,6 +757,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "18:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF złożyła zawiadomienie ws. manipulacji akcjami Medcamp i Excellence – nieuprawniony zysk mógł przekroczyć 50 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261218/knf-zlozyla-zawiadomienie-ws-manipulacji-akcjami-medcamp-i-excellence",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:12",
     "kind": "news",
