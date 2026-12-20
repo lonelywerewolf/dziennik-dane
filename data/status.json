@@ -1,6 +1,6 @@
 {
  "last": {
-  "runAt": "2026-12-20T19:04:24+01:00",
+  "runAt": "2026-12-20T19:54:23+01:00",
   "sources": {
    "bossa": {
     "pages": 1,
@@ -9,12 +9,12 @@
     "oldestSeen": null,
     "complete": false,
     "ok": true,
-    "sec": 2.2
+    "sec": 2.4
    },
    "espi_text": {
     "ok": false,
     "error": "URLError(TimeoutError('timed out'))",
-    "sec": 108.4
+    "sec": 108.3
    },
    "strefa": {
     "pages": 1,
@@ -23,7 +23,7 @@
     "oldestSeen": null,
     "complete": false,
     "ok": true,
-    "sec": 1.3
+    "sec": 2.6
    },
    "articles": {
     "saved": 0,
@@ -37,7 +37,7 @@
     "oldest": "2025-11-05",
     "newest": "2026-12-18",
     "ok": true,
-    "sec": 3.1
+    "sec": 3.5
    },
    "gpw": {
     "ok": false,
@@ -61,38 +61,23 @@
     "sec": 0.1
    },
    "nasdaq": {
-    "history": 0,
-    "live": 0,
-    "errors": [
-     "ASML: TimeoutError('The read operation timed out')",
-     "AVGO: TimeoutError('The read operation timed out')",
-     "MPWR: TimeoutError('The read operation timed out')",
-     "MRVL: TimeoutError('The read operation timed out')",
-     "NVDA: TimeoutError('The read operation timed out')",
-     "TSM: TimeoutError('The read operation timed out')",
-     "VRT: TimeoutError('The read operation timed out')",
-     "^NDQ: TimeoutError('The read operation timed out')",
-     "^SPX: TimeoutError('The read operation timed out')",
-     "^SOX: TimeoutError('The read operation timed out')"
-    ],
-    "ok": false,
-    "sec": 1087.4
+    "ok": true,
+    "skipped": "ostatnio 19:04 – co najwyżej raz na godzinę",
+    "sec": 0.0
    },
    "us_news": {
-    "new": 168,
-    "sources": {
-     "google": 168
-    },
+    "new": 0,
+    "sources": {},
     "errors": [
      "nasdaq ASML: TimeoutError('The read operation timed out')",
+     "google ASML: HostBlocked('news.google.com wstrzymany do 2026-12-20T22:04 (odmowa 429)')",
      "nasdaq AVGO: TimeoutError('The read operation timed out')",
+     "google AVGO: HostBlocked('news.google.com wstrzymany do 2026-12-20T22:04 (odmowa 429)')",
      "nasdaq MPWR: TimeoutError('The read operation timed out')",
-     "nasdaq MRVL: TimeoutError('The read operation timed out')",
-     "nasdaq NVDA: TimeoutError('The read operation timed out')",
-     "nasdaq TSM: TimeoutError('The read operation timed out')"
+     "google MPWR: HostBlocked('news.google.com wstrzymany do 2026-12-20T22:04 (odmowa 429)')"
     ],
-    "ok": true,
-    "sec": 348.8
+    "ok": false,
+    "sec": 344.4
    },
    "quotes": {
     "ok": true,
@@ -125,12 +110,8 @@
    },
    "forum": {
     "ok": true,
-    "pages": 6,
-    "topics": 398,
-    "tracked": 18,
-    "new": 0,
-    "baseline": 0,
-    "sec": 15.9
+    "skipped": "ostatni odczyt < 1 h temu",
+    "sec": 0.0
    },
    "fundamentals": {
     "pl": 0,
@@ -147,7 +128,7 @@
    "pwpa": {
     "ok": false,
     "error": "URLError(TimeoutError('timed out'))",
-    "sec": 108.4
+    "sec": 108.3
    },
    "macro": {
     "ok": true,
@@ -167,6 +148,154 @@
   }
  },
  "runs": [
+  {
+   "runAt": "2026-12-20T19:54:23+01:00",
+   "sources": {
+    "bossa": {
+     "pages": 1,
+     "new": 0,
+     "newest": null,
+     "oldestSeen": null,
+     "complete": false,
+     "ok": true,
+     "sec": 2.4
+    },
+    "espi_text": {
+     "ok": false,
+     "error": "URLError(TimeoutError('timed out'))",
+     "sec": 108.3
+    },
+    "strefa": {
+     "pages": 1,
+     "new": 0,
+     "newest": null,
+     "oldestSeen": null,
+     "complete": false,
+     "ok": true,
+     "sec": 2.6
+    },
+    "articles": {
+     "saved": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "recs": {
+     "new": 0,
+     "seen": 279,
+     "total": 335,
+     "oldest": "2025-11-05",
+     "newest": "2026-12-18",
+     "ok": true,
+     "sec": 3.5
+    },
+    "gpw": {
+     "ok": false,
+     "error": "URLError(TimeoutError('timed out'))",
+     "sec": 108.1
+    },
+    "gpw_archive": {
+     "days": 0,
+     "errors": [],
+     "latest": "2026-12-18",
+     "stored": 295,
+     "ok": true,
+     "sec": 0.0
+    },
+    "tiingo": {
+     "history": 0,
+     "live": 10,
+     "errors": [],
+     "historySkipped": "historia co 3 h / po zamknięciu USA (limit Tiingo)",
+     "ok": false,
+     "sec": 0.1
+    },
+    "nasdaq": {
+     "ok": true,
+     "skipped": "ostatnio 19:04 – co najwyżej raz na godzinę",
+     "sec": 0.0
+    },
+    "us_news": {
+     "new": 0,
+     "sources": {},
+     "errors": [
+      "nasdaq ASML: TimeoutError('The read operation timed out')",
+      "google ASML: HostBlocked('news.google.com wstrzymany do 2026-12-20T22:04 (odmowa 429)')",
+      "nasdaq AVGO: TimeoutError('The read operation timed out')",
+      "google AVGO: HostBlocked('news.google.com wstrzymany do 2026-12-20T22:04 (odmowa 429)')",
+      "nasdaq MPWR: TimeoutError('The read operation timed out')",
+      "google MPWR: HostBlocked('news.google.com wstrzymany do 2026-12-20T22:04 (odmowa 429)')"
+     ],
+     "ok": false,
+     "sec": 344.4
+    },
+    "quotes": {
+     "ok": true,
+     "tickers": 29,
+     "sec": 0.1
+    },
+    "nbp": {
+     "ok": true,
+     "USD": [
+      "2026-12-18",
+      4.1458
+     ],
+     "EUR": [
+      "2026-12-18",
+      4.447
+     ],
+     "sec": 1.3
+    },
+    "insiders": {
+     "new": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 6.4
+    },
+    "conditions": {
+     "checked": 8,
+     "met": 0,
+     "ok": true,
+     "sec": 0.0
+    },
+    "forum": {
+     "ok": true,
+     "skipped": "ostatni odczyt < 1 h temu",
+     "sec": 0.0
+    },
+    "fundamentals": {
+     "pl": 0,
+     "us": 0,
+     "errors": [],
+     "ok": true,
+     "sec": 1.0
+    },
+    "calendar": {
+     "errors": [],
+     "ok": true,
+     "sec": 0.0
+    },
+    "pwpa": {
+     "ok": false,
+     "error": "URLError(TimeoutError('timed out'))",
+     "sec": 108.3
+    },
+    "macro": {
+     "ok": true,
+     "skipped": true,
+     "sec": 0.0
+    },
+    "telegram": {
+     "ok": true,
+     "sent": 0,
+     "first": false,
+     "commands": [],
+     "sec": 0.5
+    }
+   },
+   "blocked": {
+    "news.google.com": "2026-12-20T22:04+01:00"
+   }
+  },
   {
    "runAt": "2026-12-20T19:04:24+01:00",
    "sources": {
@@ -6577,163 +6706,6 @@
    "blocked": {
     "news.google.com": "2026-12-19T17:34+01:00"
    }
-  },
-  {
-   "runAt": "2026-12-19T14:26:39+01:00",
-   "sources": {
-    "bossa": {
-     "pages": 1,
-     "new": 0,
-     "newest": null,
-     "oldestSeen": null,
-     "complete": false,
-     "ok": true,
-     "sec": 2.2
-    },
-    "espi_text": {
-     "list": 20,
-     "tracked": 0,
-     "fetched": 0,
-     "linked": 0,
-     "errors": [],
-     "retried": 0,
-     "ok": true,
-     "sec": 5.5
-    },
-    "strefa": {
-     "pages": 1,
-     "new": 0,
-     "newest": null,
-     "oldestSeen": null,
-     "complete": false,
-     "ok": true,
-     "sec": 1.1
-    },
-    "articles": {
-     "saved": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "recs": {
-     "new": 0,
-     "seen": 280,
-     "total": 335,
-     "oldest": "2025-11-05",
-     "newest": "2026-12-18",
-     "ok": true,
-     "sec": 3.2
-    },
-    "gpw": {
-     "ok": true,
-     "items": 20,
-     "newest": "18-12-2026 22:35:29",
-     "oldestSeen": "18-12-2026 16:19:16",
-     "sec": 5.3
-    },
-    "gpw_archive": {
-     "days": 0,
-     "errors": [],
-     "latest": "2026-12-18",
-     "stored": 295,
-     "ok": true,
-     "sec": 0.0
-    },
-    "tiingo": {
-     "history": 10,
-     "live": 10,
-     "errors": [],
-     "ok": true,
-     "sec": 1.3
-    },
-    "nasdaq": {
-     "ok": true,
-     "skipped": "dane z Tiingo",
-     "sec": 0.0
-    },
-    "us_news": {
-     "new": 139,
-     "sources": {
-      "google": 139
-     },
-     "errors": [
-      "nasdaq ASML: TimeoutError('The read operation timed out')",
-      "nasdaq AVGO: TimeoutError('The read operation timed out')",
-      "nasdaq MPWR: TimeoutError('The read operation timed out')",
-      "nasdaq MRVL: TimeoutError('The read operation timed out')",
-      "nasdaq NVDA: TimeoutError('The read operation timed out')",
-      "nasdaq TSM: TimeoutError('The read operation timed out')"
-     ],
-     "ok": true,
-     "sec": 350.6
-    },
-    "quotes": {
-     "ok": true,
-     "tickers": 29,
-     "sec": 0.1
-    },
-    "nbp": {
-     "ok": true,
-     "USD": [
-      "2026-12-18",
-      4.1458
-     ],
-     "EUR": [
-      "2026-12-18",
-      4.447
-     ],
-     "sec": 1.2
-    },
-    "insiders": {
-     "new": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 6.1
-    },
-    "conditions": {
-     "checked": 8,
-     "met": 0,
-     "ok": true,
-     "sec": 0.0
-    },
-    "forum": {
-     "ok": true,
-     "skipped": "ostatni odczyt < 1 h temu",
-     "sec": 0.0
-    },
-    "fundamentals": {
-     "pl": 0,
-     "us": 0,
-     "errors": [],
-     "ok": true,
-     "sec": 1.0
-    },
-    "calendar": {
-     "errors": [],
-     "ok": true,
-     "sec": 0.0
-    },
-    "pwpa": {
-     "new": 0,
-     "texts": 0,
-     "errors": [],
-     "ok": true,
-     "pdfPending": 0,
-     "sec": 2.8
-    },
-    "macro": {
-     "ok": true,
-     "skipped": true,
-     "sec": 0.0
-    },
-    "telegram": {
-     "ok": true,
-     "sent": 0,
-     "first": false,
-     "commands": [],
-     "sec": 0.4
-    }
-   },
-   "blocked": {}
   }
  ]
 }
