@@ -11,11 +11,11 @@
   "nieruchomosci": 1,
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
-  "obserwowane": 2,
+  "obserwowane": 3,
   "pozostale": 62
  },
- "duplicatesRemoved": 80,
- "total": 304,
+ "duplicatesRemoved": 81,
+ "total": 306,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -895,12 +895,12 @@
   ],
   "makro_pl": [
    {
-    "time": "18:17",
-    "kind": "pap",
+    "time": "18:21",
+    "kind": "news",
     "ticker": null,
-    "title": "Best przydzielił inwestorowi do 399.362 obligacji serii AF5",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448492",
-    "src": "bossa",
+    "title": "Best przydzielił inwestorowi do 399 362 obligacji serii AF5",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/best-przydzielil-inwestorowi-do-399-362-obligacji-serii-af5",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1604,6 +1604,17 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-448490",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "18:08",
+    "kind": "news",
+    "ticker": "CMP",
+    "title": "Comp podwyższa cel EBITDA na 2027 r. do 200 mln zł i otrzymuje zamówienia obronne za 415 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/comp-podwyzsza-cel-ebitda-na-2027-r-do-200-mln-zl-i-otrzymuje-zamowienia",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
    },
    {
     "time": "17:58",
