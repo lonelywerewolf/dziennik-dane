@@ -4,7 +4,7 @@
   "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 55,
+  "korporacyjne": 56,
   "makro_pl": 31,
   "swiat_rynki": 14,
   "energetyka_surowce": 9,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 59
+  "pozostale": 60
  },
- "duplicatesRemoved": 78,
- "total": 287,
+ "duplicatesRemoved": 79,
+ "total": 290,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -207,6 +207,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BBI DEVELOPMENT SA: Ujawnienie stanu posiadania akcji przez Porozumienie akcjonariuszy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426889",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "17:04",
     "kind": "espi",
@@ -1494,6 +1505,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Jakie są potrzeby rozwojowe Podlasia w nowej perspektywie finansowej UE (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448478",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:42",
     "kind": "pap",
