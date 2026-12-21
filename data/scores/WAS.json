@@ -1,0 +1,81 @@
+{
+ "ticker": "WAS",
+ "unit": "tys. PLN",
+ "src": "https://strefainwestorow.pl/notowania/spolki/PLHOGA000041/wyniki-finansowe",
+ "years": [
+  "2025",
+  "2024",
+  "2023",
+  "2022",
+  "2021"
+ ],
+ "B1_revenueCagr": {
+  "years": 3,
+  "nominal": 1.9,
+  "real": -1.6,
+  "cpiAvg": 3.5,
+  "pass": false
+ },
+ "B2_ebitMargin": {
+  "byYear": [
+   11.2,
+   1.6,
+   0.9,
+   2.1,
+   4.5
+  ],
+  "stdev_pp": 3.8,
+  "trend": "rośnie"
+ },
+ "B3_operatingLeverage": {
+  "revenueGrowth": 13.6,
+  "ebitGrowth": 688.8,
+  "pass": true
+ },
+ "B4_roicApprox": {
+  "value": 32.1,
+  "method": "EBIT×(1−19%) / (aktywa − zobowiązania krótkoterminowe − gotówka); przybliżenie",
+  "pass": true
+ },
+ "B5_cashConversion": {
+  "cfo3y": 169396.0,
+  "netIncome3y": 59860.0,
+  "ratio": 283.0,
+  "pass": true
+ },
+ "B6_debt": {
+  "liabilitiesToEquity": 0.84,
+  "cash": 176064.0,
+  "note": "Dług netto/EBITDA wymaga zadłużenia odsetkowego – sprawdź w raporcie (strefa nie podaje); tu tylko zobowiązania/kapitał własny."
+ },
+ "B7_dilution": {
+  "value": null,
+  "note": "brak liczby akcji w źródle – sprawdź (stockanalysis: Buyback Yield / Dilution)"
+ },
+ "ytd": {
+  "period": "2026 (Q3*)",
+  "revenue": 772871.0,
+  "ebit": 113516.0,
+  "netIncome": 91899.0
+ },
+ "ratios": {
+  "C/Z": "13.40",
+  "C/WK": "3.62",
+  "C/WK Grahama": "8.81",
+  "C/P": "1.56",
+  "C/S": "1.59",
+  "C/ZO": "10.84",
+  "EV/P": "1.70",
+  "EV/EBIT": "11.78",
+  "EV/EBITDA": "10.34",
+  "ROA": "14.25%",
+  "ROE": "27.05%"
+ },
+ "liquidity": {
+  "avg60k": 2108.0,
+  "sessions": 59,
+  "unit": "tys. zł/dzień",
+  "filterA": "OK"
+ },
+ "price": null
+}
