@@ -4,7 +4,7 @@
   "podsumowania": 18,
   "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 68,
+  "korporacyjne": 69,
   "makro_pl": 37,
   "swiat_rynki": 17,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 3,
-  "pozostale": 72
+  "pozostale": 73
  },
  "duplicatesRemoved": 88,
- "total": 342,
+ "total": 344,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -247,6 +247,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEKPOL S.A.: Zawarcie przedwstępnej umowy nabycia nieruchomości gruntowych w Redzie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426902",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "19:58",
     "kind": "pap",
@@ -1808,6 +1819,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "20:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "POLARIS IT GROUP SA (31/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448520",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "19:57",
     "kind": "news",
