@@ -5,30 +5,68 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 0,
+  "makro_pl": 3,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 0
+  "pozostale": 1
  },
  "duplicatesRemoved": 0,
- "total": 0,
+ "total": 4,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rentowności obligacji wybranych państw (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/rentownosci-obligacji-wybranych-panstw-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Koniec roku w kraju: dane makro za XI, CPI za XII, podaż długu na I kw., CPN",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/koniec-roku-w-kraju-dane-makro-za-xi-cpi-za-xii-podaz-dlugu-na-i-kw-cpn",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Koniec roku na rynkach: PKB USA za III kw. i inflacja PCE za listopad, minutes Fed",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/koniec-roku-na-rynkach-pkb-usa-za-iii-kw-i-inflacja-pce-za-listopad-minutes-fed",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
   "energetyka_surowce": [],
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
-  "pozostale": []
+  "pozostale": [
+   {
+    "time": "06:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ]
  }
 }
