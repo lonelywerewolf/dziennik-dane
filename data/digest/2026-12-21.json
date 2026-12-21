@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 1,
   "korporacyjne": 0,
-  "makro_pl": 5,
-  "swiat_rynki": 4,
+  "makro_pl": 6,
+  "swiat_rynki": 5,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 3
+  "pozostale": 4
  },
  "duplicatesRemoved": 1,
- "total": 21,
+ "total": 24,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -71,6 +71,15 @@
   "korporacyjne": [],
   "makro_pl": [
    {
+    "time": "09:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ograniczona zmienność sprzyja stabilizacji złotego i obligacji skarbowych; istotne dane makro",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/ograniczona-zmiennosc-sprzyja-stabilizacji-zlotego-i-obligacji-skarbowych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:27",
     "kind": "news",
     "ticker": null,
@@ -117,6 +126,17 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny gazu w Europie mocno spadają – prognozowane ocieplenie i stabilne dostawy LNG",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/ceny-gazu-w-europie-mocno-spadaja-prognozowane-ocieplenie-i-stabilne-dostawy",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "08:46",
     "kind": "news",
@@ -189,6 +209,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Podaż nowej powierzchni biurowej w '27 może być zbliżona rdr, ustabilizuje się popyt - JLL",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/podaz-nowej-powierzchni-biurowej-w-27-moze-byc-zblizona-rdr-ustabilizuje-sie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:45",
     "kind": "news",
