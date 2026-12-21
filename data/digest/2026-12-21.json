@@ -1,21 +1,21 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 6,
+  "podsumowania": 11,
   "wyniki": 0,
-  "rekomendacje": 1,
-  "korporacyjne": 5,
-  "makro_pl": 16,
-  "swiat_rynki": 5,
-  "energetyka_surowce": 3,
+  "rekomendacje": 3,
+  "korporacyjne": 21,
+  "makro_pl": 25,
+  "swiat_rynki": 9,
+  "energetyka_surowce": 6,
   "nieruchomosci": 1,
-  "fundusze_drobne": 2,
-  "twoje_spolki": 2,
+  "fundusze_drobne": 5,
+  "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 10
+  "pozostale": 43
  },
- "duplicatesRemoved": 1,
- "total": 52,
+ "duplicatesRemoved": 50,
+ "total": 177,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -29,6 +29,15 @@
     "flags": []
    },
    {
+    "time": "09:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4039,90 pkt (-0,04%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448311",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:11",
     "kind": "news",
     "ticker": null,
@@ -38,12 +47,30 @@
     "flags": []
    },
    {
+    "time": "09:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Ograniczona zmienność sprzyja stabilizacji PLN i SPW; istotne dane makro",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448310",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:29",
     "kind": "news",
     "ticker": null,
     "title": "Dzień na GPW: poniedziałkowa sesja może rozpocząć się od zwyżek",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/dzien-na-gpw-poniedzialkowa-sesja-moze-rozpoczac-sie-od-zwyzek",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Azji na giełdach przewaga wzrostów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448301",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -72,10 +99,37 @@
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/kalendarium-rynku-kapitalowego-gpw-2026-12-21",
     "src": "strefainwestorow",
     "flags": []
+   },
+   {
+    "time": "06:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przegląd prasy gospodarczej w poniedziałek, 21 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448276",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium spółek z WIG30 2026-12-21",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448273",
+    "src": "bossa",
+    "flags": []
    }
   ],
   "wyniki": [],
   "rekomendacje": [
+   {
+    "time": "13:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Spółki Skarbu Państwa dostaną rekomendacje ws. odporności cyfrowej po cyberatakach – Balczun, MAP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/spolki-skarbu-panstwa-dostana-rekomendacje-ws-odpornosci-cyfrowej-po",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:42",
     "kind": "news",
@@ -84,9 +138,71 @@
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/dm-bdm-podwyzsza-cene-docelowa-akcji-synthaverse-do-194-zl",
     "src": "strefainwestorow",
     "flags": []
+   },
+   {
+    "time": "08:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erste podniósł rekomendację dla KGHM do \"trzymaj\"",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448296",
+    "src": "bossa",
+    "flags": []
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Tauron PE podpisał z Pekao umowę kredytu odnawialnego na kwotę 750 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448393",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tauron podpisał z Pekao umowę kredytu odnawialnego na 750 mln zł na inwestycje w OZE i sieci dystrybucyjne",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/tauron-podpisal-z-pekao-umowe-kredytu-odnawialnego-na-750-mln-zl-na-inwestycje",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TAURON POLSKA ENERGIA S.A.: Podpisanie umowy kredytu z Bankiem Polska Kasa Opieki S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426838",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRAKCHEMIA S.A.: Ustanowienie tymczasowego nadzorcy sądowego w postępowaniu w przedmiocie ogłoszenia upadłości Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426833",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Spółka zależna Quercus TFI złożyła ofertę nabycia dodatkowego pakietu 27,66 proc. akcji Open Life",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448374",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "12:32",
     "kind": "news",
@@ -96,6 +212,51 @@
     "src": "strefainwestorow",
     "flags": [
      "insider"
+    ]
+   },
+   {
+    "time": "12:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DADELO S.A.: Korekta raportu bieżącego nr 43/2026 – Informacja o transakcjach uzyskana w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426827",
+    "src": "bossa",
+    "flags": [
+     "prognoza",
+     "insider"
+    ]
+   },
+   {
+    "time": "12:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "QUERCUS TFI S.A.: Złożenie wiążącej oferty nabycia dodatkowego pakietu 27,66% akcji Open Life Towarzystwo Ubezpieczeń Życie S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426823",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "11:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SIMFABRIC S.A.: Zawarcie umowy z japońskim wydawcą na portowanie i wydanie dwóch gier na konsolę Nintendo Switch 2",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426818",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "11:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "E-XIM IT SA (14/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448352",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
     ]
    },
    {
@@ -110,6 +271,17 @@
     ]
    },
    {
+    "time": "11:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "E-XIM IT SA (13/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448345",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "10:55",
     "kind": "news",
     "ticker": null,
@@ -118,6 +290,28 @@
     "src": "strefainwestorow",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "10:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polenergia i Kronospan podpisały umowy cPPA na dostawy energii z farm wiatrowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448338",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "10:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DANKS S.A.: Zawiadomienie na podstawie art. 69 ust. 1 lub 2 ustawy o ofercie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426814",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
     ]
    },
    {
@@ -132,6 +326,28 @@
     ]
    },
    {
+    "time": "10:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Odpowiedzi na pytania akcjonariuszy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426810",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "09:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DADELO S.A.: Informacja o transakcjach uzyskana w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426808",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
     "time": "09:57",
     "kind": "news",
     "ticker": null,
@@ -141,9 +357,40 @@
     "flags": [
      "umowa"
     ]
+   },
+   {
+    "time": "09:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PJP MAKRUM S.A.: Zawiadomienie o transakcjach w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426806",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "09:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MR HAMBURGER SA (14/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448312",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Wyznaczenie pierwszego i ostatniego dnia notowania w alternatywnym systemie obrotu na Catalyst obligacji na okaziciela serii DVL1230OZ15",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426826",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:49",
     "kind": "news",
@@ -151,6 +398,15 @@
     "title": "Tabela kursów średnich NBP nr 247/A/NBP/2026",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/tabela-kursow-srednich-nbp-nr-247anbp2026",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przy niskim prefinansowaniu potrzeb budżetu trudno oczekiwać spadku podaży SPW w '27 - Citi (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448354",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -163,6 +419,24 @@
     "flags": [
      "prognoza"
     ]
+   },
+   {
+    "time": "10:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polski rynek pracy w listopadzie stabilny; nie widać zagrożenia dla inflacji (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448333",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bez mrożenia cen gazu CPI wzrośnie o prawie 1 pkt proc. - ING BSK (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448331",
+    "src": "bossa",
+    "flags": []
    },
    {
     "time": "09:58",
@@ -189,6 +463,15 @@
     "title": "Na koniec listopada w budowie było 854,2 tys. mieszkań, o 0,5% więcej rdr - GUS",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/na-koniec-listopada-w-budowie-bylo-8542-tys-mieszkan-o-05-wiecej-rdr-gus",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba mieszkań, których budowę rozpoczęli w listopadzie deweloperzy wzrosła o 21,4 proc. rdr - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448321",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -228,6 +511,15 @@
     "flags": []
    },
    {
+    "time": "09:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wynagrodzenie w przedsiębiorstwach w listopadzie wzrosło o 5,7 proc. rdr, zatrudnienie spadło o 0,7 proc. rdr - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448317",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:34",
     "kind": "news",
     "ticker": null,
@@ -252,6 +544,33 @@
     "title": "Ruch w cieśninie Ormuz spadł o ponad 90% – UNCTAD ostrzega przed wzrostem inflacji i kosztów importu w 2027 r.",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/ruch-w-ciesninie-ormuz-spadl-o-ponad-90-unctad-ostrzega-przed-wzrostem-inflacji",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Szanse na zysk NBP za 2026 rok nie są duże - Tyrowicz, RPP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448291",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448290",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bank Centralny Chin utrzymał stopy procentowe bez zmian",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448288",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -293,6 +612,33 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowe ceny maksymalne paliw we wtorek: podwyżka benzyny i oleju napędowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/nowe-ceny-maksymalne-paliw-we-wtorek-podwyzka-benzyny-i-oleju-napedowego",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 258 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426821",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Pekin zapowiada odpowiedź na nowe restrykcje USA dotyczące eksportu chipów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448340",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:09",
     "kind": "news",
     "ticker": null,
@@ -302,6 +648,15 @@
     "flags": [
      "prognoza"
     ]
+   },
+   {
+    "time": "09:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny gazu w Europie mocno spadają po 2 zwyżkowych sesjach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448309",
+    "src": "bossa",
+    "flags": []
    },
    {
     "time": "08:46",
@@ -342,6 +697,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "12:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W przypadku Orlenu dopuszczany był wariant tzw. cyberataku na zniszczenie - Balczun, MAP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448369",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:18",
     "kind": "news",
     "ticker": null,
@@ -367,6 +731,24 @@
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/udzial-oze-w-zuzyciu-energii-w-ue-wzrosl-do-266-w-2025-r-w-polsce-do-187",
     "src": "strefainwestorow",
     "flags": []
+   },
+   {
+    "time": "10:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLENERGIA: ZAWARCIE UMÓW TYPU CORPORATE POWER PURCHASE AGREEMENT PRZEZ SPÓŁKĘ ZALEŻNĄ EMITENTA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426811",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448285",
+    "src": "bossa",
+    "flags": []
    }
   ],
   "nieruchomosci": [
@@ -381,6 +763,24 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "12:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF AKCJE POLSKA I ŚWIAT 75/25 PORTFELOWY FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426832",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448373",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:35",
     "kind": "news",
@@ -397,6 +797,15 @@
     "title": "Na portalach rekrutacyjnych w listopadzie o 3% więcej ofert pracy rdr – Grant Thornton",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/na-portalach-rekrutacyjnych-w-listopadzie-o-3-wiecej-ofert-pracy-rdr-grant",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PTE Allianz Polska SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448294",
+    "src": "bossa",
     "flags": []
    }
   ],
@@ -418,10 +827,48 @@
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/asbis-szacuje-ze-przychody-w-listopadzie-wzrosly-o-161-rdr-do-ok-103-mld-usd",
     "src": "strefainwestorow",
     "flags": []
+   },
+   {
+    "time": "08:20",
+    "kind": "espi",
+    "ticker": "ASB",
+    "title": "ASBISc: Informacja o szacunkowych miesięcznych skonsolidowanych przychodach za listopad 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426804",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
    }
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Blisko 40 tys. ton polskiej pszenicy trafi do Egiptu (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448392",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Preliminary sales revenue data for November 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426843",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 we wtorek wyniesie 5,93 zł/l, dla ON 6,93 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448389",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:03",
     "kind": "news",
@@ -429,6 +876,24 @@
     "title": "TYGODNIOWY PRZEGLĄD Z REGIONU: Polityka i gospodarka, 14-20 grudnia",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/tygodniowy-przeglad-z-regionu-polityka-i-gospodarka-14-20-grudnia",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448384",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448383",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -441,12 +906,57 @@
     "flags": []
    },
    {
+    "time": "12:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OT LOGISTICS: Całkowita spłata pożyczki udzielonej przez J&T Mezzanine a.s.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426829",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUMECH DEFENSE PARTNERS S.A.: Wydłużenie terminu przyjmowania i opłacenia zapisów na akcje serii E w ramach subskrypcji uzupełniającej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426828",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROPEAN INVESTMENT BANK: The EIB submits SEC Form 18-K/A Amendment No. 7",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426822",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Po cyberatakach spółki SP z wytycznymi dot. odporności cyfrowej - Balczun, MAP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448361",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:05",
     "kind": "news",
     "ticker": null,
     "title": "Spółki Skarbu Państwa dostaną wytyczne ws. odporności cyfrowej po wzroście cyberataków – Balczun, MAP",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/spolki-skarbu-panstwa-dostana-wytyczne-ws-odpornosci-cyfrowej-po-wzroscie",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SPYROSOFT S.A.: Przedłużenie współpracy z BBC o kolejny rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426820",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -459,6 +969,24 @@
     "flags": []
    },
    {
+    "time": "11:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROPEAN INVESTMENT BANK: EIB Funding Programme for 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426819",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Donev Investments Holding\" AD in accordance with Regulation 596/2014 for transactions with warrants of \"Sopharma\" AD with ISIN BG9200001253 on 18.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426817",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:29",
     "kind": "news",
     "ticker": null,
@@ -468,12 +996,129 @@
     "flags": []
    },
    {
+    "time": "11:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ONE MORE LEVEL S.A.: Powołanie Członka Rady Nadzorczej Spółki w drodze kooptacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426815",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448346",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Avallon MBO zainwestował w spółkę Protea, polskiego producenta żurawi dla globalnego sektora offshore",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448344",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "E-XIM IT SA (12/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448343",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przemysł przyspieszył w listopadzie m.in. dzięki zleceniom publicznym (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448342",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448339",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from Ognian Donev in accordance with Regulation 596/2014 for transactions with warrants of \"Sopharma\" AD with ISIN BG9200001253 on 18.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426813",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RUCH CHORZÓW SA (18/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448335",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUNICO SE: Informacja o zawarciu znaczących umów przez spółkę zależną od Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426809",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ATOMIC JELLY SA (41/2026) Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448325",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Jak zaplanować rozwój internetu w gminie? Poznaj poradnik „Jan i cyfrowa gmina” (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448323",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Na świecie spadki cen ropy po 3. sesjach zwyżek (aktl.)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448315",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:28",
     "kind": "news",
     "ticker": null,
     "title": "Ceny ropy spadają mimo nasilonych ataków na tankowce na Bliskim Wschodzie",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/ceny-ropy-spadaja-mimo-nasilonych-atakow-na-tankowce-na-bliskim-wschodzie",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK z perspektywy UE 2021-2027 do 18 grudnia wypłacił ok. 104,48 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448314",
+    "src": "bossa",
     "flags": []
    },
    {
@@ -495,6 +1140,42 @@
     "flags": []
    },
    {
+    "time": "08:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zakłócenia w cieśninie Ormuz mogą spowolnić wzrost gospodarczy krajów rozwijających się - UNCTAD",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448303",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie rosną po osłabieniu USD i informacjach z Chile",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448297",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Listopad w hotelach umiarkowany, ponad połowa obiektów ze spadkiem obłożenia rdr - IGHP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448295",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Na świecie małe zmiany cen ropy po 3. sesjach zwyżek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448293",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "07:41",
     "kind": "news",
     "ticker": null,
@@ -506,12 +1187,48 @@
     ]
    },
    {
+    "time": "07:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Auchan liderem najniższych cen w listopadzie - ASM SFA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448289",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448287",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:33",
     "kind": "news",
     "ticker": null,
     "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
     "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Model AI spontanicznie stworzył własną „córkę” - OpenAI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448278",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Średnia cena koszyka zakupowego w listopadzie spadła o 0,25 proc. mdm - ASM SFA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448277",
+    "src": "bossa",
     "flags": []
    }
   ]
