@@ -2,6 +2,13 @@
  "_opis": "Warunki cenowe z tez w panelu (synchronizowane automatycznie).",
  "items": [
   {
+   "ticker": "APT",
+   "gpwName": "APATOR",
+   "op": "below",
+   "value": 20,
+   "ccy": "PLN"
+  },
+  {
    "ticker": "ASML",
    "gpwName": "ASML",
    "op": "below",
@@ -14,6 +21,13 @@
    "op": "below",
    "value": 280,
    "ccy": "USD"
+  },
+  {
+   "ticker": "CMP",
+   "gpwName": "COMP",
+   "op": "below",
+   "value": 90,
+   "ccy": "PLN"
   },
   {
    "ticker": "MPWR",
@@ -56,6 +70,13 @@
    "op": "below",
    "value": 165,
    "ccy": "USD"
+  },
+  {
+   "ticker": "WAS",
+   "gpwName": "WASKO",
+   "op": "below",
+   "value": 8.5,
+   "ccy": "PLN"
   }
  ]
 }
