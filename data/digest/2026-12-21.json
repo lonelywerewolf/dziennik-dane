@@ -1,24 +1,42 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 13,
+  "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 54,
-  "makro_pl": 29,
+  "korporacyjne": 55,
+  "makro_pl": 31,
   "swiat_rynki": 14,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
-  "fundusze_drobne": 13,
+  "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 59
  },
- "duplicatesRemoved": 75,
- "total": 275,
+ "duplicatesRemoved": 78,
+ "total": 287,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:04",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - poniedziałek, 21 grudnia, 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/skrot-wiadomosci-poniedzialek-21-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: PLN i SPW umocniły się; do Świąt zmienność mogą wywołać tylko środowe dane z USA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448474",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:16",
     "kind": "news",
@@ -189,6 +207,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AILLERON S.A.: Nabycie przez Software Mind S.A. - spółkę zależną od Ailleron S.A. - pozostałych udziałów w spółkach zależnych Software Mind CF S.R.L. (Rumunia) oraz Software Mind S.R.L. (Mołdawia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426888",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:53",
     "kind": "espi",
@@ -774,6 +801,24 @@
   ],
   "makro_pl": [
    {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "PLN i obligacje skarbowe umocniły się; do Świąt zmienność mogą wywołać tylko środowe dane z USA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/pln-i-obligacje-skarbowe-umocnily-sie-do-swiat-zmiennosc-moga-wywolac-tylko",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "mBank S.A.: Zgoda Komisji Nadzoru Finansowego na zaliczenie obligacji Additional Tier 1 (AT1) jako instrumentów dodatkowych w kapitale Tier I",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426887",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:17",
     "kind": "news",
     "ticker": null,
@@ -1263,12 +1308,48 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.18",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/ofe-wartosci-jednostek-rozrachunkowych-z-20261218",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448476",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448469",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:43",
     "kind": "pap",
     "ticker": null,
     "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
     "url": "https://bossa.pl/analizy/komunikaty#message-448467",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tygodniowa zmiana wartości jednostek OFE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/tygodniowa-zmiana-wartosci-jednostek-ofe",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
