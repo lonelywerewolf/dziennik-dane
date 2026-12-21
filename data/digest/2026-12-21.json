@@ -1,24 +1,33 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 3,
+  "podsumowania": 4,
   "wyniki": 0,
-  "rekomendacje": 0,
+  "rekomendacje": 1,
   "korporacyjne": 0,
-  "makro_pl": 4,
-  "swiat_rynki": 2,
+  "makro_pl": 5,
+  "swiat_rynki": 4,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
-  "twoje_spolki": 0,
+  "twoje_spolki": 2,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 3
  },
- "duplicatesRemoved": 0,
- "total": 12,
+ "duplicatesRemoved": 1,
+ "total": 21,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: poniedziałkowa sesja może rozpocząć się od zwyżek",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/dzien-na-gpw-poniedzialkowa-sesja-moze-rozpoczac-sie-od-zwyzek",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:16",
     "kind": "news",
@@ -48,9 +57,28 @@
    }
   ],
   "wyniki": [],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "08:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "DM BDM podwyższa cenę docelową akcji Synthaverse do 1,94 zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/dm-bdm-podwyzsza-cene-docelowa-akcji-synthaverse-do-194-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "korporacyjne": [],
   "makro_pl": [
+   {
+    "time": "08:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ruch w cieśninie Ormuz spadł o ponad 90% – UNCTAD ostrzega przed wzrostem inflacji i kosztów importu w 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/ruch-w-ciesninie-ormuz-spadl-o-ponad-90-unctad-ostrzega-przed-wzrostem-inflacji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
@@ -90,6 +118,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "08:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "Globalny popyt na węgiel osiągnie rekordowe 8,9 mld ton w 2026 r., ale do 2031 r. spadnie do 8,64 mld ton – IEA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/globalny-popyt-na-wegiel-osiagnie-rekordowe-89-mld-ton-w-2026-r-ale-do-2031-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zapasy gazu w magazynach UE poniżej 56%, w Polsce niecałe 82%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/zapasy-gazu-w-magazynach-ue-ponizej-56-w-polsce-niecale-82",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:07",
     "kind": "news",
     "ticker": null,
@@ -121,9 +167,37 @@
     "flags": []
    }
   ],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "08:34",
+    "kind": "news",
+    "ticker": "ASB",
+    "title": "ASBIS z kolejnym miliardem usd miesięcznej sprzedaży w listopadzie. Przychody +168%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/asbis-z-kolejnym-miliardem-usd-miesiecznej-sprzedazy-w-listopadzie-przychody",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:26",
+    "kind": "news",
+    "ticker": "ASB",
+    "title": "Asbis szacuje, że przychody w listopadzie wzrosły o 161% rdr do ok. 1,03 mld USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/asbis-szacuje-ze-przychody-w-listopadzie-wzrosly-o-161-rdr-do-ok-103-mld-usd",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "22 proc. pracujących obawia się w grudniu utraty pracy, spadek o 2 pkt proc. mdm - CBOS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/22-proc-pracujacych-obawia-sie-w-grudniu-utraty-pracy-spadek-o-2-pkt-proc-mdm",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:41",
     "kind": "news",
