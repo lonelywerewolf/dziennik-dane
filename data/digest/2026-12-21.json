@@ -1,24 +1,35 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 16,
+  "podsumowania": 17,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 56,
+  "korporacyjne": 59,
   "makro_pl": 31,
   "swiat_rynki": 14,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
-  "obserwowane": 0,
+  "obserwowane": 1,
   "pozostale": 61
  },
  "duplicatesRemoved": 79,
- "total": 292,
+ "total": 297,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448483",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:32",
     "kind": "pap",
@@ -216,6 +227,40 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ABS INVESTMENT ASI S.A.: Transakcja zrealizowana przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426891",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "17:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GHELAMCO INVEST SP. Z O.O.: Sprostowanie raportu bieżącego nr 41/2026 w sprawie zawarcia warunkowej i przedwstępnej umowy sprzedaży prawa użytkowania wieczystego nieruchomości oraz prawa własności nieruchomości położonych w Warszawie przy ul. Towarowej 9",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426890",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WAN/WAN S.A. (21/2026) Zmiana warunków emisji obligacji wprowadzonych do obrotu w alternatywnym systemie obrotu, wraz z przekazaniem tekstu jednolitego zmienionych warunków emisji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448482",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "17:08",
     "kind": "espi",
@@ -1512,7 +1557,19 @@
     ]
    }
   ],
-  "obserwowane": [],
+  "obserwowane": [
+   {
+    "time": "17:58",
+    "kind": "espi",
+    "ticker": "CMP",
+    "title": "COMP: Skorzystanie przez zamawiającego z prawa opcji w dwóch umowach zawartych przez spółkę zależną oraz zmiana celu finansowego strategii „Comp 2028 Security First” na 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426892",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "pozostale": [
    {
     "time": "17:19",
