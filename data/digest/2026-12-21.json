@@ -4,18 +4,18 @@
   "podsumowania": 5,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 1,
+  "korporacyjne": 2,
   "makro_pl": 14,
   "swiat_rynki": 5,
   "energetyka_surowce": 0,
   "nieruchomosci": 1,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 2,
   "obserwowane": 0,
   "pozostale": 5
  },
  "duplicatesRemoved": 1,
- "total": 36,
+ "total": 38,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -78,6 +78,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "10:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polenergia podpisała umowy cPPA z Kronospan na dostawy energii z farm wiatrowych za ok. 383 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/polenergia-podpisala-umowy-cppa-z-kronospan-na-dostawy-energii-z-farm",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "09:57",
     "kind": "news",
@@ -280,6 +291,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "10:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość sprzedaży w aptekach w Polsce w listopadzie wzrosła o 11,9% rdr – PEX PharmaSequence",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/wartosc-sprzedazy-w-aptekach-w-polsce-w-listopadzie-wzrosla-o-119-rdr-pex",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:12",
     "kind": "news",
