@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 47,
+  "korporacyjne": 50,
   "makro_pl": 29,
   "swiat_rynki": 14,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 12,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 58
  },
- "duplicatesRemoved": 71,
- "total": 259,
+ "duplicatesRemoved": 72,
+ "total": 265,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -180,6 +180,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SYNTHAVERSE SA: Złożenie oświadczenia przez KDPW o zawarciu umowy o rejestrację akcji serii X i Y w depozycie papierów wartościowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426880",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "M.W. TRADE: Zawarcie z podmiotem zewnętrznym umowy leasingu finansowego oraz umowy ze spółką zależną zobowiązującą do sprzedaży wagonów na rzecz Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426879",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sigma Defence S.A.: Podpisanie umowy zobowiązującej do sprzedaży wagonów do spółki dominującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426878",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "16:05",
     "kind": "espi",
@@ -957,12 +990,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "16:07",
-    "kind": "pap",
+    "time": "16:04",
+    "kind": "news",
     "ticker": null,
     "title": "Euro w EBC: 1,0707 USD i 173,05 JPY",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448454",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/euro-w-ebc-10707-usd-i-17305-jpy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1086,6 +1119,24 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "16:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "System elektroenergetyczny PSE działa bez zakłóceń – strona pse.pl tymczasowo niedostępna",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/system-elektroenergetyczny-pse-dziala-bez-zaklocen-strona-psepl-tymczasowo",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Strona internetowa PSE tymczasowo niedostępna, ale system elektroenergetyczny pracuje bez zakłóceń",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448456",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:13",
     "kind": "pap",
