@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 3,
-  "korporacyjne": 28,
-  "makro_pl": 25,
-  "swiat_rynki": 9,
-  "energetyka_surowce": 6,
+  "korporacyjne": 34,
+  "makro_pl": 29,
+  "swiat_rynki": 10,
+  "energetyka_surowce": 7,
   "nieruchomosci": 1,
-  "fundusze_drobne": 7,
+  "fundusze_drobne": 8,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 47
+  "pozostale": 48
  },
- "duplicatesRemoved": 56,
- "total": 196,
+ "duplicatesRemoved": 60,
+ "total": 214,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -150,6 +150,72 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Kombinat Konopny S.A.: Informacja o otrzymaniu powiadomienia, o którym mowa w art. 19 ust. 1 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426859",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "14:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MCI CAPITAL ASI S.A.: Zawarcie przyrzeczonej umowy sprzedaży udziałów Klinika Miracki sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426858",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao był koordynatorem i współorganizatorem emisji PZU SA na 3 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/bank-pekao-byl-koordynatorem-i-wspolorganizatorem-emisji-pzu-sa-na-3-mld-zl",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "14:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426857",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "14:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Enter Air zawarł z Coral Travel Poland umowę czarteru lotniczego za ok. 747,2 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/enter-air-zawarl-z-coral-travel-poland-umowe-czarteru-lotniczego-za-ok-7472-mln",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENTER AIR S.A.: Zawarcie umowy przez Enter Air sp. z o.o. z Coral Travel Poland sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426855",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:08",
     "kind": "espi",
@@ -458,6 +524,42 @@
   ],
   "makro_pl": [
    {
+    "time": "14:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rząd Czech zdecydował o odejściu od regulowania cen paliw z końcem 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/rzad-czech-zdecydowal-o-odejsciu-od-regulowania-cen-paliw-z-koncem-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "MOL przeprowadzi badania geotermalne w Budapeszcie – produkcja ciepła możliwa od 2030 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/mol-przeprowadzi-badania-geotermalne-w-budapeszcie-produkcja-ciepla-mozliwa-od",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przewidywane spłaty zobowiązań Polski w najbliższych 12 miesiącach wynoszą 8.428 mln euro - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448410",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Aktywa rezerwowe Polski na koniec listopada wyniosły 261,6 mld euro – NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/aktywa-rezerwowe-polski-na-koniec-listopada-wyniosly-2616-mld-euro-nbp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:26",
     "kind": "espi",
     "ticker": null,
@@ -687,6 +789,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Portfel zamówień największych firm budowlanych wzrósł o 12% rdr do rekordowych 106 mld zł – PMR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/portfel-zamowien-najwiekszych-firm-budowlanych-wzrosl-o-12-rdr-do-rekordowych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:03",
     "kind": "news",
     "ticker": null,
@@ -772,6 +883,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MOL przeprowadzi badania w Budapeszcie, by ocenić możliwości wykorzystania energii wód termalnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448411",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:29",
     "kind": "pap",
     "ticker": null,
@@ -838,6 +958,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "14:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448415",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:49",
     "kind": "pap",
@@ -935,6 +1064,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sygnis S.A.: Zakończenie subskrypcji akcji serii G",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426860",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:32",
     "kind": "pap",
