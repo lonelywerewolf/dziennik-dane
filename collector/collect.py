@@ -166,6 +166,33 @@ def save_feeds():
 PL_MONTHS = {"stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6, "lipca": 7, "sierpnia": 8, "września": 9, "października": 10, "listopada": 11, "grudnia": 12}
 
 
+def _bossa_day(label):
+    lab = text(label).lower()
+    if "dzisiaj" in lab or "dziś" in lab:
+        return NOW.date()
+    if "wczoraj" in lab:
+        return NOW.date() - dt.timedelta(days=1)
+    m = re.search(r"(\d{1,2})[\s.]+(\w+|\d{1,2})[\s.]+(\d{4})", lab)
+    if not m:
+        return None
+    mon = int(m.group(2)) if m.group(2).isdigit() else PL_MONTHS.get(m.group(2), 0)
+    return dt.date(int(m.group(3)), mon, int(m.group(1))) if mon else None
+
+
+_BOSSA_DAYHDR = re.compile(r'<(h\d|div|span|p)\b[^>]*class="[^"]*b30-news-entry-date-header[^"]*"[^>]*>(.*?)</\1>', re.S)
+
+
+def _bossa_skeleton(s, at):
+    """Szkielet HTML (tylko znaczniki, klasy i id, bez tekstu) wokół pierwszego komunikatu – do diagnostyki układu."""
+    frag = s[max(0, at - 600): at + 1800]
+    tags = re.findall(r"<(/?\w+)([^>]*)>", frag)
+    out = []
+    for t, attrs in tags:
+        keep = " ".join(x for x in re.findall(r'(?:class|id|data-type)="[^"]*"', attrs))
+        out.append(f"<{t}{(' ' + keep) if keep else ''}>")
+    return "".join(out)[:2500]
+
+
 def bossa():
     st = {"pages": 0, "new": 0}
     stop_before = (NOW - dt.timedelta(days=4)).date()
@@ -174,23 +201,42 @@ def bossa():
         url = "https://bossa.pl/analizy/komunikaty" + (f"?page=%2C%2C%2C{page}" if page else "")
         s = get(url)
         st["pages"] += 1
-        parts = re.split(r'<h2 class="b30-news-entry-date-header">([^<]+)</h2>', s)
-        if len(parts) < 3:
-            if page == 0:   # diagnostyka zmiany układu strony: tylko struktura (nazwy klas, tytuł), bez treści komunikatów
-                cls = re.findall(r'class="([^"]*(?:date|news|message|entry|pap|espi)[^"]*)"', s)
-                st["debug"] = {"len": len(s), "title": (re.search(r"<title>(.*?)</title>", s, re.S) or [None, None])[1],
-                               "classes": sorted({c[:60] for c in cls})[:40], "h2": len(re.findall(r"<h2", s)),
-                               "messageIds": len(re.findall(r'id="message-\d+"', s))}
+        hdrs = list(_BOSSA_DAYHDR.finditer(s))
+        if not hdrs:
+            if page == 0:
+                m0 = re.search(r'id="message-\d+"', s)
+                st["debug"] = {"len": len(s), "dayHeaders": 0, "messageIds": len(re.findall(r'id="message-\d+"', s)),
+                               "skeleton": _bossa_skeleton(s, m0.start()) if m0 else None}
             break
-        hit_known = 0
-        total = 0
-        for k in range(1, len(parts), 2):
-            m = re.search(r"(\d{1,2})\s+(\w+)\s+(\d{4})", parts[k])
-            if not m:
+        hit_known = total = 0
+        for i, h in enumerate(hdrs):
+            day = _bossa_day(h.group(2))
+            if not day:
                 continue
-            day = dt.date(int(m.group(3)), PL_MONTHS.get(m.group(2).lower(), 1), int(m.group(1)))
-            for e in re.finditer(r'id="message-(\d+)".*?<span class="time">(\d\d:\d\d)</span>.*?<span class="b30-papmessage-entry-title-prefix"[^>]*data-type="(\w+)"[^>]*>(.*?)</span>\s*<h4[^>]*>(.*?)</h4>', parts[k + 1], re.S):
-                mid, hm, typ, prefix, title = e.group(1), e.group(2), e.group(3), text(e.group(4)), text(e.group(5))
+            block = s[h.end(): hdrs[i + 1].start() if i + 1 < len(hdrs) else len(s)]
+            ids = list(re.finditer(r'id="message-(\d+)"', block))
+            for j, mm in enumerate(ids):
+                mid = mm.group(1)
+                chunk = block[mm.start(): ids[j + 1].start() if j + 1 < len(ids) else len(block)]
+                ts0 = block.rfind("<", 0, mm.start())
+                tag = block[ts0: block.find(">", mm.start()) + 1]
+                if "entry-espi" in tag or "entry-pap" in tag:
+                    typ = "espi" if "entry-espi" in tag else "pap"
+                else:
+                    typ = "espi" if re.search(r'data-type="espi"|entry-espi', chunk[:1500]) else "pap"
+                tm = re.search(r"\b(\d{1,2}:\d\d)\b", re.sub(r"<[^>]+>", " ", chunk))
+                if not tm:
+                    continue
+                hm = tm.group(1).zfill(5)
+                pm = re.search(r'<(\w+)[^>]*class="[^"]*title-prefix[^"]*"[^>]*>(.*?)</\1>', chunk, re.S)
+                prefix = text(pm.group(2)) if pm else ""
+                tmatch = (re.search(r'<(h\d|a|div|span)[^>]*class="[^"]*b30-papmessage-entry-title(?![\w-])[^"]*"[^>]*>(.*?)</\1>', chunk, re.S)
+                          or re.search(r"<(h\d)[^>]*>(.*?)</\1>", chunk, re.S))
+                title = text(tmatch.group(2)) if tmatch else ""
+                if prefix and title.startswith(prefix):
+                    title = title[len(prefix):].strip(" :-–")
+                if not title:
+                    continue
                 total += 1
                 ts = dt.datetime.combine(day, dt.time(int(hm[:2]), int(hm[3:]))).replace(tzinfo=WAW)
                 newest = max(newest or ts, ts)
@@ -203,6 +249,11 @@ def bossa():
                              "company": prefix or None, "title": title, "ticker": match_ticker(prefix, title),
                              "url": f"https://bossa.pl/analizy/komunikaty#message-{mid}"}):
                     st["new"] += 1
+        if page == 0 and not total:
+            m0 = re.search(r'id="message-\d+"', s)
+            st["debug"] = {"len": len(s), "dayHeaders": len(hdrs), "dayLabels": [text(h.group(2))[:40] for h in hdrs[:3]],
+                           "messageIds": len(re.findall(r'id="message-\d+"', s)), "skeleton": _bossa_skeleton(s, m0.start()) if m0 else None}
+            break
         # stop: cała strona już znana albo starsza niż horyzont
         if total and hit_known == total and page > 0:
             st["complete"] = True
