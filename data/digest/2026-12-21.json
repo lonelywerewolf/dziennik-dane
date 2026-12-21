@@ -2,9 +2,9 @@
  "date": "2026-12-21",
  "counts": {
   "podsumowania": 18,
-  "wyniki": 3,
+  "wyniki": 4,
   "rekomendacje": 3,
-  "korporacyjne": 69,
+  "korporacyjne": 70,
   "makro_pl": 37,
   "swiat_rynki": 17,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 3,
-  "pozostale": 73
+  "pozostale": 74
  },
  "duplicatesRemoved": 88,
- "total": 344,
+ "total": 347,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -186,6 +186,17 @@
   ],
   "wyniki": [
    {
+    "time": "20:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CLOUD TECHNOLOGIES S.A.: Szacunkowa miesięczna dynamika sprzedaży danych do kluczowych klientów za październik 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426905",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "18:40",
     "kind": "espi",
     "ticker": null,
@@ -247,6 +258,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HERKULES S.A.: Otrzymanie przez Emitenta powiadomienia o transakcjach nabycia akcji Spółki przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426903",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "20:13",
     "kind": "espi",
@@ -1819,6 +1842,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "20:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLARIS IT GROUP S.A.: Informacja o zakończeniu negocjacji dotyczących wniesienia wkładu niepieniężnego w postaci przedsiębiorstwa Gymbit sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426904",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "20:19",
     "kind": "pap",
