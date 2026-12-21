@@ -2,20 +2,20 @@
  "date": "2026-12-21",
  "counts": {
   "podsumowania": 12,
-  "wyniki": 0,
+  "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 42,
+  "korporacyjne": 45,
   "makro_pl": 29,
-  "swiat_rynki": 11,
+  "swiat_rynki": 12,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 50
+  "pozostale": 53
  },
- "duplicatesRemoved": 68,
- "total": 237,
+ "duplicatesRemoved": 70,
+ "total": 248,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -128,7 +128,28 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "15:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKO BP podnosi prognozę wzrostu przychodów firm w 2026 r. do 8-11%, na 2027 r. oczekuje 5-10%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/pko-bp-podnosi-prognoze-wzrostu-przychodow-firm-w-2026-r-do-8-11-na-2027-r",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "15:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W '26 oczekiwany wzrost przychodów firm o 8-11 proc., a w '27 o 5-10 proc. - PKO BP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448444",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "rekomendacje": [
    {
     "time": "13:14",
@@ -159,6 +180,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RUCH CHORZÓW SA (19/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448446",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ONDE S.A.: Otrzymanie polecenia rozpoczęcia prac dla umowy na wykonanie prac budowlanych dla farmy wiatrowej o maksymalnej wartości 58,2 mln zł netto",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426874",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BTCS S.A.: Zaprzestanie zarządzania dotychczasową alternatywną spółką inwestycyjną przez spółkę zależną Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426873",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "15:09",
     "kind": "espi",
@@ -885,6 +939,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI rośnie o 0,62%, a S&P500 zyskuje 0,78%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/po-otwarciu-sesji-dji-rosnie-o-062-sp500-zyskuje-078",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:53",
     "kind": "espi",
     "ticker": null,
@@ -1197,12 +1260,39 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "15:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Urteste ubiega się o włączenie akcji do obrotu na rynku we Frankfurcie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448440",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ECNOLOGY GROUP SA (9/2026) Nałożenie na emitenta kary pieniężnej lub innego środka dyscyplinującego przez Organizatora Alternatywnego Systemu lub nałożeniu sankcji administracyjnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448439",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:18",
     "kind": "espi",
     "ticker": null,
     "title": "DELKO S.A.: Otrzymanie zawiadomienia o zmianie stanu posiadania akcji DELKO S.A.",
     "url": "https://bossa.pl/analizy/komunikaty#message-426871",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Urteste chce wprowadzić akcje na giełdę we Frankfurcie – notowania na GPW pozostają",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/urteste-chce-wprowadzic-akcje-na-gielde-we-frankfurcie-notowania-na-gpw",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
