@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 45,
+  "korporacyjne": 47,
   "makro_pl": 29,
-  "swiat_rynki": 12,
+  "swiat_rynki": 14,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
   "fundusze_drobne": 12,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 55
+  "pozostale": 58
  },
- "duplicatesRemoved": 70,
- "total": 251,
+ "duplicatesRemoved": 71,
+ "total": 259,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -180,6 +180,24 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MARVIPOL DEVELOPMENT S.A.: Sprzedaż nieruchomości w Warszawie (segment deweloperski)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426877",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "PGG i związki podpisały wstępne porozumienie płacowe – akcja protestacyjna zawieszona do 30 stycznia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/pgg-i-zwiazki-podpisaly-wstepne-porozumienie-placowe-akcja-protestacyjna",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:44",
     "kind": "pap",
@@ -939,6 +957,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0707 USD i 173,05 JPY",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448454",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Franklin Templeton wyznaczył przedział na koniec '27 dla S&P 500 na 7,4-7,8 tys. pkt (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448452",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:29",
     "kind": "news",
     "ticker": null,
@@ -1268,6 +1304,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Urteste S.A. planuje włączenie akcji do obrotu na rynku we Frankfurcie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/urteste-sa-planuje-wlaczenie-akcji-do-obrotu-na-rynku-we-frankfurcie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 18.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426876",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Jest wstępne porozumienie płacowe w PGG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448450",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:54",
     "kind": "espi",
