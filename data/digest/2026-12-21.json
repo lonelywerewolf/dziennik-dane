@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 3,
-  "korporacyjne": 25,
+  "korporacyjne": 27,
   "makro_pl": 25,
   "swiat_rynki": 9,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 7,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 47
  },
  "duplicatesRemoved": 53,
- "total": 189,
+ "total": 192,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -150,6 +150,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NWZ Wittchen zdecydowało w sprawie upoważnienia zarządu do nabywania akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448404",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "13:31",
+    "kind": "news",
+    "ticker": null,
+    "title": "NWZ Wittchen upoważniło zarząd do skupu do 3,69 mln akcji własnych po max 12,90 zł za sztukę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/nwz-wittchen-upowaznilo-zarzad-do-skupu-do-369-mln-akcji-wlasnych-po-max-1290",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:27",
     "kind": "espi",
@@ -805,6 +827,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "13:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448405",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:20",
     "kind": "espi",
