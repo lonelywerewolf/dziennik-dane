@@ -1,21 +1,21 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 17,
+  "podsumowania": 18,
   "wyniki": 2,
   "rekomendacje": 3,
-  "korporacyjne": 59,
-  "makro_pl": 31,
+  "korporacyjne": 61,
+  "makro_pl": 32,
   "swiat_rynki": 14,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
-  "obserwowane": 1,
-  "pozostale": 61
+  "obserwowane": 2,
+  "pozostale": 62
  },
- "duplicatesRemoved": 79,
- "total": 297,
+ "duplicatesRemoved": 80,
+ "total": 304,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -45,6 +45,15 @@
     "ticker": null,
     "title": "Skrót wiadomości - poniedziałek, 21 grudnia, 17.00",
     "url": "https://strefainwestorow.pl/wiadomosci/20261221/skrot-wiadomosci-poniedzialek-21-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: indeksy w Europie zwyżkowały na początku tygodnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/dzien-na-rynkach-indeksy-w-europie-zwyzkowaly-na-poczatku-tygodnia",
     "src": "strefainwestorow",
     "flags": []
    },
@@ -227,6 +236,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448491",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEST: Podsumowanie oferty obligacji serii AF5",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426894",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:53",
     "kind": "espi",
@@ -865,6 +894,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Best przydzielił inwestorowi do 399.362 obligacji serii AF5",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448492",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "news",
@@ -1559,6 +1597,15 @@
   ],
   "obserwowane": [
    {
+    "time": "18:10",
+    "kind": "pap",
+    "ticker": "CMP",
+    "title": "Comp podwyższa cel EBITDA na '27 do 200 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448490",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:58",
     "kind": "espi",
     "ticker": "CMP",
@@ -1571,6 +1618,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "18:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NANOGROUP S.A.: Zakończenie subskrypcji akcji zwykłych na okaziciela serii K2",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426893",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:19",
     "kind": "pap",
