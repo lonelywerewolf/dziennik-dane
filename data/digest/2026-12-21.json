@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 15,
+  "podsumowania": 16,
   "wyniki": 2,
   "rekomendacje": 3,
   "korporacyjne": 56,
@@ -12,13 +12,22 @@
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 60
+  "pozostale": 61
  },
  "duplicatesRemoved": 79,
- "total": 290,
+ "total": 292,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4072,96 pkt (0,77%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448481",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "skrot",
@@ -1505,6 +1514,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła w poniedziałek do 3,53 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448480",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:14",
     "kind": "pap",
