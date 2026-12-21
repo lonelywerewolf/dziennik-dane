@@ -1,24 +1,33 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 12,
   "wyniki": 0,
   "rekomendacje": 3,
-  "korporacyjne": 34,
+  "korporacyjne": 38,
   "makro_pl": 29,
-  "swiat_rynki": 10,
+  "swiat_rynki": 11,
   "energetyka_surowce": 7,
   "nieruchomosci": 1,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 10,
   "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 48
  },
- "duplicatesRemoved": 60,
- "total": 214,
+ "duplicatesRemoved": 61,
+ "total": 223,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "14:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Futures w USA rosną; na rynkach kontynuacja rajdu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448427",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:15",
     "kind": "news",
@@ -151,6 +160,38 @@
   ],
   "korporacyjne": [
    {
+    "time": "14:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RAFAMET: Uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie RAFAMET S.A. w restrukturyzacji w dniu 21 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426864",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CAVATINA HOLDING S.A.: Podsumowanie emisji obligacji serii P2026C",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426862",
+    "src": "bossa",
+    "flags": [
+     "emisja",
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIRBUD S.A.: Podpisanie umowy na zaprojektowanie i rozbudowę obwodnicy Kalisza",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426861",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "14:31",
     "kind": "espi",
     "ticker": null,
@@ -170,6 +211,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "14:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nakłady na cyberbezpieczeństwo staną się stałym elementem polityki dywidendowej banków – Jastrzębski, przewodniczący KNF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/naklady-na-cyberbezpieczenstwo-stana-sie-stalym-elementem-polityki-dywidendowej",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
     ]
    },
    {
@@ -789,6 +841,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CELON PHARMA S.A.: Oświadczenie KDPW o dokonaniu asymilacji 15.000 akcji serii C z akcjami Spółki znajdującymi się w obrocie giełdowym",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426865",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:15",
     "kind": "news",
     "ticker": null,
@@ -958,6 +1019,24 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "14:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "MCI Capital: MCI.PrivateVentures FIZ nabył 67,5% udziałów w Klinice Miracki za ok. 63,5 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/mci-capital-mciprivateventures-fiz-nabyl-675-udzialow-w-klinice-miracki-za-ok",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MCI.PrivateVentures FIZ nabył 67,5 proc. udziałów w Klinice Miracki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448422",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:17",
     "kind": "pap",
