@@ -176,6 +176,11 @@ def bossa():
         st["pages"] += 1
         parts = re.split(r'<h2 class="b30-news-entry-date-header">([^<]+)</h2>', s)
         if len(parts) < 3:
+            if page == 0:   # diagnostyka zmiany układu strony: tylko struktura (nazwy klas, tytuł), bez treści komunikatów
+                cls = re.findall(r'class="([^"]*(?:date|news|message|entry|pap|espi)[^"]*)"', s)
+                st["debug"] = {"len": len(s), "title": (re.search(r"<title>(.*?)</title>", s, re.S) or [None, None])[1],
+                               "classes": sorted({c[:60] for c in cls})[:40], "h2": len(re.findall(r"<h2", s)),
+                               "messageIds": len(re.findall(r'id="message-\d+"', s))}
             break
         hit_known = 0
         total = 0
