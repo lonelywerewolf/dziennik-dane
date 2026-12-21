@@ -2,20 +2,20 @@
  "date": "2026-12-21",
  "counts": {
   "podsumowania": 18,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 3,
-  "korporacyjne": 61,
-  "makro_pl": 32,
+  "korporacyjne": 63,
+  "makro_pl": 33,
   "swiat_rynki": 14,
   "energetyka_surowce": 9,
   "nieruchomosci": 1,
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 3,
-  "pozostale": 62
+  "pozostale": 68
  },
- "duplicatesRemoved": 81,
- "total": 306,
+ "duplicatesRemoved": 84,
+ "total": 319,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -186,6 +186,17 @@
   ],
   "wyniki": [
    {
+    "time": "18:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Frozen Way S.A.: Informacja o istotnych odpisach aktualizujących wartość zapasów obciążających wyniki za 2026 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426896",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "15:50",
     "kind": "news",
     "ticker": null,
@@ -236,6 +247,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GRUPA MODNE ZAKUPY SA (25/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448499",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NANOGROUP S.A.: Powiadomienie o transakcji, o którym mowa w art. 19 ust. 1 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426895",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "18:10",
     "kind": "pap",
@@ -894,6 +927,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Od stycznia czeski rząd przestanie regulować ceny paliw",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448498",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:21",
     "kind": "news",
@@ -1629,6 +1671,60 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "19:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Benchmark wykreśla jedną spółkę z indeksu NCIndex po sesji 23 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/gpw-benchmark-wykresla-jedna-spolke-z-indeksu-ncindex-po-sesji-23-grudnia-2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique -",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448502",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Highlander Enterprise rozpoczyna przegląd opcji strategicznych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448501",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - BEST FASHION MEDI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448500",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HIGHLANDER ENTERPRISE S.A.: Podjęcie decyzji o rozpoczęciu przeglądu opcji strategicznych dotyczących dalszego rozwoju Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426898",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Highlander Enterprise ogłasza przegląd opcji strategicznych – spółka szuka finansowania lub inwestora",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/highlander-enterprise-oglasza-przeglad-opcji-strategicznych-spolka-szuka",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:07",
     "kind": "espi",
