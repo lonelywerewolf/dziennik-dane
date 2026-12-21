@@ -1,13 +1,13 @@
 {
  "date": "2026-12-21",
  "counts": {
-  "podsumowania": 5,
+  "podsumowania": 6,
   "wyniki": 0,
   "rekomendacje": 1,
   "korporacyjne": 4,
   "makro_pl": 15,
   "swiat_rynki": 5,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 1,
   "fundusze_drobne": 2,
   "twoje_spolki": 2,
@@ -15,10 +15,19 @@
   "pozostale": 5
  },
  "duplicatesRemoved": 1,
- "total": 41,
+ "total": 43,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: z głównych indeksów spada tylko sWIG80; słabe spółki energetyczne",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/dzien-na-gpw-z-glownych-indeksow-spada-tylko-swig80-slabe-spolki-energetyczne",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:11",
     "kind": "news",
@@ -311,7 +320,17 @@
     "flags": []
    }
   ],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "11:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Udział OZE w zużyciu energii w UE wzrósł do 26,6% w 2025 r., w Polsce do 18,7% - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/udzial-oze-w-zuzyciu-energii-w-ue-wzrosl-do-266-w-2025-r-w-polsce-do-187",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [
    {
     "time": "09:48",
