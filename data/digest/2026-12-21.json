@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 3,
-  "korporacyjne": 21,
+  "korporacyjne": 25,
   "makro_pl": 25,
   "swiat_rynki": 9,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 6,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 43
+  "pozostale": 47
  },
- "duplicatesRemoved": 50,
- "total": 177,
+ "duplicatesRemoved": 53,
+ "total": 189,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -150,6 +150,48 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WITTCHEN S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Akcjonariuszy Wittchen S.A. w dniu 21 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426849",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KLON S.A.: Zawiadomienie akcjonariusza w sprawie zmiany udziału w głosach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426848",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WITTCHEN S.A.: Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie Wittchen S.A. w dniu 21 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426845",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Do 20 grudnia podpisano umowy na 74,0% funduszy UE na lata 2021-2027 – MFiPR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/do-20-grudnia-podpisano-umowy-na-740-funduszy-ue-na-lata-2021-2027-mfipr",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:11",
     "kind": "pap",
@@ -764,6 +806,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "13:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUES AKCJI SEKTORA PRYWATNEGO FIZ: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426846",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:57",
     "kind": "espi",
     "ticker": null,
@@ -842,6 +893,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "SIGMA DEFENCE SA (37/2026) Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448403",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Liczba ubezpieczonych cudzoziemców wzrosła w listopadzie o 7% rdr do 1,386 mln - ZUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/liczba-ubezpieczonych-cudzoziemcow-wzrosla-w-listopadzie-o-7-rdr-do-1386-mln",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOGENERA: Harmonogram przekazywania raportów okresowych w 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426844",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Od sportu do innowacji. Euvic, GTK Gliwice i Politechnika Śląska łączą technologię, naukę i biznes",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/od-sportu-do-innowacji-euvic-gtk-gliwice-i-politechnika-slaska-lacza",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:10",
     "kind": "pap",
