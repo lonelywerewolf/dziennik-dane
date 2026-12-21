@@ -5,7 +5,7 @@
   "wyniki": 0,
   "rekomendacje": 1,
   "korporacyjne": 2,
-  "makro_pl": 14,
+  "makro_pl": 15,
   "swiat_rynki": 5,
   "energetyka_surowce": 0,
   "nieruchomosci": 1,
@@ -15,7 +15,7 @@
   "pozostale": 5
  },
  "duplicatesRemoved": 1,
- "total": 38,
+ "total": 39,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -102,6 +102,17 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Produkcja przemysłowa wzrosła o 9% rdr w listopadzie – powyżej prognoz dzięki zleceniom publicznym",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261221/produkcja-przemyslowa-wzrosla-o-9-rdr-w-listopadzie-powyzej-prognoz-dzieki",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "09:58",
     "kind": "news",
