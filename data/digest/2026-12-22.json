@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 45,
+  "korporacyjne": 47,
   "makro_pl": 47,
-  "swiat_rynki": 13,
+  "swiat_rynki": 15,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
   "fundusze_drobne": 9,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 55
+  "pozostale": 57
  },
  "duplicatesRemoved": 65,
- "total": 261,
+ "total": 267,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -177,6 +177,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "SYNERGA.FUND SA (13/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448726",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CENTRUM FINANSOWE S.A.: Zawarcie umowy kredytu rewolwingowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426996",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:31",
     "kind": "pap",
@@ -1091,6 +1113,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MNiSW: Nowi członkowie Rady Narodowego Centrum Nauki (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448728",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Budimex wraz z partnerami rozpoczyna budowę 35 kilometrów autostrady D35 w Czechach. To największy projekt drogowy PPP w historii kraju",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/budimex-wraz-z-partnerami-rozpoczyna-budowe-35-kilometrow-autostrady-d35-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:07",
     "kind": "pap",
     "ticker": null,
@@ -1400,6 +1440,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Polska wiceliderem Europy w otwieraniu danych. Awans w rankingu Komisji Europejskiej (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448727",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "30 lat na giełdzie, rozwój za granicą i nowe perspektywy. Grupa Kęty SA zamyka 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/30-lat-na-gieldzie-rozwoj-za-granica-i-nowe-perspektywy-grupa-kety-sa-zamyka",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:27",
     "kind": "pap",
