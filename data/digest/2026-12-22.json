@@ -1,24 +1,42 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "podsumowania": 4,
+  "podsumowania": 6,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 2,
+  "korporacyjne": 4,
   "makro_pl": 7,
   "swiat_rynki": 5,
   "energetyka_surowce": 2,
-  "nieruchomosci": 1,
-  "fundusze_drobne": 2,
+  "nieruchomosci": 2,
+  "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 14
  },
- "duplicatesRemoved": 9,
- "total": 45,
+ "duplicatesRemoved": 12,
+ "total": 56,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Azji na giełdach przeważają spadki indeksów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448570",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Azji przeważają spadki, tracą spółki półprzewodnikowe",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-rynkach-w-azji-przewazaja-spadki-traca-spolki-polprzewodnikowe",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
@@ -59,6 +77,28 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "08:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LIBET S.A.: Doręczenie Spółce zawiadomień, o których mowa w art. 69 i 69a ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426921",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "08:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KLON S.A.: Zawiadomienie akcjonariusza w sprawie zmiany udziału w głosach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426919",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "07:48",
     "kind": "espi",
@@ -216,6 +256,15 @@
   ],
   "nieruchomosci": [
    {
+    "time": "08:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Murapol wprowadza do oferty 88 mieszkań w Wieliczce",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/murapol-wprowadza-do-oferty-88-mieszkan-w-wieliczce",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:15",
     "kind": "pap",
     "ticker": null,
@@ -226,6 +275,24 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "08:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "BioMaxima: złożono oferty sprzedaży na 30 660 akcji w etapie II, alokacja 100%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/biomaxima-zlozono-oferty-sprzedazy-na-30-660-akcji-w-etapie-ii-alokacja-100",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złożono oferty sprzedaży na 30.660 akcji BioMaximy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448571",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:04",
     "kind": "espi",
@@ -248,6 +315,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "UniCredit: Notice of early redemption UniCredit S.p.A. EUR 1,250,000,000 Fixed to Floating Rate Callable Senior Notes due 18 January 2028 (the “Notes”) ISIN XS2433139966",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426920",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:57",
     "kind": "news",
