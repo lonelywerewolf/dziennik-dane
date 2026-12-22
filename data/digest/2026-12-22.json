@@ -5,8 +5,8 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 1,
-  "makro_pl": 3,
-  "swiat_rynki": 1,
+  "makro_pl": 4,
+  "swiat_rynki": 4,
   "energetyka_surowce": 1,
   "nieruchomosci": 1,
   "fundusze_drobne": 1,
@@ -15,7 +15,7 @@
   "pozostale": 10
  },
  "duplicatesRemoved": 7,
- "total": 29,
+ "total": 33,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -73,6 +73,15 @@
   ],
   "makro_pl": [
    {
+    "time": "07:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W 2060 r. osoby w wieku 60 lat i więcej będą stanowić 38,3 proc. ludności Polski - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448562",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "07:29",
     "kind": "pap",
     "ticker": null,
@@ -101,6 +110,33 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "07:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ropa tanieje po dużym wzroście w 4 poprzednie sesje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448561",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ropa tanieje po 4 sesjach wzrostów – w centrum uwagi spotkanie USA-Izrael i cieśnina Ormuz",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ropa-tanieje-po-4-sesjach-wzrostow-w-centrum-uwagi-spotkanie-usa-izrael-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Październik rekordowym miesiącem Cloud Technologies pod względem wartości sprzedanych danych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/pazdziernik-rekordowym-miesiacem-cloud-technologies-pod-wzgledem-wartosci",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:26",
     "kind": "pap",
