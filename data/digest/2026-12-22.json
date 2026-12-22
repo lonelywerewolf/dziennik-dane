@@ -4,18 +4,18 @@
   "podsumowania": 19,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 81,
+  "korporacyjne": 85,
   "makro_pl": 67,
   "swiat_rynki": 22,
   "energetyka_surowce": 8,
   "nieruchomosci": 4,
-  "fundusze_drobne": 18,
+  "fundusze_drobne": 19,
   "twoje_spolki": 2,
   "obserwowane": 3,
   "pozostale": 81
  },
- "duplicatesRemoved": 87,
- "total": 397,
+ "duplicatesRemoved": 88,
+ "total": 403,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -254,6 +254,39 @@
   ],
   "korporacyjne": [
    {
+    "time": "19:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NESTMEDIC S.A.: Zawarcie umowy z Wojewódzkim Szpitalem Specjalistycznym w Białej Podlaskiej na dostawę systemów teleKTG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427045",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "19:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLENERGIA: POWOŁANIE PREZESA ZARZĄDU ORAZ REZYGNACJA CZŁONKA RADY NADZORCZEJ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427043",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "19:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rada nadzorcza Polenergii powołała Wojciecha Orzecha na stanowisko prezesa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/rada-nadzorcza-polenergii-powolala-wojciecha-orzecha-na-stanowisko-prezesa",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "19:05",
     "kind": "espi",
     "ticker": null,
@@ -274,6 +307,17 @@
     "flags": [
      "emisja",
      "zarząd"
+    ]
+   },
+   {
+    "time": "18:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "CI Games: wniosek o nowy program motywacyjny z emisją do 6% akcji dla ok. 20 kluczowych osób",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ci-games-wniosek-o-nowy-program-motywacyjny-z-emisja-do-6-akcji-dla-ok-20",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja"
     ]
    },
    {
@@ -2038,6 +2082,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "19:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EQUES AKTYWNEGO INWESTOWANIA FIZ: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427044",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:29",
     "kind": "news",
