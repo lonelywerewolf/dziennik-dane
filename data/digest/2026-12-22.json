@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 7,
-  "makro_pl": 8,
+  "makro_pl": 13,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 2,
@@ -14,11 +14,20 @@
   "obserwowane": 0,
   "pozostale": 15
  },
- "duplicatesRemoved": 14,
- "total": 66,
+ "duplicatesRemoved": 17,
+ "total": 76,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Europie na giełdach wzrosty indeksów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448585",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:15",
     "kind": "pap",
@@ -26,6 +35,15 @@
     "title": "WIG20 na otwarciu wyniósł 4071,30 pkt (-0,04%)",
     "url": "https://bossa.pl/analizy/komunikaty#message-448582",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: wzrosty indeksów w Europie – trzecia pozytywna sesja z rzędu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-rynkach-wzrosty-indeksow-w-europie-trzecia-pozytywna-sesja-z-rzedu",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -172,6 +190,51 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Firmy w większości sektorów planują utrzymanie zatrudnienia w najbliższych trzech miesiącach - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448590",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźnik koniunktury w przetwórstwie przemysłowym w grudniu 2026 r. na poziomie -9,7 – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/wskaznik-koniunktury-w-przetworstwie-przemyslowym-w-grudniu-2026-r-na-poziomie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny skupu podstawowych produktów rolnych w listopadzie spadły o 12,2% rdr - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ceny-skupu-podstawowych-produktow-rolnych-w-listopadzie-spadly-o-122-rdr-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W grudniu pogorszenie lub stabilizacja koniunktury w branżach w ujęciu mdm - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448588",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sprzedaż detaliczna w cenach stałych w listopadzie wzrosła o 5,4% rdr – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/sprzedaz-detaliczna-w-cenach-stalych-w-listopadzie-wzrosla-o-54-rdr-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:44",
     "kind": "news",
