@@ -8,14 +8,14 @@
   "makro_pl": 2,
   "swiat_rynki": 1,
   "energetyka_surowce": 1,
-  "nieruchomosci": 0,
+  "nieruchomosci": 1,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 9
  },
  "duplicatesRemoved": 5,
- "total": 18,
+ "total": 24,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -101,7 +101,17 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "07:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polski rynek nieruchomości komercyjnych staje się dojrzały; rośnie zaangażowanie krajowego kapitału - JLL (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448554",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
    {
     "time": "06:58",
@@ -116,6 +126,51 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba obywateli Ukrainy ze statusem ochrony czasowej w Polsce w listopadzie kolejny raz spadła",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448557",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Banki krajowe zwiększyły zaangażowanie w dług SP o 135,7 mld zł od początku 2026 r. - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448556",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "Krajowe banki zwiększyły zaangażowanie w dług Skarbu Państwa o 135,7 mld zł od początku 2026 r. - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/krajowe-banki-zwiekszyly-zaangazowanie-w-dlug-skarbu-panstwa-o-1357-mld-zl-od",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zadłużenie SP z tytułu pożyczek z UE wzrosło w X o 3,84 mld euro do 33,386 mld euro - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448555",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zadłużenie Skarbu Państwa z tytułu pożyczek z UE wzrosło w październiku o 3,84 mld euro do 33,386 mld euro – MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/zadluzenie-skarbu-panstwa-z-tytulu-pozyczek-z-ue-wzroslo-w-pazdzierniku-o-384",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:39",
     "kind": "news",
