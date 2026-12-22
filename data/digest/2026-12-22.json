@@ -3,19 +3,19 @@
  "counts": {
   "podsumowania": 11,
   "wyniki": 0,
-  "rekomendacje": 1,
-  "korporacyjne": 31,
-  "makro_pl": 33,
+  "rekomendacje": 2,
+  "korporacyjne": 33,
+  "makro_pl": 34,
   "swiat_rynki": 11,
-  "energetyka_surowce": 6,
+  "energetyka_surowce": 7,
   "nieruchomosci": 2,
   "fundusze_drobne": 6,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 42
+  "pozostale": 44
  },
- "duplicatesRemoved": 44,
- "total": 188,
+ "duplicatesRemoved": 46,
+ "total": 197,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -122,6 +122,17 @@
   "wyniki": [],
   "rekomendacje": [
    {
+    "time": "13:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "PGZ przyjęła rekomendacje ws. polonizacji łańcuchów dostaw – nowe cele zarządcze od 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/pgz-przyjela-rekomendacje-ws-polonizacji-lancuchow-dostaw-nowe-cele-zarzadcze",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "10:42",
     "kind": "news",
     "ticker": null,
@@ -132,6 +143,29 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WAWEL SA: Podjęcie przez Zarząd Emitenta uchwały w sprawie wypłaty zaliczki na poczet dywidendy za rok obrotowy 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426964",
+    "src": "bossa",
+    "flags": [
+     "dywidenda",
+     "zarząd"
+    ]
+   },
+   {
+    "time": "13:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Grupa PGZ chce mierzalnego zwiększania local content i czynnika pozacenowego w zamówieniach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448666",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:05",
     "kind": "news",
@@ -470,6 +504,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Litewski Sejm przyjął ustawę o 36-proc. podatku od nadzwyczajnych zysków firm naftowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448668",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:11",
     "kind": "espi",
@@ -871,6 +914,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Litwa wprowadza 36% podatek od zysków firm naftowych – Orlen Lietuva zapłaci składkę solidarnościową 150 mln euro za 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/litwa-wprowadza-36-podatek-od-zyskow-firm-naftowych-orlen-lietuva-zaplaci",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:30",
     "kind": "news",
     "ticker": null,
@@ -1016,6 +1068,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CPD S.A.: Zakończenie subskrypcji akcji serii H",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426966",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Koncentracja w sektorze AI może prowadzić do nieracjonalnych decyzji inwestycyjnych - Panmure Liberum (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448667",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:13",
     "kind": "news",
