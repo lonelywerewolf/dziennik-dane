@@ -4,18 +4,18 @@
   "podsumowania": 19,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 76,
+  "korporacyjne": 79,
   "makro_pl": 67,
-  "swiat_rynki": 21,
+  "swiat_rynki": 22,
   "energetyka_surowce": 8,
   "nieruchomosci": 4,
   "fundusze_drobne": 18,
   "twoje_spolki": 2,
   "obserwowane": 3,
-  "pozostale": 78
+  "pozostale": 79
  },
- "duplicatesRemoved": 85,
- "total": 386,
+ "duplicatesRemoved": 86,
+ "total": 392,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -253,6 +253,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NANOGROUP S.A.: Zawarcie umów objęcia akcji serii O skutkujących nabyciem większościowego pakietu akcji Auxilius Pharma S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427037",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "18:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W ramach umowy z Vyoma uruchomiono opcję na dostawę dodatkowych 10 teleskopów - Scanway",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448817",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Scanway: opcja na 10 teleskopów dla Vyomy wykonana, umowa opiewa łącznie na 24 teleskopy i ok. 4,9 mln euro",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/scanway-opcja-na-10-teleskopow-dla-vyomy-wykonana-umowa-opiewa-lacznie-na-24",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "18:16",
     "kind": "pap",
@@ -1669,6 +1702,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448820",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:40",
     "kind": "pap",
     "ticker": null,
@@ -2194,6 +2236,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "18:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BIOMAXIMA S.A.: Informacja o zmianie stanu posiadania akcji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427038",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:11",
     "kind": "espi",
