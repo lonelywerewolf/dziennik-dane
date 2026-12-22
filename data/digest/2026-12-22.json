@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 14,
-  "makro_pl": 26,
-  "swiat_rynki": 9,
-  "energetyka_surowce": 4,
+  "korporacyjne": 15,
+  "makro_pl": 27,
+  "swiat_rynki": 10,
+  "energetyka_surowce": 5,
   "nieruchomosci": 2,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 5,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 26
+  "pozostale": 27
  },
- "duplicatesRemoved": 30,
- "total": 128,
+ "duplicatesRemoved": 33,
+ "total": 137,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -139,6 +139,17 @@
     "title": "GENOMED SA (17/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
     "url": "https://bossa.pl/analizy/komunikaty#message-448617",
     "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "11:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polski rynek nieruchomości komercyjnych dojrzały i wyróżniający się w Europie – rośnie zaangażowanie krajowego kapitału – prezes JLL",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/polski-rynek-nieruchomosci-komercyjnych-dojrzaly-i-wyrozniajacy-sie-w-europie",
+    "src": "strefainwestorow",
     "flags": [
      "zarząd"
     ]
@@ -286,6 +297,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowa ustawa o kredycie konsumenckim: wyższy próg do 437,7 tys. zł i brak prowizji przy rocznej nadpłacie do 43,8 tys. zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/nowa-ustawa-o-kredycie-konsumenckim-wyzszy-prog-do-4377-tys-zl-i-brak-prowizji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:09",
     "kind": "espi",
@@ -523,6 +543,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "11:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 259 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426938",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:28",
     "kind": "espi",
     "ticker": null,
@@ -606,6 +635,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Energa zidentyfikowała konieczność utworzenia w IV kw. 2026 r. rezerwy w wysokości ok. 300 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/energa-zidentyfikowala-koniecznosc-utworzenia-w-iv-kw-2026-r-rezerwy-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:05",
     "kind": "pap",
     "ticker": null,
@@ -664,6 +702,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "11:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448623",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "08:28",
     "kind": "news",
     "ticker": null,
@@ -713,6 +760,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NOVDOM Spółka z ograniczoną odpowiedzialnością (8/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448624",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:29",
     "kind": "espi",
