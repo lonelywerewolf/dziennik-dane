@@ -6,16 +6,16 @@
   "rekomendacje": 1,
   "korporacyjne": 14,
   "makro_pl": 26,
-  "swiat_rynki": 8,
+  "swiat_rynki": 9,
   "energetyka_surowce": 4,
   "nieruchomosci": 2,
   "fundusze_drobne": 4,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 24
+  "pozostale": 26
  },
- "duplicatesRemoved": 29,
- "total": 124,
+ "duplicatesRemoved": 30,
+ "total": 128,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -523,6 +523,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "11:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENERGA S.A.: Informacja o zatwierdzeniu taryfy G na rok 2027 dla spółki Energa Obrót SA i konieczności zawiązania rezerwy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426936",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:54",
     "kind": "pap",
     "ticker": null,
@@ -705,12 +714,30 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "11:25",
-    "kind": "pap",
+    "time": "11:29",
+    "kind": "espi",
     "ticker": null,
-    "title": "Ceny benzyny w Polsce spadły w listopadzie o 12,1 proc. mdm, jeden z największych spadków w UE - Eurostat",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448619",
+    "title": "RYVU THERAPEUTICS S.A.: Terminy przekazywania raportów okresowych w 2027 roku / Publication dates for periodic reports in 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426937",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska gospodarka: od sukcesu do nowych ambicji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/polska-gospodarka-od-sukcesu-do-nowych-ambicji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny benzyny w Polsce spadły w listopadzie o 12,1% mdm, jeden z największych spadków w UE - Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ceny-benzyny-w-polsce-spadly-w-listopadzie-o-121-mdm-jeden-z-najwiekszych",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
