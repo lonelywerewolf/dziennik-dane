@@ -5,17 +5,17 @@
   "wyniki": 2,
   "rekomendacje": 2,
   "korporacyjne": 61,
-  "makro_pl": 54,
+  "makro_pl": 56,
   "swiat_rynki": 18,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
   "fundusze_drobne": 15,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 61
+  "pozostale": 62
  },
- "duplicatesRemoved": 75,
- "total": 313,
+ "duplicatesRemoved": 76,
+ "total": 317,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -849,6 +849,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "16:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Złoty pod presją w 2027 r. – analitycy wskazują na siłę dolara i niekorzystny dyferencjał stóp procentowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/zloty-pod-presja-w-2027-r-analitycy-wskazuja-na-sile-dolara-i-niekorzystny",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę zamrażającą ceny gazu w 2027 r. na poziomie 197,29 zł/MWh",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/prezydent-podpisal-ustawe-zamrazajaca-ceny-gazu-w-2027-r-na-poziomie-19729",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:08",
     "kind": "news",
@@ -1748,6 +1766,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Polska i Rumunia zacieśniają współpracę w sprawie przyszłości funduszy UE na lata 2028–2034 (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448764",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:11",
     "kind": "espi",
