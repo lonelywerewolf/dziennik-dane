@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 54,
-  "makro_pl": 49,
+  "korporacyjne": 55,
+  "makro_pl": 51,
   "swiat_rynki": 15,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
-  "fundusze_drobne": 10,
+  "fundusze_drobne": 12,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 58
+  "pozostale": 60
  },
- "duplicatesRemoved": 67,
- "total": 280,
+ "duplicatesRemoved": 69,
+ "total": 289,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -177,6 +177,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MBANK HIPOTECZNY: Powiadomienie o transakcjach na instrumentach finansowych mBanku Hipotecznego S.A. dokonanych przez mBank S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427005",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:04",
     "kind": "espi",
@@ -760,6 +769,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ZUS zrezygnował z kolejnych 2 mld zł i łącznie z 15 mld zł dotacji z budżetu dla FUS w 2026 r. (opis)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448744",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "ZUS zrezygnował z kolejnych 2 mld zł dotacji z budżetu dla FUS – łącznie 15 mld zł w 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/zus-zrezygnowal-z-kolejnych-2-mld-zl-dotacji-z-budzetu-dla-fus-lacznie-15-mld",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:13",
     "kind": "pap",
@@ -1439,6 +1466,24 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "15:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448745",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448742",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:46",
     "kind": "pap",
     "ticker": null,
@@ -1542,6 +1587,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "15:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DGA: Wybór projektu DGA S.A. do dofinansowania",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427007",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ING BANK ŚLĄSKI S.A.: Informacje dotyczące odkupu VIII transzy akcji własnych oraz o zakończeniu odkupu.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427004",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:16",
     "kind": "news",
