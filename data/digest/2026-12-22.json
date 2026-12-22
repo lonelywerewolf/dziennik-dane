@@ -1,24 +1,33 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "podsumowania": 10,
+  "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 10,
-  "makro_pl": 24,
+  "korporacyjne": 12,
+  "makro_pl": 26,
   "swiat_rynki": 8,
-  "energetyka_surowce": 2,
+  "energetyka_surowce": 4,
   "nieruchomosci": 2,
   "fundusze_drobne": 4,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 22
  },
- "duplicatesRemoved": 24,
- "total": 105,
+ "duplicatesRemoved": 26,
+ "total": 117,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Główne indeksy przeważnie rosną; Orlen zyskuje 2,8 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448614",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:32",
     "kind": "pap",
@@ -123,6 +132,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SUNTECH S.A.: Zawarcie umowy na rozbudowę systemu SunVizion z klientem z Singapuru",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426933",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "10:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orlen jest w trakcie powrotu do normalnego funkcjonowania po cyberataku – prezes",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/orlen-jest-w-trakcie-powrotu-do-normalnego-funkcjonowania-po-cyberataku-prezes",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "10:15",
     "kind": "espi",
@@ -233,6 +264,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Gmina Miasto Grudziądz: raport bieżący o uchwaleniu budżetu na 2026 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426932",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "12,7 mld euro ostatniej płatności z KPO ma wpłynąć do Polski w środę – Bartol, minister MFiPR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/127-mld-euro-ostatniej-platnosci-z-kpo-ma-wplynac-do-polski-w-srode-bartol",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:39",
     "kind": "news",
@@ -526,6 +575,24 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Moc zainstalowana farm wiatrowych na dzień 1 XII wynosiła 12.279 MW - PSE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448609",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Moc zainstalowana farm wiatrowych w Polsce na 1 grudnia wyniosła 12 279 MW – PSE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/moc-zainstalowana-farm-wiatrowych-w-polsce-na-1-grudnia-wyniosla-12-279-mw-pse",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:49",
     "kind": "news",
     "ticker": null,
@@ -602,9 +669,37 @@
     "flags": []
    }
   ],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "10:55",
+    "kind": "news",
+    "ticker": "ASB",
+    "title": "Asbis wprowadza VAST AI Operating System na rynki Bliskiego Wschodu i Afryki Północnej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/asbis-wprowadza-vast-ai-operating-system-na-rynki-bliskiego-wschodu-i-afryki",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba osób objętych ochroną czasową w UE wzrosła w październiku do 4,38 mln",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448615",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448612",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:35",
     "kind": "pap",
