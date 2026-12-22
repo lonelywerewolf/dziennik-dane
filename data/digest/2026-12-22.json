@@ -4,7 +4,7 @@
   "podsumowania": 20,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 88,
+  "korporacyjne": 89,
   "makro_pl": 67,
   "swiat_rynki": 23,
   "energetyka_surowce": 9,
@@ -15,7 +15,7 @@
   "pozostale": 85
  },
  "duplicatesRemoved": 90,
- "total": 415,
+ "total": 416,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -262,6 +262,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "22:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATC CARGO S.A.: Informacja o zmianie stanu posiadania akcji posiadanych przez akcjonariuszy Spółki.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427054",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "21:46",
     "kind": "espi",
