@@ -1,24 +1,42 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "podsumowania": 14,
-  "wyniki": 2,
+  "podsumowania": 16,
+  "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 63,
-  "makro_pl": 58,
-  "swiat_rynki": 18,
+  "korporacyjne": 65,
+  "makro_pl": 62,
+  "swiat_rynki": 20,
   "energetyka_surowce": 8,
-  "nieruchomosci": 2,
+  "nieruchomosci": 4,
   "fundusze_drobne": 15,
   "twoje_spolki": 1,
-  "obserwowane": 1,
-  "pozostale": 64
+  "obserwowane": 3,
+  "pozostale": 71
  },
- "duplicatesRemoved": 78,
- "total": 326,
+ "duplicatesRemoved": 82,
+ "total": 352,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:04",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - wtorek, 22 grudnia, 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/skrot-wiadomosci-wtorek-22-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Kurs EUR/PLN rośnie po trzech dniach spadków; rentowności SPW stabilne",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448780",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:43",
     "kind": "news",
@@ -152,6 +170,17 @@
   ],
   "wyniki": [
    {
+    "time": "16:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Popyt na rynku magazynowym w '26 może zbliżyć się do rekordowego wyniku z '21 - AXI IMMO",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448779",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "15:44",
     "kind": "news",
     "ticker": null,
@@ -195,6 +224,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ELKOP: Protokół z Nadzwyczajnego Walnego Zgromadzenia Akcjonariuszy Spółki ELKOP ESTONIA SE z dnia 22.12.2026 r. (Protocol of the Extraordinary General Meeting of Shareholders of ELKOP ESTONIA SE of 22.12.2026)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427026",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "16:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CARLSON INVESTMENTS S.E.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia CARLSON INVESTMENTS SE wraz z projektami uchwał | Announcement on convening the Extraordinary General Meeting of CARLSON INVESTMENTS SE together with draft resolutions",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427022",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:37",
     "kind": "espi",
@@ -868,6 +917,42 @@
   ],
   "makro_pl": [
    {
+    "time": "17:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę zamrażającą ceny gazu w 2027 r. dla gospodarstw domowych i innych odbiorców",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/prezydent-podpisal-ustawe-zamrazajaca-ceny-gazu-w-2027-r-dla-gospodarstw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRP: Decyzje Prezydenta RP w sprawie ustaw (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448785",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kurs EUR/PLN rośnie po trzech dniach spadków; rentowności obligacji skarbowych stabilne",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/kurs-eurpln-rosnie-po-trzech-dniach-spadkow-rentownosci-obligacji-skarbowych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:41",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MICHAEL/STRÖM OBLIGACJI KORPORACYJNYCH FIZ: ZWCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427017",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:36",
     "kind": "news",
     "ticker": null,
@@ -1394,6 +1479,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Popyt na rynku magazynowym w 2026 r. może zbliżyć się do rekordu z 2021 r. (7,2 mln m kw.) - AXI IMMO",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/popyt-na-rynku-magazynowym-w-2026-r-moze-zblizyc-sie-do-rekordu-z-2021-r-72-mln",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0690 USD i 172,84 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/euro-w-ebc-10690-usd-i-17284-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:09",
     "kind": "pap",
     "ticker": null,
@@ -1634,6 +1737,24 @@
   ],
   "nieruchomosci": [
    {
+    "time": "16:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Develia kupiła w Krakowie nieruchomość, na której planuje zrealizować projekt na ok. 197 lokali",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448781",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia kupiła nieruchomość w Krakowie za 41,28 mln zł netto pod projekt ok. 197 lokali",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/develia-kupila-nieruchomosc-w-krakowie-za-4128-mln-zl-netto-pod-projekt-ok-197",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:30",
     "kind": "news",
     "ticker": null,
@@ -1802,6 +1923,29 @@
   ],
   "obserwowane": [
    {
+    "time": "16:56",
+    "kind": "espi",
+    "ticker": "WAS",
+    "title": "WASKO S.A.: Informacja o zawarciu przez spółkę zależną COIG S.A. z JSW IT SYSTEMS Sp. z o.o. „Umowy serwisowej dotyczącej oprogramowania klasy ERP o nazwie handlowej SZYK oraz Hurtowni Danych”.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427023",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:41",
+    "kind": "espi",
+    "ticker": "CMP",
+    "title": "COMP: Zawiadomienie o zawarciu transakcji przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427018",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
     "time": "16:31",
     "kind": "espi",
     "ticker": "CMP",
@@ -1815,6 +1959,71 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki KOLEJKOWO",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448791",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła we wtorek do 3,45 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448789",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SILVAIR INC: Zawiadomienie o zmianie udziału w ogólnej liczbie głosów w Silvair, Inc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427025",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:57",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Komunikat po posiedzeniu Rady Ministrów (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448783",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ML SYSTEM S.A.: Zawarcie aneksów do umów z Bankiem Gospodarstwa Krajowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427024",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANK POCZTOWY S.A.: Zmiany w składzie Rady Nadzorczej Banku Pocztowego S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427020",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROTEL S.A.: Korekta raportu bieżącego nr 27/2026 z dnia 10.12.2026r. – błędna podstawa prawna",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427019",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "16:33",
     "kind": "pap",
