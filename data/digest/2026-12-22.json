@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 1,
-  "korporacyjne": 15,
-  "makro_pl": 27,
+  "korporacyjne": 25,
+  "makro_pl": 30,
   "swiat_rynki": 10,
   "energetyka_surowce": 5,
   "nieruchomosci": 2,
   "fundusze_drobne": 5,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 27
+  "pozostale": 31
  },
- "duplicatesRemoved": 33,
- "total": 137,
+ "duplicatesRemoved": 39,
+ "total": 160,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -132,6 +132,115 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RUCH CHORZÓW S.A.: Lista akcjonariusLista akcjonariuszy, którzy wzięli udział w Walnym Zgromadzeniu Akcjonariuszy Ruchu Chorzów S.A. oraz mieli co najmniej 5% głosów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426954",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Zawarcie umowy wspólników pomiędzy Develia S.A. a firmą EPP GP B.V. z siedzibą w Amsterdamie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426953",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "ORLEN skupia się na podstawowym biznesie. Podpisał przedwstępną umowę sprzedaży ORLEN Paczki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/orlen-skupia-sie-na-podstawowym-biznesie-podpisal-przedwstepna-umowe-sprzedazy",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FASING: Podwyższenie kapitału zakładowego i emisja akcji w spółce zależnej FASING AMERICA Corp.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426949",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "12:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SELVITA S.A.: Rejestracja połączenia spółek zależnych Emitenta – Selvita Services sp. z o.o. oraz PozLab sp. z o.o. / Registration of the merger of the Issuer’s subsidiaries – Selvita Services sp. z o.o. and PozLab sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426948",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INVESTEKO S.A.: Wykaz akcjonariuszy posiadających co najmniej 5 % głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 22 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426946",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "11:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ZENERIS PROJEKTY S.A.: Zawarcie istotnej umowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426944",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "11:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RELPOL: Informacja o transakcji nabycia akcji Spółki przez Członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426942",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "11:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ADATEX S.A.: Zawiadomienia o transakcjach zrealizowanych przez osoby pełniące obowiązki zarządcze oraz przez osobę blisko związaną z osobami pełniącymi obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426941",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "11:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Orlen podpisał z Pocztą Polską warunkową umowę sprzedaży Orlen Paczki za 1,2 mld zł (opis2)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448627",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:18",
     "kind": "pap",
@@ -297,6 +406,33 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIASTO ZAMOŚĆ: Raport bieżacy określający termin publikacji rocznego ze sprawozdaniem z wykonania budżetu Miasta Zamość za 2026 rok.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426952",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 248/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/tabela-kursow-srednich-nbp-nr-248anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIASTO ZAMOŚĆ: Raport biężący o uchwaleniu budżetu Miasta Zamość na 2027 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426939",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:29",
     "kind": "news",
@@ -760,6 +896,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Grupa PZU zwiększa zaangażowanie w fundusze alternatywne. Blisko 200 mln zł w ramach koinwestycji z programu Innovate Poland",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/grupa-pzu-zwieksza-zaangazowanie-w-fundusze-alternatywne-blisko-200-mln-zl-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rzecznik Finansowy sprawdzi jak banki realizują wyroki TSUE; zapowiada nowe działania proklienckie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448641",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rzecznik Finansowy sprawdzi, jak banki realizują wyroki TSUE, w tym ws. zwrotu kosztów kredytu – Ziemiak",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/rzecznik-finansowy-sprawdzi-jak-banki-realizuja-wyroki-tsue-w-tym-ws-zwrotu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Gmina Miasto Grudziądz: raport bieżący określający termin publikacji raportu rocznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426945",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:38",
     "kind": "pap",
