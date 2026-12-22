@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 7,
-  "makro_pl": 13,
-  "swiat_rynki": 6,
+  "makro_pl": 18,
+  "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 2,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 15
+  "pozostale": 18
  },
- "duplicatesRemoved": 17,
- "total": 76,
+ "duplicatesRemoved": 19,
+ "total": 88,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -191,12 +191,57 @@
   ],
   "makro_pl": [
    {
+    "time": "09:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UE skrytykowała amerykańską ustawę zaostrzającą kontrolę eksportu technologii do Chin",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448595",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wartość towarów i usług kupionych przez cudzoziemców w Polsce wzrosła w III kw. o 13,2 proc. rdr - GUS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448593",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Cudzoziemcy wydali w Polsce 17,9 mld zł w III kw. 2026 r. – wzrost o 13,2% rdr – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/cudzoziemcy-wydali-w-polsce-179-mld-zl-w-iii-kw-2026-r-wzrost-o-132-rdr-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość sprzedaży detalicznej przez Internet w XI wzrosła o 17,0% rdr - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/wartosc-sprzedazy-detalicznej-przez-internet-w-xi-wzrosla-o-170-rdr-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:42",
     "kind": "pap",
     "ticker": null,
     "title": "Firmy w większości sektorów planują utrzymanie zatrudnienia w najbliższych trzech miesiącach - GUS",
     "url": "https://bossa.pl/analizy/komunikaty#message-448590",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Większość firm planuje utrzymanie zatrudnienia w najbliższych 3 miesiącach – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/wiekszosc-firm-planuje-utrzymanie-zatrudnienia-w-najblizszych-3-miesiacach-gus",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -309,6 +354,24 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ropa znów drożeje - poranne spadki nie utrzymały się (akt.)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448596",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy rosną po porannych spadkach – w centrum uwagi spotkanie USA-Izrael i cieśnina Ormuz",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ceny-ropy-rosna-po-porannych-spadkach-w-centrum-uwagi-spotkanie-usa-izrael-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:08",
     "kind": "pap",
@@ -445,6 +508,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Monitor kadrowy - zestawienie od 15 do 21 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/monitor-kadrowy-zestawienie-od-15-do-21-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "09:51",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Bezpieczna podróż z mObywatelem – usługi i dokumenty, które mogą się przydać (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448594",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VOOLT S.A.: Oświadczenie KDPW w sprawie rejestracji warrantów subskrypcyjnych serii A w Krajowym Depozycie Papierów Wartościowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426928",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:21",
     "kind": "espi",
