@@ -7,15 +7,15 @@
   "korporacyjne": 85,
   "makro_pl": 67,
   "swiat_rynki": 22,
-  "energetyka_surowce": 8,
+  "energetyka_surowce": 9,
   "nieruchomosci": 4,
   "fundusze_drobne": 19,
   "twoje_spolki": 2,
   "obserwowane": 3,
-  "pozostale": 81
+  "pozostale": 82
  },
  "duplicatesRemoved": 88,
- "total": 403,
+ "total": 405,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1969,6 +1969,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "20:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLENERGIA: POWOŁANIE CZŁONKA RADY NADZORCZEJ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427046",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:57",
     "kind": "news",
     "ticker": null,
@@ -2312,6 +2321,17 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "20:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MO-BRUK S.A.: Rezygnacja członka Komitetu Audytu Rady Nadzorczej Mo-BRUK S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427047",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "19:23",
     "kind": "pap",
