@@ -4,8 +4,8 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 7,
-  "makro_pl": 18,
+  "korporacyjne": 9,
+  "makro_pl": 19,
   "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 2,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 18
  },
- "duplicatesRemoved": 19,
- "total": 88,
+ "duplicatesRemoved": 20,
+ "total": 92,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -114,6 +114,28 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "10:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORLEN S.A.: Warunkowa umowa sprzedaży ORLEN Paczki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426930",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "10:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Umowa handlowa UE z Indiami może zwiększyć polski eksport o 52% - PIE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/umowa-handlowa-ue-z-indiami-moze-zwiekszyc-polski-eksport-o-52-pie",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "09:24",
     "kind": "espi",
     "ticker": null,
@@ -190,6 +212,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POWIAT GOLENIOWSKI: Raport bieżący o uchwaleniu budżetu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426929",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:52",
     "kind": "pap",
