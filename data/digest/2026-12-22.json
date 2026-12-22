@@ -1,24 +1,33 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "podsumowania": 13,
-  "wyniki": 1,
+  "podsumowania": 14,
+  "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 55,
-  "makro_pl": 51,
-  "swiat_rynki": 15,
+  "korporacyjne": 60,
+  "makro_pl": 52,
+  "swiat_rynki": 16,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
-  "fundusze_drobne": 12,
+  "fundusze_drobne": 15,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 60
  },
- "duplicatesRemoved": 69,
- "total": 289,
+ "duplicatesRemoved": 73,
+ "total": 305,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "15:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: sesja z małymi zmianami głównych indeksów; negatywnie na rynek wpływa KGHM",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-gpw-sesja-z-malymi-zmianami-glownych-indeksow-negatywnie-na-rynek",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:54",
     "kind": "pap",
@@ -143,6 +152,15 @@
   ],
   "wyniki": [
    {
+    "time": "15:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę: raportowanie ESG obowiązkowe tylko dla firm z ponad 1000 pracownikami i przychodami powyżej 1,9 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/prezydent-podpisal-ustawe-raportowanie-esg-obowiazkowe-tylko-dla-firm-z-ponad",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:51",
     "kind": "espi",
     "ticker": null,
@@ -177,6 +195,59 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:43",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MERCATOR MEDICAL S.A.: Zmiana porządku obrad Nadzwyczajnego Walnego Zgromadzenia w związku z otrzymanym wnioskiem akcjonariusza",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427011",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "15:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Sigma Defence S.A.: Podpisanie porozumienia rozwiązującego umowę najmu wagonów oraz właściwej umowy sprzedaży wagonów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427010",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "M.W. TRADE: Wejście w życie umowy leasingu, zawarcie ze spółką zależną właściwej umowy sprzedaży wagonów oraz zawarcie przez spółkę zależną porozumienia o rozwiązaniu umowy najmu wagonów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427009",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Asseco Poland przyjęło dwa programy motywacyjne dla zarządu i kluczowych menedżerów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448749",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "NWZ Asseco Poland przyjęło dwa programy motywacyjne — LTIP do 1,245 mln akcji własnych na lata 2027–2030",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/nwz-asseco-poland-przyjelo-dwa-programy-motywacyjne-ltip-do-1245-mln-akcji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:22",
     "kind": "espi",
@@ -770,6 +841,15 @@
   ],
   "makro_pl": [
    {
+    "time": "15:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę, która ogranicza obowiązki związane ze sprawozdawczością ESG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448757",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:26",
     "kind": "pap",
     "ticker": null,
@@ -1233,6 +1313,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI spada o 0,06%, a S&P500 traci 0,67%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/po-otwarciu-sesji-dji-spada-o-006-sp500-traci-067",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:17",
     "kind": "news",
     "ticker": null,
@@ -1465,6 +1554,33 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "15:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.21",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ofe-wartosci-jednostek-rozrachunkowych-z-20261221",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448751",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448747",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:26",
     "kind": "pap",
