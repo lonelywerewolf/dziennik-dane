@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 2,
   "rekomendacje": 2,
-  "korporacyjne": 60,
-  "makro_pl": 52,
-  "swiat_rynki": 16,
+  "korporacyjne": 61,
+  "makro_pl": 54,
+  "swiat_rynki": 18,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
   "fundusze_drobne": 15,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 60
+  "pozostale": 61
  },
- "duplicatesRemoved": 73,
- "total": 305,
+ "duplicatesRemoved": 75,
+ "total": 313,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -195,6 +195,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORZEŁ BIAŁY S.A.: Oddalenie powództwa o uchylenie, ewentualne stwierdzenie nieważności uchwały Zwyczajnego Walnego Zgromadzenia Orzeł Biały S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427012",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:43",
     "kind": "espi",
@@ -841,6 +850,33 @@
   ],
   "makro_pl": [
    {
+    "time": "16:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę uszczelniającą system zapasów paliw",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/prezydent-podpisal-ustawe-uszczelniajaca-system-zapasow-paliw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Stawka zwrotu akcyzy za paliwo rolnicze w 2027 r. bez zmian – 1,48 zł za litr. Rząd przyjął rozporządzenie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/stawka-zwrotu-akcyzy-za-paliwo-rolnicze-w-2027-r-bez-zmian-148-zl-za-litr-rzad",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Inflacja w Polsce w kolejnych kwartałach poniżej górnego pasma odchyleń od celu - BGK",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/inflacja-w-polsce-w-kolejnych-kwartalach-ponizej-gornego-pasma-odchylen-od-celu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:44",
     "kind": "pap",
     "ticker": null,
@@ -920,15 +956,6 @@
     "ticker": null,
     "title": "HYDRAPRES SA (14/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
     "url": "https://bossa.pl/analizy/komunikaty#message-448711",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "14:11",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Inflacja w Polsce w kolejnych kwartałach poniżej górnego pasma odchyleń od celu - BGK (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448710",
     "src": "bossa",
     "flags": []
    },
@@ -1312,6 +1339,24 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "16:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźnik Richmond Fed w XII: 4 pkt. Konsensus: 4 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448761",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks zaufania konsumentów Conference Board w USA w XII: 92,2 pkt. Konsensus: 101,6 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448759",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:42",
     "kind": "news",
@@ -1703,6 +1748,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ROAD STUDIO S.A.: Informacje dotyczące Road Truckers: New Beginning",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427013",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:29",
     "kind": "espi",
