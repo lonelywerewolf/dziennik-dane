@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 40,
-  "makro_pl": 46,
+  "korporacyjne": 45,
+  "makro_pl": 47,
   "swiat_rynki": 13,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
   "fundusze_drobne": 9,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 53
+  "pozostale": 55
  },
- "duplicatesRemoved": 62,
- "total": 250,
+ "duplicatesRemoved": 65,
+ "total": 261,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -178,6 +178,44 @@
   ],
   "korporacyjne": [
    {
+    "time": "14:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat - MARVIPOL DEVELOPMENT",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448724",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:30",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HYDRAPRES S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Hydrapres Spółki Akcyjnej wraz z projektami uchwał",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426995",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Marvipol Development: 11 grudnia 2030 r. ostatni dzień notowania obligacji serii P2026A",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/marvipol-development-11-grudnia-2030-r-ostatni-dzien-notowania-obligacji-serii",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Akcjonariusze Hydrapres zdecydują ws. wycofania akcji z obrotu na NewConnect",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448718",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "14:21",
     "kind": "espi",
     "ticker": null,
@@ -186,6 +224,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "14:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Akcjonariusze Hydrapres zdecydują o wycofaniu akcji z obrotu na NewConnect – NWZ 19 stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/akcjonariusze-hydrapres-zdecyduja-o-wycofaniu-akcji-z-obrotu-na-newconnect-nwz",
+    "src": "strefainwestorow",
+    "flags": [
+     "akcjonariat"
     ]
    },
    {
@@ -614,6 +663,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "14:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rentowności SPW w ’27 mogą spadać; rynek będzie pod wpływem przeciwstawnych czynników (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448719",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:17",
     "kind": "news",
@@ -1342,6 +1400,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF: Uwaga na fałszywe reklamy wykorzystujące nazwę Osobistych Kont Inwestycyjnych (OKI) (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448720",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUMECH DEFENSE PARTNERS S.A.: Wydłużenie terminu (godziny) przyjmowania i opłacenia zapisów na akcje serii E w ramach subskrypcji uzupełniającej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426991",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:15",
     "kind": "news",
