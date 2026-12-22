@@ -4,18 +4,18 @@
   "podsumowania": 18,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 68,
-  "makro_pl": 65,
+  "korporacyjne": 71,
+  "makro_pl": 66,
   "swiat_rynki": 21,
   "energetyka_surowce": 8,
   "nieruchomosci": 4,
   "fundusze_drobne": 18,
-  "twoje_spolki": 1,
+  "twoje_spolki": 2,
   "obserwowane": 3,
   "pozostale": 76
  },
  "duplicatesRemoved": 83,
- "total": 370,
+ "total": 375,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -244,6 +244,40 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Spółki Grupa Azoty S.A. w dniu 22 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427032",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "17:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Projekt uchwały zgłoszonej przez akcjonariusza oraz uchwały pojęte podczas obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty S.A. w dniu 22 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427030",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "17:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Odpowiedzi na pytania akcjonariuszy - korekta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427029",
+    "src": "bossa",
+    "flags": [
+     "prognoza",
+     "akcjonariat"
+    ]
+   },
    {
     "time": "17:43",
     "kind": "news",
@@ -965,6 +999,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "17:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Novisa Development sp. z o.o.: obligacje serii A1 będą notowane pod nazwą serii A od 29 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/novisa-development-sp-z-oo-obligacje-serii-a1-beda-notowane-pod-nazwa-serii-od",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:40",
     "kind": "pap",
@@ -2023,6 +2066,15 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "17:56",
+    "kind": "espi",
+    "ticker": "XTB",
+    "title": "XTB: Informacja nt. oceny nadzorczej (BION) wydanej dla Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427031",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:55",
     "kind": "news",
