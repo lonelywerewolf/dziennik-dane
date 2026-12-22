@@ -4,7 +4,7 @@
   "podsumowania": 19,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 85,
+  "korporacyjne": 86,
   "makro_pl": 67,
   "swiat_rynki": 22,
   "energetyka_surowce": 9,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 19,
   "twoje_spolki": 2,
   "obserwowane": 3,
-  "pozostale": 84
+  "pozostale": 85
  },
  "duplicatesRemoved": 90,
- "total": 409,
+ "total": 411,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -253,6 +253,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "21:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BIG CHEESE STUDIO S.A.: Powołanie Członka Zarządu Big Cheese Studio S.A. na nową kadencję",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427051",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "19:50",
     "kind": "espi",
@@ -2321,6 +2332,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "21:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "3R Games S.A.: Premiera płatnego dodatku „Deadly Crawlspace” do gry „Cave Crave” na platformach Meta Quest i Steam",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427050",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "21:00",
     "kind": "espi",
