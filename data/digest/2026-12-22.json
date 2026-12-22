@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 47,
-  "makro_pl": 47,
+  "korporacyjne": 54,
+  "makro_pl": 49,
   "swiat_rynki": 15,
   "energetyka_surowce": 8,
   "nieruchomosci": 2,
-  "fundusze_drobne": 9,
+  "fundusze_drobne": 10,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 57
+  "pozostale": 58
  },
- "duplicatesRemoved": 65,
- "total": 267,
+ "duplicatesRemoved": 67,
+ "total": 280,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -177,6 +177,81 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RAFAMET: Zawarcie istotnej umowy przez konsorcjum z udziałem Emitenta z firmą Akcionarsko društvo za železnički prevoz putnika „Srbijavoz“",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427003",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427002",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ML SYSTEM S.A.: Zawarcie przez spółkę zależną ML System S.A. umowy na budowę farmy fotowoltaicznej z magazynem energii dla PUK Komorniki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427001",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ASSECO POLAND: Uchwały podjęte przez Nadzwyczajne Walne Zgromadzenie Asseco Poland S.A. w dniu 22 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427000",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HiProMine S.A.: Zawarcie umowy pożyczki w celu zabezpieczenia płynności finansowej Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426999",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "POLSKA GRUPA FARMACEUTYCZNA/Polska Grupa Farmaceutyczna Spółka Akcyjna (13/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448729",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROHOLD BULGARIA AD: Notification under Art. 19 (3) of Regulation (EU) № 596/2014 of the European Parliament and of the Council of 16 April 2014",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426997",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "14:36",
     "kind": "pap",
@@ -686,6 +761,24 @@
   ],
   "makro_pl": [
    {
+    "time": "15:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę zamrażającą ceny gazu w '27 m.in. dla gospodarstw domowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448738",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezydent podpisał ustawę: ceny gazu dla gospodarstw domowych zamrożone na poziomie 197,29 zł/MWh w 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/prezydent-podpisal-ustawe-ceny-gazu-dla-gospodarstw-domowych-zamrozone-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:25",
     "kind": "pap",
     "ticker": null,
@@ -1113,6 +1206,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Możliwa presja na wzrost cen gazu ziemnego w styczniu – Unimot",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/mozliwa-presja-na-wzrost-cen-gazu-ziemnego-w-styczniu-unimot",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "14:45",
     "kind": "pap",
     "ticker": null,
@@ -1128,15 +1230,6 @@
     "title": "Budimex wraz z partnerami rozpoczyna budowę 35 kilometrów autostrady D35 w Czechach. To największy projekt drogowy PPP w historii kraju",
     "url": "https://strefainwestorow.pl/wiadomosci/20261222/budimex-wraz-z-partnerami-rozpoczyna-budowe-35-kilometrow-autostrady-d35-w",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "14:07",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Możliwa presja na wzrost cen gazu ziemnego w styczniu - Unimot (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448708",
-    "src": "bossa",
     "flags": []
    },
    {
@@ -1346,6 +1439,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448730",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:13",
     "kind": "espi",
     "ticker": null,
@@ -1441,6 +1543,24 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "15:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ponowna eskalacja konfliktu na Bliskim Wschodzie czynnikiem ryzyka dla ropy naftowej – Unimot",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ponowna-eskalacja-konfliktu-na-bliskim-wschodzie-czynnikiem-ryzyka-dla-ropy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ADATEX S.A.: Zawiadomienia o zmianie udziału w ogólnej liczbie głosów w Spółce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426998",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:41",
     "kind": "pap",
     "ticker": null,
@@ -1491,15 +1611,6 @@
     "ticker": null,
     "title": "Choć momentum gospodarcze w Polsce osłabło, struktura wzrostu korzystniejsza - BGK (opinia)",
     "url": "https://bossa.pl/analizy/komunikaty#message-448714",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "14:03",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Ponowna eskalacja konfliktu na Bliskim Wschodzie czynnikiem ryzyka dla ropy naftowej - Unimot (opinia)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448705",
     "src": "bossa",
     "flags": []
    },
