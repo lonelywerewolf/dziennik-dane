@@ -1,24 +1,44 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "podsumowania": 16,
+  "podsumowania": 18,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 65,
-  "makro_pl": 62,
-  "swiat_rynki": 20,
+  "korporacyjne": 68,
+  "makro_pl": 65,
+  "swiat_rynki": 21,
   "energetyka_surowce": 8,
   "nieruchomosci": 4,
-  "fundusze_drobne": 15,
+  "fundusze_drobne": 18,
   "twoje_spolki": 1,
   "obserwowane": 3,
-  "pozostale": 71
+  "pozostale": 76
  },
- "duplicatesRemoved": 82,
- "total": 352,
+ "duplicatesRemoved": 83,
+ "total": 370,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448797",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4076,05 pkt (0,08%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448796",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:04",
     "kind": "skrot",
@@ -224,6 +244,35 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao: obligacje kapitałowe serii ATP1 zadebiutują na Catalyst 29 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/bank-pekao-obligacje-kapitalowe-serii-atp1-zadebiutuja-na-catalyst-29-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "MILISYSTEM: 74 817 892 akcji serii D zadebiutuje na NewConnect 4 stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/milisystem-74-817-892-akcji-serii-d-zadebiutuje-na-newconnect-4-stycznia-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PROGUNS GROUP S.A.: Zawarcie umowy pożyczki z Niewiadów Polska Grupa Militarna S.A. Finansowanie zaliczki na poczet nabycia zorganizowanej części przedsiębiorstwa Works 11 sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427028",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:21",
     "kind": "espi",
@@ -917,6 +966,33 @@
   ],
   "makro_pl": [
    {
+    "time": "17:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na Catalyst obligacji kapitałowych na okaziciela serii ATP1 spółki BANK POLSKA KASA OPIEKI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448801",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji na okaziciela serii B spółki MIRBUD",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448798",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Mirbud wprowadza 100 000 obligacji serii B na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/mirbud-wprowadza-100-000-obligacji-serii-b-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:04",
     "kind": "news",
     "ticker": null,
@@ -1479,6 +1555,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "17:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ME: Bez podwyżek cen gazu w 2027 r. Skuteczna ochrona milionów polskich rodzin (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448800",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:51",
     "kind": "news",
     "ticker": null,
@@ -1775,6 +1860,33 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "17:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu 3554 certyfikaty inwestycyjne serii DG funduszu Eques Aktywnego Inwestowania FIZ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/gpw-wprowadza-do-obrotu-3554-certyfikaty-inwestycyjne-serii-dg-funduszu-eques",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza 459 certyfikatów inwestycyjnych serii BY funduszu EQUES Akcji Sektora Prywatnego FIZ do obrotu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/gpw-wprowadza-459-certyfikatow-inwestycyjnych-serii-funduszu-eques-akcji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu na Głównym Rynku GPW certyfikatów inwestycyjnych serii BY emitowanych przez EQUES AKCJI SEKTORA RYWATNEGO FIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448792",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:43",
     "kind": "news",
     "ticker": null,
@@ -1960,6 +2072,42 @@
   ],
   "pozostale": [
    {
+    "time": "17:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat - NOVISA DEVELOPMENT",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448803",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki MILISYSTEM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448802",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Nowoczesny dworzec w Chełmie już dostępny dla podróżnych (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448795",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GENOMTEC S.A.: Otrzymanie decyzji o udzieleniu ochrony patentowej na terenie Azji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427027",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:24",
     "kind": "pap",
     "ticker": null,
@@ -1975,6 +2123,15 @@
     "title": "Stawka Polonia spadła we wtorek do 3,45 proc.",
     "url": "https://bossa.pl/analizy/komunikaty#message-448789",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "KOLEJKOWO: 160 000 akcji serii D wprowadzonych do obrotu na NewConnect",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/kolejkowo-160-000-akcji-serii-d-wprowadzonych-do-obrotu-na-newconnect",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
