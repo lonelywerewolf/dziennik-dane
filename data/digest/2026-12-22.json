@@ -4,7 +4,7 @@
   "podsumowania": 20,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 89,
+  "korporacyjne": 92,
   "makro_pl": 67,
   "swiat_rynki": 23,
   "energetyka_surowce": 9,
@@ -14,18 +14,18 @@
   "obserwowane": 3,
   "pozostale": 85
  },
- "duplicatesRemoved": 90,
- "total": 416,
+ "duplicatesRemoved": 91,
+ "total": 420,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "22:09",
-    "kind": "pap",
+    "time": "21:04",
+    "kind": "news",
     "ticker": null,
-    "title": "DZIEŃ NA RYNKACH: Na Wall Street spadki, Nasdaq w dół po raz pierwszy od pięciu sesji",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448841",
-    "src": "bossa",
+    "title": "Dzień na rynkach: na Wall Street spadki, Nasdaq w dół po raz pierwszy od pięciu sesji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-rynkach-na-wall-street-spadki-nasdaq-w-dol-po-raz-pierwszy-od-pieciu",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -262,6 +262,42 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "22:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATC CARGO S.A.: Zawiadomienie o zawarciu aneksu do porozumienia akcjonariuszy oraz przystąpieniu nowych akcjonariuszy do porozumienia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427057",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "22:33",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BTCS S.A.: Uzupełniająca opinia Zarządu Emitenta dotycząca pozbawienia akcjonariuszy prawa poboru oraz warunków emisji papierów wartościowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427056",
+    "src": "bossa",
+    "flags": [
+     "emisja",
+     "zarząd",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "22:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATC CARGO S.A.: Zawiadomienia o transakcji w trybie art. 19 MAR od osoby pełniącej funkcje zarządcze oraz osoby blisko związanej.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427055",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "22:15",
     "kind": "espi",
