@@ -1,24 +1,46 @@
 {
  "date": "2026-12-22",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 13,
   "wyniki": 1,
   "rekomendacje": 2,
-  "korporacyjne": 37,
-  "makro_pl": 42,
-  "swiat_rynki": 12,
-  "energetyka_surowce": 7,
+  "korporacyjne": 40,
+  "makro_pl": 46,
+  "swiat_rynki": 13,
+  "energetyka_surowce": 8,
   "nieruchomosci": 2,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 9,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 53
  },
- "duplicatesRemoved": 55,
- "total": 225,
+ "duplicatesRemoved": 62,
+ "total": 250,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "13:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Kontrakty w USA głównie spadają; tracą spółki powiązane z AI",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448697",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: kontrakty w USA głównie spadają; tracą spółki powiązane z AI po nowych ograniczeniach eksportu chipów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/dzien-na-rynkach-kontrakty-w-usa-glownie-spadaja-traca-spolki-powiazane-z-ai-po",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:12",
     "kind": "news",
@@ -155,6 +177,40 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDTECH SOLUTIONS S.A.: Zmiana zasad raportowania dotyczących postępowań o udzielenie zamówień publicznych oraz zbiorcza informacja o zamówieniach pozyskanych przez grupę kapitałową Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426990",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA PRACUJ S.A.: Otrzymanie powiadomienia o transakcji wykonanej przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426989",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "14:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "VOOLT SA (22/2026) Informacje o emisji obligacji lub warrantów subskrypcyjnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448704",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "13:46",
     "kind": "news",
@@ -559,6 +615,44 @@
   ],
   "makro_pl": [
    {
+    "time": "14:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK prognozuje spowolnienie wzrostu PKB Polski do 3,0% w 2027 r. przy korzystniejszej strukturze wzrostu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/bgk-prognozuje-spowolnienie-wzrostu-pkb-polski-do-30-w-2027-r-przy",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "14:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Podaż pieniądza M3 w listopadzie wzrosła o 12,1% rdr, a mdm wzrosła o 0,9% - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/podaz-pieniadza-m3-w-listopadzie-wzrosla-o-121-rdr-mdm-wzrosla-o-09-nbp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "HYDRAPRES SA (14/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448711",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Inflacja w Polsce w kolejnych kwartałach poniżej górnego pasma odchyleń od celu - BGK (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448710",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:52",
     "kind": "news",
     "ticker": null,
@@ -939,6 +1033,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Możliwa presja na wzrost cen gazu ziemnego w styczniu - Unimot (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448708",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:51",
     "kind": "news",
     "ticker": null,
@@ -1049,6 +1152,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Sprzedaż miedzi przez grupę KGHM wyniosła w XI 64,4 tys. ton i była wyższa o 4% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/sprzedaz-miedzi-przez-grupe-kghm-wyniosla-w-xi-644-tys-ton-i-byla-wyzsza-o-4",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:14",
     "kind": "news",
     "ticker": null,
@@ -1136,6 +1248,33 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OK ETF mWIG40TR+ PORTFELOWY FIZ: ZFO-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426988",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448707",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OK ETF mWIG40TR+ PORTFELOWY FIZ: ZFP-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426986",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:18",
     "kind": "pap",
     "ticker": null,
@@ -1203,6 +1342,42 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Proacta S.A. wprowadza program motywacyjny dla kluczowych pracowników i współpracowników",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/proacta-sa-wprowadza-program-motywacyjny-dla-kluczowych-pracownikow-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Choć momentum gospodarcze w Polsce osłabło, struktura wzrostu korzystniejsza - BGK (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448714",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ponowna eskalacja konfliktu na Bliskim Wschodzie czynnikiem ryzyka dla ropy naftowej - Unimot (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448705",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "STALEXPORT AUTOSTRADY SA (4/2026) Informacja o stanie stosowania Dobrych Praktyk 2021",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448698",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:51",
     "kind": "espi",
