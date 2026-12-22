@@ -4,18 +4,18 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 1,
-  "makro_pl": 4,
-  "swiat_rynki": 4,
-  "energetyka_surowce": 1,
+  "korporacyjne": 2,
+  "makro_pl": 7,
+  "swiat_rynki": 5,
+  "energetyka_surowce": 2,
   "nieruchomosci": 1,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 10
+  "pozostale": 13
  },
- "duplicatesRemoved": 7,
- "total": 33,
+ "duplicatesRemoved": 9,
+ "total": 45,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -60,6 +60,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "07:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KLON S.A.: Zawiadomienie akcjonariusza w sprawie przekroczenia progu 10%.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426917",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "07:25",
     "kind": "news",
     "ticker": null,
@@ -73,12 +84,39 @@
   ],
   "makro_pl": [
    {
-    "time": "07:46",
+    "time": "08:04",
     "kind": "pap",
     "ticker": null,
-    "title": "W 2060 r. osoby w wieku 60 lat i więcej będą stanowić 38,3 proc. ludności Polski - GUS",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448562",
+    "title": "PKB Wielkiej Brytanii w III kw: +0,6 proc. kdk. Wstępnie: +0,7 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448569",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wzrost PKB Polski zwolni w '27 do 2,7 proc., RPP podniesie stopy trzy razy m.in. przez słabszy PLN - Grant Thornton (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448567",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "PKB Polski zwolni w 2027 r. do 2,7%, RPP podniesie stopy trzy razy do 4,50% – Grant Thornton",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/pkb-polski-zwolni-w-2027-r-do-27-rpp-podniesie-stopy-trzy-razy-do-450-grant",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "W 2060 r. osoby w wieku 60 lat i więcej będą stanowić 38,3% ludności Polski – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/w-2060-r-osoby-w-wieku-60-lat-i-wiecej-beda-stanowic-383-ludnosci-polski-gus",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -110,6 +148,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "07:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:44",
     "kind": "pap",
@@ -149,6 +196,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "07:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Program CPN potrwa do stycznia/lutego 2027 r. – Masłowski, wiceminister energii",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/program-cpn-potrwa-do-stycznialutego-2027-r-maslowski-wiceminister-energii",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:35",
     "kind": "pap",
     "ticker": null,
@@ -171,6 +227,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "08:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BIOMAXIMA S.A.: Otrzymanie informacji o zakończeniu Etapu 2 w procesie nabywania akcji w drodze zaproszenia do składania ofert sprzedaży akcji spółki BioMaxima S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426918",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:58",
     "kind": "espi",
     "ticker": null,
@@ -183,6 +248,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie spadają – problemy z dostawami z Chile i Konga",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/ceny-miedzi-w-londynie-spadaja-problemy-z-dostawami-z-chile-i-konga",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie blisko 12.000 USD za tonę",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448566",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CPN potrwa do stycznia/lutego - Masłowski, ME",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448564",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:30",
     "kind": "news",
