@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 10,
-  "makro_pl": 20,
+  "makro_pl": 24,
   "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 2,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 19
+  "pozostale": 20
  },
- "duplicatesRemoved": 21,
- "total": 96,
+ "duplicatesRemoved": 22,
+ "total": 102,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -223,6 +223,42 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Produkcja stali surowej w UE w listopadzie spadła rdr o 0,5 proc. - World Steel Association",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448606",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS opublikował projekt nowej ustawy o kredycie konsumenckim, wdrażający dyrektywę CCD2",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448605",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Projekt nowej ustawy o kredycie konsumenckim opublikowany przez Ministerstwo Sprawiedliwości",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/projekt-nowej-ustawy-o-kredycie-konsumenckim-opublikowany-przez-ministerstwo",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA KOLBUDY: Informacja o uchwaleniu budżetu na 2027 rok z określeniem sumy dochodów i wydatków oraz o sposobie pokrycia deficytu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426931",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:23",
     "kind": "news",
@@ -500,21 +536,21 @@
   ],
   "nieruchomosci": [
    {
+    "time": "10:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polski rynek nieruchomości komercyjnych staje się dojrzały; rośnie zaangażowanie krajowego kapitału - JLL",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/polski-rynek-nieruchomosci-komercyjnych-staje-sie-dojrzaly-rosnie-zaangazowanie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:29",
     "kind": "news",
     "ticker": null,
     "title": "Murapol wprowadza do oferty 88 mieszkań w Wieliczce",
     "url": "https://strefainwestorow.pl/wiadomosci/20261222/murapol-wprowadza-do-oferty-88-mieszkan-w-wieliczce",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "07:15",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Polski rynek nieruchomości komercyjnych staje się dojrzały; rośnie zaangażowanie krajowego kapitału - JLL (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448554",
-    "src": "bossa",
     "flags": []
    }
   ],
@@ -559,6 +595,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448604",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:27",
     "kind": "pap",
