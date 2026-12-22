@@ -9,31 +9,31 @@
   "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 4
  },
- "duplicatesRemoved": 2,
- "total": 14,
+ "duplicatesRemoved": 5,
+ "total": 18,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kalendarium rynku kapitałowego GPW 2026-12-22",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/kalendarium-rynku-kapitalowego-gpw-2026-12-22",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:07",
     "kind": "pap",
     "ticker": null,
     "title": "Przegląd prasy gospodarczej we wtorek, 22 grudnia",
     "url": "https://bossa.pl/analizy/komunikaty#message-448544",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "06:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Kalendarium rynku kapitałowego GPW 2026-12-22",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448543",
     "src": "bossa",
     "flags": []
    },
@@ -102,10 +102,29 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "06:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OK ETF mWIG40TR+ PORTFELOWY FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-426916",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "06:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-22",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261222/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-22",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:37",
     "kind": "pap",
@@ -131,15 +150,6 @@
     "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
     "url": "https://strefainwestorow.pl/wiadomosci/20261222/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "06:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-22",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448540",
-    "src": "bossa",
     "flags": []
    }
   ]
