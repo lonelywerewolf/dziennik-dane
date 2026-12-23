@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "counts": {
   "podsumowania": 8,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 1,
   "korporacyjne": 6,
   "makro_pl": 6,
@@ -10,12 +10,12 @@
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 7
  },
  "duplicatesRemoved": 10,
- "total": 45,
+ "total": 47,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -93,6 +93,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "08:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "R.POWER S.A.: Wyniki aukcji rynku mocy we Włoszech na rok dostaw 2028",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427077",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "06:40",
     "kind": "pap",
@@ -300,7 +311,19 @@
     "flags": []
    }
   ],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "08:52",
+    "kind": "espi",
+    "ticker": "SNT",
+    "title": "SYNEKTIK S.A.: Informacja o zawarciu istotnej umowy sprzedaży",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427076",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
    {
