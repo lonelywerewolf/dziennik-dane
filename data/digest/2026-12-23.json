@@ -2,20 +2,20 @@
  "date": "2026-12-23",
  "counts": {
   "podsumowania": 4,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 4,
-  "makro_pl": 0,
+  "korporacyjne": 5,
+  "makro_pl": 2,
   "swiat_rynki": 0,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 4
  },
  "duplicatesRemoved": 0,
- "total": 11,
+ "total": 18,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -56,9 +56,30 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "06:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Otmuchów stawia na poprawę rentowności w 2027 r., chce zwiększać eksport i marże (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448871",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "06:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Resi Capital S.A.: Podjęcie uchwały w sprawie emisji obligacji serii G",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427072",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
    {
     "time": "01:15",
     "kind": "espi",
@@ -104,9 +125,38 @@
     ]
    }
   ],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Resi Capital wyemituje obligacje serii G o łącznej wartości nominalnej 113,4 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448870",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rentowności obligacji wybranych państw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448868",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "06:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448867",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
@@ -122,6 +172,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "06:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448869",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448866",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:00",
     "kind": "pap",
