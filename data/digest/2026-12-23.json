@@ -4,18 +4,18 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 83,
-  "makro_pl": 38,
+  "korporacyjne": 85,
+  "makro_pl": 39,
   "swiat_rynki": 24,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 12,
   "twoje_spolki": 7,
   "obserwowane": 1,
-  "pozostale": 66
+  "pozostale": 67
  },
  "duplicatesRemoved": 101,
- "total": 366,
+ "total": 370,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -276,6 +276,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "20:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ICE CODE GAMES S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia na 22 stycznia 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427214",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "20:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORLEN S.A.: Pan Michał Łotoszyński został powołany do Zarządu ORLEN S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427213",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "19:45",
     "kind": "espi",
@@ -1171,6 +1191,15 @@
   ],
   "makro_pl": [
    {
+    "time": "20:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ICE CODE GAMES SA (19/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449140",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "19:35",
     "kind": "pap",
     "ticker": null,
@@ -2009,6 +2038,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "20:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Komisja Europejska zatwierdziła wydatki na program „Czyste Powietrze” (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449142",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "20:02",
     "kind": "pap",
