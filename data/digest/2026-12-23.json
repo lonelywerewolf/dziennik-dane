@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 36,
-  "makro_pl": 24,
+  "korporacyjne": 38,
+  "makro_pl": 30,
   "swiat_rynki": 13,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
-  "fundusze_drobne": 4,
-  "twoje_spolki": 5,
+  "fundusze_drobne": 5,
+  "twoje_spolki": 6,
   "obserwowane": 1,
-  "pozostale": 35
+  "pozostale": 36
  },
- "duplicatesRemoved": 63,
- "total": 204,
+ "duplicatesRemoved": 67,
+ "total": 219,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -189,6 +189,27 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BOOMBIT S.A.: Powiadomienie o transakcjach na akcjach Spółki dokonanych przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427141",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "14:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LPP: Informacja o transakcjach na akcjach emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427138",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:43",
     "kind": "news",
@@ -582,6 +603,51 @@
   ],
   "makro_pl": [
    {
+    "time": "14:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF wyemitował obligacje skarbowe za 300 mln zł na rzecz Śląskiego Uniwersytetu Medycznego w Katowicach",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/mf-wyemitowal-obligacje-skarbowe-za-300-mln-zl-na-rzecz-slaskiego-uniwersytetu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF wyemitował obligacje za 300 mln zł przeznaczone dla Śląskiego Uniwersytetu Medycznego w Katowicach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449008",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF wyemitował obligacje skarbowe za 600 mln zł na podwyższenie kapitału Polskiej Floty Handlowej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/mf-wyemitowal-obligacje-skarbowe-za-600-mln-zl-na-podwyzszenie-kapitalu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF wyemitował obligacje za 600 mln zł przeznaczone dla spółki Polska Flota Handlowa",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449003",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Projektowane przez KE rozporządzenie ws. zamówień może zatrzymać polski pool jądrowy - PIU (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449002",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:00",
     "kind": "pap",
     "ticker": null,
@@ -597,6 +663,15 @@
     "title": "MFiPR: Do Polski wpłynęło blisko 60 mld zł z KPO (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-448998",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF wyemitował obligacje skarbowe za 8 mld zł na podwyższenie kapitału Polskich Elektrowni Jądrowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/mf-wyemitowal-obligacje-skarbowe-za-8-mld-zl-na-podwyzszenie-kapitalu-polskich",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -971,6 +1046,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "14:18",
+    "kind": "pap",
+    "ticker": null,
+    "title": "VIENNA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449013",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:23",
     "kind": "pap",
     "ticker": null,
@@ -1008,6 +1092,17 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "14:02",
+    "kind": "espi",
+    "ticker": "SNT",
+    "title": "SYNEKTIK S.A.: Ogłoszenie o zwołaniu Zwyczajnego Walnego Zgromadzenia Akcjonariuszy na dzień 22 stycznia 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427139",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "12:55",
     "kind": "news",
@@ -1078,6 +1173,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "14:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from \"Kaliman RT\" AD in accordance with Regulation 596/2014 for transactions with shares of \"Sopharma\" AD on 22.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427143",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:49",
     "kind": "pap",
