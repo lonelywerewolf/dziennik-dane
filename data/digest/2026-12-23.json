@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 33,
+  "korporacyjne": 35,
   "makro_pl": 22,
-  "swiat_rynki": 10,
-  "energetyka_surowce": 4,
+  "swiat_rynki": 11,
+  "energetyka_surowce": 5,
   "nieruchomosci": 0,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 5,
   "obserwowane": 1,
-  "pozostale": 28
+  "pozostale": 30
  },
- "duplicatesRemoved": 52,
- "total": 176,
+ "duplicatesRemoved": 55,
+ "total": 186,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -189,6 +189,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SCANWAY S.A.: Powiadomienia o transakcji osoby pełniącej obowiązki oraz osoby blisko związanej otrzymane w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427133",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "13:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FASING: Aneks do umowy faktoringu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427129",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:06",
     "kind": "pap",
@@ -753,6 +775,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW warrantów opcyjnych wyemitowanych przez RAIFFEISEN BANK INTERNATIONAL AG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448988",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:13",
     "kind": "pap",
     "ticker": null,
@@ -845,6 +876,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Podwyżka maksymalnych cen paliw na 24-28 grudnia – nowe ceny Pb95, Pb98 i ON",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/podwyzka-maksymalnych-cen-paliw-na-24-28-grudnia-nowe-ceny-pb95-pb98-i",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:47",
     "kind": "news",
     "ticker": null,
@@ -883,6 +923,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "13:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W ’27 możliwe umiarkowane wzrosty na globalnych giełdach; sektor AI pozostanie zmienny - Pekao TFI (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448981",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:12",
     "kind": "pap",
@@ -982,6 +1031,24 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "13:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 w okresie 24-28 XII wyniesie 5,93 zł/l, dla ON 6,97 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448986",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Ponad 64 mln wsparcia dla polskich rolników w 2026 r. z Funduszu Ochrony Rolnictwa (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448984",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:04",
     "kind": "espi",
