@@ -4,7 +4,7 @@
   "podsumowania": 16,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 49,
+  "korporacyjne": 50,
   "makro_pl": 31,
   "swiat_rynki": 17,
   "energetyka_surowce": 6,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 6,
   "obserwowane": 1,
-  "pozostale": 39
+  "pozostale": 40
  },
- "duplicatesRemoved": 76,
- "total": 258,
+ "duplicatesRemoved": 77,
+ "total": 261,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -227,6 +227,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PERN podpisał umowę na rozbudowę bazy paliw w Nowej Wsi Wielkiej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449047",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:13",
     "kind": "espi",
@@ -1044,12 +1055,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "15:33",
-    "kind": "pap",
+    "time": "15:29",
+    "kind": "news",
     "ticker": null,
-    "title": "Po otwarciu sesji DJI rośnie o 0,16 proc., a S&P500 traci 0,17 proc.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449046",
-    "src": "bossa",
+    "title": "Po otwarciu sesji DJI rośnie o 0,16%, a S&P500 traci 0,17%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/po-otwarciu-sesji-dji-rosnie-o-016-sp500-traci-017",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1437,6 +1448,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "15:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANCO SANTANDER S.A.: Santander launches the exchange offer for the outstanding shares of Santander Brasil",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427158",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:27",
     "kind": "espi",
