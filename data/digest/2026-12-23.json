@@ -1,24 +1,33 @@
 {
  "date": "2026-12-23",
  "counts": {
-  "podsumowania": 17,
+  "podsumowania": 18,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 57,
-  "makro_pl": 33,
-  "swiat_rynki": 22,
+  "korporacyjne": 61,
+  "makro_pl": 35,
+  "swiat_rynki": 23,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 12,
-  "twoje_spolki": 6,
+  "twoje_spolki": 7,
   "obserwowane": 1,
-  "pozostale": 45
+  "pozostale": 48
  },
- "duplicatesRemoved": 86,
- "total": 292,
+ "duplicatesRemoved": 90,
+ "total": 308,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:29",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - środa, 23 grudnia, 17.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/skrot-wiadomosci-sroda-23-grudnia-1700",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:46",
     "kind": "pap",
@@ -238,6 +247,49 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MONNARI TRADE S.A.: Skup akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427180",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Phoenix Systems zrealizował pierwsze komercyjne zamówienie na licencje na autopilota Phoenix-PILOT",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/phoenix-systems-zrealizowal-pierwsze-komercyjne-zamowienie-na-licencje-na",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Phoenix Systems S.A.: Otrzymanie protokołu odbioru pierwszego komercyjnego zamówienia w segmencie Defence.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427177",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OT LOGISTICS: Uzyskanie zgód zarządów portów na zmianę kontroli w związku z Umową Opcji dotyczącą akcji Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427176",
+    "src": "bossa",
+    "flags": [
+     "umowa",
+     "zarząd"
+    ]
+   },
    {
     "time": "16:47",
     "kind": "espi",
@@ -860,6 +912,24 @@
   ],
   "makro_pl": [
    {
+    "time": "17:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Catalyst obligacji na okaziciela serii AF5 spółki BEST S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449080",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Best: do 399 362 obligacji serii AF5 dopuszczonych do obrotu na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/best-do-399-362-obligacji-serii-af5-dopuszczonych-do-obrotu-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:19",
     "kind": "news",
     "ticker": null,
@@ -1164,6 +1234,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nowe restrykcje na eksport chipów mogą doprowadzić do wojny handlowej z Chinami - Trump",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449079",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:02",
     "kind": "espi",
@@ -1544,6 +1623,17 @@
   ],
   "twoje_spolki": [
    {
+    "time": "17:24",
+    "kind": "espi",
+    "ticker": "CBF",
+    "title": "cyber_Folks S.A.: Powiadomienie o transakcjach w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427178",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
     "time": "14:02",
     "kind": "espi",
     "ticker": "SNT",
@@ -1624,6 +1714,33 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANCO SANTANDER S.A.: Exemption document in connection with the Banco Santander share issuance",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427179",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia spadła w środę do 3,35 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449083",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SOPHARMA AD: Notification from Ognian Donev in accordance with Regulation 596/2014 for transactions with warrants of \"Sopharma\" AD with ISIN BG9200001253 on 23.12.2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427174",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:48",
     "kind": "espi",
