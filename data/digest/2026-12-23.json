@@ -1,31 +1,49 @@
 {
  "date": "2026-12-23",
  "counts": {
-  "podsumowania": 14,
-  "wyniki": 3,
+  "podsumowania": 16,
+  "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 46,
+  "korporacyjne": 49,
   "makro_pl": 31,
-  "swiat_rynki": 15,
+  "swiat_rynki": 16,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 11,
   "twoje_spolki": 6,
   "obserwowane": 1,
   "pozostale": 38
  },
- "duplicatesRemoved": 69,
- "total": 239,
+ "duplicatesRemoved": 74,
+ "total": 254,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "14:58",
+    "time": "15:25",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: wzrosty głównych indeksów, mWIG40 bije historyczny rekord; Mirbud zyskuje 6,5%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/dzien-na-gpw-wzrosty-glownych-indeksow-mwig40-bije-historyczny-rekord-mirbud",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:23",
     "kind": "pap",
     "ticker": null,
-    "title": "DZIEŃ NA RYNKACH: Kontrakty w USA głównie rosną; dane o inflacji w centrum uwagi",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449031",
+    "title": "DZIEŃ NA GPW: Na giełdzie wzrosty głównych indeksów; Mirbud zyskuje 6,5 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449039",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: kontrakty w USA głównie rosną; dane o inflacji w centrum uwagi",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/dzien-na-rynkach-kontrakty-w-usa-glownie-rosna-dane-o-inflacji-w-centrum-uwagi",
+    "src": "strefainwestorow",
     "flags": [
      "umowa"
     ]
@@ -150,6 +168,15 @@
   ],
   "wyniki": [
    {
+    "time": "15:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF utrzymuje oprocentowanie i marże obligacji detalicznych w ofercie na styczeń",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449043",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:36",
     "kind": "news",
     "ticker": null,
@@ -200,6 +227,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIRACULUM S.A.: Informacja o transakcjach na akcjach Spółki.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427154",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "TECNOVATICA SA (17/2026) Wypowiedzenie lub rozwiązanie przez emitenta lub przez firmę audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449035",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CM INTERNATIONAL S.A.: Otrzymanie zamówienia o istotnej wartości na dostawę produktów Emitenta na rynek niemiecki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427152",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:56",
     "kind": "espi",
@@ -986,6 +1044,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ME: 8 mld zł na budowę pierwszej elektrowni jądrowej. Ogromne wzmocnienie finansowe inwestycji (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449036",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:38",
     "kind": "pap",
     "ticker": null,
@@ -1179,6 +1246,33 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "15:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.22",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/ofe-wartosci-jednostek-rozrachunkowych-z-20261222",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449042",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449038",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:44",
     "kind": "pap",
