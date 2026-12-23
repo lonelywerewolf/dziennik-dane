@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 23,
+  "korporacyjne": 24,
   "makro_pl": 18,
   "swiat_rynki": 7,
   "energetyka_surowce": 3,
   "nieruchomosci": 0,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 22
  },
- "duplicatesRemoved": 32,
- "total": 123,
+ "duplicatesRemoved": 33,
+ "total": 127,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -189,6 +189,17 @@
     "src": "bossa",
     "flags": [
      "akcjonariat"
+    ]
+   },
+   {
+    "time": "11:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "PGE ma umowę kredytową z EBI o wartości 650 mln zł na budowę bateryjnych magazynów energii",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/pge-ma-umowe-kredytowa-z-ebi-o-wartosci-650-mln-zl-na-budowe-bateryjnych",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
     ]
    },
    {
@@ -696,6 +707,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "11:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448935",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "04:05",
     "kind": "espi",
     "ticker": null,
@@ -720,6 +740,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ING BANK ŚLĄSKI S.A.: Daty przekazywania raportów okresowych w 2027 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427100",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:13",
     "kind": "pap",
