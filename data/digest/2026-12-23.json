@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 30,
+  "korporacyjne": 33,
   "makro_pl": 22,
-  "swiat_rynki": 8,
+  "swiat_rynki": 10,
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
-  "twoje_spolki": 2,
+  "twoje_spolki": 5,
   "obserwowane": 1,
-  "pozostale": 23
+  "pozostale": 28
  },
- "duplicatesRemoved": 46,
- "total": 157,
+ "duplicatesRemoved": 52,
+ "total": 176,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -189,6 +189,38 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "13:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks wniosków o kredyt hipoteczny MBA w USA: -6 proc. Poprzednio: -0,9 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448972",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TELGAM S.A.: Transakcje zrealizowane przez osobę pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427122",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "12:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ASM GROUP S.A.: Wydanie wyroku w sprawie o ustalenie utraty prawa głosu przez część akcjonariuszy Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427120",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "12:37",
     "kind": "espi",
@@ -721,6 +753,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CPK i PGE mają term sheet ws. współpracy przy budowie kompleksu energetycznego Port Polska Energia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448977",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "CPK i PGE podpisały term sheet ws. budowy kompleksu energetycznego Port Polska Energia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/cpk-i-pge-podpisaly-term-sheet-ws-budowy-kompleksu-energetycznego-port-polska",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:50",
     "kind": "espi",
     "ticker": null,
@@ -863,6 +913,28 @@
   ],
   "twoje_spolki": [
    {
+    "time": "12:55",
+    "kind": "news",
+    "ticker": "SNT",
+    "title": "Synektik proponuje wypłatę dywidendy – wzrost o ok. 12% rdr",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/synektik-proponuje-wyplate-dywidendy-wzrost-o-ok-12-rdr",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
+    "time": "12:55",
+    "kind": "pap",
+    "ticker": "SNT",
+    "title": "Synektik chce wypłacić 12 zł dywidendy na akcję",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448966",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
     "time": "12:38",
     "kind": "espi",
     "ticker": "SNT",
@@ -872,6 +944,18 @@
     "flags": [
      "dywidenda",
      "zarząd"
+    ]
+   },
+   {
+    "time": "12:17",
+    "kind": "news",
+    "ticker": "SNT",
+    "title": "Synektik rekomenduje 12 zł dywidendy na akcję. Spółka konsekwentnie dzieli się zyskami z akcjonariuszami",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/synektik-rekomenduje-12-zl-dywidendy-na-akcje-spolka-konsekwentnie-dzieli-sie",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda",
+     "akcjonariat"
     ]
    },
    {
@@ -898,6 +982,51 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "13:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BIOMAXIMA S.A.: Informacja o zmianie stanu posiadania akcji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427124",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448975",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Radmor z Grupy WB dostarczy wojsku 6 tys. radiostacji za 1,8 mld zł brutto",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448970",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448969",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "Radmor (WB Group) dostarczy wojsku ponad 6 tys. radiostacji za 1,8 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/radmor-wb-group-dostarczy-wojsku-ponad-6-tys-radiostacji-za-18-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:15",
     "kind": "pap",
