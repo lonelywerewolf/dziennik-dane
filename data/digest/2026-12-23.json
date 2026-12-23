@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 19,
-  "makro_pl": 14,
+  "korporacyjne": 21,
+  "makro_pl": 15,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 12
+  "pozostale": 15
  },
- "duplicatesRemoved": 24,
- "total": 95,
+ "duplicatesRemoved": 25,
+ "total": 102,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -172,6 +172,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "10:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "IBC POLSKA F&P SA (13/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448918",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "10:41",
     "kind": "news",
     "ticker": null,
@@ -180,6 +191,17 @@
     "src": "strefainwestorow",
     "flags": [
      "zarząd"
+    ]
+   },
+   {
+    "time": "10:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "HYPE Camper podsumowuje 2026 rok i zapowiada ekspansję zagraniczną",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/hype-camper-podsumowuje-2026-rok-i-zapowiada-ekspansje-zagraniczna",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
     ]
    },
    {
@@ -379,6 +401,17 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIASTO ŁÓDŹ: Uchwalenie Budżetu Miasta Łodzi na rok 2027 oraz Wieloletniej Prognozy Finansowej Miasta Łodzi na lata 2027-2050",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427095",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "10:36",
     "kind": "news",
@@ -611,6 +644,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "27 proc. Polaków uważa, że sytuacja w kraju zmierza w dobrym kierunku, wzrost o 4 pkt. proc. - CBOS",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448920",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nieco więcej Polaków uważa, że sytuacja w kraju zmierza w dobrym kierunku – CBOS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/nieco-wiecej-polakow-uwaza-ze-sytuacja-w-kraju-zmierza-w-dobrym-kierunku-cbos",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiT: PKD2025 – do końca roku możliwa samodzielna aktualizacja (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448919",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:32",
     "kind": "espi",
