@@ -4,7 +4,7 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 75,
+  "korporacyjne": 76,
   "makro_pl": 36,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 12,
   "twoje_spolki": 7,
   "obserwowane": 1,
-  "pozostale": 58
+  "pozostale": 59
  },
- "duplicatesRemoved": 92,
- "total": 338,
+ "duplicatesRemoved": 94,
+ "total": 342,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -276,6 +276,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LUKARDI S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427198",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "18:28",
     "kind": "espi",
@@ -1916,6 +1927,15 @@
     "title": "GRUPA KAPITAŁOWA IMMOBILE S.A.: Ujawnienie opóźnionej informacji poufnej",
     "url": "https://bossa.pl/analizy/komunikaty#message-427193",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "LPP zawarło porozumienie ws. opcji put na udziały w Re Trading – spółka zrzeka się wierzytelności 4,74 mln USD",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/lpp-zawarlo-porozumienie-ws-opcji-put-na-udzialy-w-re-trading-spolka-zrzeka-sie",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
