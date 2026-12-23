@@ -1,24 +1,33 @@
 {
  "date": "2026-12-23",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 21,
-  "makro_pl": 15,
-  "swiat_rynki": 6,
+  "korporacyjne": 22,
+  "makro_pl": 17,
+  "swiat_rynki": 7,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 15
+  "pozostale": 21
  },
- "duplicatesRemoved": 25,
- "total": 102,
+ "duplicatesRemoved": 31,
+ "total": 119,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: początek sesji wzrostowy, z rekordem na mWIG40; przed giełdą dwa spokojne tygodnie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/dzien-na-gpw-poczatek-sesji-wzrostowy-z-rekordem-na-mwig40-przed-gielda-dwa",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:26",
     "kind": "pap",
@@ -171,6 +180,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "XTPL S.A.: Sprzedaż systemu ODRA – zamówienie od niemieckiego producenta optyki precyzyjnej POG Präzisionsoptik Gera, w tym do zastosowań obronnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427096",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "10:42",
     "kind": "pap",
@@ -402,6 +422,24 @@
   ],
   "makro_pl": [
    {
+    "time": "11:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "OZE odpowiadały za 50,7% produkcji energii elektrycznej w UE w III kw. 2026 r. – Eurostat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/oze-odpowiadaly-za-507-produkcji-energii-elektrycznej-w-ue-w-iii-kw-2026-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao sfinansuje 65 proc. programu inwestycyjnego Portu Lotniczego Gdańsk o wartości blisko miliarda złotych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/bank-pekao-sfinansuje-65-proc-programu-inwestycyjnego-portu-lotniczego-gdansk-o",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:48",
     "kind": "espi",
     "ticker": null,
@@ -543,6 +581,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "11:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MSWiA: 200 mln zł dla Straży Granicznej na rozbudowę systemu antydronowego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448929",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Listopadowe dane zmniejszają obawy o mocniejsze hamowanie polskiej gospodarki – Bielski, Erste BP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/listopadowe-dane-zmniejszaja-obawy-o-mocniejsze-hamowanie-polskiej-gospodarki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:07",
     "kind": "pap",
     "ticker": null,
@@ -567,15 +623,6 @@
     "title": "Ceny miedzi w Londynie spadają – obawy o restrykcje eksportu chipów do Chin",
     "url": "https://strefainwestorow.pl/wiadomosci/20261223/ceny-miedzi-w-londynie-spadaja-obawy-o-restrykcje-eksportu-chipow-do-chin",
     "src": "strefainwestorow",
-    "flags": []
-   },
-   {
-    "time": "08:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Listopadowe dane zmniejszają obawy o mocniejsze hamowanie polskiej gospodarki – Erste BP (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448879",
-    "src": "bossa",
     "flags": []
    },
    {
@@ -644,6 +691,60 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bank Pekao sfinansuje 65 proc. programu inwestycyjnego Portu Lotniczego Gdańsk",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448927",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Sztuczna inteligencja w wymiarze sprawiedliwości (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448926",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MAP: Polski Hub Elektromobilności wchodzi w etap realizacji (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448924",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "„Święty Graal technologii rakietowej” zdobyty. SpaceX dokonało niemożliwego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/swiety-graal-technologii-rakietowej-zdobyty-spacex-dokonalo-niemozliwego",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448923",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Mirbud wybuduje fabrykę samochodów elektrycznych w ramach Polskiego Hubu Elektromobilności w Jaworznie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/mirbud-wybuduje-fabryke-samochodow-elektrycznych-w-ramach-polskiego-hubu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:47",
     "kind": "pap",
