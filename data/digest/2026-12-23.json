@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "counts": {
-  "podsumowania": 21,
+  "podsumowania": 22,
   "wyniki": 4,
   "rekomendacje": 2,
   "korporacyjne": 87,
@@ -10,15 +10,24 @@
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 12,
-  "twoje_spolki": 7,
+  "twoje_spolki": 8,
   "obserwowane": 1,
   "pozostale": 70
  },
  "duplicatesRemoved": 106,
- "total": 380,
+ "total": 382,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "21:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: Wall Street rośnie mimo inflacji bazowej na najwyższym poziomie od 3 lat",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/dzien-na-rynkach-wall-street-rosnie-mimo-inflacji-bazowej-na-najwyzszym",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:57",
     "kind": "news",
@@ -1968,6 +1977,17 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "22:13",
+    "kind": "espi",
+    "ticker": "CBF",
+    "title": "cyber_Folks S.A.: Zawiadomienie na podstawie art. 69 ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427217",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "17:24",
     "kind": "espi",
