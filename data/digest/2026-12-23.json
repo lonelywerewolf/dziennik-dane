@@ -5,17 +5,17 @@
   "wyniki": 1,
   "rekomendacje": 0,
   "korporacyjne": 5,
-  "makro_pl": 2,
+  "makro_pl": 4,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 6
  },
- "duplicatesRemoved": 5,
- "total": 23,
+ "duplicatesRemoved": 6,
+ "total": 28,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -127,6 +127,24 @@
   ],
   "makro_pl": [
    {
+    "time": "07:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448872",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ogólny wskaźnik syntetyczny koniunktury dla Polski w XII wyniósł 97,4 wobec 97,5 w XI - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/ogolny-wskaznik-syntetyczny-koniunktury-dla-polski-w-xii-wyniosl-974-wobec-975",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:43",
     "kind": "news",
     "ticker": null,
@@ -172,6 +190,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rentowność branży meblarskiej w Polsce najniższa od 2010 r., eksport mebli spadł o 2,9% – PFR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/rentownosc-branzy-meblarskiej-w-polsce-najnizsza-od-2010-r-eksport-mebli-spadl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rentowność branży meblarskiej w Polsce najniższa od co najmniej 2010 r. - PFR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448874",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
