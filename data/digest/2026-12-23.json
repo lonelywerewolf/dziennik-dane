@@ -10,12 +10,12 @@
   "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 3,
-  "twoje_spolki": 1,
+  "twoje_spolki": 2,
   "obserwowane": 1,
   "pozostale": 23
  },
- "duplicatesRemoved": 42,
- "total": 152,
+ "duplicatesRemoved": 46,
+ "total": 157,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -862,6 +862,18 @@
    }
   ],
   "twoje_spolki": [
+   {
+    "time": "12:38",
+    "kind": "espi",
+    "ticker": "SNT",
+    "title": "SYNEKTIK S.A.: Rekomendacja Zarządu Spółki w sprawie pokrycia ujemnego kapitału z wydzielenia zorganizowanej części przedsiębiorstwa Spółki oraz wypłaty dywidendy za rok obrotowy rozpoczynający się dnia 1 października 2025 r. a kończący się z dniem 30 września 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427116",
+    "src": "bossa",
+    "flags": [
+     "dywidenda",
+     "zarząd"
+    ]
+   },
    {
     "time": "08:52",
     "kind": "espi",
