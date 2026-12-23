@@ -4,7 +4,7 @@
   "podsumowania": 20,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 66,
+  "korporacyjne": 70,
   "makro_pl": 35,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 12,
   "twoje_spolki": 7,
   "obserwowane": 1,
-  "pozostale": 50
+  "pozostale": 52
  },
  "duplicatesRemoved": 90,
- "total": 317,
+ "total": 323,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -268,6 +268,37 @@
   ],
   "korporacyjne": [
    {
+    "time": "17:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MPAY S.A.: Wykaz akcjonariuszy posiadających, co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu mPay S.A. w dniu 23 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427188",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "17:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IRON WOLF STUDIO S.A.: Lista akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 23 grudnia 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427187",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "17:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TAURON POLSKA ENERGIA S.A.: Wydłużenie terminu obowiązywania porozumienia w sprawie warunków potencjalnej transakcji z ArcelorMittal",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427186",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:41",
     "kind": "pap",
     "ticker": null,
@@ -318,6 +349,17 @@
     "src": "bossa",
     "flags": [
      "umowa"
+    ]
+   },
+   {
+    "time": "17:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "NWZ mPay upoważniło zarząd do skupu do 17,4 mln akcji własnych po cenie 0,3–1 zł za sztukę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/nwz-mpay-upowaznilo-zarzad-do-skupu-do-174-mln-akcji-wlasnych-po-cenie-03-1-zl",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
     ]
    },
    {
@@ -1787,6 +1829,24 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Astarta sfinalizowała sprzedaż spółki rolnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449099",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MPAY SA (26/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449096",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:34",
     "kind": "pap",
