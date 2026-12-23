@@ -3,8 +3,8 @@
  "counts": {
   "podsumowania": 13,
   "wyniki": 3,
-  "rekomendacje": 1,
-  "korporacyjne": 27,
+  "rekomendacje": 2,
+  "korporacyjne": 30,
   "makro_pl": 22,
   "swiat_rynki": 8,
   "energetyka_surowce": 4,
@@ -14,8 +14,8 @@
   "obserwowane": 1,
   "pozostale": 23
  },
- "duplicatesRemoved": 40,
- "total": 146,
+ "duplicatesRemoved": 42,
+ "total": 152,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -170,6 +170,15 @@
   ],
   "rekomendacje": [
    {
+    "time": "12:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Od sieci telekomunikacyjnych po automaty paczkowe – nowe rekomendacje cyberbezpieczeństwa (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448958",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "07:36",
     "kind": "news",
     "ticker": null,
@@ -180,6 +189,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "T-BULL S.A.: Otrzymanie zawiadomień na podstawie art. 69 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427114",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:33",
+    "kind": "espi",
+    "ticker": null,
+    "title": "T-BULL S.A.: Powiadomienia dotyczące transakcjach na akcjach – art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427112",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "12:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Pesa ma umowę na dostawę 7 tramwajów na rynek rumuński za ok. 404, 1 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448955",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "12:15",
     "kind": "espi",
