@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 42,
-  "makro_pl": 30,
-  "swiat_rynki": 13,
-  "energetyka_surowce": 5,
+  "korporacyjne": 44,
+  "makro_pl": 31,
+  "swiat_rynki": 15,
+  "energetyka_surowce": 6,
   "nieruchomosci": 0,
-  "fundusze_drobne": 5,
+  "fundusze_drobne": 8,
   "twoje_spolki": 6,
   "obserwowane": 1,
-  "pozostale": 36
+  "pozostale": 37
  },
- "duplicatesRemoved": 67,
- "total": 223,
+ "duplicatesRemoved": 68,
+ "total": 234,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -189,6 +189,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "14:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENOMED SA (18/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449022",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "14:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zamówienia na dobra trwałe w USA w listopadzie: -1,6 proc. mdm. Konsensus: -0,6 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449016",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:36",
     "kind": "espi",
@@ -646,6 +668,15 @@
   ],
   "makro_pl": [
    {
+    "time": "14:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKB USA w III kw.: 4,3 proc. SAAR kdk - III wyliczenie. Wcześniejsze wyliczenie: 4,3 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449024",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:05",
     "kind": "news",
     "ticker": null,
@@ -922,6 +953,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Liczba nowych bezrobotnych w USA w ub. tyg.: 181 tys. Konsensus: 190 tys. Poprzednio: 181 tys.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449015",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Deflator PCE w USA w listopadzie: 3,8 proc. rdr. Konsensus: 3,7 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449021",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:39",
     "kind": "pap",
     "ticker": null,
@@ -1041,6 +1090,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "14:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pod koniec roku zmienność cen paliw na stacjach powinna być ograniczona - e-petrol",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/pod-koniec-roku-zmiennosc-cen-paliw-na-stacjach-powinna-byc-ograniczona-e",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:16",
     "kind": "news",
     "ticker": null,
@@ -1088,6 +1146,33 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "14:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449026",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449025",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449023",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:18",
     "kind": "pap",
@@ -1216,6 +1301,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "14:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wydatki Amerykanów w listopadzie: 0,4 proc. mdm. Konsensus: 0,3 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449020",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:19",
     "kind": "espi",
