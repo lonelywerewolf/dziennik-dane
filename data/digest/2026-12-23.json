@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 2,
   "korporacyjne": 55,
-  "makro_pl": 32,
+  "makro_pl": 33,
   "swiat_rynki": 19,
   "energetyka_surowce": 6,
-  "nieruchomosci": 0,
-  "fundusze_drobne": 11,
+  "nieruchomosci": 1,
+  "fundusze_drobne": 12,
   "twoje_spolki": 6,
   "obserwowane": 1,
-  "pozostale": 40
+  "pozostale": 43
  },
- "duplicatesRemoved": 82,
- "total": 275,
+ "duplicatesRemoved": 84,
+ "total": 283,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -239,6 +239,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "16:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "PERN podpisał umowę na rozbudowę bazy paliw w Nowej Wsi Wielkiej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/pern-podpisal-umowe-na-rozbudowe-bazy-paliw-w-nowej-wsi-wielkiej",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "16:19",
     "kind": "espi",
     "ticker": null,
@@ -293,17 +304,6 @@
     "flags": [
      "emisja",
      "zarząd"
-    ]
-   },
-   {
-    "time": "15:35",
-    "kind": "pap",
-    "ticker": null,
-    "title": "PERN podpisał umowę na rozbudowę bazy paliw w Nowej Wsi Wielkiej",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449047",
-    "src": "bossa",
-    "flags": [
-     "umowa"
     ]
    },
    {
@@ -838,6 +838,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "MF wyemitował obligacje skarbowe za 8 mld zł na dokapitalizowanie Polskich Elektrowni Jądrowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/mf-wyemitowal-obligacje-skarbowe-za-8-mld-zl-na-dokapitalizowanie-polskich",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:36",
     "kind": "news",
     "ticker": null,
@@ -1361,8 +1370,27 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "16:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Sprawy ubezpieczeniowe bliżej mieszkańców okręgu świdnickiego (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449061",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [
+   {
+    "time": "16:22",
+    "kind": "news",
+    "ticker": null,
+    "title": "Umiarkowane wzrosty na globalnych giełdach w 2027 r., sektor AI pozostanie zmienny – Stopiński, Pekao TFI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/umiarkowane-wzrosty-na-globalnych-gieldach-w-2027-r-sektor-ai-pozostanie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:22",
     "kind": "news",
@@ -1545,6 +1573,33 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "16:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KPRM: Premier: W czasie Świąt będziemy pamiętać o wszystkich, którzy pełnią służbę (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449064",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "LUKARDI SA (21/2026) Informacje o walnym zgromadzeniu - informacje po odbyciu WZ (w tym ogłoszenie przerwy) - uchwały",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449063",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ROAD STUDIO S.A.: Informacje nt. Road Truckers: New Beginning w wersji konsolowej.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427165",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:17",
     "kind": "news",
