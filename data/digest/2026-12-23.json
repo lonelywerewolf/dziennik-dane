@@ -4,7 +4,7 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 86,
+  "korporacyjne": 87,
   "makro_pl": 39,
   "swiat_rynki": 24,
   "energetyka_surowce": 6,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 12,
   "twoje_spolki": 7,
   "obserwowane": 1,
-  "pozostale": 69
+  "pozostale": 70
  },
- "duplicatesRemoved": 104,
- "total": 376,
+ "duplicatesRemoved": 106,
+ "total": 380,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -276,6 +276,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "21:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Michał Łotoszyński wiceprezesem Orlenu ds. finansowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/michal-lotoszynski-wiceprezesem-orlenu-ds-finansowych",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "20:58",
     "kind": "espi",
@@ -2049,6 +2060,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "21:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "KE zatwierdziła płatność ponad 2 mld zł z unijnego FEnIKS-a w związku z „Czystym Powietrzem”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/ke-zatwierdzila-platnosc-ponad-2-mld-zl-z-unijnego-feniks-w-zwiazku-z-czystym",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "21:27",
     "kind": "pap",
