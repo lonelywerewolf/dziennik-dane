@@ -1,24 +1,33 @@
 {
  "date": "2026-12-23",
  "counts": {
-  "podsumowania": 20,
+  "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 71,
-  "makro_pl": 35,
+  "korporacyjne": 75,
+  "makro_pl": 36,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
   "nieruchomosci": 1,
   "fundusze_drobne": 12,
   "twoje_spolki": 7,
   "obserwowane": 1,
-  "pozostale": 54
+  "pozostale": 58
  },
- "duplicatesRemoved": 90,
- "total": 326,
+ "duplicatesRemoved": 92,
+ "total": 338,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: indeksy w Europie na plusach piątą sesję z rzędu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/dzien-na-rynkach-indeksy-w-europie-na-plusach-piata-sesje-z-rzedu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:34",
     "kind": "pap",
@@ -267,6 +276,48 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:28",
+    "kind": "espi",
+    "ticker": null,
+    "title": "E-XIM IT S.A.: Zawarcie znaczącej umowy przez Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427195",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MPAY S.A.: Przyjęcie przez Zarząd Spółki uchwały w sprawie podwyższenia kapitału zakładowego w ramach kapitału docelowego w drodze subskrypcji prywatnej Akcji Serii Y",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427192",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "18:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BBI DEVELOPMENT SA: Nabycie akcji w ramach programu skupu akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427191",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "18:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449103",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:56",
     "kind": "espi",
@@ -1037,6 +1088,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent Karol Nawrocki podpisał ustawę budżetową na 2027 rok - Leśkiewicz",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449105",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:14",
     "kind": "pap",
@@ -1841,11 +1901,47 @@
   ],
   "pozostale": [
    {
-    "time": "18:01",
-    "kind": "pap",
+    "time": "18:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LPP: Porozumienie dotyczące opcji put",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427194",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA KAPITAŁOWA IMMOBILE S.A.: Ujawnienie opóźnionej informacji poufnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427193",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:15",
+    "kind": "news",
     "ticker": null,
     "title": "KE zatwierdziła 2 mld zł wypłaty funduszy UE na Czyste Powietrze",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449102",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/ke-zatwierdzila-2-mld-zl-wyplaty-funduszy-ue-na-czyste-powietrze",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MPAY SA (27/2026) Inne informacje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449108",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OPONEO.PL S.A.: QSr",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427190",
     "src": "bossa",
     "flags": []
    },
