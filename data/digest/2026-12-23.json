@@ -6,7 +6,7 @@
   "rekomendacje": 1,
   "korporacyjne": 6,
   "makro_pl": 4,
-  "swiat_rynki": 0,
+  "swiat_rynki": 3,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 6
  },
- "duplicatesRemoved": 6,
- "total": 30,
+ "duplicatesRemoved": 9,
+ "total": 36,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -69,12 +69,12 @@
   ],
   "rekomendacje": [
    {
-    "time": "07:49",
-    "kind": "pap",
+    "time": "07:36",
+    "kind": "news",
     "ticker": null,
-    "title": "Erste obniżył cenę docelową akcji XTPL do 63 zł, podtrzymał rekomendację \"trzymaj\"",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448876",
-    "src": "bossa",
+    "title": "Erste obniżył cenę docelową akcji XTPL do 63 zł, podtrzymał rekomendację „trzymaj”",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/erste-obnizyl-cene-docelowa-akcji-xtpl-do-63-zl-podtrzymal-rekomendacje-trzymaj",
+    "src": "strefainwestorow",
     "flags": []
    }
   ],
@@ -185,7 +185,35 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "08:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Listopadowe dane zmniejszają obawy o mocniejsze hamowanie polskiej gospodarki – Erste BP (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448879",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ropa tanieje po deklaracjach Donalda Trumpa ws. Iranu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/ropa-tanieje-po-deklaracjach-donalda-trumpa-ws-iranu",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:35",
