@@ -2,20 +2,20 @@
  "date": "2026-12-23",
  "counts": {
   "podsumowania": 12,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 18,
-  "makro_pl": 13,
+  "korporacyjne": 19,
+  "makro_pl": 14,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 9
+  "pozostale": 12
  },
- "duplicatesRemoved": 21,
- "total": 86,
+ "duplicatesRemoved": 24,
+ "total": 95,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -130,6 +130,15 @@
   ],
   "wyniki": [
    {
+    "time": "10:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zysk netto HYPE S.A. po trzech kwartałach 2026 r. wyniósł 905,9 tys. zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/zysk-netto-hype-sa-po-trzech-kwartalach-2026-r-wyniosl-9059-tys-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:09",
     "kind": "news",
     "ticker": null,
@@ -162,6 +171,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "10:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zarząd PFR Nieruchomości uzupełniony. Szymon Ostrowski nowym prezesem",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/zarzad-pfr-nieruchomosci-uzupelniony-szymon-ostrowski-nowym-prezesem",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "10:30",
     "kind": "espi",
@@ -359,6 +379,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "GUS zrewiduje w styczniu 2027 r. dane o stopie bezrobocia rejestrowanego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/gus-zrewiduje-w-styczniu-2027-r-dane-o-stopie-bezrobocia-rejestrowanego",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:58",
     "kind": "news",
@@ -582,6 +611,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GETIN: Informacja o szacowanej wysokości zobowiązań spółki zależnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427093",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448913",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRKA: Acquisition of treasury shares",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427092",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:26",
     "kind": "espi",
