@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 2,
   "korporacyjne": 36,
-  "makro_pl": 22,
+  "makro_pl": 24,
   "swiat_rynki": 13,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 5,
   "obserwowane": 1,
-  "pozostale": 34
+  "pozostale": 35
  },
- "duplicatesRemoved": 62,
- "total": 200,
+ "duplicatesRemoved": 63,
+ "total": 204,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -582,6 +582,24 @@
   ],
   "makro_pl": [
    {
+    "time": "14:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MF wyemitował obligacje za 8 mld zł przeznaczone dla spółki Polskie Elektrownie Jądrowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449000",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MFiPR: Do Polski wpłynęło blisko 60 mld zł z KPO (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448998",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:11",
     "kind": "pap",
     "ticker": null,
@@ -1060,6 +1078,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "13:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Minister apeluje: wybierajmy polską żywność i nie marnujmy jedzenia – nie tylko od święta (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448999",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:42",
     "kind": "news",
