@@ -7,7 +7,7 @@
   "korporacyjne": 22,
   "makro_pl": 17,
   "swiat_rynki": 7,
-  "energetyka_surowce": 2,
+  "energetyka_surowce": 3,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
@@ -15,7 +15,7 @@
   "pozostale": 21
  },
  "duplicatesRemoved": 31,
- "total": 119,
+ "total": 120,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -645,6 +645,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "11:20",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DB ENERGY S.A.: Powołanie Rady Nadzorczej na nową kadencję",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427098",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:12",
     "kind": "news",
