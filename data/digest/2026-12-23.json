@@ -4,9 +4,9 @@
   "podsumowania": 17,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 51,
+  "korporacyjne": 55,
   "makro_pl": 32,
-  "swiat_rynki": 17,
+  "swiat_rynki": 19,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
   "fundusze_drobne": 11,
@@ -14,8 +14,8 @@
   "obserwowane": 1,
   "pozostale": 40
  },
- "duplicatesRemoved": 77,
- "total": 264,
+ "duplicatesRemoved": 82,
+ "total": 275,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -238,6 +238,51 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MANGATA HOLDING SA: Informacja o transakcji na akcjach Mangata Holding S.A. wykonanej przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427164",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "16:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEKPOL S.A.: Zawarcie aneksu do umowy na budowę parku logistycznego w woj. małopolskim",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427162",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GREEN LANES S.A.: Otrzymanie zawiadomienia o przystąpieniu fundacji rodzinnej do porozumienia akcjonariuszy Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427161",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "16:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ERBUD S.A.: Zawarcie znaczącej umowy o wartości 84,9 mln PLN na budowę zespołu dwóch budynków mieszkalnych wielorodzinnych przy ul. Czesława Miłosza we Wrocławiu.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427160",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "15:47",
     "kind": "espi",
@@ -1089,6 +1134,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż nowych domów w USA w listopadzie: 562 tys. Konsensus: 655 tys.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449053",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0678 USD i 172,73 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/euro-w-ebc-10678-usd-i-17273-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:29",
     "kind": "news",
     "ticker": null,
@@ -1483,6 +1546,15 @@
   ],
   "pozostale": [
    {
+    "time": "16:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Radmor z Grupy WB dostarczy wojsku 6 tys. radiostacji za 1,8 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/radmor-z-grupy-wb-dostarczy-wojsku-6-tys-radiostacji-za-18-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:40",
     "kind": "espi",
     "ticker": null,
@@ -1605,15 +1677,6 @@
     "ticker": null,
     "title": "Indeksy transakcyjne - POLSTR",
     "url": "https://bossa.pl/analizy/komunikaty#message-448975",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "13:02",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Radmor z Grupy WB dostarczy wojsku 6 tys. radiostacji za 1,8 mld zł brutto",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448970",
     "src": "bossa",
     "flags": []
    },
