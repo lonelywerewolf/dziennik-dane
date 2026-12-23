@@ -1,24 +1,42 @@
 {
  "date": "2026-12-23",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 10,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 6,
+  "korporacyjne": 9,
   "makro_pl": 6,
-  "swiat_rynki": 4,
-  "energetyka_surowce": 1,
+  "swiat_rynki": 6,
+  "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 7
+  "pozostale": 8
  },
  "duplicatesRemoved": 10,
- "total": 47,
+ "total": 56,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Ograniczenie zmienności będzie sprzyjać stabilizacji PLN i SPW",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448890",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4085,00 pkt (0,22%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448889",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:40",
     "kind": "pap",
@@ -126,6 +144,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "09:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Spółka R.Power może uzyskać ok. 12 mln euro z umowy mocowej we Włoszech",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448888",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "R.Power: spółka zależna może uzyskać ok. 12 mln euro z umowy mocowej we Włoszech",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/rpower-spolka-zalezna-moze-uzyskac-ok-12-mln-euro-z-umowy-mocowej-we-wloszech",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wojciech Orzech pokieruje Polenergią do czasu wyboru nowego Prezesa Zarządu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/wojciech-orzech-pokieruje-polenergia-do-czasu-wyboru-nowego-prezesa-zarzadu",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "07:47",
     "kind": "espi",
@@ -252,6 +303,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "09:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Orlen wybrał konsorcjum do budowy farmy fotowoltaicznej, która zasili płocką rafinerię",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448887",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orlen wybrał konsorcjum do budowy farmy fotowoltaicznej o mocy 41 MWp dla rafinerii w Płocku",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/orlen-wybral-konsorcjum-do-budowy-farmy-fotowoltaicznej-o-mocy-41-mwp-dla",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:01",
     "kind": "news",
     "ticker": null,
@@ -290,6 +359,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "09:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "ORLEN stawia na polskie firmy. Krajowe konsorcjum zbuduje farmę fotowoltaiczną dla płockiej rafinerii",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/orlen-stawia-na-polskie-firmy-krajowe-konsorcjum-zbuduje-farme-fotowoltaiczna",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:35",
     "kind": "pap",
     "ticker": null,
@@ -326,6 +404,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:18",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ograniczenie zmienności będzie sprzyjać stabilizacji PLN i skarbowych papierów wartościowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/ograniczenie-zmiennosci-bedzie-sprzyjac-stabilizacji-pln-i-skarbowych-papierow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:04",
     "kind": "pap",
