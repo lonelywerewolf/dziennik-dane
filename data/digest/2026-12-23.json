@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 1,
-  "korporacyjne": 24,
-  "makro_pl": 18,
-  "swiat_rynki": 7,
-  "energetyka_surowce": 3,
+  "korporacyjne": 27,
+  "makro_pl": 22,
+  "swiat_rynki": 8,
+  "energetyka_surowce": 4,
   "nieruchomosci": 0,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 1,
-  "obserwowane": 0,
-  "pozostale": 22
+  "obserwowane": 1,
+  "pozostale": 23
  },
- "duplicatesRemoved": 33,
- "total": 127,
+ "duplicatesRemoved": 38,
+ "total": 144,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -180,6 +180,37 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "12:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MADKOM S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427109",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "12:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEST: Informacja o transakcjach na obligacjach Emitenta uzyskana w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427108",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "12:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENEA: Zwołanie Nadzwyczajnego Walnego Zgromadzenia Enea S.A. na dzień 20 stycznia 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427104",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:31",
     "kind": "pap",
@@ -444,6 +475,42 @@
   ],
   "makro_pl": [
    {
+    "time": "12:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 249/A/NBP/2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448949",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prezydent Trump sceptyczny wobec ustawy ograniczającej eksport zaawansowanych chipów do Chin",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448946",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Do Polski wpłynęła ostatnia płatność z KPO w wys. 12,7 mld euro - Bartol, MFiPR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448944",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ostatnia transza KPO wpłynęła do Polski – 12,7 mld euro, rozliczenie zakończone – Bartol, szefowa MFiPR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/ostatnia-transza-kpo-wplynela-do-polski-127-mld-euro-rozliczenie-zakonczone",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:35",
     "kind": "pap",
     "ticker": null,
@@ -612,6 +679,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "11:50",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 260 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427101",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:14",
     "kind": "pap",
     "ticker": null,
@@ -677,6 +753,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:47",
+    "kind": "news",
+    "ticker": null,
+    "title": "Od czwartku ceny paliw na stacjach mogą ponownie wzrosnąć - BM Reflex",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/od-czwartku-ceny-paliw-na-stacjach-moga-ponownie-wzrosnac-bm-reflex",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:20",
     "kind": "espi",
     "ticker": null,
@@ -706,6 +791,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "12:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ZUS przekazał do OFE w tym tygodniu 218,86 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448947",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:40",
     "kind": "pap",
@@ -738,8 +832,27 @@
     ]
    }
   ],
-  "obserwowane": [],
+  "obserwowane": [
+   {
+    "time": "11:52",
+    "kind": "espi",
+    "ticker": "CMP",
+    "title": "COMP: Zawiadomienie o zmniejszeniu udziału w ogólnej liczbie głosów w spółce",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427102",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "pozostale": [
+   {
+    "time": "12:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "CIS: Życzenia marszałek Senatu Małgorzaty Kidawy-Błońskiej WIDEO (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448951",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:49",
     "kind": "espi",
