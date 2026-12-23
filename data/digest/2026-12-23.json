@@ -1,10 +1,10 @@
 {
  "date": "2026-12-23",
  "counts": {
-  "podsumowania": 18,
+  "podsumowania": 20,
   "wyniki": 4,
   "rekomendacje": 2,
-  "korporacyjne": 61,
+  "korporacyjne": 66,
   "makro_pl": 35,
   "swiat_rynki": 23,
   "energetyka_surowce": 6,
@@ -12,13 +12,33 @@
   "fundusze_drobne": 12,
   "twoje_spolki": 7,
   "obserwowane": 1,
-  "pozostale": 48
+  "pozostale": 50
  },
  "duplicatesRemoved": 90,
- "total": 308,
+ "total": 317,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449093",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4116,81 pkt (1,00%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449087",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:29",
     "kind": "skrot",
@@ -247,6 +267,59 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "17:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NWZ mPay upoważniło zarząd do skupu akcji własnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449095",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:37",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DITIX S.A.: Nabycie akcji własnych przez emitenta.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427185",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "17:36",
+    "kind": "pap",
+    "ticker": null,
+    "title": "IRON WOLF STUDIO SA (14/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449090",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:33",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MPAY S.A.: Informacja o odbyciu Nadzwyczajnego Walnego Zgromadzenia spółki mPay S.A. z siedzibą w Warszawie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427182",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:32",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TEN SQUARE GAMES S.A.: Zawarcie umowy leasingu powierzchni biurowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427181",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:27",
     "kind": "espi",
@@ -1714,6 +1787,24 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "IRON WOLF STUDIO SA (13/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449091",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:34",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ASTARTA HOLDING: Completion of divestment of farming asset",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427183",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:27",
     "kind": "espi",
