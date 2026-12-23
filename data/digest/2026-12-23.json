@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 2,
-  "korporacyjne": 35,
+  "korporacyjne": 36,
   "makro_pl": 22,
-  "swiat_rynki": 11,
+  "swiat_rynki": 13,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 5,
   "obserwowane": 1,
-  "pozostale": 32
+  "pozostale": 34
  },
- "duplicatesRemoved": 58,
- "total": 191,
+ "duplicatesRemoved": 62,
+ "total": 200,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -190,6 +190,28 @@
   ],
   "korporacyjne": [
    {
+    "time": "13:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pesa ma umowę na dostawę 7 pociągów na rynek rumuński za ok. 404,1 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/pesa-ma-umowe-na-dostawe-7-pociagow-na-rynek-rumunski-za-ok-4041-mln-zl",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KOLEJKOWO SA (15/2026) Zawarcie, zmiana treści, wypowiedzenie, rozwiązanie lub wygaśnięcie umowy o wykonywanie zadań Autoryzowanego Doradcy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448993",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "13:26",
     "kind": "espi",
     "ticker": null,
@@ -263,17 +285,6 @@
     "src": "bossa",
     "flags": [
      "insider"
-    ]
-   },
-   {
-    "time": "12:30",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Pesa ma umowę na dostawę 7 tramwajów na rynek rumuński za ok. 404, 1 mln zł",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448955",
-    "src": "bossa",
-    "flags": [
-     "umowa"
     ]
    },
    {
@@ -775,6 +786,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych wyemitowanych przez RAIFFEISEN BANK INTERNATIONAL AG",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448992",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Chiny rozważają rozszerzenie ograniczeń eksportu metali ziem rzadkich – Reuters",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448995",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:27",
     "kind": "pap",
     "ticker": null,
@@ -1031,6 +1060,24 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "13:42",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu 17 serii certyfikatów strukturyzowanych Raiffeisen Bank International",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/gpw-wprowadza-do-obrotu-17-serii-certyfikatow-strukturyzowanych-raiffeisen-bank",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "13:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza 17 serii certyfikatów strukturyzowanych Raiffeisen Bank International do obrotu na rynku równoległym",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/gpw-dopuszcza-17-serii-certyfikatow-strukturyzowanych-raiffeisen-bank",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:30",
     "kind": "news",
