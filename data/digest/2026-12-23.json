@@ -4,8 +4,8 @@
   "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 12,
-  "makro_pl": 12,
+  "korporacyjne": 15,
+  "makro_pl": 13,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 8
  },
- "duplicatesRemoved": 18,
- "total": 75,
+ "duplicatesRemoved": 20,
+ "total": 81,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -130,6 +130,15 @@
   ],
   "wyniki": [
    {
+    "time": "10:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Otmuchów stawia na poprawę rentowności w 2027 r., chce zwiększać eksport i marże",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/otmuchow-stawia-na-poprawe-rentownosci-w-2027-r-chce-zwiekszac-eksport-i-marze",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "08:58",
     "kind": "espi",
     "ticker": null,
@@ -139,15 +148,6 @@
     "flags": [
      "wyniki"
     ]
-   },
-   {
-    "time": "06:40",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Otmuchów stawia na poprawę rentowności w 2027 r., chce zwiększać eksport i marże (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-448871",
-    "src": "bossa",
-    "flags": []
    }
   ],
   "rekomendacje": [
@@ -162,6 +162,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "09:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Konsorcjum PGZ-Narew ma umowę o wart. ok. 8,3 mld zł na dostawę 46 radarów SAJNA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-448907",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "Konsorcjum PGZ-Narew podpisało umowę na dostawę 46 radarów SAJNA za ok. 8,3 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/konsorcjum-pgz-narew-podpisalo-umowe-na-dostawe-46-radarow-sajna-za-ok-83-mld",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "09:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MOSTALPLC: Akcjonariusze posiadający co najmniej 5% liczby głosów na NWZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427088",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "09:45",
     "kind": "espi",
@@ -295,6 +328,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "UOKiK przekazał UKE dane od Google dotyczące wynagrodzeń dla wydawców prasy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261223/uokik-przekazal-uke-dane-od-google-dotyczace-wynagrodzen-dla-wydawcow-prasy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:51",
     "kind": "pap",
