@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 2,
   "makro_pl": 1,
-  "swiat_rynki": 0,
+  "swiat_rynki": 2,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 5
  },
  "duplicatesRemoved": 2,
- "total": 10,
+ "total": 13,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
@@ -52,7 +52,26 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ropa tanieje kolejny dzień",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449164",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ropa tanieje kolejny dzień – komentarze Trumpa ws. Iranu i solidne dostawy przez cieśninę Ormuz",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261224/ropa-tanieje-kolejny-dzien-komentarze-trumpa-ws-iranu-i-solidne-dostawy-przez",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:29",
@@ -69,6 +88,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie rosną",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449165",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:36",
     "kind": "news",
