@@ -4,7 +4,7 @@
   "podsumowania": 0,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 0,
+  "korporacyjne": 2,
   "makro_pl": 0,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
@@ -14,14 +14,33 @@
   "obserwowane": 0,
   "pozostale": 0
  },
- "duplicatesRemoved": 0,
- "total": 0,
+ "duplicatesRemoved": 1,
+ "total": 3,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
   "wyniki": [],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "02:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PUŁAWY: Zawarcie długoterminowej dokumentacji restrukturyzacji zadłużenia jednostki dominującej Emitenta oraz wybranych spółek z Grupy Azoty.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427221",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "02:43",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Zawarcie długoterminowej dokumentacji restrukturyzacji zadłużenia Emitenta oraz wybranych spółek z Grupy Kapitałowej Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427220",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "makro_pl": [],
   "swiat_rynki": [],
   "energetyka_surowce": [],
