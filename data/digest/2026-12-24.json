@@ -3,10 +3,10 @@
  "counts": {
   "podsumowania": 4,
   "wyniki": 0,
-  "rekomendacje": 0,
-  "korporacyjne": 4,
+  "rekomendacje": 1,
+  "korporacyjne": 5,
   "makro_pl": 1,
-  "swiat_rynki": 7,
+  "swiat_rynki": 8,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 5
  },
  "duplicatesRemoved": 5,
- "total": 27,
+ "total": 30,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -57,8 +57,29 @@
    }
   ],
   "wyniki": [],
-  "rekomendacje": [],
+  "rekomendacje": [
+   {
+    "time": "11:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "USA nie będą chronić krajów, które nie kupują amerykańskich produktów - Trump",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449174",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "korporacyjne": [
+   {
+    "time": "11:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Dwie spółki celowe R.Power mają umowę z Bankiem Pekao na 76,7 mln zł kredytu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449173",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:35",
     "kind": "pap",
@@ -119,6 +140,15 @@
     "title": "Trump ocenia, że Rezerwa Federalna stanowi większy problem niż Chiny",
     "url": "https://bossa.pl/analizy/komunikaty#message-449172",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bank Pekao udzielił spółkom celowym R.Power kredytu 76,7 mln zł na budowę farm fotowoltaicznych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261224/bank-pekao-udzielil-spolkom-celowym-rpower-kredytu-767-mln-zl-na-budowe-farm",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
