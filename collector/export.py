@@ -106,6 +106,24 @@ def _espi_text(i):
     return "\n".join(out)
 
 
+FEED_MAX = 230_000      # bajty; panel przyjmuje dokument do 256 KiB
+
+
+def _fit(day, items):
+    """Dokument feed w limicie panelu: komunikaty i depesze polskie zawsze zostają, ubywa najstarszych nagłówków z USA od spółki, która ma ich najwięcej."""
+    size = lambda o: len(json.dumps(o, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode()) + 1
+    total = size({"date": day, "auto": [], "via": "github-zbieracz"}) + sum(size(i) for i in items)
+    us = {}
+    for i in sorted((i for i in items if str(i["id"]).startswith("us-")), key=lambda i: i.get("time") or "", reverse=True):
+        us.setdefault(i["ticker"], []).append(i)
+    drop = set()
+    while total > FEED_MAX and any(us.values()):
+        i = max(us.values(), key=len).pop()
+        drop.add(i["id"])
+        total -= size(i)
+    return [i for i in items if i["id"] not in drop], len(drop)
+
+
 def feed(manifest):
     global US_NEWS
     US_NEWS = {}
@@ -122,10 +140,19 @@ def feed(manifest):
             items.append({"id": i["id"], "time": i.get("time"), "ticker": i.get("ticker"), "kind": "espi" if i.get("kind") == "espi" else ("skrot" if i.get("kind") == "skrot" else "news"),
                           "title": (i.get("company") + ": " if i.get("company") else "") + i["title"], "text": _espi_text(i), "source": {"bossa": "bossa.pl (PAP/ESPI)", "strefainwestorow": "strefainwestorow.pl (PAP)"}.get(i.get("src"), i.get("src")),
                           "url": i.get("url")})
+        seen = set()
         for u in US_NEWS.get(day, []):
+            key = (u["ticker"], u["title"].strip().lower())
+            if key in seen:
+                continue
+            seen.add(key)
             items.append({"id": "us-" + u["id"], "time": u["time"][11:16], "ticker": u["ticker"], "kind": "news", "title": f"{u['ticker']}: {u['title']}",
-                          "text": u.get("summary", ""), "source": {"nasdaq": "Nasdaq.com (RSS)", "yahoo": "Yahoo Finance (RSS)"}.get(u.get("src"), u.get("src")), "url": u["url"]})
-        manifest["feed"][day] = jsave(E("feed", day + ".json"), {"date": day, "auto": items, "via": "github-zbieracz"})
+                          "text": "" if u.get("src") == "google" else u.get("summary", ""), "source": {"nasdaq": "Nasdaq.com (RSS)", "yahoo": "Yahoo Finance (RSS)"}.get(u.get("src"), u.get("src")), "url": u["url"]})
+        items, cut_us = _fit(day, items)
+        doc = {"date": day, "auto": items, "via": "github-zbieracz"}
+        if cut_us:
+            doc["cutUs"] = cut_us
+        manifest["feed"][day] = jsave(E("feed", day + ".json"), doc)
 
 
 def holders(manifest):

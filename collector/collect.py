@@ -673,12 +673,21 @@ def nasdaq_fallback():
 
 
 # ---------------- wiadomości o spółkach z USA (RSS) ----------------
+# strony z notowaniami opcji i tabelami kursów, które Google News podaje jako „wiadomości”
+_US_JUNK = re.compile(r"\d+(?:\.\d+)? (?:put|call) \(|\b[A-Z]{1,5}\d{6}[CP]\d{8}\b|stock historical prices and data|stock price, news, quote", re.I)
+
+
+def us_junk(title):
+    return bool(_US_JUNK.search(title or ""))
+
+
 def us_news():
     """Nagłówki o spółkach z USA (watchlista + obserwowane) z kanałów RSS Nasdaq i Yahoo Finance → data/us_news.json."""
     path = D("us_news.json")
     data = jload(path, {"items": []})
+    data["items"] = [i for i in data["items"] if not us_junk(i.get("title"))]
     have = {i["id"] for i in data["items"]}
-    st = {"new": 0, "sources": {}, "errors": []}
+    st = {"new": 0, "junk": 0, "sources": {}, "errors": []}
     tick = [c["ticker"] for c in COMP + EXTRA_COMP if c.get("market") == "USA"]
     for t in tick:
         nm = next((c.get("name") or t for c in COMP + EXTRA_COMP if c["ticker"] == t), t)
@@ -700,6 +709,9 @@ def us_news():
                 g = lambda tag: html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", (re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", it, re.S) or [None, ""])[1])).strip()
                 link, title, pub = g("link"), g("title"), g("pubDate")
                 if not link or not title:
+                    continue
+                if us_junk(title):
+                    st["junk"] += 1
                     continue
                 iid = hashlib.sha1(link.encode()).hexdigest()[:12]
                 if iid in have:
