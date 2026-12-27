@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 3
  },
- "duplicatesRemoved": 0,
- "total": 2,
+ "duplicatesRemoved": 2,
+ "total": 5,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
@@ -30,6 +30,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "16:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Zagrożenie atakiem z powietrza; znajdź bezpieczne miejsce (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449188",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:07",
     "kind": "pap",
