@@ -10,12 +10,12 @@
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 3
  },
  "duplicatesRemoved": 3,
- "total": 7,
+ "total": 8,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -37,7 +37,19 @@
   "energetyka_surowce": [],
   "nieruchomosci": [],
   "fundusze_drobne": [],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "22:30",
+    "kind": "espi",
+    "ticker": "VRC",
+    "title": "VERCOM S.A.: Zawiadomienie o transakcjach wykonanych na akcjach spółki w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427227",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
    {
