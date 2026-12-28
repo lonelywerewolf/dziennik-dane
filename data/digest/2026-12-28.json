@@ -1,12 +1,12 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "podsumowania": 6,
+  "podsumowania": 7,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 1,
+  "korporacyjne": 2,
   "makro_pl": 6,
-  "swiat_rynki": 3,
+  "swiat_rynki": 4,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,10 +15,19 @@
   "pozostale": 10
  },
  "duplicatesRemoved": 9,
- "total": 36,
+ "total": 39,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Poniedziałkowa sesja może rozpocząć się pozytywnie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449219",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:24",
     "kind": "pap",
@@ -77,6 +86,17 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "08:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VINDEXUS S.A.: Informacja o transakcji na akcjach Emitenta uzyskana w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427228",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "06:58",
     "kind": "pap",
@@ -148,6 +168,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "08:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zapasy gazu w magazynach UE poniżej 55 proc., w Polsce powyżej 81 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449217",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:48",
     "kind": "news",
