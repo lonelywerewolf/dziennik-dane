@@ -4,7 +4,7 @@
   "podsumowania": 7,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 2,
+  "korporacyjne": 4,
   "makro_pl": 6,
   "swiat_rynki": 4,
   "energetyka_surowce": 1,
@@ -12,20 +12,20 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 10
+  "pozostale": 11
  },
- "duplicatesRemoved": 9,
- "total": 39,
+ "duplicatesRemoved": 11,
+ "total": 44,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
    {
-    "time": "08:41",
-    "kind": "pap",
+    "time": "08:27",
+    "kind": "news",
     "ticker": null,
-    "title": "DZIEŃ NA GPW: Poniedziałkowa sesja może rozpocząć się pozytywnie",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449219",
-    "src": "bossa",
+    "title": "Dzień na GPW: poniedziałkowa sesja może rozpocząć się pozytywnie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/dzien-na-gpw-poniedzialkowa-sesja-moze-rozpoczac-sie-pozytywnie",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -86,6 +86,28 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "09:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENAP: Powiadomienie o transakcjach otrzymane w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427230",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "08:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RELPOL: Informacja o transakcji nabycia akcji Spółki przez Członka Rady Nadzorczej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427229",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "08:40",
     "kind": "espi",
@@ -223,6 +245,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449220",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:08",
     "kind": "news",
