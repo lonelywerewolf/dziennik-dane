@@ -6,16 +6,16 @@
   "rekomendacje": 1,
   "korporacyjne": 15,
   "makro_pl": 21,
-  "swiat_rynki": 10,
+  "swiat_rynki": 11,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
-  "fundusze_drobne": 4,
+  "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 36
  },
  "duplicatesRemoved": 41,
- "total": 149,
+ "total": 152,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -554,6 +554,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "14:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zapasy hurtowników w USA w XI: +0,2 proc. mdm. Konsensus: +0,5 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449306",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:21",
     "kind": "pap",
     "ticker": null,
@@ -687,6 +696,24 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "14:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449305",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449304",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:00",
     "kind": "espi",
