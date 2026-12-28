@@ -4,7 +4,7 @@
   "podsumowania": 22,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 40,
+  "korporacyjne": 43,
   "makro_pl": 38,
   "swiat_rynki": 17,
   "energetyka_surowce": 3,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 59
  },
- "duplicatesRemoved": 67,
- "total": 266,
+ "duplicatesRemoved": 68,
+ "total": 270,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -275,6 +275,39 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "23:02",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ASTRO SA (13/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449392",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "22:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ASTRO SA (12/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449391",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "22:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TREX S.A.: Podjęcie przez Zarząd uchwały w sprawie zamiaru ubiegania się o dopuszczenie akcji Spółki do obrotu na rynku regulowanym GPW",
+    "url": "https://bossa.pl/analizy/komunikaty#message-273426",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "21:40",
     "kind": "espi",
