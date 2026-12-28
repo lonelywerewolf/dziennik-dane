@@ -2,20 +2,20 @@
  "date": "2026-12-28",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 1,
   "korporacyjne": 6,
-  "makro_pl": 11,
+  "makro_pl": 12,
   "swiat_rynki": 6,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 16
  },
- "duplicatesRemoved": 14,
- "total": 66,
+ "duplicatesRemoved": 16,
+ "total": 71,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -119,7 +119,20 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "10:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Robyg celuje w 2027 r. w wyższy wynik sprzedaży niż planowane ok. 2800 lokali w 2026 r. – prezes Keltsh",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/robyg-celuje-w-2027-r-w-wyzszy-wynik-sprzedazy-niz-planowane-ok-2800-lokali-w",
+    "src": "strefainwestorow",
+    "flags": [
+     "wyniki",
+     "zarząd"
+    ]
+   }
+  ],
   "rekomendacje": [
    {
     "time": "09:34",
@@ -200,6 +213,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość kredytów bankowych na nieruchomości komercyjne w III kw. wzrosła o 18,6% rdr - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/wartosc-kredytow-bankowych-na-nieruchomosci-komercyjne-w-iii-kw-wzrosla-o-186",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:29",
     "kind": "news",
@@ -372,7 +394,17 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "10:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE przekazały do ZUS w ramach tzw. suwaka 1,567 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/ofe-przekazaly-do-zus-w-ramach-tzw-suwaka-1567-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
