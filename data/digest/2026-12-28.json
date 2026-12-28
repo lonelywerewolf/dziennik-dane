@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 1,
   "korporacyjne": 37,
-  "makro_pl": 30,
-  "swiat_rynki": 15,
+  "makro_pl": 32,
+  "swiat_rynki": 17,
   "energetyka_surowce": 3,
   "nieruchomosci": 2,
-  "fundusze_drobne": 12,
+  "fundusze_drobne": 13,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 49
+  "pozostale": 52
  },
- "duplicatesRemoved": 59,
- "total": 233,
+ "duplicatesRemoved": 61,
+ "total": 243,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -661,6 +661,24 @@
   ],
   "makro_pl": [
    {
+    "time": "19:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na Catalyst obligacji na okaziciela serii B spółki MIRBUD S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449373",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu giełdowego na Catalyst obligacji na okaziciela serii P2026C spółki CAVATINA HOLDING S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449372",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "18:52",
     "kind": "news",
     "ticker": null,
@@ -937,6 +955,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "19:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów inwestycyjnych serii 70 emitowanych przez FUNDUSZ DŁUGU KORPORACYJNEGO RENTIER FUNDUSZ INWESTYCYJNY ZAMKNIĘTY",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449371",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów strukturyzowanych wyemitowanych przez BNP PARIBAS ISSUANCE B.V.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449368",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "19:10",
     "kind": "pap",
     "ticker": null,
@@ -1125,6 +1161,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "19:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza 207 848 certyfikatów inwestycyjnych serii 70 Funduszu Długu Korporacyjnego Rentier FIZ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/gpw-dopuszcza-207-848-certyfikatow-inwestycyjnych-serii-70-funduszu-dlugu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "19:16",
     "kind": "news",
     "ticker": null,
@@ -1236,6 +1281,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "19:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu certyfikaty strukturyzowane BNP Paribas Issuance",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/gpw-wprowadza-do-obrotu-certyfikaty-strukturyzowane-bnp-paribas-issuance",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "19:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Zakończył się atak powietrzny na Ukrainę; brak zagrożenia na terenie Polski (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449369",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "19:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW dopuszcza do obrotu certyfikaty strukturyzowane wyemitowane przez BNP Paribas Issuance",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/gpw-dopuszcza-do-obrotu-certyfikaty-strukturyzowane-wyemitowane-przez-bnp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:49",
     "kind": "pap",
