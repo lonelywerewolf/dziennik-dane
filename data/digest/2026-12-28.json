@@ -4,9 +4,9 @@
   "podsumowania": 15,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 18,
+  "korporacyjne": 19,
   "makro_pl": 24,
-  "swiat_rynki": 11,
+  "swiat_rynki": 12,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
   "fundusze_drobne": 7,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 36
  },
- "duplicatesRemoved": 44,
- "total": 164,
+ "duplicatesRemoved": 45,
+ "total": 167,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -210,6 +210,15 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "15:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GKS GIEKSA KATOWICE S.A.: Zawiadomienie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Spółki GKS GieKSa Katowice S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427282",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:17",
     "kind": "espi",
@@ -631,6 +640,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "15:21",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI spada o 0,23%, a S&P500 traci 0,44%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/po-otwarciu-sesji-dji-spada-o-023-sp500-traci-044",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:32",
     "kind": "pap",
