@@ -1,21 +1,21 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "podsumowania": 20,
+  "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 32,
-  "makro_pl": 25,
+  "korporacyjne": 34,
+  "makro_pl": 26,
   "swiat_rynki": 13,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 39
+  "pozostale": 40
  },
- "duplicatesRemoved": 53,
- "total": 202,
+ "duplicatesRemoved": 54,
+ "total": 208,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -37,6 +37,15 @@
     "title": "WIG20 na zamknięciu wyniósł 4167,88 pkt (1,24%)",
     "url": "https://bossa.pl/analizy/komunikaty#message-449341",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: indeksy w Europie na plusach na początku tygodnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/dzien-na-rynkach-indeksy-w-europie-na-plusach-na-poczatku-tygodnia",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -257,6 +266,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "18:19",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449349",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ANSWEAR.COM S.A.: Podpisanie umowy kredytu inwestycyjnego z PKO Bank Polski SA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427297",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:54",
     "kind": "espi",
@@ -602,6 +631,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - okresowa zmiana portfeli indeksów obligacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449350",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:53",
     "kind": "espi",
@@ -1095,6 +1133,17 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ED INVEST S.A.: Rezygnacja Członka Rady Nadzorczej ED Invest S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427296",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "17:27",
     "kind": "pap",
