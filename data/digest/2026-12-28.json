@@ -1,24 +1,33 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "podsumowania": 16,
+  "podsumowania": 17,
   "wyniki": 4,
   "rekomendacje": 1,
   "korporacyjne": 25,
-  "makro_pl": 24,
+  "makro_pl": 25,
   "swiat_rynki": 12,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
-  "fundusze_drobne": 9,
+  "fundusze_drobne": 10,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 37
  },
  "duplicatesRemoved": 49,
- "total": 181,
+ "total": 184,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Złoty pod presją z powodu geopolityki; niewykluczony test 4,45/EUR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449332",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:36",
     "kind": "news",
@@ -496,6 +505,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEST: Warunkowa rejestracja obligacji serii AF5 w Krajowym Depozycie Papierów Wartościowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427289",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:12",
     "kind": "news",
     "ticker": null,
@@ -867,6 +885,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "16:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449330",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:03",
     "kind": "pap",
