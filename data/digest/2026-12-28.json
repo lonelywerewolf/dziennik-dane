@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 1,
   "korporacyjne": 34,
-  "makro_pl": 26,
-  "swiat_rynki": 13,
+  "makro_pl": 27,
+  "swiat_rynki": 14,
   "energetyka_surowce": 3,
-  "nieruchomosci": 1,
+  "nieruchomosci": 2,
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 40
+  "pozostale": 45
  },
  "duplicatesRemoved": 54,
- "total": 208,
+ "total": 216,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -641,6 +641,17 @@
     "flags": []
    },
    {
+    "time": "18:13",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW Benchmark: korekta portfeli indeksów obligacji po sesji 30 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/gpw-benchmark-korekta-portfeli-indeksow-obligacji-po-sesji-30-grudnia-2026-r",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
     "time": "16:53",
     "kind": "espi",
     "ticker": null,
@@ -870,6 +881,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wykreśli akcje Libet z indeksów WIG, WIG-Poland i WIG-budownictwo po sesji 30 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/gpw-wykresli-akcje-libet-z-indeksow-wig-wig-poland-i-wig-budownictwo-po-sesji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:03",
     "kind": "news",
     "ticker": null,
@@ -1020,6 +1040,15 @@
   ],
   "nieruchomosci": [
    {
+    "time": "18:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Lokum Deweloper wykreślona z indeksów WIG, WIG-Poland i WIG-nieruchomości po sesji 30 grudnia 2026 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/lokum-deweloper-wykreslona-z-indeksow-wig-wig-poland-i-wig-nieruchomosci-po",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:16",
     "kind": "pap",
     "ticker": null,
@@ -1133,6 +1162,51 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique - LOKUM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449355",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - LOKUM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449354",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique - LIBET",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449353",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - LIBET",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449352",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "18:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: Communique",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449351",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:03",
     "kind": "espi",
