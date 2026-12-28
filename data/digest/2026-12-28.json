@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 1,
   "makro_pl": 6,
-  "swiat_rynki": 1,
+  "swiat_rynki": 3,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 5
+  "pozostale": 9
  },
- "duplicatesRemoved": 6,
- "total": 24,
+ "duplicatesRemoved": 8,
+ "total": 32,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -131,6 +131,26 @@
   ],
   "swiat_rynki": [
    {
+    "time": "07:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ropa drożeje na świecie - na razie nieznacznie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449211",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "07:10",
     "kind": "pap",
     "ticker": null,
@@ -156,6 +176,42 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "08:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi wahają się – zamknięcie kopalni Los Bronces Anglo American w Chile budzi obawy o podaż",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/ceny-miedzi-wahaja-sie-zamkniecie-kopalni-los-bronces-anglo-american-w-chile",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "08:04",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ceny miedzi się wahają",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449214",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "Agencja Moody's planuje dwa przeglądy ratingu Polski w 2027 r.: w marcu i sierpniu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/agencja-moodys-planuje-dwa-przeglady-ratingu-polski-w-2027-r-w-marcu-i-sierpniu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny ropy rosną po atakach na tankowce w cieśninie Ormuz",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/ceny-ropy-rosna-po-atakach-na-tankowce-w-ciesninie-ormuz",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:26",
     "kind": "pap",
