@@ -4,7 +4,7 @@
   "podsumowania": 13,
   "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 8,
+  "korporacyjne": 9,
   "makro_pl": 14,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 24
+  "pozostale": 26
  },
  "duplicatesRemoved": 18,
- "total": 89,
+ "total": 92,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -172,6 +172,17 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HORTICO S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427242",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "11:29",
     "kind": "espi",
@@ -485,6 +496,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Scanway z potwierdzeniem zakończenia przeglądów modelu instrumentu optycznego LR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449253",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Scanway: testy STM instrumentu LR zakończone, uruchomiona płatność ok. 387,6 tys. euro w projekcie CAMILA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/scanway-testy-stm-instrumentu-lr-zakonczone-uruchomiona-platnosc-ok-3876-tys",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:31",
     "kind": "pap",
