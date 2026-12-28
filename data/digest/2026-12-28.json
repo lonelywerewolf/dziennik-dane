@@ -2,20 +2,20 @@
  "date": "2026-12-28",
  "counts": {
   "podsumowania": 13,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 1,
-  "korporacyjne": 7,
+  "korporacyjne": 8,
   "makro_pl": 14,
   "swiat_rynki": 6,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 22
+  "pozostale": 24
  },
- "duplicatesRemoved": 17,
- "total": 83,
+ "duplicatesRemoved": 18,
+ "total": 89,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -139,6 +139,15 @@
   ],
   "wyniki": [
    {
+    "time": "11:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RAINBOW TOURS S.A.: Informacja o przychodach Spółki i Grupy Kapitałowej Rainbow Tours za miesiąc listopad 2026 roku oraz w rachunku narastającym za okres miesięcy styczeń-listopad 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427241",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:32",
     "kind": "news",
     "ticker": null,
@@ -163,6 +172,18 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "11:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "HORTICO S.A.: Otrzymanie od osoby pełniącej obowiązki zarządcze notyfikacji o transakcji w trybie art. 19 ust. 1 rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427240",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "11:03",
     "kind": "espi",
@@ -431,6 +452,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Obniżka cen maksymalnych paliw od wtorku 29 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/obnizka-cen-maksymalnych-paliw-od-wtorku-29-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:31",
     "kind": "pap",
     "ticker": null,
@@ -455,6 +485,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 wyniesie we wtorek 5,92 zł/l, dla ON 6,91 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449252",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Liczba rejestracji nowych samochodów osobowych wzrosła o 8% rdr do 626,7 tys. w 2026 r. - Samar",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/liczba-rejestracji-nowych-samochodow-osobowych-wzrosla-o-8-rdr-do-6267-tys-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:14",
     "kind": "espi",
