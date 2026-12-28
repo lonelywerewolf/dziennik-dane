@@ -1,24 +1,33 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "podsumowania": 15,
+  "podsumowania": 16,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 22,
+  "korporacyjne": 24,
   "makro_pl": 24,
   "swiat_rynki": 12,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 9,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 37
  },
- "duplicatesRemoved": 46,
- "total": 173,
+ "duplicatesRemoved": 48,
+ "total": 179,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "15:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: WIG20 w górę o 1,4%; mWIG40 powrócił do długoterminowego trendu wzrostowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/dzien-na-gpw-wig20-w-gore-o-14-mwig40-powrocil-do-dlugoterminowego-trendu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:34",
     "kind": "pap",
@@ -210,6 +219,28 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "16:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NOCTILUCA S.A.: Zawarcie umowy inwestycyjnej z NCBR Investment Fund ASI S.A. oraz ASI IGS Investment sp. z o.o. sp.k. – program inwestycyjny o wartości do ok. 20 mln PLN",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427288",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "16:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GREEN LANES S.A.: Otrzymanie zawiadomienia o darowiźnie akcji i wystąpieniu Jacka Kramarza z porozumienia akcjonariuszy Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427286",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "15:57",
     "kind": "espi",
@@ -825,6 +856,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "16:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449324",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:51",
     "kind": "pap",
