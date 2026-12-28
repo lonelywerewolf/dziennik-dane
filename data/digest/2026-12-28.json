@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 13,
   "wyniki": 1,
   "rekomendacje": 1,
   "korporacyjne": 7,
@@ -12,13 +12,31 @@
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 22
  },
  "duplicatesRemoved": 17,
- "total": 80,
+ "total": 83,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "11:14",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: wzrostowy początek sesji; zyskują spółki energetyczne, Orlen i banki",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/dzien-na-gpw-wzrostowy-poczatek-sesji-zyskuja-spolki-energetyczne-orlen-i-banki",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Początek sesji wzrostowy; zyskują m.in. spółki energetyczne, Orlen i banki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449247",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:30",
     "kind": "pap",
@@ -437,6 +455,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DRAGEUS GAMES S.A.: Zmiana daty premiery gry „Captain Dimension” na konsolę PlayStation na dzień 29 stycznia 2027 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427239",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:05",
     "kind": "espi",
