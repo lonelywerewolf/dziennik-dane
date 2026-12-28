@@ -5,17 +5,17 @@
   "wyniki": 2,
   "rekomendacje": 1,
   "korporacyjne": 9,
-  "makro_pl": 14,
+  "makro_pl": 15,
   "swiat_rynki": 6,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 26
  },
- "duplicatesRemoved": 18,
- "total": 92,
+ "duplicatesRemoved": 23,
+ "total": 99,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -275,6 +275,15 @@
   ],
   "makro_pl": [
    {
+    "time": "11:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 250/A/NBP/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/tabela-kursow-srednich-nbp-nr-250anbp2026",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "11:10",
     "kind": "espi",
     "ticker": null,
@@ -483,6 +492,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "11:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF WIG20TR PORTFELOWY FIZ: Raport bieżący nr 259 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427243",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:33",
     "kind": "news",
