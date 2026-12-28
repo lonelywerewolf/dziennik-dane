@@ -4,7 +4,7 @@
   "podsumowania": 21,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 37,
+  "korporacyjne": 39,
   "makro_pl": 38,
   "swiat_rynki": 17,
   "energetyka_surowce": 3,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 58
  },
- "duplicatesRemoved": 63,
- "total": 257,
+ "duplicatesRemoved": 65,
+ "total": 261,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -266,6 +266,26 @@
    }
   ],
   "korporacyjne": [
+   {
+    "time": "21:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IMPERIO ASI S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Imperio ASI S.A. na dzień 25 stycznia 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427300",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "20:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IMPERIO ASI S.A.: Decyzja Zarządu o zamiarze zakończenia działalności Spółki jako alternatywnej spółki inwestycyjnej oraz o zamiarze przedłożenia tej sprawy Walnemu Zgromadzeniu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427299",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "19:16",
     "kind": "pap",
