@@ -5,7 +5,7 @@
   "wyniki": 0,
   "rekomendacje": 1,
   "korporacyjne": 6,
-  "makro_pl": 7,
+  "makro_pl": 11,
   "swiat_rynki": 6,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 16
  },
- "duplicatesRemoved": 13,
- "total": 61,
+ "duplicatesRemoved": 14,
+ "total": 66,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -200,6 +200,42 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny mieszkań w III kw. 2026 r. wyhamowały na rynkach pierwotnym i wtórnym – NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/ceny-mieszkan-w-iii-kw-2026-r-wyhamowaly-na-rynkach-pierwotnym-i-wtornym-nbp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "10:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W III kw. wyhamowanie wzrostów cen nieruchomości na rynkach pierwotnym i wtórnym - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449236",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ROE deweloperów mieszkaniowych z projektów inwestycyjnych w III kw. stabilna ok. 20 proc. - NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449234",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zwrot z inwestycji w mieszkanie na wynajem w III kw. poniżej zwrotu z 10-letnich obligacji skarbowych - NBP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/zwrot-z-inwestycji-w-mieszkanie-na-wynajem-w-iii-kw-ponizej-zwrotu-z-10-letnich",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:30",
     "kind": "news",
