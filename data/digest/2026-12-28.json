@@ -5,17 +5,17 @@
   "wyniki": 4,
   "rekomendacje": 1,
   "korporacyjne": 15,
-  "makro_pl": 19,
+  "makro_pl": 21,
   "swiat_rynki": 10,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 35
+  "pozostale": 36
  },
- "duplicatesRemoved": 33,
- "total": 137,
+ "duplicatesRemoved": 41,
+ "total": 149,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -361,6 +361,24 @@
   ],
   "makro_pl": [
    {
+    "time": "14:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Podaż SPW na rynku krajowym w '27 r. mniejsza, ale nadal będzie ciążyć wycenom - PKO BP (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449296",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEST: Dopuszczenie obligacji AF5 do obrotu giełdowego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427268",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:49",
     "kind": "pap",
     "ticker": null,
@@ -670,6 +688,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:00",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF AKCJE POLSKA I ŚWIAT 75/25 PORTFELOWY FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427266",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:19",
     "kind": "pap",
     "ticker": null,
@@ -700,6 +727,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRUK S.A.: Terminy publikacji raportów okresowych w roku 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427272",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:42",
     "kind": "espi",
