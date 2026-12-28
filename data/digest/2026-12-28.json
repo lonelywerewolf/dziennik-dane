@@ -4,18 +4,18 @@
   "podsumowania": 13,
   "wyniki": 4,
   "rekomendacje": 1,
-  "korporacyjne": 14,
-  "makro_pl": 17,
+  "korporacyjne": 15,
+  "makro_pl": 19,
   "swiat_rynki": 10,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 34
+  "pozostale": 35
  },
- "duplicatesRemoved": 32,
- "total": 132,
+ "duplicatesRemoved": 33,
+ "total": 137,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -193,6 +193,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "13:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "REMAK: Informacje udzielone akcjonariuszowi poza walnym zgromadzeniem",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427264",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
     "time": "12:44",
     "kind": "pap",
     "ticker": null,
@@ -349,6 +360,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Inflacja CPI w Polsce w 2027 r. może wynieść średnio 2,5 proc. - Pracodawcy RP (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449290",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Inflacja CPI w Polsce w 2027 r. może wynieść średnio 2,5% – Sobolewski, główny ekonomista Pracodawców RP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/inflacja-cpi-w-polsce-w-2027-r-moze-wyniesc-srednio-25-sobolewski-glowny",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:23",
     "kind": "pap",
@@ -671,6 +700,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:42",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KPPD: Zakupy surowca drzewnego w I półroczu 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427263",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:30",
     "kind": "pap",
