@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "podsumowania": 18,
+  "podsumowania": 20,
   "wyniki": 4,
   "rekomendacje": 1,
   "korporacyjne": 29,
@@ -12,13 +12,33 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 37
+  "pozostale": 39
  },
- "duplicatesRemoved": 52,
- "total": 194,
+ "duplicatesRemoved": 53,
+ "total": 199,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449342",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4167,88 pkt (1,24%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449341",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:59",
     "kind": "skrot",
@@ -238,23 +258,23 @@
   ],
   "korporacyjne": [
    {
-    "time": "17:20",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Wiceprezes Tauronu Michał Orłowski zrezygnował z pełnionej funkcji",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449338",
-    "src": "bossa",
-    "flags": [
-     "zarząd"
-    ]
-   },
-   {
     "time": "17:12",
     "kind": "espi",
     "ticker": null,
     "title": "TAURON POLSKA ENERGIA S.A.: Rezygnacja Członka Zarządu TAURON Polska Energia S.A.",
     "url": "https://bossa.pl/analizy/komunikaty#message-427291",
     "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wiceprezes Tauronu Michał Orłowski zrezygnował z pełnionej funkcji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/wiceprezes-tauronu-michal-orlowski-zrezygnowal-z-pelnionej-funkcji",
+    "src": "strefainwestorow",
     "flags": [
      "zarząd"
     ]
@@ -1046,6 +1066,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia wzrosła w poniedziałek do 3,55 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449340",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:23",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DATAWALK S.A.: Kolejna sprzedaż do Coöperatieve Rabobank U.A. Another sale to the Coöperatieve Rabobank U.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427292",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:53",
     "kind": "espi",
