@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 1,
-  "makro_pl": 2,
+  "makro_pl": 5,
   "swiat_rynki": 1,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 4
+  "pozostale": 5
  },
  "duplicatesRemoved": 5,
- "total": 18,
+ "total": 22,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -73,6 +73,33 @@
   ],
   "makro_pl": [
    {
+    "time": "07:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449209",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Sprzedaż detaliczna w Japonii w XI: +2,2 proc. rdr. Konsensus: +2,5 proc. Poprzednio: +3,7 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449207",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Produkcja przemysłu w Japonii w XI: +0,2 proc. mdm. Konsensus: +1,2 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449206",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:36",
     "kind": "news",
     "ticker": null,
@@ -118,6 +145,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "07:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "World Trade Monitor w październiku wzrósł o 2,0 proc. mdm - CPB",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449208",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
