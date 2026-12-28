@@ -1,34 +1,137 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "podsumowania": 0,
+  "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 0,
-  "makro_pl": 0,
+  "makro_pl": 2,
   "swiat_rynki": 0,
-  "energetyka_surowce": 0,
+  "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 0
+  "pozostale": 4
  },
- "duplicatesRemoved": 0,
- "total": 0,
+ "duplicatesRemoved": 1,
+ "total": 12,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
-  "podsumowania": [],
+  "podsumowania": [
+   {
+    "time": "06:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przegląd prasy gospodarczej w poniedziałek 28 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449201",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku kapitałowego GPW 2026-12-28",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449196",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku NewConnect 2026-12-28",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449195",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium spółek z WIG30 2026-12-28",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449194",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rentowności obligacji wybranych państw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449200",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Trump zapowiedział, że nie zawetuje ustawy o zaostrzeniu kontroli eksportu chipów do Chin",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449197",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
-  "energetyka_surowce": [],
+  "energetyka_surowce": [
+   {
+    "time": "06:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449199",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
-  "pozostale": []
+  "pozostale": [
+   {
+    "time": "06:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Tankowiec trafiony pociskiem w pobliżu cieśniny Ormuz",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449203",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449202",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-28",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449193",
+    "src": "bossa",
+    "flags": []
+   }
+  ]
  }
 }
