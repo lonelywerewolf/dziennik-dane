@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 1,
   "rekomendacje": 1,
-  "korporacyjne": 6,
-  "makro_pl": 12,
+  "korporacyjne": 7,
+  "makro_pl": 14,
   "swiat_rynki": 6,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 16
+  "pozostale": 21
  },
- "duplicatesRemoved": 16,
- "total": 71,
+ "duplicatesRemoved": 17,
+ "total": 80,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -146,6 +146,17 @@
   ],
   "korporacyjne": [
    {
+    "time": "11:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORZEŁ BIAŁY S.A.: Zgłoszenie Prezesowi UOKiK zamiaru koncentracji polegającej na przejęciu kontroli nad Baterpol S.A. przez podmiot dominujący wobec Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427236",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "09:56",
     "kind": "news",
     "ticker": null,
@@ -213,6 +224,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:10",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Gmina Białe Błota: Raport bieżący w sprawie uchwalenia budżetu na 2027 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427238",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA DŁUGOŁĘKA: Informacja o uchwaleniu budżetu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427233",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:37",
     "kind": "news",
@@ -326,6 +355,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "10:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Robyg w 2027 r. chce przebić sprzedaż z 2026 r.; rozbudowę oferty planuje przede wszystkim w Warszawie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/robyg-w-2027-r-chce-przebic-sprzedaz-z-2026-r-rozbudowe-oferty-planuje-przede",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:53",
     "kind": "pap",
     "ticker": null,
@@ -371,15 +409,6 @@
     "flags": [
      "akcjonariat"
     ]
-   },
-   {
-    "time": "07:10",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Robyg w '27 chce przebić sprzedaż z '26; rozbudowę oferty planuje przede wszystkim w Warszawie (wywiad)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449205",
-    "src": "bossa",
-    "flags": []
    }
   ],
   "energetyka_surowce": [
@@ -408,6 +437,51 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SCANWAY S.A.: Zakończenie przeglądu TRB/DRB dla teleskopu o niższej rozdzielczości (LR) w projekcie CAMILA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427237",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449242",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GEOTRANS S.A.: Zarejestrowanie warrantów subskrypcyjnych serii A przez Krajowy Depozyt Papierów Wartościowych S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427235",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA DŁUGOŁĘKA: Informacja o terminie publikacji raportu rocznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427234",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK z perspektywy UE 2021-2027 do 25 grudnia wypłacił ok. 108,33 mld zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449239",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:16",
     "kind": "pap",
