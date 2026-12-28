@@ -2,20 +2,20 @@
  "date": "2026-12-28",
  "counts": {
   "podsumowania": 13,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 1,
   "korporacyjne": 14,
-  "makro_pl": 16,
-  "swiat_rynki": 8,
+  "makro_pl": 17,
+  "swiat_rynki": 10,
   "energetyka_surowce": 3,
   "nieruchomosci": 1,
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 33
+  "pozostale": 34
  },
  "duplicatesRemoved": 32,
- "total": 126,
+ "total": 131,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -138,6 +138,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "13:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "SIMTERACT S.A.: Zatwierdzenie przez sąd planu naprawczego Nacon SA – umorzenie części wierzytelności Emitenta i wpływ na wynik finansowy za 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427262",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "11:31",
     "kind": "espi",
@@ -330,6 +341,15 @@
   ],
   "makro_pl": [
    {
+    "time": "13:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NFOŚiGW od 2027 r. zmieni zasady oprocentowania pożyczek; stopa NBP zastąpi WIBOR 3M",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449286",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:02",
     "kind": "espi",
     "ticker": null,
@@ -478,6 +498,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zakończono kluczowy etap budowy morskiej części terminala FSRU w Zatoce Gdańskiej - Gaz-System",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449284",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Gaz-System zakończył kluczowy etap budowy morskiej części terminala FSRU w Zatoce Gdańskiej",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261228/gaz-system-zakonczyl-kluczowy-etap-budowy-morskiej-czesci-terminala-fsru-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:47",
     "kind": "news",
     "ticker": null,
@@ -624,6 +662,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Creepy Jar szacuje, że sprzedaż gry StarRupture na PC/Steam przekroczyła 1 mln szt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449287",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:19",
     "kind": "espi",
