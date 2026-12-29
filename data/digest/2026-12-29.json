@@ -4,9 +4,9 @@
   "podsumowania": 20,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 37,
+  "korporacyjne": 38,
   "makro_pl": 30,
-  "swiat_rynki": 15,
+  "swiat_rynki": 16,
   "energetyka_surowce": 11,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
@@ -15,7 +15,7 @@
   "pozostale": 51
  },
  "duplicatesRemoved": 60,
- "total": 243,
+ "total": 245,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -228,6 +228,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "18:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLTREG S.A.: Powiadomienie od Venture Fundusz Inwestycyjny Zamknięty o transakcjach na akcjach Spółki otrzymane w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427379",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "18:32",
     "kind": "pap",
@@ -893,6 +904,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "19:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449579",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:45",
     "kind": "pap",
