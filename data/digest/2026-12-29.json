@@ -4,18 +4,18 @@
   "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 5,
-  "makro_pl": 6,
+  "korporacyjne": 7,
+  "makro_pl": 7,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 3,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 6
+  "pozostale": 7
  },
- "duplicatesRemoved": 16,
- "total": 56,
+ "duplicatesRemoved": 17,
+ "total": 61,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -114,6 +114,28 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "10:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ASSECO POLAND: Nadzwyczajne Walne Zgromadzenie Asseco Poland S.A. - Znaczący akcjonariusze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427310",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "10:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NOVDOM/NOVDOM Spółka z ograniczoną odpowiedzialnością (9/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449432",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "09:39",
     "kind": "news",
     "ticker": null,
@@ -166,6 +188,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W '27 CPI w Polsce 3,3 proc., a PKB 3,0 proc., w '28 CPI 2,8 proc., a PKB 2,9 proc. - ankieta NBP",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449434",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:41",
     "kind": "news",
@@ -349,6 +380,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "Monitor kadrowy - zestawienie od 22 do 28 grudnia",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/monitor-kadrowy-zestawienie-od-22-do-28-grudnia",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:00",
     "kind": "pap",
