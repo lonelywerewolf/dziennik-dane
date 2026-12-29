@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 16,
+  "korporacyjne": 18,
   "makro_pl": 15,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 3,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 23
  },
- "duplicatesRemoved": 23,
- "total": 100,
+ "duplicatesRemoved": 25,
+ "total": 108,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -145,6 +145,26 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Do połowy XI '26 wartość strategicznych transakcji M&A w Polsce wzrosła do blisko 18 mld USD - raport",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449468",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BROWAR CZARNKÓW SA (21/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449463",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "12:18",
     "kind": "espi",
@@ -568,7 +588,17 @@
     "flags": []
    }
   ],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "12:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449467",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [
    {
     "time": "09:34",
@@ -582,6 +612,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Alior Bank: aplikacja Alior Mobile ma 2 mln użytkowników, wzrost o 24% w rok",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/alior-bank-aplikacja-alior-mobile-ma-2-mln-uzytkownikow-wzrost-o-24-w-rok",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Alior Bank ma 2 mln użytkowników aplikacji Alior Mobile",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449466",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rynek biurowy kończy 2026 z perspektywą wzrostu aktywności najemców w Warszawie - AXI IMMO",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/rynek-biurowy-konczy-2026-z-perspektywa-wzrostu-aktywnosci-najemcow-w-warszawie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:56",
     "kind": "news",
