@@ -5,17 +5,17 @@
   "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 29,
-  "makro_pl": 24,
+  "makro_pl": 25,
   "swiat_rynki": 12,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
   "fundusze_drobne": 4,
   "twoje_spolki": 1,
   "obserwowane": 1,
-  "pozostale": 33
+  "pozostale": 34
  },
- "duplicatesRemoved": 41,
- "total": 171,
+ "duplicatesRemoved": 42,
+ "total": 174,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -463,6 +463,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "15:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiT: Rząd przyjął projekt zmian w ustawie usprawniającej funkcjonowanie wspólnot mieszkaniowych (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449524",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:15",
     "kind": "pap",
@@ -963,6 +972,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "15:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "EUROTEL SA (2/2026) Informacja dotycząca incydentalnego naruszenia Dobrych Praktyk 2021",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449522",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:36",
     "kind": "news",
