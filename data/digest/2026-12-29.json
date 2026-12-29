@@ -1,24 +1,33 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "podsumowania": 10,
+  "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 9,
-  "makro_pl": 8,
+  "korporacyjne": 10,
+  "makro_pl": 10,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 3,
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 16
  },
- "duplicatesRemoved": 19,
- "total": 72,
+ "duplicatesRemoved": 20,
+ "total": 80,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "10:56",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: główne indeksy kontynuują zwyżki; Orlen jednym z motorów wzrostów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/dzien-na-gpw-glowne-indeksy-kontynuuja-zwyzki-orlen-jednym-z-motorow-wzrostow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:31",
     "kind": "pap",
@@ -113,6 +122,17 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "10:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ATC CARGO S.A.: Informacja o zmianie stanu posiadania akcji Spółki przez członków porozumienia akcjonariuszy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427314",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "10:40",
     "kind": "espi",
@@ -210,6 +230,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "11:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Gmina Swarzędz: Informacja o uchwaleniu budżetu na 2027 r. wraz z określeniem sumy planowanych dochodów i wydatków oraz sposobie pokrycia deficytu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427316",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:03",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIASTO ŚWIĘTOCHŁOWICE: Raport bieżący o uchwaleniu budżetu na rok 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427315",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:15",
     "kind": "pap",
@@ -411,6 +449,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wartość zobowiązań SPZOZ na koniec III kw. '26 wzrosła o 2,0 proc. kdk - MZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449447",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Zestawienie publikowanych w ostatnim czasie cen wybranych towarów (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449446",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449445",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:49",
     "kind": "news",
