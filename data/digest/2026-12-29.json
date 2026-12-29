@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 23,
-  "makro_pl": 21,
+  "korporacyjne": 25,
+  "makro_pl": 22,
   "swiat_rynki": 9,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 3,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 27
+  "pozostale": 32
  },
- "duplicatesRemoved": 31,
- "total": 139,
+ "duplicatesRemoved": 34,
+ "total": 151,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -145,6 +145,28 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "14:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MAKARONY POLSKIE S.A.: Zawarcie przez spółki Grupy Makarony Polskie aneksów do umów produktów bankowych oraz umów o nowe produkty z BNP Paribas Bank Polska SA, które łącznie spełniają kryteria umowy znaczącej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427344",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "14:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORZEŁ S.A.: Orzeł SA: Wykaz akcjonariuszy posiadających, co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Orzeł S.A. w dniu 29 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427339",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "13:41",
     "kind": "pap",
@@ -389,6 +411,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:50",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rząd częściowo przedłuża pakiet „Ceny Paliwa Niżej” do końca stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/rzad-czesciowo-przedluza-pakiet-ceny-paliwa-nizej-do-konca-stycznia-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:49",
     "kind": "news",
@@ -776,6 +807,15 @@
   ],
   "fundusze_drobne": [
    {
+    "time": "14:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OK ETF mWIG40TR+ PORTFELOWY FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427341",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:42",
     "kind": "pap",
     "ticker": null,
@@ -807,6 +847,51 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ORZEŁ SA (11/2026) Informacje o walnym zgromadzeniu - treść uchwał podjętych przez WZ (w tym informacje o ogłoszeniu przerwy w obradach)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449502",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:25",
+    "kind": "espi",
+    "ticker": null,
+    "title": "QNA Technology S.A.: Rejestracja zmian statutu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427345",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Prostszy system stypendiów dla aplikantów KSSiP (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449500",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Gmina Miasto Lębork: określenie terminu przekazania raportu rocznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427342",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "LIFTERO SA (12/2026) Rejestracja przez sąd zmiany statutu emitenta lub odmowie takiej rejestracji, z podaniem przyczyn odmowy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449496",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:00",
     "kind": "espi",
