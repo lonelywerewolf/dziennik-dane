@@ -4,7 +4,7 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 10,
+  "korporacyjne": 13,
   "makro_pl": 10,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 16
+  "pozostale": 17
  },
- "duplicatesRemoved": 20,
- "total": 80,
+ "duplicatesRemoved": 21,
+ "total": 85,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -122,6 +122,37 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "11:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "08OCTAVA: Informacja o zawarciu przez spółkę zależną Łąki Konstancińskie sp. z o.o. ostatecznej umowy sprzedaży nieruchomości",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427318",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "11:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BEST NFIZW: Zawarcie przez Emitenta umowy uzupełniającej do umowy kredytowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427317",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "11:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "GDDKiA planuje w 2027 r. przetargi drogowe o wartości ok. 26 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/gddkia-planuje-w-2027-r-przetargi-drogowe-o-wartosci-ok-26-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:58",
     "kind": "espi",
@@ -450,12 +481,21 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "11:11",
-    "kind": "pap",
+    "time": "11:29",
+    "kind": "news",
     "ticker": null,
     "title": "Wartość zobowiązań SPZOZ na koniec III kw. '26 wzrosła o 2,0 proc. kdk - MZ",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449447",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/wartosc-zobowiazan-spzoz-na-koniec-iii-kw-26-wzrosla-o-20-proc-kdk-mz",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF nałożyła 1,2 mln zł kary na TUW TUW za zaniżone składki OC posiadaczy pojazdów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/knf-nalozyla-12-mln-zl-kary-na-tuw-tuw-za-zanizone-skladki-oc-posiadaczy",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
