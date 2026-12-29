@@ -4,7 +4,7 @@
   "podsumowania": 22,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 43,
+  "korporacyjne": 44,
   "makro_pl": 32,
   "swiat_rynki": 17,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 1,
-  "pozostale": 54
+  "pozostale": 56
  },
  "duplicatesRemoved": 64,
- "total": 262,
+ "total": 265,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -246,6 +246,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "22:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Vidis wypłaci dywidendę za rok obrotowy 2025/2026",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/vidis-wyplaci-dywidende-za-rok-obrotowy-20252026",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
+   },
    {
     "time": "22:16",
     "kind": "pap",
@@ -1410,6 +1421,24 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "22:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wykradziono kod dwóch nowych modeli AI - Google",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449593",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "22:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Google: skradziono kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon – sprawę bada FBI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/google-skradziono-kod-modeli-gemini-4-hydrogen-i-gemini-4-carbon-sprawe-bada",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "21:57",
     "kind": "espi",
