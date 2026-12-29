@@ -1,10 +1,10 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "podsumowania": 20,
+  "podsumowania": 22,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 42,
+  "korporacyjne": 43,
   "makro_pl": 32,
   "swiat_rynki": 17,
   "energetyka_surowce": 11,
@@ -15,10 +15,28 @@
   "pozostale": 54
  },
  "duplicatesRemoved": 64,
- "total": 259,
+ "total": 262,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "22:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Akcje na Wall Street w dół drugi dzień z rzędu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449591",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "21:04",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: akcje na Wall Street w dół drugi dzień z rzędu, inwestorzy czekają na protokół Fed",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/dzien-na-rynkach-akcje-na-wall-street-w-dol-drugi-dzien-z-rzedu-inwestorzy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:09",
     "kind": "pap",
@@ -228,6 +246,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "22:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WZ Vidis zdecydowało o wypłacie 0,64 zł dywidendy na akcję",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449592",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
    {
     "time": "21:05",
     "kind": "pap",
