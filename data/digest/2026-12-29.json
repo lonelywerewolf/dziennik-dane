@@ -11,11 +11,11 @@
   "nieruchomosci": 3,
   "fundusze_drobne": 3,
   "twoje_spolki": 1,
-  "obserwowane": 0,
+  "obserwowane": 1,
   "pozostale": 32
  },
- "duplicatesRemoved": 35,
- "total": 155,
+ "duplicatesRemoved": 36,
+ "total": 157,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -875,7 +875,17 @@
     "flags": []
    }
   ],
-  "obserwowane": [],
+  "obserwowane": [
+   {
+    "time": "14:39",
+    "kind": "espi",
+    "ticker": "APT",
+    "title": "APATOR: Powiadomienie o transakcjach na akcjach Apator S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427349",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "pozostale": [
    {
     "time": "14:26",
