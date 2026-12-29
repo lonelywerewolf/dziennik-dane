@@ -4,18 +4,18 @@
   "podsumowania": 18,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 34,
-  "makro_pl": 29,
-  "swiat_rynki": 14,
+  "korporacyjne": 35,
+  "makro_pl": 30,
+  "swiat_rynki": 15,
   "energetyka_surowce": 11,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 1,
-  "pozostale": 41
+  "pozostale": 43
  },
  "duplicatesRemoved": 58,
- "total": 224,
+ "total": 229,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -210,6 +210,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "17:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KEMBERTON Sp. z o.o.: Zawarcie przyrzeczonej umowy sprzedaży oraz umowy przenoszącej prawa użytkowania wieczystego nieruchomości oraz prawa własności nieruchomości położonych w Warszawie przy ul. Towarowej 9",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427376",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:09",
     "kind": "espi",
@@ -573,6 +584,15 @@
   ],
   "makro_pl": [
    {
+    "time": "17:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "P4 sp. z o.o.: przedterminowy wykup obligacji serii B – zakończenie obrotu na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/p4-sp-z-oo-przedterminowy-wykup-obligacji-serii-b-zakonczenie-obrotu-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:03",
     "kind": "espi",
     "ticker": null,
@@ -835,6 +855,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "17:45",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie dopuszczenia i wprowadzenia do obrotu giełdowego na Głównym Rynku GPW akcji zwykłych na okaziciela serii X oraz Y spółki SYNTHAVERSE S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449566",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:59",
     "kind": "news",
@@ -1226,6 +1255,15 @@
   ],
   "pozostale": [
    {
+    "time": "17:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: komunikat - P4",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449567",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "17:32",
     "kind": "pap",
     "ticker": null,
@@ -1250,6 +1288,15 @@
     "title": "KPRM: Komunikat po posiedzeniu Rady Ministrów (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-449560",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Synthaverse: 11 mln akcji serii X i Y dopuszczonych do obrotu na rynku podstawowym GPW",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/synthaverse-11-mln-akcji-serii-x-i-y-dopuszczonych-do-obrotu-na-rynku",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
