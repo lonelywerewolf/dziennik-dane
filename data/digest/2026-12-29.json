@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 3,
   "makro_pl": 3,
-  "swiat_rynki": 2,
+  "swiat_rynki": 4,
   "energetyka_surowce": 1,
-  "nieruchomosci": 2,
+  "nieruchomosci": 3,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 3
  },
- "duplicatesRemoved": 7,
- "total": 25,
+ "duplicatesRemoved": 10,
+ "total": 31,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -122,6 +122,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "07:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie spadają po atakach USA na Kubę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/ceny-miedzi-w-londynie-spadaja-po-atakach-usa-na-kube",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:41",
     "kind": "pap",
     "ticker": null,
@@ -152,6 +170,15 @@
    }
   ],
   "nieruchomosci": [
+   {
+    "time": "07:59",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ok. 30% sprzedaży nowych kredytów mieszkaniowych to refinansowania - BIK",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/ok-30-sprzedazy-nowych-kredytow-mieszkaniowych-refinansowania-bik",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:46",
     "kind": "pap",
