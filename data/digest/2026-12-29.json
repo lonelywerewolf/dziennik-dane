@@ -1,24 +1,42 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "podsumowania": 8,
+  "podsumowania": 10,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 4,
-  "makro_pl": 4,
+  "korporacyjne": 5,
+  "makro_pl": 5,
   "swiat_rynki": 5,
   "energetyka_surowce": 4,
   "nieruchomosci": 3,
   "fundusze_drobne": 0,
-  "twoje_spolki": 0,
+  "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 6
  },
- "duplicatesRemoved": 12,
- "total": 46,
+ "duplicatesRemoved": 14,
+ "total": 53,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Europie na giełdach wzrosty wskaźników",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449426",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Europie wzrosty, inwestorzy czekają na protokół Fed",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/dzien-na-rynkach-w-europie-wzrosty-inwestorzy-czekaja-na-protokol-fed",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:16",
     "kind": "pap",
@@ -96,6 +114,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "09:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W '26 PHN przeprowadził trzy emisje obligacji o łącznej wartości 570 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449429",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
     "time": "09:26",
     "kind": "espi",
     "ticker": null,
@@ -137,6 +166,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:34",
+    "kind": "news",
+    "ticker": null,
+    "title": "Złoty stabilny we wtorek rano, utrzymuje poniedziałkowe osłabienie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/zloty-stabilny-we-wtorek-rano-utrzymuje-poniedzialkowe-oslabienie",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:23",
     "kind": "news",
@@ -289,7 +327,17 @@
    }
   ],
   "fundusze_drobne": [],
-  "twoje_spolki": [],
+  "twoje_spolki": [
+   {
+    "time": "09:34",
+    "kind": "news",
+    "ticker": "XTB",
+    "title": "XTB z licencją na oferowanie usług maklerskich w Kolumbii; start biura planowany na I poł. 2027",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/xtb-z-licencja-na-oferowanie-uslug-maklerskich-w-kolumbii-start-biura-planowany",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "obserwowane": [],
   "pozostale": [
    {
