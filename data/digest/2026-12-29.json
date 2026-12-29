@@ -4,7 +4,7 @@
   "podsumowania": 20,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 36,
+  "korporacyjne": 37,
   "makro_pl": 30,
   "swiat_rynki": 15,
   "energetyka_surowce": 11,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 1,
-  "pozostale": 44
+  "pozostale": 45
  },
  "duplicatesRemoved": 60,
- "total": 235,
+ "total": 237,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -228,6 +228,15 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "18:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449573",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:28",
     "kind": "espi",
@@ -1283,6 +1292,17 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "18:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW Benchmark: komunikat - korekta nadzwyczajna",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449574",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "17:50",
     "kind": "news",
