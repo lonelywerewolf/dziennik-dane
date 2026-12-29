@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 8
+  "pozostale": 9
  },
  "duplicatesRemoved": 18,
- "total": 65,
+ "total": 66,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -400,6 +400,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:34",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449437",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:19",
     "kind": "espi",
