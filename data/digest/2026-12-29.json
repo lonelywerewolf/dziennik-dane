@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 19,
+  "korporacyjne": 21,
   "makro_pl": 16,
-  "swiat_rynki": 7,
-  "energetyka_surowce": 4,
+  "swiat_rynki": 9,
+  "energetyka_surowce": 6,
   "nieruchomosci": 3,
   "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 23
+  "pozostale": 25
  },
- "duplicatesRemoved": 26,
- "total": 114,
+ "duplicatesRemoved": 29,
+ "total": 125,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -145,6 +145,26 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427332",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "13:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CARLSON INVESTMENTS S.E.: Żądanie umieszczenia spraw w porządku obrad Nadzwyczajnego Walnego Zgromadzenia zwołanego na dzień 18 stycznia 2027 roku | Request to include matters on the agenda of the Extraordinary General Meeting convened for 18 January 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427331",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:43",
     "kind": "news",
@@ -494,6 +514,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Qemetica i PreZero chcą utworzyć spółkę do budowy instalacji przetwarzania odpadów w Inowrocławiu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449480",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:07",
+    "kind": "news",
+    "ticker": null,
+    "title": "Qemetica i PreZero chcą utworzyć JV do budowy instalacji odpadów w Inowrocławiu za 1,5 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/qemetica-i-prezero-chca-utworzyc-jv-do-budowy-instalacji-odpadow-w-inowroclawiu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:44",
     "kind": "news",
     "ticker": null,
@@ -558,6 +596,24 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "13:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Projekt PSE i Tauron Dystrybucja dot. LOB zakwalifikowany do piaskownicy regulacyjnej URE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449477",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Tauron Dystrybucja i PSE uzyskały zgodę URE na pilotaż Lokalnego Obszaru Bilansowania energii w gminie Kamienna Góra",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/tauron-dystrybucja-i-pse-uzyskaly-zgode-ure-na-pilotaz-lokalnego-obszaru",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:14",
     "kind": "pap",
@@ -657,6 +713,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449474",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:59",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449473",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:43",
     "kind": "news",
