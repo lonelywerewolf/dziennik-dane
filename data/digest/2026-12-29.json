@@ -1,24 +1,33 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "podsumowania": 14,
+  "podsumowania": 15,
   "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 33,
-  "makro_pl": 27,
+  "makro_pl": 28,
   "swiat_rynki": 14,
   "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 1,
-  "pozostale": 37
+  "pozostale": 38
  },
  "duplicatesRemoved": 49,
- "total": 203,
+ "total": 206,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Notowania PLN niemal bez zmian na koniec sesji; rentowności SPW spadły",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449548",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:55",
     "kind": "pap",
@@ -525,6 +534,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "16:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Notowania PLN niemal bez zmian na koniec sesji; rentowności obligacji skarbowych spadły",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/notowania-pln-niemal-bez-zmian-na-koniec-sesji-rentownosci-obligacji-skarbowych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "16:40",
     "kind": "pap",
@@ -1151,6 +1169,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "16:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ICE CODE GAMES S.A.: Zawarcie przez Amihan Innovations Ltd. porozumienia dotyczącego realizacji projektu inwestycyjnego na wyspie Apuao Grande na Filipinach",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427366",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:31",
     "kind": "pap",
