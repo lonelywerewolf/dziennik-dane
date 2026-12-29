@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 3,
-  "makro_pl": 2,
+  "makro_pl": 3,
   "swiat_rynki": 2,
   "energetyka_surowce": 1,
-  "nieruchomosci": 0,
+  "nieruchomosci": 2,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 3
  },
  "duplicatesRemoved": 7,
- "total": 22,
+ "total": 25,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -93,6 +93,15 @@
   ],
   "makro_pl": [
    {
+    "time": "07:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Złotowe depozyty międzybankowe - WIBID, WIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449413",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:43",
     "kind": "news",
     "ticker": null,
@@ -142,7 +151,26 @@
     "flags": []
    }
   ],
-  "nieruchomosci": [],
+  "nieruchomosci": [
+   {
+    "time": "07:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wartość udzielonych kredytów mieszkaniowych w XI wzrosła o 30,5 proc. rdr - BIK",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449412",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość udzielonych kredytów mieszkaniowych w listopadzie wzrosła o 30,5% rdr - BIK",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/wartosc-udzielonych-kredytow-mieszkaniowych-w-listopadzie-wzrosla-o-305-rdr-bik",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
