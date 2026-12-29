@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 18,
-  "makro_pl": 15,
-  "swiat_rynki": 5,
+  "korporacyjne": 19,
+  "makro_pl": 16,
+  "swiat_rynki": 7,
   "energetyka_surowce": 4,
   "nieruchomosci": 3,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
   "pozostale": 23
  },
- "duplicatesRemoved": 25,
- "total": 108,
+ "duplicatesRemoved": 26,
+ "total": 114,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -145,6 +145,15 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość strategicznych transakcji M&A w Polsce wzrosła o ponad jedną trzecią do blisko 18 mld USD – raport Bain & Company",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/wartosc-strategicznych-transakcji-ma-w-polsce-wzrosla-o-ponad-jedna-trzecia-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:41",
     "kind": "pap",
@@ -339,6 +348,15 @@
   ],
   "makro_pl": [
    {
+    "time": "12:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rząd liczy, że koncentracja USA na północnej półkuli nie zmieni planów ws. bazy w Polsce - premier",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449471",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:07",
     "kind": "pap",
     "ticker": null,
@@ -476,6 +494,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polska jest gotowa na budowę bazy wojsk USA w każdej chwili – Tusk, premier",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/polska-jest-gotowa-na-budowe-bazy-wojsk-usa-w-kazdej-chwili-tusk-premier",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 1 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427328",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:17",
     "kind": "news",
     "ticker": null,
@@ -589,6 +625,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "12:42",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449469",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:42",
     "kind": "pap",
