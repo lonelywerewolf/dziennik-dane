@@ -2,7 +2,7 @@
  "date": "2026-12-29",
  "counts": {
   "podsumowania": 11,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 16,
   "makro_pl": 15,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 20
  },
- "duplicatesRemoved": 22,
- "total": 98,
+ "duplicatesRemoved": 23,
+ "total": 100,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -127,6 +127,17 @@
     "title": "Novina planuje wzrost portfela pożyczkowego i wyniku netto o co najmniej 20 proc. rdr",
     "url": "https://bossa.pl/analizy/komunikaty#message-449461",
     "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
+    "time": "12:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "Novina przyjęła strategię na 2027-2030: wzrost portfela pożyczkowego i wyniku netto o co najmniej 20% rocznie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/novina-przyjela-strategie-na-2027-2030-wzrost-portfela-pozyczkowego-i-wyniku",
+    "src": "strefainwestorow",
     "flags": [
      "wyniki"
     ]
