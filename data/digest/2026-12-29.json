@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 22,
-  "makro_pl": 20,
+  "korporacyjne": 23,
+  "makro_pl": 21,
   "swiat_rynki": 9,
-  "energetyka_surowce": 7,
+  "energetyka_surowce": 9,
   "nieruchomosci": 3,
   "fundusze_drobne": 2,
   "twoje_spolki": 1,
   "obserwowane": 0,
-  "pozostale": 25
+  "pozostale": 26
  },
  "duplicatesRemoved": 31,
- "total": 133,
+ "total": 138,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -145,6 +145,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OVID WORKS SA (34/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449488",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "13:24",
     "kind": "pap",
@@ -378,6 +389,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "13:49",
+    "kind": "news",
+    "ticker": null,
+    "title": "Pakiet „Ceny Paliwa Niżej” przedłużony na styczeń 2027 r. – koszt niespełna 1 mld zł – Ministerstwo Energii",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/pakiet-ceny-paliwa-nizej-przedluzony-na-styczen-2027-r-koszt-niespelna-1-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:32",
     "kind": "pap",
@@ -644,6 +664,24 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "13:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Koszt pakietu \"Ceny Paliwa Niżej\" w styczniu to niespełna 1 mld zł - minister energii",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449490",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowe ceny maksymalne paliw na środę 30 grudnia – bez zmian wobec obowiązujących",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/nowe-ceny-maksymalne-paliw-na-srode-30-grudnia-bez-zmian-wobec-obowiazujacych",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "13:28",
     "kind": "news",
     "ticker": null,
@@ -769,6 +807,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Cena maksymalna dla benzyny Pb95 wyniesie w środę 5,92 zł/l, dla ON 6,91 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449489",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:00",
     "kind": "pap",
