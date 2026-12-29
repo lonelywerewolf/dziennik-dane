@@ -5,17 +5,17 @@
   "wyniki": 2,
   "rekomendacje": 0,
   "korporacyjne": 33,
-  "makro_pl": 26,
+  "makro_pl": 27,
   "swiat_rynki": 14,
-  "energetyka_surowce": 9,
+  "energetyka_surowce": 10,
   "nieruchomosci": 4,
   "fundusze_drobne": 11,
   "twoje_spolki": 1,
   "obserwowane": 1,
   "pozostale": 37
  },
- "duplicatesRemoved": 48,
- "total": 200,
+ "duplicatesRemoved": 49,
+ "total": 203,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -526,6 +526,15 @@
   ],
   "makro_pl": [
    {
+    "time": "16:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W Dzienniku Ustaw ukazało się rozporządzenie przedłużające obniżkę VAT na paliwa do końca stycznia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449547",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:06",
     "kind": "pap",
     "ticker": null,
@@ -889,6 +898,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "16:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Obniżka VAT na paliwa z 23% do 8% przedłużona do końca stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/obnizka-vat-na-paliwa-z-23-do-8-przedluzona-do-konca-stycznia-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:47",
     "kind": "pap",
