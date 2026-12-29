@@ -6,7 +6,7 @@
   "rekomendacje": 0,
   "korporacyjne": 3,
   "makro_pl": 2,
-  "swiat_rynki": 0,
+  "swiat_rynki": 2,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,7 +15,7 @@
   "pozostale": 3
  },
  "duplicatesRemoved": 7,
- "total": 20,
+ "total": 22,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -111,7 +111,26 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "07:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Ropa drożeje na świecie po atakach na statki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449411",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ropa drożeje – ataki na tankowce w Zatoce Perskiej i impas USA z Iranem",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/ropa-drozeje-ataki-na-tankowce-w-zatoce-perskiej-i-impas-usa-z-iranem",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [
    {
     "time": "06:35",
