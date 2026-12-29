@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 27,
-  "makro_pl": 22,
-  "swiat_rynki": 10,
+  "korporacyjne": 29,
+  "makro_pl": 24,
+  "swiat_rynki": 12,
   "energetyka_surowce": 9,
   "nieruchomosci": 3,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 1,
   "obserwowane": 1,
   "pozostale": 33
  },
- "duplicatesRemoved": 38,
- "total": 161,
+ "duplicatesRemoved": 41,
+ "total": 171,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -154,6 +154,28 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "15:18",
+    "kind": "espi",
+    "ticker": null,
+    "title": "QUBICGAMES S.A.: Powiadomienie o transakcjach na akcjach Spółki w trybie art. 19 ust. 1 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427354",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NOVINA POZYCZKIHIPOTECZNE.EU SA (28/2026) Wypowiedzenie lub rozwiązanie przez emitenta lub przez firmę audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449518",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "14:34",
     "kind": "espi",
@@ -442,6 +464,24 @@
   ],
   "makro_pl": [
    {
+    "time": "15:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ME: Program „Ceny Paliwa Niżej” zostanie przedłużony. To niższe ceny paliw i ochrona budżetów polskich rodzin (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449520",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Sprawniejszy wymiar sprawiedliwości i większa odpowiedzialność firm. Rada Ministrów przyjęła dwa projekty Ministerstwa Sprawiedliwości (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449515",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:50",
     "kind": "news",
     "ticker": null,
@@ -641,6 +681,24 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "15:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks cen domów S&P/Case-Shiller w USA w X: +2,45 proc. rdr. Konsensus: +2,4 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449513",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks cen nieruchomości FHFA w USA w X: -0,6 proc. mdm. Konsensus: +0,1 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449512",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:54",
     "kind": "espi",
@@ -845,6 +903,15 @@
    }
   ],
   "fundusze_drobne": [
+   {
+    "time": "15:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449516",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:14",
     "kind": "espi",
