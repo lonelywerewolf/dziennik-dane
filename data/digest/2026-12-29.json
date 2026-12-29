@@ -4,18 +4,18 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 1,
-  "makro_pl": 1,
+  "korporacyjne": 3,
+  "makro_pl": 2,
   "swiat_rynki": 0,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 3
  },
- "duplicatesRemoved": 2,
- "total": 11,
+ "duplicatesRemoved": 3,
+ "total": 16,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -60,6 +60,28 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "06:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Spór Google z wydawcami prasy rozstrzygnięty w I kwartale 2027 r. – Kuna, prezes UKE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/spor-google-z-wydawcami-prasy-rozstrzygniety-w-i-kwartale-2027-r-kuna-prezes",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "06:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W I kw. 2027 r. rozstrzygnięcie sporu Google z wydawcami prasy i nowy CSIRT sektorowy - prezes UKE",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449410",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
     "time": "02:11",
     "kind": "espi",
     "ticker": null,
@@ -70,6 +92,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "06:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rentowności obligacji wybranych państw (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/rentownosci-obligacji-wybranych-panstw-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "02:12",
     "kind": "pap",
@@ -97,6 +128,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "06:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449409",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:34",
     "kind": "pap",
