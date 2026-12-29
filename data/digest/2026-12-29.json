@@ -1,13 +1,13 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "podsumowania": 4,
+  "podsumowania": 6,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 3,
   "makro_pl": 3,
   "swiat_rynki": 4,
-  "energetyka_surowce": 1,
+  "energetyka_surowce": 2,
   "nieruchomosci": 3,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
@@ -15,10 +15,28 @@
   "pozostale": 3
  },
  "duplicatesRemoved": 10,
- "total": 31,
+ "total": 34,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "08:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Azji na giełdach przeważają wzrosty indeksów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449417",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "08:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Azji na giełdach przeważają wzrosty – rynki czekają na protokół Fed",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261229/dzien-na-rynkach-w-azji-na-gieldach-przewazaja-wzrosty-rynki-czekaja-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
@@ -159,6 +177,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "08:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Decyzja ws. przyszłości CPN we wtorek, uwzględni finanse państwa - minister energii",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449418",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:35",
     "kind": "pap",
