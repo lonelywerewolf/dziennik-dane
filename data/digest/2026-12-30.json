@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 36,
-  "makro_pl": 25,
-  "swiat_rynki": 13,
-  "energetyka_surowce": 5,
+  "korporacyjne": 38,
+  "makro_pl": 27,
+  "swiat_rynki": 15,
+  "energetyka_surowce": 6,
   "nieruchomosci": 0,
   "fundusze_drobne": 12,
   "twoje_spolki": 3,
   "obserwowane": 1,
   "pozostale": 32
  },
- "duplicatesRemoved": 66,
- "total": 210,
+ "duplicatesRemoved": 70,
+ "total": 221,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -180,11 +180,22 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
-    "time": "15:00",
-    "kind": "pap",
+    "time": "15:23",
+    "kind": "espi",
     "ticker": null,
-    "title": "BGK planuje przeprowadzić w I kw. '27 r. sześć przetargów sprzedaży obligacji na Fundusz COVID-19",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449753",
+    "title": "PROTEKTOR: Zmiany w składzie Zarządu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427470",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "15:14",
+    "kind": "espi",
+    "ticker": null,
+    "title": "IPOPEMA BENEFIT 3 FIZ AN: PC-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427467",
     "src": "bossa",
     "flags": []
    },
@@ -219,6 +230,15 @@
     "flags": [
      "zarząd"
     ]
+   },
+   {
+    "time": "14:35",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK planuje przeprowadzić w I kw. 2027 r. sześć przetargów sprzedaży obligacji na Fundusz COVID-19",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/bgk-planuje-przeprowadzic-w-i-kw-2027-r-szesc-przetargow-sprzedazy-obligacji-na",
+    "src": "strefainwestorow",
+    "flags": []
    },
    {
     "time": "14:29",
@@ -560,6 +580,24 @@
   ],
   "makro_pl": [
    {
+    "time": "15:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KLON SA (17/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449757",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF OBLIGACJI 6M PORTFELOWY FIZ: Publikacja prospektu informacyjnego serii A i B Beta ETF Obligacji 6M PFIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427466",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:27",
     "kind": "news",
     "ticker": null,
@@ -787,6 +825,24 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:17",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Inside Park S. A.: Uzyskanie przez spółkę zależną Emitenta pozwolenia na użytkowanie obiektu budowlanego oraz otwarcie sklepu sieci Biedronka",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427468",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF NASDAQ-100 3 x LEVERAGED PORTFELOWY FIZ: Publikacja prospektu informacyjnego serii A i B Beta ETF Nasdaq-100 3 x Leveraged PFIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427465",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:07",
     "kind": "pap",
     "ticker": null,
@@ -905,6 +961,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "15:10",
+    "kind": "pap",
+    "ticker": null,
+    "title": "2026 rokiem rekordów; dobrze radziły sobie: motoryzacja, odzież, energetyka i banki (analiza)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449756",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:26",
     "kind": "news",
