@@ -2,20 +2,20 @@
  "date": "2026-12-30",
  "counts": {
   "podsumowania": 12,
-  "wyniki": 1,
+  "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 15,
+  "korporacyjne": 20,
   "makro_pl": 13,
-  "swiat_rynki": 10,
-  "energetyka_surowce": 3,
+  "swiat_rynki": 13,
+  "energetyka_surowce": 4,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 23
+  "pozostale": 26
  },
- "duplicatesRemoved": 36,
- "total": 120,
+ "duplicatesRemoved": 42,
+ "total": 139,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -130,6 +130,15 @@
   ],
   "wyniki": [
    {
+    "time": "13:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "FARMY FOTOWOLTAIKI POLSKA SA (16/2026) Raport kwartalny za III kwartał",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449693",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:12",
     "kind": "espi",
     "ticker": null,
@@ -143,6 +152,59 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PGE POLSKA GRUPA ENERGETYCZNA S.A.: Informacja o transakcjach w trybie art. 19 Rozporządzenia MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427435",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "13:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Yoshi lnnovation S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Yoshi Innovation S.A., które odbyło się w dniu 29 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427433",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ONDE S.A.: Zawarcie umowy inwestycyjnej z Tauron Zielona Energia sp. z o. o. dotyczącej wspólnego rozwoju projektów OZE oraz zbycie 50% udziałów w 3 spółkach zależnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427431",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:06",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TAURON POLSKA ENERGIA S.A.: Zawarcie przez spółkę zależną Emitenta umowy zakupu udziałów w spółkach rozwijających projekty OZE oraz umowy inwestycyjnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427430",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "12:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEVELIA: Nabycie nieruchomości przez spółkę współzależną od Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427427",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:46",
     "kind": "pap",
@@ -423,6 +485,33 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Develia kupiła we Wrocławiu nieruchomości, na których planuje zrealizować projekt na ok. 555 lokali",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449690",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF BITCOIN PORTFELOWY FIZ: Raport bieżący nr 263 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427428",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:57",
+    "kind": "news",
+    "ticker": null,
+    "title": "Develia kupiła nieruchomości we Wrocławiu za 84,1 mln zł netto pod projekt ok. 555 lokali",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/develia-kupila-nieruchomosci-we-wroclawiu-za-841-mln-zl-netto-pod-projekt-ok",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:48",
     "kind": "pap",
     "ticker": null,
@@ -514,6 +603,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "13:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "ONDE i TAURON Zielona Energia tworzą joint venture do rozwoju projektów wiatrowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/onde-i-tauron-zielona-energia-tworza-joint-venture-do-rozwoju-projektow",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:28",
     "kind": "espi",
@@ -614,6 +712,33 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Kolejne zmiany dla bezpieczeństwa na drogach (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449695",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:06",
+    "kind": "pap",
+    "ticker": null,
+    "title": "INTERMARUM SA (37/2026) Zmiana harmonogramu publikacji raportów okresowych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449688",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:05",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MRiRW: Zmiany w PS WPR: nowe instrumenty wsparcia i więcej pieniędzy na inwestycje w rolnictwie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449686",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:29",
     "kind": "pap",
