@@ -4,7 +4,7 @@
   "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 26,
+  "korporacyjne": 28,
   "makro_pl": 18,
   "swiat_rynki": 13,
   "energetyka_surowce": 5,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 5,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 29
+  "pozostale": 31
  },
- "duplicatesRemoved": 51,
- "total": 164,
+ "duplicatesRemoved": 53,
+ "total": 170,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -152,6 +152,28 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Diagnostyka S.A.: Drugie zawiadomienie akcjonariuszy Diagnostyka S.A. o zamiarze połączenia ze spółką zależną Longevity Plus sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427448",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kogeneracja zawarła z NFOŚiGW umowę pożyczki do 300 mln zł na budowę jednostki kogeneracji we Wrocławiu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/kogeneracja-zawarla-z-nfosigw-umowe-pozyczki-do-300-mln-zl-na-budowe-jednostki",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:52",
     "kind": "pap",
@@ -839,6 +861,24 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:56",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK i EFI w ramach Future Tech Poland zainwestowały w '26 w 6 funduszy 183,3 mln euro",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449719",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:55",
+    "kind": "news",
+    "ticker": null,
+    "title": "BGK i EFI zainwestowały w 2026 r. przez Future Tech Poland 183,3 mln euro w 6 funduszy",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/bgk-i-efi-zainwestowaly-w-2026-r-przez-future-tech-poland-1833-mln-euro-w-6",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:25",
     "kind": "pap",
