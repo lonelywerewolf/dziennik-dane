@@ -1,24 +1,33 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "podsumowania": 11,
-  "wyniki": 0,
+  "podsumowania": 12,
+  "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 7,
+  "korporacyjne": 9,
   "makro_pl": 10,
-  "swiat_rynki": 5,
-  "energetyka_surowce": 1,
+  "swiat_rynki": 6,
+  "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 17
+  "pozostale": 20
  },
- "duplicatesRemoved": 22,
- "total": 75,
+ "duplicatesRemoved": 25,
+ "total": 87,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "10:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: mała zmienność; WIG przebił historyczne maksimum",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/dzien-na-gpw-mala-zmiennosc-wig-przebil-historyczne-maksimum",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:34",
     "kind": "pap",
@@ -119,9 +128,44 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "11:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KRAKCHEMIA S.A.: Otrzymanie przez Spółkę wyniku kontroli celno-skarbowej prowadzonej wobec Spółki przez Naczelnika Małopolskiego Urzędu Celno-Skarbowego w Krakowie ws. przestrzegania przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług za okres od stycznia do grudnia 2018 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427406",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "11:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ONE2TRIBE SA (11/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449652",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "11:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TOYA S.A.: Powiadomienie o transakcji na akcjach TOYA S.A. wykonywane przez osobę pełniącą obowiązki zarządcze.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427405",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
    {
     "time": "10:23",
     "kind": "pap",
@@ -289,6 +333,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "11:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Polskim firmom w wejściu na niemiecki rynek mogą sprzyjać m.in. Inwestycje federalne i luka podażowa - BGK",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449655",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:19",
     "kind": "news",
     "ticker": null,
@@ -336,6 +389,15 @@
   ],
   "energetyka_surowce": [
    {
+    "time": "11:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Koszt częściowego przedłużenia pakietu „Ceny Paliwa Niżej” do 31 stycznia to ponad 1,2 mld zł - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449653",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "06:38",
     "kind": "pap",
     "ticker": null,
@@ -369,6 +431,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449654",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Biedronka przeznaczy w 2027 r. na podwyżki dla pracowników 381 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/biedronka-przeznaczy-w-2027-r-na-podwyzki-dla-pracownikow-381-mln-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "11:05",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ultimate Games: Nowy horror Is Simon There? wkrótce na PS5",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/ultimate-games-nowy-horror-simon-there-wkrotce-na-ps5",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:37",
     "kind": "pap",
