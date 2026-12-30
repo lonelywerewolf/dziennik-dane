@@ -5,8 +5,8 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 2,
-  "makro_pl": 2,
-  "swiat_rynki": 3,
+  "makro_pl": 3,
+  "swiat_rynki": 4,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 7
  },
- "duplicatesRemoved": 10,
- "total": 32,
+ "duplicatesRemoved": 13,
+ "total": 37,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -109,6 +109,15 @@
   ],
   "makro_pl": [
    {
+    "time": "08:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wskaźnik Rynku Pracy spadł w grudniu o 0,4 pkt, bezrobocie powinno pozostać stabilne - BIEC",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/wskaznik-rynku-pracy-spadl-w-grudniu-o-04-pkt-bezrobocie-powinno-pozostac",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:31",
     "kind": "pap",
     "ticker": null,
@@ -128,6 +137,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:01",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MOSTY MAGAZYNY ENERGII/Mosty Magazyny Energii Spółka z ograniczoną odpowiedzialnością (14/2026) Zwołanie zgromadzenia obligatariuszy instrumentów finansowych wprowadzonych do obrotu w alternatywnym systemie obrotu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449615",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:54",
     "kind": "news",
@@ -173,12 +191,12 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "08:51",
-    "kind": "pap",
+    "time": "08:45",
+    "kind": "news",
     "ticker": null,
     "title": "Zmianę miejsca pracy w nadchodzącym roku rozważa 31 proc. pracowników - Pracuj.pl",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449613",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/zmiane-miejsca-pracy-w-nadchodzacym-roku-rozwaza-31-proc-pracownikow-pracujpl",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
