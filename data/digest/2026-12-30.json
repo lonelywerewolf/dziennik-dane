@@ -12,10 +12,10 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 3
  },
- "duplicatesRemoved": 0,
- "total": 8,
+ "duplicatesRemoved": 1,
+ "total": 10,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -61,12 +61,12 @@
   "korporacyjne": [],
   "makro_pl": [
    {
-    "time": "06:39",
-    "kind": "pap",
+    "time": "06:43",
+    "kind": "news",
     "ticker": null,
     "title": "Rentowności obligacji wybranych państw (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449601",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/rentownosci-obligacji-wybranych-panstw-tabela",
+    "src": "strefainwestorow",
     "flags": []
    }
   ],
@@ -87,6 +87,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "06:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449602",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:37",
     "kind": "pap",
