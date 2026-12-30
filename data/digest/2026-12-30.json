@@ -4,9 +4,9 @@
   "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 0,
+  "korporacyjne": 1,
   "makro_pl": 2,
-  "swiat_rynki": 2,
+  "swiat_rynki": 3,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 5
  },
- "duplicatesRemoved": 7,
- "total": 21,
+ "duplicatesRemoved": 8,
+ "total": 24,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -58,7 +58,17 @@
   ],
   "wyniki": [],
   "rekomendacje": [],
-  "korporacyjne": [],
+  "korporacyjne": [
+   {
+    "time": "08:01",
+    "kind": "espi",
+    "ticker": null,
+    "title": "NEUCA: Uchwały NWZA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-271980",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "makro_pl": [
    {
     "time": "07:31",
@@ -80,6 +90,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "07:54",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ceny miedzi w Londynie stabilne po spadku – obawy o handel AI i restrykcje na eksport chipów do Chin",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/ceny-miedzi-w-londynie-stabilne-po-spadku-obawy-o-handel-ai-i-restrykcje-na",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "07:53",
     "kind": "news",
@@ -116,20 +135,20 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "08:00",
+    "kind": "news",
+    "ticker": null,
+    "title": "MAP powołało zespół ds. zwiększenia efektywności spółek Skarbu Państwa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/map-powolalo-zespol-ds-zwiekszenia-efektywnosci-spolek-skarbu-panstwa",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "07:57",
     "kind": "pap",
     "ticker": null,
     "title": "Ceny miedzi na LME stabilne po dużym spadku we wtorek",
     "url": "https://bossa.pl/analizy/komunikaty#message-449607",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "07:54",
-    "kind": "pap",
-    "ticker": null,
-    "title": "MAP powołało zespół ds. zwiększenia efektywności spółek Skarbu Państwa",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449606",
     "src": "bossa",
     "flags": []
    },
