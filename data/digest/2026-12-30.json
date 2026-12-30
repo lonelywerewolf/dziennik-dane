@@ -1,24 +1,42 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "podsumowania": 7,
+  "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 2,
-  "makro_pl": 3,
-  "swiat_rynki": 4,
+  "korporacyjne": 3,
+  "makro_pl": 5,
+  "swiat_rynki": 5,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 7
+  "pozostale": 9
  },
- "duplicatesRemoved": 13,
- "total": 37,
+ "duplicatesRemoved": 14,
+ "total": 47,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Eurozłoty stabilizuje się przy 4,43",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449620",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na otwarciu wyniósł 4236,24 pkt (0,04%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449619",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:31",
     "kind": "news",
@@ -87,6 +105,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "09:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PJP MAKRUM S.A.: Zawiadomienie o transakcjach w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427388",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
     "time": "08:30",
     "kind": "espi",
     "ticker": null,
@@ -108,6 +137,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "09:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA MIASTO ŚWINOUJŚCIE: Informacja o przedterminowym wykupie obligacji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427390",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Eurozłoty stabilizuje się przy 4,43",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/eurozloty-stabilizuje-sie-przy-443",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "08:58",
     "kind": "news",
@@ -137,6 +184,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "09:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Bitspiration Biotech III inwestuje 1 mln EUR w intoDNA. Polska spółka biotech przyspiesza ekspansję w USA",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/bitspiration-biotech-iii-inwestuje-1-mln-eur-w-intodna-polska-spolka-biotech",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:01",
     "kind": "pap",
@@ -186,10 +242,38 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "09:27",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PZU ETF AKCJE POLSKA I ŚWIAT 75/25 PORTFELOWY FIZ: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427391",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:11",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Bitspiration Biotech III zainwestował 1 mln euro w spółkę intoDNA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449617",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GEOTRANS S.A.: Zawarcie aneksów do umów pożyczek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427389",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "08:45",
     "kind": "news",
