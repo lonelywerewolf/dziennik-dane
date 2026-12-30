@@ -5,7 +5,7 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 7,
-  "makro_pl": 8,
+  "makro_pl": 10,
   "swiat_rynki": 5,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
@@ -15,7 +15,7 @@
   "pozostale": 17
  },
  "duplicatesRemoved": 22,
- "total": 73,
+ "total": 75,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -196,6 +196,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:39",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA PIŁA: Budżet Miasta Piły na 2027 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427404",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:09",
+    "kind": "news",
+    "ticker": null,
+    "title": "Podwyżka akcyzy na paliwa od stycznia podbije inflację o ok. 0,3 pkt proc. – mBank",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/podwyzka-akcyzy-na-paliwa-od-stycznia-podbije-inflacje-o-ok-03-pkt-proc-mbank",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:03",
     "kind": "pap",
