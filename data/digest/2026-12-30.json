@@ -4,18 +4,18 @@
   "podsumowania": 19,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 64,
+  "korporacyjne": 67,
   "makro_pl": 35,
   "swiat_rynki": 20,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
-  "fundusze_drobne": 16,
+  "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 1,
-  "pozostale": 45
+  "pozostale": 46
  },
- "duplicatesRemoved": 89,
- "total": 306,
+ "duplicatesRemoved": 90,
+ "total": 312,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -252,6 +252,40 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "17:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Diagnostyka S.A.: Informacja o zawarciu umowy o dofinansowanie w ramach programu Fundusze Europejskie dla Nowoczesnej Gospodarki (FENG)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427505",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "17:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MANGATA HOLDING SA: Informacja o transakcji na akcjach Mangata Holding S.A. wykonanej przez osobę blisko związaną z osobą pełniącą obowiązki zarządcze",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427504",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "17:44",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Diagnostyka S.A.: Informacja o zawarciu umowy po wyborze oferty Spółki w konkursie ofert na świadczenie usług laboratoryjnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427503",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:32",
     "kind": "news",
@@ -1497,6 +1531,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "17:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "TFI PZU zmniejszyło udział w Stalexport Autostrady poniżej 5%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/tfi-pzu-zmniejszylo-udzial-w-stalexport-autostrady-ponizej-5",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "17:21",
     "kind": "pap",
     "ticker": null,
@@ -1686,6 +1729,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:44",
+    "kind": "pap",
+    "ticker": null,
+    "title": "AB SA (2/2026) Informacja o stanie stosowania Dobrych Praktyk 2021",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449824",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:38",
     "kind": "pap",
