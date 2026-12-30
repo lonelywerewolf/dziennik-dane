@@ -9,13 +9,13 @@
   "swiat_rynki": 13,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 11,
   "twoje_spolki": 3,
   "obserwowane": 1,
   "pozostale": 32
  },
  "duplicatesRemoved": 66,
- "total": 202,
+ "total": 205,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -912,6 +912,33 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "14:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ZUS przekazał do OFE w tym tygodniu 38,03 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449748",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449747",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:46",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449746",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:08",
     "kind": "pap",
