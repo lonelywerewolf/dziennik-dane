@@ -4,9 +4,9 @@
   "podsumowania": 20,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 79,
+  "korporacyjne": 80,
   "makro_pl": 36,
-  "swiat_rynki": 21,
+  "swiat_rynki": 22,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 17,
@@ -15,7 +15,7 @@
   "pozostale": 54
  },
  "duplicatesRemoved": 99,
- "total": 345,
+ "total": 347,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -261,6 +261,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "20:31",
+    "kind": "espi",
+    "ticker": null,
+    "title": "POLSKI HOLDING ROZWOJU S.A.: Zawiadomienie otrzymane w trybie art. 69 ust. 1 lub 2 w związku z art. 87 ust. 1 pkt 5 ustawy o ofercie publicznej (porozumienie akcjonariuszy)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427520",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "19:44",
     "kind": "espi",
@@ -1409,6 +1420,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "20:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Prawie wszyscy członkowie Fedu uznali dalsze podwyżki stóp za właściwe - minutes Fed",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449856",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:52",
     "kind": "pap",
