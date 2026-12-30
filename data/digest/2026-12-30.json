@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 78,
   "makro_pl": 36,
-  "swiat_rynki": 20,
+  "swiat_rynki": 21,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 1,
-  "pozostale": 49
+  "pozostale": 50
  },
- "duplicatesRemoved": 96,
- "total": 334,
+ "duplicatesRemoved": 97,
+ "total": 337,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -1401,6 +1401,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "18:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Aktualne wskaźniki giełdowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449848",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:45",
     "kind": "pap",
     "ticker": null,
@@ -1865,6 +1874,15 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "18:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Jurasz Fundacja Rodzinna zwiększyła udział w Mangata Holding powyżej 5%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/jurasz-fundacja-rodzinna-zwiekszyla-udzial-w-mangata-holding-powyzej-5",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "18:15",
     "kind": "news",
