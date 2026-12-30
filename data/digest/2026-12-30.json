@@ -5,17 +5,17 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 3,
-  "makro_pl": 6,
+  "makro_pl": 7,
   "swiat_rynki": 5,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 1,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 9
+  "pozostale": 10
  },
- "duplicatesRemoved": 19,
- "total": 55,
+ "duplicatesRemoved": 20,
+ "total": 58,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -165,6 +165,15 @@
     "flags": []
    },
    {
+    "time": "09:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ponad połowa polskiego PKB w 2025 r. powstała w pięciu regionach – GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/ponad-polowa-polskiego-pkb-w-2025-r-powstala-w-pieciu-regionach-gus",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:19",
     "kind": "espi",
     "ticker": null,
@@ -283,6 +292,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "09:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "RCB: Rosyjski atak powietrzny na Ukrainie (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449632",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:11",
     "kind": "pap",
