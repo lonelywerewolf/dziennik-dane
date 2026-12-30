@@ -10,12 +10,12 @@
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
   "fundusze_drobne": 2,
-  "twoje_spolki": 1,
+  "twoje_spolki": 3,
   "obserwowane": 0,
   "pozostale": 20
  },
- "duplicatesRemoved": 26,
- "total": 90,
+ "duplicatesRemoved": 27,
+ "total": 93,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -439,6 +439,15 @@
   ],
   "twoje_spolki": [
    {
+    "time": "11:45",
+    "kind": "pap",
+    "ticker": "XTB",
+    "title": "NWZ XTB zdecyduje ws. upoważnienia do skupu akcji za max. 49 mln zł na potrzeby programów motywacyjnych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449659",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "11:34",
     "kind": "espi",
     "ticker": "XTB",
@@ -446,6 +455,17 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-427410",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "11:28",
+    "kind": "news",
+    "ticker": "XTB",
+    "title": "NWZ XTB zdecyduje ws. upoważnienia zarządu do skupu do 980 tys. akcji własnych za max. 49 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/nwz-xtb-zdecyduje-ws-upowaznienia-zarzadu-do-skupu-do-980-tys-akcji-wlasnych-za",
+    "src": "strefainwestorow",
+    "flags": [
+     "zarząd"
+    ]
    }
   ],
   "obserwowane": [],
