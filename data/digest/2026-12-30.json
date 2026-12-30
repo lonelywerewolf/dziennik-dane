@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 38,
-  "makro_pl": 27,
+  "korporacyjne": 42,
+  "makro_pl": 29,
   "swiat_rynki": 18,
   "energetyka_surowce": 6,
   "nieruchomosci": 0,
   "fundusze_drobne": 12,
   "twoje_spolki": 3,
   "obserwowane": 1,
-  "pozostale": 35
+  "pozostale": 38
  },
- "duplicatesRemoved": 71,
- "total": 228,
+ "duplicatesRemoved": 73,
+ "total": 239,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -179,6 +179,46 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "15:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WISE FINANCE S.A.: Treść uchwał podjętych przez Zwyczajne Walne Zgromadzenie WISE Finance S.A., które odbyło się w dniu 30 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427478",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DGA: Treść uchwał podjętych przez Nadzwyczajne Walne Zgromadzenie w dniu 30 grudnia 2026 r. oraz treść projektów uchwał, które były poddane pod głosowanie, a nie zostały podjęte",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427477",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:43",
+    "kind": "espi",
+    "ticker": null,
+    "title": "WISE FINANCE S.A.: Wykaz akcjonariuszy posiadających co najmniej 5% głosów na Zwyczajnym Walnym Zgromadzeniu WISE Finance S.A., które odbyło się w dniu 30 grudnia 2026 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427476",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "15:43",
+    "kind": "espi",
+    "ticker": null,
+    "title": "VOOLT S.A.: Zawiadomienie w trybie art. 69 ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427475",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "15:23",
     "kind": "espi",
@@ -580,6 +620,24 @@
   ],
   "makro_pl": [
    {
+    "time": "15:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MIASTO SIEDLCE: Raport bieżący o uchwaleniu budżetu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427479",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeks PMI w Chicago w XII: 53,9 pkt. Konsensus: 56,0 pkt. Poprzednio: 57,4 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449776",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:12",
     "kind": "pap",
     "ticker": null,
@@ -825,21 +883,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "15:36",
-    "kind": "pap",
+    "time": "15:38",
+    "kind": "news",
     "ticker": null,
-    "title": "Po otwarciu sesji DJI spada o 0,01 proc., a S&P500 traci 0,04 proc.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449770",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "15:34",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Oferta Mirbudu za 33,35 mln euro najkorzystniejsza w postępowaniu na budowę infrastruktury drogowej w Ukrainie",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449768",
-    "src": "bossa",
+    "title": "Po otwarciu sesji DJI spada o 0,01%, a S&P500 traci 0,04%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/po-otwarciu-sesji-dji-spada-o-001-sp500-traci-004",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -858,6 +907,15 @@
     "title": "Inside Park S. A.: Uzyskanie przez spółkę zależną Emitenta pozwolenia na użytkowanie obiektu budowlanego oraz otwarcie sklepu sieci Biedronka",
     "url": "https://bossa.pl/analizy/komunikaty#message-427468",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Oferta Mirbudu za 33,35 mln euro najkorzystniejsza w postępowaniu na budowę infrastruktury drogowej w Ukrainie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/oferta-mirbudu-za-3335-mln-euro-najkorzystniejsza-w-postepowaniu-na-budowe",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -1199,6 +1257,33 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "15:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "PSE powołały Radę Rynku Bilansującego – priorytetem na 2027 r. identyfikacja barier w uczestnictwie zasobów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/pse-powolaly-rade-rynku-bilansujacego-priorytetem-na-2027-r-identyfikacja",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Rainbow Tours chce dokapitalizować spółkę zależną White Olive kwotą do 2,5 mln euro",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449771",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:39",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rainbow Tours dokapitalizuje White Olive kwotą do 2,52 mln euro – łącznie 15 mln euro na hotele w Grecji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/rainbow-tours-dokapitalizuje-white-olive-kwota-do-252-mln-euro-lacznie-15-mln",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:32",
     "kind": "espi",
