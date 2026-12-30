@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "podsumowania": 14,
+  "podsumowania": 16,
   "wyniki": 4,
   "rekomendacje": 0,
-  "korporacyjne": 51,
+  "korporacyjne": 52,
   "makro_pl": 29,
   "swiat_rynki": 19,
   "energetyka_surowce": 7,
@@ -15,10 +15,32 @@
   "pozostale": 38
  },
  "duplicatesRemoved": 83,
- "total": 263,
+ "total": 266,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "16:26",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA GPW: Ostatnia sesja roku z lekką korektą indeksów dużych i średnich spółek",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449798",
+    "src": "bossa",
+    "flags": [
+     "prognoza"
+    ]
+   },
+   {
+    "time": "16:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na GPW: ostatnia sesja roku z lekką korektą WIG20 i mWIG40, sWIG80 rośnie",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/dzien-na-gpw-ostatnia-sesja-roku-z-lekka-korekta-wig20-i-mwig40-swig80-rosnie",
+    "src": "strefainwestorow",
+    "flags": [
+     "prognoza"
+    ]
+   },
    {
     "time": "14:32",
     "kind": "pap",
@@ -190,6 +212,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "16:26",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Plot Twist SA: Zawarcie umowy o dofinansowanie projektu VoxelBridge z Polską Agencją Przedsiębiorczości",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427492",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "16:22",
     "kind": "pap",
