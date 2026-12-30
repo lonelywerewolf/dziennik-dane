@@ -2,20 +2,20 @@
  "date": "2026-12-30",
  "counts": {
   "podsumowania": 14,
-  "wyniki": 3,
+  "wyniki": 4,
   "rekomendacje": 0,
-  "korporacyjne": 46,
+  "korporacyjne": 51,
   "makro_pl": 29,
-  "swiat_rynki": 18,
+  "swiat_rynki": 19,
   "energetyka_surowce": 7,
   "nieruchomosci": 0,
-  "fundusze_drobne": 12,
+  "fundusze_drobne": 14,
   "twoje_spolki": 3,
   "obserwowane": 1,
   "pozostale": 38
  },
- "duplicatesRemoved": 75,
- "total": 246,
+ "duplicatesRemoved": 83,
+ "total": 263,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -148,6 +148,17 @@
   ],
   "wyniki": [
    {
+    "time": "16:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ERSTE BANK POLSKA S.A.: Wpływ zmiany szacunku z tytułu ryzyka prawnego związanego z portfelem walutowych kredytów hipotecznych na wynik finansowy Erste Bank Polska S.A. za IV kwartał 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427488",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "14:13",
     "kind": "news",
     "ticker": null,
@@ -179,6 +190,55 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "16:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wpływ zmiany szacunku z tytułu ryzyka prawnego dot. kredytów hipot. na zysk Erste BP w IV kw. wynosi 421 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449796",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:19",
+    "kind": "news",
+    "ticker": null,
+    "title": "Erste Bank Polska: ryzyko prawne dot. kredytów hipotecznych obciąży zysk IV kw. 2026 r. o 421 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/erste-bank-polska-ryzyko-prawne-dot-kredytow-hipotecznych-obciazy-zysk-iv-kw",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "16:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Erste Bank Polska ocenia, że w IV kw. wpływ zmiany szacunku z tytułu ryzyka prawnego związanego z portfelem walutowych kredytów hipotecznych na zysk przed opodatkowaniem wynosi 421 mln zł - komunikat. (PAP Biznes)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449793",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "16:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Orlen sfinalizował nabycie akcji Grupy Azoty Polyolefins (opis)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449792",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "16:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF DYWIDENDA PLUS PORTFELOW FIZ: Publikacja prospektu informacyjnego serii A i B Beta ETF DYWIDENDA PLUS PFIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427486",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
    {
     "time": "15:55",
     "kind": "pap",
@@ -923,6 +983,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:06",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0597 USD i 172,23 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/euro-w-ebc-10597-usd-i-17223-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:38",
     "kind": "news",
     "ticker": null,
@@ -1152,6 +1221,24 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "16:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GENERALI OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449785",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:58",
+    "kind": "news",
+    "ticker": null,
+    "title": "OFE wartości jednostek rozrachunkowych z 2026.12.29",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/ofe-wartosci-jednostek-rozrachunkowych-z-20261229",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "14:56",
     "kind": "espi",
