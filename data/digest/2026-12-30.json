@@ -4,7 +4,7 @@
   "podsumowania": 12,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 23,
+  "korporacyjne": 26,
   "makro_pl": 18,
   "swiat_rynki": 13,
   "energetyka_surowce": 5,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 29
  },
- "duplicatesRemoved": 50,
- "total": 160,
+ "duplicatesRemoved": 51,
+ "total": 164,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -153,6 +153,28 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "13:52",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kogeneracja zawarła z NFOŚiGW umowę o dofinansowanie w formie pożyczki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449717",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:46",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KOGENERA: Zawarcie umowy o dofinansowanie w formie pożyczki z Narodowym Funduszem Ochrony Środowiska i Gospodarki Wodnej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427446",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "13:34",
     "kind": "espi",
     "ticker": null,
@@ -162,6 +184,15 @@
     "flags": [
      "akcjonariat"
     ]
+   },
+   {
+    "time": "13:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Małe spółki mogą być liderami hossy w 2027 r., sWIG80 może wzrosnąć o 20% – Ipopema PI",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/male-spolki-moga-byc-liderami-hossy-w-2027-r-swig80-moze-wzrosnac-o-20-ipopema",
+    "src": "strefainwestorow",
+    "flags": []
    },
    {
     "time": "13:23",
