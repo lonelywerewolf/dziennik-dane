@@ -4,18 +4,18 @@
   "podsumowania": 12,
   "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 10,
-  "makro_pl": 10,
+  "korporacyjne": 13,
+  "makro_pl": 11,
   "swiat_rynki": 8,
   "energetyka_surowce": 2,
   "nieruchomosci": 0,
-  "fundusze_drobne": 2,
+  "fundusze_drobne": 4,
   "twoje_spolki": 3,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 22
  },
- "duplicatesRemoved": 28,
- "total": 97,
+ "duplicatesRemoved": 29,
+ "total": 105,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -144,6 +144,40 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "12:21",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LABOCANNA S.A.: Zawarcie umowy objęcia akcji serii E przez Prezesa Zarządu Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-14671",
+    "src": "bossa",
+    "flags": [
+     "umowa",
+     "zarząd"
+    ]
+   },
+   {
+    "time": "12:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Proacta S.A.: Otrzymanie zawiadomień w trybie art. 69 ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427417",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:08",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDTECH SOLUTIONS S.A.: Wybór oferty Emitenta w postępowaniu o udzielenie zamówienia publicznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427413",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "11:21",
     "kind": "pap",
     "ticker": null,
@@ -249,6 +283,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA OŻARÓW MAZOWIECKI: Raport bieżący o uchwaleniu budżetu na 2027 rok",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427414",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:39",
     "kind": "espi",
@@ -416,12 +459,12 @@
   ],
   "energetyka_surowce": [
    {
-    "time": "11:21",
-    "kind": "pap",
+    "time": "11:56",
+    "kind": "news",
     "ticker": null,
-    "title": "Koszt częściowego przedłużenia pakietu „Ceny Paliwa Niżej” do 31 stycznia to ponad 1,2 mld zł - MF",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449653",
-    "src": "bossa",
+    "title": "Koszt częściowego przedłużenia pakietu „Ceny Paliwa Niżej” do 31 stycznia 2027 r. to ponad 1,2 mld zł – MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/koszt-czesciowego-przedluzenia-pakietu-ceny-paliwa-nizej-do-31-stycznia-2027-r",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -436,6 +479,24 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "12:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "OK ETF mWIG40TR+ PORTFELOWY FIZ: WANCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427416",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "UNIQA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449663",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:25",
     "kind": "pap",
@@ -488,6 +549,15 @@
   ],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:11",
+    "kind": "espi",
+    "ticker": null,
+    "title": "LABOCANNA S.A.: Podjęcie uchwały w sprawie sprzedaży lokali użytkowych tworzących Galerię Handlową FoxPark w Koszalinie oraz ustalenia minimalnej ceny ich sprzedaży",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427415",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:52",
     "kind": "espi",
