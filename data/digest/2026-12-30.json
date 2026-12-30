@@ -1,24 +1,33 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "podsumowania": 17,
+  "podsumowania": 18,
   "wyniki": 4,
   "rekomendacje": 0,
-  "korporacyjne": 58,
-  "makro_pl": 31,
+  "korporacyjne": 64,
+  "makro_pl": 35,
   "swiat_rynki": 20,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
-  "fundusze_drobne": 14,
+  "fundusze_drobne": 16,
   "twoje_spolki": 3,
   "obserwowane": 1,
-  "pozostale": 38
+  "pozostale": 42
  },
- "duplicatesRemoved": 86,
- "total": 281,
+ "duplicatesRemoved": 89,
+ "total": 301,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "WIG20 na zamknięciu wyniósł 4223,68 pkt (-0,26%)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449819",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "16:53",
     "kind": "skrot",
@@ -221,6 +230,67 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "17:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW zawiesza obrót obligacjami VEHIS FINANSE serii H na Catalyst – przedterminowy wykup",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/gpw-zawiesza-obrot-obligacjami-vehis-finanse-serii-h-na-catalyst-przedterminowy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie zawieszenia obrotu na Catalyst obligacjami na okaziciela serii H spółki VEHIS FINANSE sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449818",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kolejkowo: 160 000 akcji serii D zadebiutuje na NewConnect 8 stycznia 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/kolejkowo-160-000-akcji-serii-d-zadebiutuje-na-newconnect-8-stycznia-2027-r",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MPAY SA (28/2026) Odwołanie lub rezygnacja osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449814",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:24",
+    "kind": "news",
+    "ticker": null,
+    "title": "NWZ Polenergii upoważniło zarząd do emisji do 57,9 mln nowych akcji w ramach kapitału docelowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/nwz-polenergii-upowaznilo-zarzad-do-emisji-do-579-mln-nowych-akcji-w-ramach",
+    "src": "strefainwestorow",
+    "flags": [
+     "emisja",
+     "zarząd"
+    ]
+   },
+   {
+    "time": "17:09",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ENERGY S.A.: Zawarcie umowy na realizację zamówienia w zakresie kompensacji mocy biernej dla sektora publicznego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427497",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:06",
     "kind": "espi",
@@ -822,6 +892,42 @@
   ],
   "makro_pl": [
    {
+    "time": "17:30",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rynek obligacji korporacyjnych może mieć dobry początek 2027 r., ale dalsze miesiące niepewne – Michael/Ström DM",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/rynek-obligacji-korporacyjnych-moze-miec-dobry-poczatek-2027-r-ale-dalsze",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:29",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Początek '27 może być udany dla rynku obligacji korporacyjnych; dalsze miesiące niepewne - Michael / Ström DM",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449816",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Murapol wprowadza obligacje serii 1/2026 na Catalyst",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/murapol-wprowadza-obligacje-serii-12026-na-catalyst",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:27",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do alternatywnego systemu obrotu na Catalyst obligacji na okaziciela serii 1/2026 spółki MURAPOL",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449815",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "16:49",
     "kind": "news",
     "ticker": null,
@@ -1369,6 +1475,24 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "17:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wprowadzenia do obrotu na Głównym Rynku GPW certyfikatów inwestycyjnych serii 70 emitowanych przez FUNDUSZ DŁUGU KORPORACYJNEGO RENTIER FIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449811",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "GPW wprowadza do obrotu 207 848 certyfikatów inwestycyjnych serii 70 Funduszu Długu Korporacyjnego Rentier FIZ",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/gpw-wprowadza-do-obrotu-207-848-certyfikatow-inwestycyjnych-serii-70-funduszu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "16:03",
     "kind": "pap",
     "ticker": null,
@@ -1540,6 +1664,42 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:32",
+    "kind": "news",
+    "ticker": null,
+    "title": "Stawka Polonia spadła w środę do 3,3%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/stawka-polonia-spadla-w-srode-do-33",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "17:24",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GPW: w sprawie wyznaczenia pierwszego dnia notowania w alternatywnym systemie obrotu na rynku NewConnect akcji zwykłych na okaziciela serii D spółki KOLEJKOWO S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449813",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:16",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W styczniu ponad 5 mld zł w 106 naborach unijnych - MFiPR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449808",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MPAY S.A.: Zmiany w składzie Rady Nadzorczej Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427498",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:44",
     "kind": "news",
