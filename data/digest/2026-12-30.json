@@ -1,24 +1,42 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 31,
+  "korporacyjne": 32,
   "makro_pl": 25,
   "swiat_rynki": 13,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
   "fundusze_drobne": 8,
   "twoje_spolki": 3,
-  "obserwowane": 0,
+  "obserwowane": 1,
   "pozostale": 32
  },
- "duplicatesRemoved": 63,
- "total": 195,
+ "duplicatesRemoved": 66,
+ "total": 202,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "14:32",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Futures w USA rosną; minutes Fedu w centrum uwagi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449745",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:29",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: futures w USA rosną; inwestorzy czekają na minutes Fedu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/dzien-na-rynkach-futures-w-usa-rosna-inwestorzy-czekaja-na-minutes-fedu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "10:48",
     "kind": "news",
@@ -161,6 +179,15 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "14:29",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RAINBOW TOURS S.A.: Rozpoczęcie realizacji przez spółkę zależną White Olive A.E. inwestycji obejmującej warunkowe nabycie spółki akcyjnej prawa greckiego wraz z nieruchomością hotelową oraz kontynuacja rozbudowy hotelu własnego White Olive Premium Lindos; określenie przez Emitenta, jako podmiot dominujący, maksymalnej wysokości deklarowanego podwyższenia kapitału własnego spółki zależnej White Olive A.E.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427459",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:28",
     "kind": "espi",
@@ -989,7 +1016,19 @@
     ]
    }
   ],
-  "obserwowane": [],
+  "obserwowane": [
+   {
+    "time": "14:29",
+    "kind": "espi",
+    "ticker": "WAS",
+    "title": "WASKO S.A.: Informacja o podpisaniu umowy zakupu nieruchomości",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427458",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   }
+  ],
   "pozostale": [
    {
     "time": "14:15",
