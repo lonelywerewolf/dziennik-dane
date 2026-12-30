@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 42,
+  "korporacyjne": 46,
   "makro_pl": 29,
   "swiat_rynki": 18,
-  "energetyka_surowce": 6,
+  "energetyka_surowce": 7,
   "nieruchomosci": 0,
   "fundusze_drobne": 12,
   "twoje_spolki": 3,
   "obserwowane": 1,
   "pozostale": 38
  },
- "duplicatesRemoved": 73,
- "total": 239,
+ "duplicatesRemoved": 75,
+ "total": 246,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -179,6 +179,46 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "15:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Orlen sfinalizował nabycie akcji Grupy Azoty Polyolefins i stanie się jedynym właścicielem spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449783",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "15:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DGA: Lista akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu DGA S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427482",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "15:51",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GRUPA AZOTY SA: Zamknięcie transakcji dotyczącej Grupy Azoty Polyolefins. S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427481",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:49",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ORLEN S.A.: sfinalizował transakcję dotyczącą Grupy Azoty Polyolefins",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427480",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:46",
     "kind": "espi",
@@ -1046,6 +1086,15 @@
    }
   ],
   "energetyka_surowce": [
+   {
+    "time": "15:46",
+    "kind": "news",
+    "ticker": null,
+    "title": "Orlen przejął 100% akcji Grupy Azoty Polyolefins – zaangażowanie finansowe ok. 1,35 mld zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/orlen-przejal-100-akcji-grupy-azoty-polyolefins-zaangazowanie-finansowe-ok-135",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:10",
     "kind": "pap",
