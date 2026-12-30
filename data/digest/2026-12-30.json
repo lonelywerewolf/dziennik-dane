@@ -4,18 +4,18 @@
   "podsumowania": 14,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 32,
+  "korporacyjne": 36,
   "makro_pl": 25,
   "swiat_rynki": 13,
   "energetyka_surowce": 5,
   "nieruchomosci": 0,
-  "fundusze_drobne": 11,
+  "fundusze_drobne": 12,
   "twoje_spolki": 3,
   "obserwowane": 1,
   "pozostale": 32
  },
  "duplicatesRemoved": 66,
- "total": 205,
+ "total": 210,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -179,6 +179,47 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "15:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BGK planuje przeprowadzić w I kw. '27 r. sześć przetargów sprzedaży obligacji na Fundusz COVID-19",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449753",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KLON S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia na dzień 29 stycznia 2027r. wraz projektami uchwał.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427463",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BIOMAXIMA S.A.: Powiadomienie z art. 19 MAR transakcji nabycia akcji przez podmiot blisko związany z osobami sprawującymi funkcje zarządcze w BioMaxima S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427462",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
+    "time": "14:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEKPOL S.A.: Powołanie Członka Zarządu Spółki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427461",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "14:29",
     "kind": "espi",
@@ -912,6 +953,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "14:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF mWIG40TR PORTFELOWY FIZ: Publikacja prospektu informacyjnego serii A i B Beta ETF mWIG40TR PFIZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427464",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:49",
     "kind": "pap",
