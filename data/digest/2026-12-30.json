@@ -4,18 +4,18 @@
   "podsumowania": 11,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 4,
-  "makro_pl": 7,
+  "korporacyjne": 7,
+  "makro_pl": 8,
   "swiat_rynki": 5,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 1,
+  "fundusze_drobne": 2,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 11
+  "pozostale": 15
  },
- "duplicatesRemoved": 20,
- "total": 60,
+ "duplicatesRemoved": 21,
+ "total": 70,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -123,6 +123,38 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "10:23",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W ‘27 liderami hossy mogą być małe spółki; szansą dla GPW ożywienie rynku pierwotnego – Ipopema PI (wywiad)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449641",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ELEKTROTIM S.A.: Informacja o zawarciu umowy z PGE Energetyka Kolejowa na projekt i budowę Podstacji Trakcyjnej Osieck wraz z Rozdzielczym Punktem Zasilania Pilawa",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427401",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "10:04",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TOYA S.A.: Powiadomienie o transakcji na akcjach TOYA S.A. wykonywane przez osobę blisko związaną z osobami pełniącymi obowiązki zarządcze.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427399",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "insider"
+    ]
+   },
+   {
     "time": "10:00",
     "kind": "espi",
     "ticker": null,
@@ -164,6 +196,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:03",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Open Source w samorządach - przed nami nabór grantowy! (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449634",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:38",
     "kind": "pap",
@@ -289,6 +330,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "10:25",
+    "kind": "pap",
+    "ticker": null,
+    "title": "VIENNA PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449642",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:27",
     "kind": "espi",
     "ticker": null,
@@ -302,12 +352,48 @@
   "obserwowane": [],
   "pozostale": [
    {
+    "time": "10:17",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W '27 przyspieszenie wzrostu wartości polskiego eksportu artykułów rolno-spożywczych - PKO BP (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449640",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:16",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GOBARTO SA: GOBARTO S.A. – przedterminowa spłata kwoty kredytu przez podmiot zależny od Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427402",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AB S.A.: Zmiana terminu przekazania raportu okresowego za I kwartał roku obrotowego 2026/2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427400",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "09:50",
     "kind": "pap",
     "ticker": null,
     "title": "RCB: Rosyjski atak powietrzny na Ukrainie (komunikat)",
     "url": "https://bossa.pl/analizy/komunikaty#message-449632",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:44",
+    "kind": "news",
+    "ticker": null,
+    "title": "Liczba pracujących w Polsce może spaść o 2,1 mln (12,6%) do 2035 r. - PIE",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/liczba-pracujacych-w-polsce-moze-spasc-o-21-mln-126-do-2035-r-pie",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
