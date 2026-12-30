@@ -1,24 +1,33 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "podsumowania": 19,
+  "podsumowania": 20,
   "wyniki": 5,
   "rekomendacje": 0,
-  "korporacyjne": 71,
-  "makro_pl": 35,
+  "korporacyjne": 77,
+  "makro_pl": 36,
   "swiat_rynki": 20,
   "energetyka_surowce": 9,
   "nieruchomosci": 0,
   "fundusze_drobne": 17,
   "twoje_spolki": 3,
   "obserwowane": 1,
-  "pozostale": 47
+  "pozostale": 49
  },
- "duplicatesRemoved": 90,
- "total": 317,
+ "duplicatesRemoved": 95,
+ "total": 332,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:48",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: giełdy w Europie wzrosły; rynki oczekują na minutes Fedu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/dzien-na-rynkach-gieldy-w-europie-wzrosly-rynki-oczekuja-na-minutes-fedu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:38",
     "kind": "pap",
@@ -252,6 +261,71 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "18:30",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PolTREG planuje emisję nowych akcji i program motywacyjny na lata 2027-2029",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449845",
+    "src": "bossa",
+    "flags": [
+     "emisja"
+    ]
+   },
+   {
+    "time": "18:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MANGATA HOLDING SA: Zawiadomienie otrzymane od Jurasz Fundacja Rodzinna w trybie art. 69 ustawy o ofercie publicznej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427515",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "18:22",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DOM DEVELOPMENT S.A.: Informacja o transakcjach na akcjach Emitenta uzyskana w trybie art. 19 MAR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427514",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
+   {
+    "time": "18:15",
+    "kind": "pap",
+    "ticker": null,
+    "title": "GREEN LANES SA (38/2026) Zawarcie, zmiana treści, wypowiedzenie, rozwiązanie lub wygaśnięcie umowy o wykonywanie zadań Autoryzowanego Doradcy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449840",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "18:15",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CYFROWE CENTRUM SERWISOWE S.A.: Zawiadomienie w trybie art. 69 ustawy o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Ustawa o Ofercie) otrzymane od akcjonariusza, będącego członkiem zarządu Roberta Frączka",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427512",
+    "src": "bossa",
+    "flags": [
+     "zarząd",
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "18:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Transakcje pakietowe",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449835",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "18:03",
     "kind": "espi",
@@ -989,6 +1063,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "18:20",
+    "kind": "news",
+    "ticker": null,
+    "title": "Prezydent Karol Nawrocki powołał Jarosława Kujawskiego na członka RPP",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/prezydent-karol-nawrocki-powolal-jaroslawa-kujawskiego-na-czlonka-rpp",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:30",
     "kind": "news",
@@ -1772,11 +1855,29 @@
   ],
   "pozostale": [
    {
-    "time": "18:04",
-    "kind": "pap",
+    "time": "18:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Diagnostyka zawiąże na koniec 2026 r. rezerwę w wys. ok. 133,96 mln zł na poczet zobowiązań podatkowych",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/diagnostyka-zawiaze-na-koniec-2026-r-rezerwe-w-wys-ok-13396-mln-zl-na-poczet",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:15",
+    "kind": "news",
     "ticker": null,
     "title": "Zamknięcia na giełdach w Europie (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449834",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/zamkniecia-na-gieldach-w-europie-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "18:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "AGORA: Wniesienie przez spółki zależne Agora S.A. pozwu o zapłatę przeciwko Meta Platforms Ireland Limited i Facebook Poland sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427511",
     "src": "bossa",
     "flags": []
    },
