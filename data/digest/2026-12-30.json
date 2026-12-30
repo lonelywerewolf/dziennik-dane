@@ -1,8 +1,8 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "podsumowania": 18,
-  "wyniki": 4,
+  "podsumowania": 19,
+  "wyniki": 5,
   "rekomendacje": 0,
   "korporacyjne": 64,
   "makro_pl": 35,
@@ -12,13 +12,24 @@
   "fundusze_drobne": 16,
   "twoje_spolki": 3,
   "obserwowane": 1,
-  "pozostale": 42
+  "pozostale": 45
  },
  "duplicatesRemoved": 89,
- "total": 301,
+ "total": 306,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania ciągłe - podsumowanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449823",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:32",
     "kind": "pap",
@@ -187,6 +198,17 @@
    }
   ],
   "wyniki": [
+   {
+    "time": "17:36",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Diagnostyka S.A.: Otrzymanie wyniku kontroli od Naczelnika Małopolskiego Urzędu Celno-Skarbowego w Krakowie i utworzenie rezerwy",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427502",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
    {
     "time": "16:12",
     "kind": "espi",
@@ -1664,6 +1686,33 @@
    }
   ],
   "pozostale": [
+   {
+    "time": "17:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W '26 regiony miały do rozliczenia ok. 8 mld euro funduszy UE, a rozliczyły ok. 10 mld euro - MFiPR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449822",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "STALEXPORT AUTOSTRADY: Zawiadomienie o zmniejszeniu stanu posiadania akcji Emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427501",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "17:33",
+    "kind": "news",
+    "ticker": null,
+    "title": "Polskie regiony rozliczyły ponad 10 mld euro z funduszy UE w 2026 r., spełniając zasadę n+3 z nadwyżką – MFiPR",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261230/polskie-regiony-rozliczyly-ponad-10-mld-euro-z-funduszy-ue-w-2026-r-spelniajac",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "17:32",
     "kind": "news",
