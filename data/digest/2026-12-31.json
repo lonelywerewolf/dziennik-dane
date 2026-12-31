@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "podsumowania": 4,
+  "podsumowania": 6,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 3,
@@ -15,16 +15,34 @@
   "pozostale": 3
  },
  "duplicatesRemoved": 9,
- "total": 26,
+ "total": 28,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "07:20",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Azji na giełdach małe obroty w ostatnim dniu 2026 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449883",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "07:03",
     "kind": "news",
     "ticker": null,
     "title": "Kalendarium rynku NewConnect 2026-12-31",
     "url": "https://strefainwestorow.pl/wiadomosci/20261231/kalendarium-rynku-newconnect-2026-12-31",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: małe obroty w Azji w ostatnim dniu 2026 r. – ryzyka ceł i konfliktu w Iranie ciążą na perspektywach 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/dzien-na-rynkach-male-obroty-w-azji-w-ostatnim-dniu-2026-r-ryzyka-cel-i",
     "src": "strefainwestorow",
     "flags": []
    },
