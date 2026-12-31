@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "podsumowania": 3,
+  "podsumowania": 4,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 3,
-  "makro_pl": 0,
+  "makro_pl": 1,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
@@ -15,10 +15,19 @@
   "pozostale": 1
  },
  "duplicatesRemoved": 2,
- "total": 9,
+ "total": 11,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "06:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przegląd prasy gospodarczej w czwartek, 31 grudnia",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449875",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "06:00",
     "kind": "pap",
@@ -84,7 +93,17 @@
     ]
    }
   ],
-  "makro_pl": [],
+  "makro_pl": [
+   {
+    "time": "06:15",
+    "kind": "news",
+    "ticker": null,
+    "title": "Trump podpisał ustawę zakazującą sprzedaży chińskich samochodów",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/trump-podpisal-ustawe-zakazujaca-sprzedazy-chinskich-samochodow",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
   "swiat_rynki": [],
   "energetyka_surowce": [],
   "nieruchomosci": [],
