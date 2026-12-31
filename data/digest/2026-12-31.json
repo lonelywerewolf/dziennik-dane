@@ -1,10 +1,10 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "podsumowania": 9,
+  "podsumowania": 11,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 24,
+  "korporacyjne": 25,
   "makro_pl": 22,
   "swiat_rynki": 9,
   "energetyka_surowce": 1,
@@ -15,10 +15,28 @@
   "pozostale": 32
  },
  "duplicatesRemoved": 55,
- "total": 164,
+ "total": 167,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "14:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: Futures w USA spadają; w Europie niewielkie zmiany indeksów na zamknięciu",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449997",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "14:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: futures w USA spadają – cła na miedź i obawy o eskalację z Iranem",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/dzien-na-rynkach-futures-w-usa-spadaja-cla-na-miedz-i-obawy-o-eskalacje-z",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:38",
     "kind": "pap",
@@ -136,6 +154,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "14:54",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DITIX S.A.: Nabycie akcji własnych przez emitenta.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427593",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "14:15",
     "kind": "espi",
