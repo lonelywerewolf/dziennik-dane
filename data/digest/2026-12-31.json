@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "podsumowania": 7,
+  "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 3,
-  "makro_pl": 9,
+  "makro_pl": 12,
   "swiat_rynki": 3,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
@@ -14,11 +14,29 @@
   "obserwowane": 0,
   "pozostale": 6
  },
- "duplicatesRemoved": 11,
- "total": 40,
+ "duplicatesRemoved": 13,
+ "total": 47,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "09:38",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA RYNKACH: W Europie na giełdach wahania wskaźników",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449893",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:37",
+    "kind": "news",
+    "ticker": null,
+    "title": "Dzień na rynkach: w Europie wahania indeksów, spółki miedziowe mocno w górę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/dzien-na-rynkach-w-europie-wahania-indeksow-spolki-miedziowe-mocno-w-gore",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "09:13",
     "kind": "pap",
@@ -122,6 +140,24 @@
   ],
   "makro_pl": [
    {
+    "time": "10:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W grudniu inflacja bazowa utrzymała się przy 3,2 proc., brak efektów drugiej rundy - PKO BP (opinia)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449895",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Liczba pracujących w gospodarce narodowej w końcu lipca 2026 r. spadła o 0,1% rdr - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/liczba-pracujacych-w-gospodarce-narodowej-w-koncu-lipca-2026-r-spadla-o-01-rdr",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "09:34",
     "kind": "pap",
     "ticker": null,
@@ -137,6 +173,15 @@
     "title": "MIASTO USTKA: Raport bieżący o uchwaleniu budżetu",
     "url": "https://bossa.pl/analizy/komunikaty#message-427530",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "09:16",
+    "kind": "news",
+    "ticker": null,
+    "title": "Inflacja CPI w grudniu wyniosła 3,2% rdr i 0,1% mdm - GUS",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/inflacja-cpi-w-grudniu-wyniosla-32-rdr-i-01-mdm-gus",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -249,12 +294,12 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "09:31",
-    "kind": "pap",
+    "time": "09:42",
+    "kind": "news",
     "ticker": null,
     "title": "Koleją przewieziono w listopadzie 41,2 mln pasażerów, o 7,5 proc. więcej rdr - UTK",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449891",
-    "src": "bossa",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/koleja-przewieziono-w-listopadzie-412-mln-pasazerow-o-75-proc-wiecej-rdr-utk",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
