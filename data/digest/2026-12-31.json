@@ -4,7 +4,7 @@
   "podsumowania": 9,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 15,
+  "korporacyjne": 17,
   "makro_pl": 22,
   "swiat_rynki": 6,
   "energetyka_surowce": 1,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 21
+  "pozostale": 23
  },
  "duplicatesRemoved": 39,
- "total": 121,
+ "total": 125,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -126,6 +126,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "13:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Internity chce wypłacić 0,26 zł dywidendy na akcję",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449959",
+    "src": "bossa",
+    "flags": [
+     "dywidenda"
+    ]
+   },
+   {
     "time": "12:58",
     "kind": "espi",
     "ticker": null,
@@ -144,6 +155,17 @@
     "url": "https://bossa.pl/analizy/komunikaty#message-427560",
     "src": "bossa",
     "flags": []
+   },
+   {
+    "time": "12:27",
+    "kind": "news",
+    "ticker": null,
+    "title": "Internity chce wypłacić dywidendę",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/internity-chce-wyplacic-dywidende",
+    "src": "strefainwestorow",
+    "flags": [
+     "dywidenda"
+    ]
    },
    {
     "time": "12:22",
@@ -606,6 +628,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:12",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Cyfryzacja w 2026 roku. Nowe usługi, większe bezpieczeństwo i inwestycje w przyszłość (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449961",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "mBank S.A.: Ujęcie kosztów ryzyka prawnego związanego z kredytami walutowymi",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427572",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:02",
     "kind": "espi",
