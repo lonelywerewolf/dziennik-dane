@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 9,
-  "makro_pl": 19,
+  "korporacyjne": 12,
+  "makro_pl": 21,
   "swiat_rynki": 5,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 15
+  "pozostale": 18
  },
- "duplicatesRemoved": 27,
- "total": 90,
+ "duplicatesRemoved": 28,
+ "total": 99,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -117,6 +117,35 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "12:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "INTERNITY S.A.: Ogłoszenie o zwołaniu Nadzwyczajnego Walnego Zgromadzenia Akcjonariuszy na dzień 28 stycznia 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427558",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "12:11",
+    "kind": "news",
+    "ticker": null,
+    "title": "Wartość transakcji na rynku wtórnym obligacji skarbowych w listopadzie spadła o 0,3% mdm - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/wartosc-transakcji-na-rynku-wtornym-obligacji-skarbowych-w-listopadzie-spadla-o",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wartość transakcji na rynku wtórnym SPW w listopadzie spadła 0,3 proc. mdm - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449937",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:03",
     "kind": "news",
     "ticker": null,
@@ -211,6 +240,24 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:09",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Udział banków w zadłużeniu w SPW na koniec listopada wzrósł do 53,0 proc. - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449936",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:07",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Udział inwestorów zagranicznych w SPW w listopadzie spadł o 0,8 mld zł do 220,8 mld zł - MF",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449934",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:43",
     "kind": "pap",
@@ -483,6 +530,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "12:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Medicalgorithmics zebrał zapisy na ponad 80 proc. akcji serii R o wartości 16,87 mln zł",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449939",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Udział banków w zadłużeniu w Skarbowych Papierach Wartościowych na koniec listopada wzrósł do 53,0% - MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/udzial-bankow-w-zadluzeniu-w-skarbowych-papierach-wartosciowych-na-koniec",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "12:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Udział inwestorów zagranicznych w Skarbowych Papierach Wartościowych w listopadzie spadł o 0,8 mld zł do 220,8 mld zł – MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/udzial-inwestorow-zagranicznych-w-skarbowych-papierach-wartosciowych-w",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "11:55",
     "kind": "espi",
