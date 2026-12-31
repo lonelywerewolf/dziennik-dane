@@ -1,10 +1,10 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "podsumowania": 0,
+  "podsumowania": 3,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 2,
+  "korporacyjne": 3,
   "makro_pl": 0,
   "swiat_rynki": 0,
   "energetyka_surowce": 0,
@@ -12,16 +12,55 @@
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 0
+  "pozostale": 1
  },
  "duplicatesRemoved": 2,
- "total": 4,
+ "total": 9,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
-  "podsumowania": [],
+  "podsumowania": [
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku kapitałowego GPW 2026-12-31",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449873",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium rynku NewConnect 2026-12-31",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449872",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Kalendarium spółek z WIG30 2026-12-31",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449871",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "06:08",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449874",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "02:17",
     "kind": "espi",
@@ -52,6 +91,16 @@
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
-  "pozostale": []
+  "pozostale": [
+   {
+    "time": "06:00",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-31",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449870",
+    "src": "bossa",
+    "flags": []
+   }
+  ]
  }
 }
