@@ -2,20 +2,20 @@
  "date": "2026-12-31",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 0,
+  "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 5,
-  "makro_pl": 15,
+  "korporacyjne": 6,
+  "makro_pl": 19,
   "swiat_rynki": 5,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 3,
+  "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 13
+  "pozostale": 15
  },
- "duplicatesRemoved": 20,
- "total": 71,
+ "duplicatesRemoved": 24,
+ "total": 84,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -101,9 +101,32 @@
     "flags": []
    }
   ],
-  "wyniki": [],
+  "wyniki": [
+   {
+    "time": "11:38",
+    "kind": "espi",
+    "ticker": null,
+    "title": "MEDICALGORITHMICS S.A.: Wyniki zapisów podstawowych i dodatkowych na akcje serii R",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427548",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   }
+  ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "11:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "RRH Group S.A.: Podpisanie umowy wstępnej do umowy podwykonawczej, w zakresie realizacji prac przygotowawczych do prac budowlanych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427555",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:12",
     "kind": "espi",
@@ -162,6 +185,33 @@
   ],
   "makro_pl": [
    {
+    "time": "11:54",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Tabela kursów średnich NBP nr 253/A/NBP/2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449927",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:43",
+    "kind": "pap",
+    "ticker": null,
+    "title": "INTERNITY SA (17/2026) Informacje o walnym zgromadzeniu - zwołanie WZ z projektami uchwał, zmiany w porządku obrad WZ",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449921",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA MIEJSKA PRZEMYŚL: Raport bieżący z uchwalenia budżetu Miasta Przemyśla na rok 2027.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427547",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:40",
     "kind": "espi",
     "ticker": null,
@@ -186,6 +236,15 @@
     "title": "Stabilizacja CPI w grudniu i działania osłonowe wspierają scenariusz stabilizacji stóp proc. - ING (opinia)",
     "url": "https://bossa.pl/analizy/komunikaty#message-449896",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Inflacja CPI w grudniu stabilna – ING spodziewa się braku zmian stóp NBP przez cały 2027 r.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/inflacja-cpi-w-grudniu-stabilna-ing-spodziewa-sie-braku-zmian-stop-nbp-przez",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
@@ -358,6 +417,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "11:55",
+    "kind": "pap",
+    "ticker": null,
+    "title": "PKO BP BANKOWY OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449929",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:57",
     "kind": "espi",
     "ticker": null,
@@ -388,6 +456,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:55",
+    "kind": "espi",
+    "ticker": null,
+    "title": "UniCredit: ARTICLES OF ASSOCIATION",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427554",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BENEFIT SYSTEMS S.A.: Objęcie akcji serii G Spółki w wykonaniu praw z warrantów subskrypcyjnych serii N i K2 w ramach Programu Motywacyjnego",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427552",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "11:19",
     "kind": "espi",
