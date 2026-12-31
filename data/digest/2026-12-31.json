@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 3,
-  "makro_pl": 14,
-  "swiat_rynki": 4,
+  "korporacyjne": 4,
+  "makro_pl": 15,
+  "swiat_rynki": 5,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 0,
+  "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 6
+  "pozostale": 10
  },
  "duplicatesRemoved": 14,
- "total": 51,
+ "total": 61,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -105,6 +105,17 @@
   "rekomendacje": [],
   "korporacyjne": [
    {
+    "time": "10:43",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TECH ROBOTICS SA: Zawarcie umowy nabycia infrastruktury produkcyjnej na potrzeby Centrum Uzbrajania Dronów",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427533",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
     "time": "06:08",
     "kind": "pap",
     "ticker": null,
@@ -139,6 +150,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "10:40",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA NIEPOŁOMICE: Uchwalenie budżetu Gminy Niepołomice na rok 2027",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427532",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:24",
     "kind": "pap",
@@ -268,6 +288,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "10:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Chiny zapowiadają obronę interesów kraju po decyzji USA o zakazie chińskich aut",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449899",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "10:19",
     "kind": "pap",
     "ticker": null,
@@ -316,10 +345,74 @@
    }
   ],
   "nieruchomosci": [],
-  "fundusze_drobne": [],
+  "fundusze_drobne": [
+   {
+    "time": "10:57",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FUNDUSZ DŁUGU KORPORACYJNEGO RENTIER FIZ: ZWCI-E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427537",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "FUNDUSZ DŁUGU KORPORACYJNEGO RENTIER FIZ: RB_FI_E_30.04.18",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427536",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BETA ETF WIG20TR PORTFELOWY FIZ: Raport bieżący nr 263 / 2026",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427534",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "10:53",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - SONIA",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449905",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GMINA NIEPOŁOMICE: Określenie terminu przekazania raportu rocznego za 2026 rok.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427535",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MC: Rok Wirtualnego asystenta w mObywatelu. O co najczęściej pytają Polacy? (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449903",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "10:35",
+    "kind": "espi",
+    "ticker": null,
+    "title": "ICE CODE GAMES S.A.: Zawarcie kolejnych umów dotyczących objęcia i pokrycia akcji serii L w drodze konwersji pożyczki",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427531",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "09:42",
     "kind": "news",
