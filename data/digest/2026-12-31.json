@@ -4,7 +4,7 @@
   "podsumowania": 9,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 4,
+  "korporacyjne": 5,
   "makro_pl": 15,
   "swiat_rynki": 5,
   "energetyka_surowce": 1,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 3,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 10
+  "pozostale": 13
  },
- "duplicatesRemoved": 15,
- "total": 62,
+ "duplicatesRemoved": 17,
+ "total": 68,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -104,6 +104,17 @@
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "11:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TELESTO S.A.: Zawarcie z Telesto Sp. z o.o. aneksu do umowy przedwstępnej udzielenia licencji",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427539",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "10:43",
     "kind": "espi",
@@ -377,6 +388,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "11:19",
+    "kind": "espi",
+    "ticker": null,
+    "title": "CI GAMES S.E.: Zakończenie procesu przeglądu opcji strategicznych",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427543",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:13",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Wskaźniki referencyjne - EURIBOR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449911",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "11:13",
+    "kind": "espi",
+    "ticker": null,
+    "title": "YARRL S.A.: Podpisanie dwóch umów ramowych z Aplikacje Krytyczne Sp. z o.o. z siedzibą w Warszawie na świadczenie kompleksowych usług z zakresu zapewnienia zasobów ludzkich z branży IT",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427540",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "10:53",
     "kind": "pap",
