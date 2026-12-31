@@ -4,7 +4,7 @@
   "podsumowania": 9,
   "wyniki": 2,
   "rekomendacje": 0,
-  "korporacyjne": 14,
+  "korporacyjne": 15,
   "makro_pl": 22,
   "swiat_rynki": 6,
   "energetyka_surowce": 1,
@@ -12,10 +12,10 @@
   "fundusze_drobne": 6,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 20
+  "pozostale": 21
  },
- "duplicatesRemoved": 38,
- "total": 118,
+ "duplicatesRemoved": 39,
+ "total": 121,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -125,6 +125,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:58",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Liftero S.A.: Powiadomienia o transakcji na akcjach Spółki otrzymane w trybie art. 19 MAR.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427570",
+    "src": "bossa",
+    "flags": [
+     "insider"
+    ]
+   },
    {
     "time": "12:31",
     "kind": "espi",
@@ -595,6 +606,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:02",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Liftero S.A.: Zawiadomienia o zmianie udziału w ogólnej liczbie głosów w Spółce.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427571",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "12:34",
     "kind": "pap",
