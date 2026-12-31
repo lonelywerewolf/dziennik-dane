@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "podsumowania": 11,
+  "podsumowania": 12,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 26,
-  "makro_pl": 23,
+  "korporacyjne": 28,
+  "makro_pl": 27,
   "swiat_rynki": 10,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
@@ -14,11 +14,20 @@
   "obserwowane": 0,
   "pozostale": 33
  },
- "duplicatesRemoved": 56,
- "total": 176,
+ "duplicatesRemoved": 59,
+ "total": 186,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "15:37",
+    "kind": "pap",
+    "ticker": null,
+    "title": "DZIEŃ NA FX/FI: Kurs EUR/PLN kończy rok przy 4,44, a USD/PLN ok. 4,20",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450007",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "14:55",
     "kind": "pap",
@@ -154,6 +163,28 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "15:52",
+    "kind": "espi",
+    "ticker": null,
+    "title": "PKP CARGO S.A. W RESTRUKTURYZACJI: Zawarcie umowy z PGE Energetyka Kolejowa S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427598",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "15:40",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Euvic chce przejąć kontrolę nad spółką yarrl, ogłosi wezwanie",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450008",
+    "src": "bossa",
+    "flags": [
+     "wezwanie"
+    ]
+   },
    {
     "time": "15:15",
     "kind": "espi",
@@ -429,6 +460,42 @@
   ],
   "makro_pl": [
    {
+    "time": "15:45",
+    "kind": "espi",
+    "ticker": null,
+    "title": "KEMBERTON Sp. z o.o.: Przedterminowy całościowy wykup obligacji serii K1",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427597",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "15:38",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kurs EUR/PLN kończy rok przy 4,44, a USD/PLN ok. 4,20",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/kurs-eurpln-konczy-rok-przy-444-usdpln-ok-420",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:36",
+    "kind": "news",
+    "ticker": null,
+    "title": "KNF zgodziła się na zaliczenie obligacji Pekao o wartości 500 mln zł do kapitału Tier I – TCR wzrośnie o ok. 0,3 p.p.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/knf-zgodzila-sie-na-zaliczenie-obligacji-pekao-o-wartosci-500-mln-zl-do",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "15:35",
+    "kind": "pap",
+    "ticker": null,
+    "title": "KNF zgodziła się na zakwalifikowanie obligacji Pekao jako instrumentów dodatkowych w kapitale Tier I",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450006",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:24",
     "kind": "espi",
     "ticker": null,
@@ -638,12 +705,12 @@
   ],
   "swiat_rynki": [
    {
-    "time": "15:33",
-    "kind": "pap",
+    "time": "15:15",
+    "kind": "news",
     "ticker": null,
-    "title": "Po otwarciu sesji DJI spada o 0,4 proc., a S&P500 traci 0,3 proc.",
-    "url": "https://bossa.pl/analizy/komunikaty#message-450005",
-    "src": "bossa",
+    "title": "Po otwarciu sesji DJI spada o 0,4%, a S&P500 traci 0,3%",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/po-otwarciu-sesji-dji-spada-o-04-sp500-traci-03",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
