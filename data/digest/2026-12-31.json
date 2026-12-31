@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 31,
-  "makro_pl": 27,
+  "makro_pl": 28,
   "swiat_rynki": 11,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 13,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 35
+  "pozostale": 36
  },
- "duplicatesRemoved": 67,
- "total": 201,
+ "duplicatesRemoved": 69,
+ "total": 205,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -502,6 +502,15 @@
   ],
   "makro_pl": [
    {
+    "time": "18:07",
+    "kind": "espi",
+    "ticker": null,
+    "title": "GHELAMCO INVEST SP. Z O.O.: Przedterminowy całościowy wykup obligacji serii K1 przez Kemberton sp. z o.o.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427609",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "15:45",
     "kind": "espi",
     "ticker": null,
@@ -982,6 +991,17 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "18:12",
+    "kind": "espi",
+    "ticker": null,
+    "title": "Lichthund S.A.: Zawiadomienie o przekroczeniu progu w znacznych pakietach akcji Lichthund Spółka Akcyjna",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427611",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
    {
     "time": "17:39",
     "kind": "pap",
