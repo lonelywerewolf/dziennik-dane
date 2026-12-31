@@ -2,20 +2,20 @@
  "date": "2026-12-31",
  "counts": {
   "podsumowania": 9,
-  "wyniki": 2,
+  "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 17,
+  "korporacyjne": 22,
   "makro_pl": 22,
-  "swiat_rynki": 6,
+  "swiat_rynki": 8,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 6,
+  "fundusze_drobne": 8,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 24
+  "pozostale": 27
  },
- "duplicatesRemoved": 40,
- "total": 127,
+ "duplicatesRemoved": 49,
+ "total": 149,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -103,6 +103,17 @@
   ],
   "wyniki": [
    {
+    "time": "13:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "MS: Konkurs na pomoc postpenitencjarną - znamy pierwsze wyniki dla ośmiu okręgów (komunikat)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449973",
+    "src": "bossa",
+    "flags": [
+     "wyniki"
+    ]
+   },
+   {
     "time": "12:34",
     "kind": "pap",
     "ticker": null,
@@ -125,6 +136,59 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "13:56",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROTEL S.A.: Treść uchwał podjętych na Nadzwyczajnym Zgromadzeniu Akcjonariuszy Eurotel S.A. w dniu 31 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427583",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:53",
+    "kind": "espi",
+    "ticker": null,
+    "title": "EUROTEL S.A.: Wykaz akcjonariuszy posiadających, co najmniej 5% ogólnej liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu Akcjonariuszy w dniu 31 grudnia 2026 roku.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427581",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:48",
+    "kind": "espi",
+    "ticker": null,
+    "title": "TECH ROBOTICS SA: Zwołanie Nadzwyczajnego Walnego Zgromadzenia na dzień 27 stycznia 2027 roku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427579",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:47",
+    "kind": "espi",
+    "ticker": null,
+    "title": "A.P.N. PROMISE S.A.: Kwartalne podsumowanie umów wykonawczych zawartych w ramach umowy ramowej na dostarczenie oprogramowania dla organizacji administracji publicznej, państwowej i samorządowej, w szczególności centralnych organów administracji państwowej i innych organów administracji państwowej, regionów, gmin i organizacji, na które mają one wpływ w ramach postępowania prowadzonego przez Ministerstwo Spraw Wewnętrznych Republiki Czeskiej.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427578",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
+   {
+    "time": "13:28",
+    "kind": "news",
+    "ticker": null,
+    "title": "Strata banków przy 50% zamianie WIBOR na POLSTR w umowach kredytowych wyniosłaby 3,6 mld zł – MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/strata-bankow-przy-50-zamianie-wibor-na-polstr-w-umowach-kredytowych-wynioslaby",
+    "src": "strefainwestorow",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:07",
     "kind": "pap",
@@ -503,6 +567,26 @@
   ],
   "swiat_rynki": [
    {
+    "time": "13:58",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Po 4 stycznia znaczne podwyżki paliw w detalu po okrojeniu CPN - e-petrol",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449980",
+    "src": "bossa",
+    "flags": [
+     "akcjonariat"
+    ]
+   },
+   {
+    "time": "13:51",
+    "kind": "news",
+    "ticker": null,
+    "title": "Po 4 stycznia podwyżki cen paliw w detalu po okrojeniu pakietu CPN – e-petrol",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/po-4-stycznia-podwyzki-cen-paliw-w-detalu-po-okrojeniu-pakietu-cpn-e-petrol",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "12:17",
     "kind": "news",
     "ticker": null,
@@ -571,6 +655,24 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "13:49",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE POCZTYLION wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449975",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "OFE PZU wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449974",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:43",
     "kind": "espi",
     "ticker": null,
@@ -628,6 +730,33 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "13:59",
+    "kind": "espi",
+    "ticker": null,
+    "title": "DEFENCE.HUB S.A.: Przedłużenie terminu realizacji zlecenia na wykonanie projektu z Seraphim Defence Systems P.S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427584",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:48",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - POLSTR",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449972",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "13:47",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Indeksy transakcyjne - WIRON",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449969",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "13:12",
     "kind": "pap",
