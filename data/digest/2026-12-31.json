@@ -5,44 +5,44 @@
   "wyniki": 0,
   "rekomendacje": 0,
   "korporacyjne": 3,
-  "makro_pl": 1,
-  "swiat_rynki": 0,
-  "energetyka_surowce": 0,
+  "makro_pl": 5,
+  "swiat_rynki": 1,
+  "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 2
+  "pozostale": 3
  },
- "duplicatesRemoved": 2,
- "total": 12,
+ "duplicatesRemoved": 9,
+ "total": 26,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kalendarium rynku NewConnect 2026-12-31",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/kalendarium-rynku-newconnect-2026-12-31",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:53",
+    "kind": "news",
+    "ticker": null,
+    "title": "Kalendarium rynku kapitałowego GPW 2026-12-31",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/kalendarium-rynku-kapitalowego-gpw-2026-12-31",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:22",
     "kind": "pap",
     "ticker": null,
     "title": "Przegląd prasy gospodarczej w czwartek, 31 grudnia",
     "url": "https://bossa.pl/analizy/komunikaty#message-449875",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "06:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Kalendarium rynku kapitałowego GPW 2026-12-31",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449873",
-    "src": "bossa",
-    "flags": []
-   },
-   {
-    "time": "06:00",
-    "kind": "pap",
-    "ticker": null,
-    "title": "Kalendarium rynku NewConnect 2026-12-31",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449872",
     "src": "bossa",
     "flags": []
    },
@@ -95,6 +95,42 @@
   ],
   "makro_pl": [
    {
+    "time": "06:52",
+    "kind": "news",
+    "ticker": null,
+    "title": "Chiński PMI w usługach w grudniu 2026 r.: 50,0 pkt. – powyżej konsensusu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/chinski-pmi-w-uslugach-w-grudniu-2026-r-500-pkt-powyzej-konsensusu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "W Chinach indeks PMI w usługach w XII: 50,0 pkt. Konsensus: 49,7 pkt.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449882",
+    "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "06:45",
+    "kind": "news",
+    "ticker": null,
+    "title": "Indeks PMI w Chinach w przemyśle w XII: 49,5 pkt. Konsensus: 49,5 pkt.",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/indeks-pmi-w-chinach-w-przemysle-w-xii-495-pkt-konsensus-495-pkt",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Rentowności obligacji wybranych państw (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/rentownosci-obligacji-wybranych-panstw-tabela",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "06:15",
     "kind": "news",
     "ticker": null,
@@ -104,29 +140,58 @@
     "flags": []
    }
   ],
-  "swiat_rynki": [],
-  "energetyka_surowce": [],
+  "swiat_rynki": [
+   {
+    "time": "06:41",
+    "kind": "news",
+    "ticker": null,
+    "title": "Najważniejsze indeksy giełdowe w Azji",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/najwazniejsze-indeksy-gieldowe-w-azji",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ],
+  "energetyka_surowce": [
+   {
+    "time": "06:41",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Notowania metali bazowych, węgla i paliw (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449878",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "06:38",
+    "time": "07:03",
+    "kind": "news",
+    "ticker": null,
+    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-31",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/przewidywane-najwazniejsze-wydarzenia-gospodarcze-2026-12-31",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "06:43",
     "kind": "pap",
     "ticker": null,
-    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449876",
+    "title": "Wskaźniki referencyjne ON na wybranych rynkach rozwiniętych (tabela)",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449880",
     "src": "bossa",
     "flags": []
    },
    {
-    "time": "06:00",
-    "kind": "pap",
+    "time": "06:28",
+    "kind": "news",
     "ticker": null,
-    "title": "Przewidywane najważniejsze wydarzenia gospodarcze 2026-12-31",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449870",
-    "src": "bossa",
+    "title": "Zamknięcia na giełdach w Ameryce Północnej i Południowej (tabela)",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/zamkniecia-na-gieldach-w-ameryce-polnocnej-i-poludniowej-tabela",
+    "src": "strefainwestorow",
     "flags": []
    }
   ]
