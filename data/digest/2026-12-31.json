@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 1,
   "rekomendacje": 0,
-  "korporacyjne": 12,
-  "makro_pl": 21,
-  "swiat_rynki": 5,
+  "korporacyjne": 13,
+  "makro_pl": 22,
+  "swiat_rynki": 6,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 4,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 18
+  "pozostale": 19
  },
- "duplicatesRemoved": 28,
- "total": 99,
+ "duplicatesRemoved": 31,
+ "total": 106,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -116,6 +116,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "BRAINSCAN SA (18/2026) Powołanie osoby zarządzającej lub nadzorującej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449941",
+    "src": "bossa",
+    "flags": [
+     "zarząd"
+    ]
+   },
    {
     "time": "12:12",
     "kind": "espi",
@@ -240,6 +251,15 @@
    }
   ],
   "makro_pl": [
+   {
+    "time": "12:26",
+    "kind": "news",
+    "ticker": null,
+    "title": "Stan środków na rachunkach budżetowych na koniec grudnia wyniesie ok. 235 mld zł – MF",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/stan-srodkow-na-rachunkach-budzetowych-na-koniec-grudnia-wyniesie-ok-235-mld-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "12:09",
     "kind": "pap",
@@ -432,6 +452,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "12:17",
+    "kind": "news",
+    "ticker": null,
+    "title": "Nowe ceny maksymalne paliw na 1-4 stycznia 2027 r. – podwyżki benzyny i oleju napędowego",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/nowe-ceny-maksymalne-paliw-na-1-4-stycznia-2027-r-podwyzki-benzyny-i-oleju",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "10:33",
     "kind": "pap",
     "ticker": null,
@@ -531,12 +560,21 @@
   "obserwowane": [],
   "pozostale": [
    {
-    "time": "12:14",
+    "time": "12:23",
     "kind": "pap",
     "ticker": null,
-    "title": "Medicalgorithmics zebrał zapisy na ponad 80 proc. akcji serii R o wartości 16,87 mln zł",
-    "url": "https://bossa.pl/analizy/komunikaty#message-449939",
+    "title": "Cena maksymalna w dniach 1-4 stycznia dla benzyny Pb95 wyniesie 5,96 zł/l, dla ON 6,85 zł/l",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449942",
     "src": "bossa",
+    "flags": []
+   },
+   {
+    "time": "12:12",
+    "kind": "news",
+    "ticker": null,
+    "title": "Medicalgorithmics zebrał zapisy na ponad 80% akcji serii R o wartości 16,87 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/medicalgorithmics-zebral-zapisy-na-ponad-80-akcji-serii-r-o-wartosci-1687-mln",
+    "src": "strefainwestorow",
     "flags": []
    },
    {
