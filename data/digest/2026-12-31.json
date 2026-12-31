@@ -4,18 +4,18 @@
   "podsumowania": 9,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 22,
+  "korporacyjne": 23,
   "makro_pl": 22,
   "swiat_rynki": 8,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 8,
+  "fundusze_drobne": 9,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 27
+  "pozostale": 29
  },
- "duplicatesRemoved": 49,
- "total": 149,
+ "duplicatesRemoved": 52,
+ "total": 156,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -136,6 +136,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "14:05",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BUMECH S.A.: Odstąpienie od umowy zbycia udziałów Bumech Defense sp. z o.o. na rzecz Bumech Defense Partners S.A.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427586",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "13:56",
     "kind": "espi",
@@ -655,6 +666,15 @@
   "nieruchomosci": [],
   "fundusze_drobne": [
    {
+    "time": "14:14",
+    "kind": "pap",
+    "ticker": null,
+    "title": "ALLIANZ POLSKA OFE wartość jednostki rozrachunkowej",
+    "url": "https://bossa.pl/analizy/komunikaty#message-449987",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "13:49",
     "kind": "pap",
     "ticker": null,
@@ -730,6 +750,24 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "14:10",
+    "kind": "news",
+    "ticker": null,
+    "title": "Eurotel chce nabyć do 1,2 mln akcji własnych za maks. 38 mln zł",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/eurotel-chce-nabyc-do-12-mln-akcji-wlasnych-za-maks-38-mln-zl",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
+    "time": "14:01",
+    "kind": "news",
+    "ticker": null,
+    "title": "Od 5 stycznia 2027 r. ceny ON i benzyny wyższe o 26-30 gr na litrze – BM Reflex",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/od-5-stycznia-2027-r-ceny-i-benzyny-wyzsze-o-26-30-gr-na-litrze-bm-reflex",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "13:59",
     "kind": "espi",
