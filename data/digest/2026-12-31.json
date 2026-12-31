@@ -1,24 +1,33 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "podsumowania": 12,
+  "podsumowania": 13,
   "wyniki": 3,
   "rekomendacje": 0,
-  "korporacyjne": 30,
+  "korporacyjne": 31,
   "makro_pl": 27,
-  "swiat_rynki": 10,
+  "swiat_rynki": 11,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 13,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 34
+  "pozostale": 35
  },
- "duplicatesRemoved": 62,
- "total": 192,
+ "duplicatesRemoved": 67,
+ "total": 201,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
+   {
+    "time": "17:41",
+    "kind": "skrot",
+    "ticker": null,
+    "title": "Skrót wiadomości - czwartek, 31 grudnia, 18.00",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/skrot-wiadomosci-czwartek-31-grudnia-1800",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "15:37",
     "kind": "pap",
@@ -163,6 +172,17 @@
   ],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "17:50",
+    "kind": "pap",
+    "ticker": null,
+    "title": "NOVINA POZYCZKIHIPOTECZNE.EU SA (29/2026) Podpisanie przez emitenta z firmą audytorską umowy o badanie sprawozdań finansowych lub skonsolidowanych sprawozdań finansowych emitenta",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450021",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "17:30",
     "kind": "espi",
@@ -727,6 +747,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "16:08",
+    "kind": "news",
+    "ticker": null,
+    "title": "Euro w EBC: 1,0585 USD i 172,11 JPY",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/euro-w-ebc-10585-usd-i-17211-jpy",
+    "src": "strefainwestorow",
+    "flags": []
+   },
+   {
     "time": "15:15",
     "kind": "news",
     "ticker": null,
@@ -953,6 +982,15 @@
   "twoje_spolki": [],
   "obserwowane": [],
   "pozostale": [
+   {
+    "time": "17:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Stawka Polonia nie zmieniła się w czwartek i wyniosła 3,3 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450019",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "17:36",
     "kind": "espi",
