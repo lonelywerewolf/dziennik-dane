@@ -5,17 +5,17 @@
   "wyniki": 3,
   "rekomendacje": 0,
   "korporacyjne": 26,
-  "makro_pl": 22,
-  "swiat_rynki": 9,
+  "makro_pl": 23,
+  "swiat_rynki": 10,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
-  "fundusze_drobne": 12,
+  "fundusze_drobne": 13,
   "twoje_spolki": 0,
   "obserwowane": 0,
   "pozostale": 33
  },
  "duplicatesRemoved": 56,
- "total": 173,
+ "total": 176,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -429,6 +429,15 @@
   ],
   "makro_pl": [
    {
+    "time": "15:24",
+    "kind": "espi",
+    "ticker": null,
+    "title": "BANK PEKAO S.A.: Decyzja Komisji Nadzoru Finansowego w przedmiocie wyrażenia zgody na zakwalifikowanie obligacji kapitałowych serii ATP1 Banku Pekao S.A. jako instrumentów dodatkowych w kapitale Tier I Banku",
+    "url": "https://bossa.pl/analizy/komunikaty#message-427596",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "12:26",
     "kind": "news",
     "ticker": null,
@@ -629,6 +638,15 @@
   ],
   "swiat_rynki": [
    {
+    "time": "15:33",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Po otwarciu sesji DJI spada o 0,4 proc., a S&P500 traci 0,3 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450005",
+    "src": "bossa",
+    "flags": []
+   },
+   {
     "time": "14:34",
     "kind": "pap",
     "ticker": null,
@@ -725,6 +743,15 @@
   ],
   "nieruchomosci": [],
   "fundusze_drobne": [
+   {
+    "time": "15:31",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Nationale-Nederlanden PTE SA informuje",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450004",
+    "src": "bossa",
+    "flags": []
+   },
    {
     "time": "15:12",
     "kind": "pap",
