@@ -6,7 +6,7 @@
   "rekomendacje": 0,
   "korporacyjne": 3,
   "makro_pl": 6,
-  "swiat_rynki": 1,
+  "swiat_rynki": 2,
   "energetyka_surowce": 1,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -14,8 +14,8 @@
   "obserwowane": 0,
   "pozostale": 3
  },
- "duplicatesRemoved": 9,
- "total": 29,
+ "duplicatesRemoved": 10,
+ "total": 31,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [
@@ -168,6 +168,15 @@
    }
   ],
   "swiat_rynki": [
+   {
+    "time": "07:23",
+    "kind": "news",
+    "ticker": null,
+    "title": "Ropa mocno drożeje po doniesieniach z USA dot. Iranu",
+    "url": "https://strefainwestorow.pl/wiadomosci/20261231/ropa-mocno-drozeje-po-doniesieniach-z-usa-dot-iranu",
+    "src": "strefainwestorow",
+    "flags": []
+   },
    {
     "time": "06:41",
     "kind": "news",
