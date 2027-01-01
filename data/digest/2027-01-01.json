@@ -4,9 +4,9 @@
   "podsumowania": 0,
   "wyniki": 0,
   "rekomendacje": 0,
-  "korporacyjne": 1,
+  "korporacyjne": 2,
   "makro_pl": 0,
-  "swiat_rynki": 0,
+  "swiat_rynki": 1,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
@@ -15,13 +15,24 @@
   "pozostale": 2
  },
  "duplicatesRemoved": 0,
- "total": 3,
+ "total": 5,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
   "wyniki": [],
   "rekomendacje": [],
   "korporacyjne": [
+   {
+    "time": "12:22",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Premier Kanady ocenia, że nowe amerykańskie cła nieuzasadnione i sprzeczne z umowami",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450042",
+    "src": "bossa",
+    "flags": [
+     "umowa"
+    ]
+   },
    {
     "time": "11:02",
     "kind": "espi",
@@ -35,7 +46,17 @@
    }
   ],
   "makro_pl": [],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "12:21",
+    "kind": "pap",
+    "ticker": null,
+    "title": "Trump podpisał dekret o podniesieniu ceł na auta z Kanady do 35 proc.",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450041",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [],
   "nieruchomosci": [],
   "fundusze_drobne": [],
