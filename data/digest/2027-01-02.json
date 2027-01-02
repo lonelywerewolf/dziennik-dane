@@ -6,16 +6,16 @@
   "rekomendacje": 0,
   "korporacyjne": 0,
   "makro_pl": 0,
-  "swiat_rynki": 0,
+  "swiat_rynki": 1,
   "energetyka_surowce": 0,
   "nieruchomosci": 0,
   "fundusze_drobne": 0,
   "twoje_spolki": 0,
   "obserwowane": 0,
-  "pozostale": 0
+  "pozostale": 1
  },
  "duplicatesRemoved": 0,
- "total": 0,
+ "total": 2,
  "note": "Kolejność ważności: twoje_spolki, obserwowane, podsumowania (Skrót PAP = szkielet dnia), wyniki, korporacyjne, rekomendacje, makro_pl, swiat_rynki, energetyka_surowce, nieruchomosci, pozostale; fundusze_drobne zwykle pomijaj.",
  "groups": {
   "podsumowania": [],
@@ -23,12 +23,32 @@
   "rekomendacje": [],
   "korporacyjne": [],
   "makro_pl": [],
-  "swiat_rynki": [],
+  "swiat_rynki": [
+   {
+    "time": "10:39",
+    "kind": "pap",
+    "ticker": null,
+    "title": "USA i Izrael wznowiły bombardowania Iranu, prezydent Iranu zapowiada miażdżący odwet",
+    "url": "https://bossa.pl/analizy/komunikaty#message-450044",
+    "src": "bossa",
+    "flags": []
+   }
+  ],
   "energetyka_surowce": [],
   "nieruchomosci": [],
   "fundusze_drobne": [],
   "twoje_spolki": [],
   "obserwowane": [],
-  "pozostale": []
+  "pozostale": [
+   {
+    "time": "10:43",
+    "kind": "news",
+    "ticker": null,
+    "title": "Siły amerykańskie zawiesiły ochronę żeglugi w cieśninie Ormuz",
+    "url": "https://strefainwestorow.pl/wiadomosci/20270102/sily-amerykanskie-zawiesily-ochrone-zeglugi-w-ciesninie-ormuz",
+    "src": "strefainwestorow",
+    "flags": []
+   }
+  ]
  }
 }
